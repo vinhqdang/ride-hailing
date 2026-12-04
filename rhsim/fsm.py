@@ -147,6 +147,9 @@ def ein(y):
     return out
 
 
+DEFAULT_OMEGA_CLASSES = (12.0, 16.0, 20.0, 24.0, 28.0)
+
+
 class FluidModel:
     """Region-hour aggregation of a City and the FSM payoff functions.
 
@@ -157,19 +160,27 @@ class FluidModel:
         Periods per day in the FSM (must divide city.n_periods). Default 24 (hourly).
     shifts : sequence of (start, end) clock hours.
     cost_per_hour : c, driving cost per driver-hour.
-    omega : outside option per hour.
+    omega : outside option per hour (single-class model). Ignored when ``omega_classes`` is given.
     elasticity : demand elasticity at p = 1 for the rider model (riders.calibrate).
     alpha : log-logistic tail shape of WTP (riders.calibrate, default 2.5).
     pickup_minutes : mean pickup minutes added to trip time in mu.
     ref_shift_hours : length of the reference shift used for the off payoff.
     rider : optional RiderParams overriding (elasticity, alpha).
     match_sharpness : n in the matching function g(y) = y / (1 + y^n)^(1/n), default 4.
+    omega_classes : optional sequence of C reservation net hourly earnings, one per driver class.
+    class_weights : optional sequence of C positive class weights (normalised to shares); equal by
+        default. The class masses are M_c = M * share_c in ``equilibrium``.
+
+    Classes. Working payoffs are shared by all classes (they depend only on the total cell masses).
+    The off payoff of class c is omega_c * ref_shift_hours. With one class (the default) the state
+    is a vector of shape (A,); with C > 1 classes it is an array of shape (C, A).
     """
 
     def __init__(self, city: City, K: int = 24, shifts=DEFAULT_SHIFTS, cost_per_hour: float = 8.0,
                  omega: float = 10.0, elasticity: float = -0.2, alpha: float = 2.5,
                  pickup_minutes: float = 5.0, ref_shift_hours: float = 8.0,
-                 rider: RiderParams | None = None, match_sharpness: float = 4.0):
+                 rider: RiderParams | None = None, match_sharpness: float = 4.0,
+                 omega_classes=None, class_weights=None):
         if city.n_periods % K != 0:
             raise ValueError("K must divide the number of city periods")
         self.city = city
@@ -182,14 +193,44 @@ class FluidModel:
         self.A = self.H * self.R + 1
         self.off = self.A - 1
         self.c = float(cost_per_hour)
-        self.omega = float(omega)
         self.ref_hours = float(ref_shift_hours)
         self.pickup_minutes = float(pickup_minutes)
         self.rider = rider if rider is not None else calibrate(elasticity, alpha)
         if match_sharpness < 1.0:
             raise ValueError("match_sharpness must be at least 1")
         self.match_sharpness = float(match_sharpness)
+        om = np.array([float(omega)]) if omega_classes is None else np.asarray(omega_classes, float).ravel()
+        if om.size == 0 or np.any(om < 0):
+            raise ValueError("omega_classes must be a non-empty sequence of non-negative values")
+        w = np.ones(om.size) if class_weights is None else np.asarray(class_weights, float).ravel()
+        if w.shape != om.shape or np.any(w <= 0):
+            raise ValueError("class_weights must be positive and have the length of omega_classes")
+        self.omega_classes = om
+        self.class_shares = w / w.sum()
+        self.C = int(om.size)
         self._aggregate()
+
+    # ------------------------------------------------------------------ outside option
+    @property
+    def omega(self) -> float:
+        """Single-class outside option; for several classes, the share-weighted mean."""
+        if self.C == 1:
+            return float(self.omega_classes[0])
+        return float(self.omega_classes @ self.class_shares)
+
+    @omega.setter
+    def omega(self, value: float) -> None:
+        if self.C != 1:
+            raise AttributeError("omega is class-specific for a multi-class model; set omega_classes")
+        self.omega_classes = np.array([float(value)])
+
+    def _off_omegas(self, L: int) -> np.ndarray:
+        """Outside options of L state rows: class vector, or broadcast for a single-class model."""
+        if L == self.C:
+            return self.omega_classes
+        if self.C == 1:
+            return np.full(L, self.omega_classes[0])
+        raise ValueError(f"state has {L} rows but the model has {self.C} classes")
 
     # ------------------------------------------------------------------ aggregation
     def _aggregate(self) -> None:
@@ -220,15 +261,29 @@ class FluidModel:
         self.Lam = lam_rate / self.rider.q0                   # potential riders per hour (Lam * q(1) = lam)
 
     # ------------------------------------------------------------------ helpers
-    def cell_masses(self, x) -> np.ndarray:
-        """Cell masses m[r,k] from action masses x (A,)."""
+    def _states(self, x) -> np.ndarray:
+        """Population states as an (L, A) array; a 1-D input is one row."""
         x = np.asarray(x, dtype=float)
-        X = x[:-1].reshape(self.H, self.R)
-        return X.T @ self.I.astype(float)
+        if x.ndim == 1:
+            x = x[None, :]
+        if x.ndim != 2 or x.shape[1] != self.A:
+            raise ValueError(f"population state must have shape (L, {self.A}) or ({self.A},)")
+        return x
+
+    def class_masses(self, x) -> np.ndarray:
+        """Cell masses per state row, m[l, r, k], from action masses x (L, A)."""
+        X = self._states(x)
+        L = X.shape[0]
+        Xr = X[:, :-1].reshape(L, self.H, self.R)
+        return np.einsum("lhr,hk->lrk", Xr, self.I.astype(float))
+
+    def cell_masses(self, x) -> np.ndarray:
+        """Total cell masses m[r,k] summed over state rows."""
+        return self.class_masses(x).sum(axis=0)
 
     def payoff_scale(self) -> float:
-        """Normalisation for payoffs: the outside option per driver-day (at least 1)."""
-        return max(self.omega * self.ref_hours, 1.0)
+        """Normalisation for payoffs: the largest outside option per driver-day (at least 1)."""
+        return max(float(self.omega_classes.max()) * self.ref_hours, 1.0)
 
     def _cells(self, policy, m):
         """Demand, served trips and per-hour earnings in each cell at masses m (R,K)."""
@@ -249,12 +304,24 @@ class FluidModel:
         m = self.cell_masses(x)
         return self._cells(policy, m)["u"]
 
-    def action_payoffs(self, policy, x) -> np.ndarray:
-        """Per-driver day payoff U_a for every action (A,)."""
-        m = self.cell_masses(x)
+    def class_payoffs(self, policy, x) -> np.ndarray:
+        """Per-driver day payoff U[l, a] for every state row l and action a: shape (L, A).
+
+        Working actions are shared across rows; the off action of row l is omega_l * ref_hours.
+        """
+        X = self._states(x)
+        m = self.cell_masses(X)
         c = self._cells(policy, m)
-        shift = self.dt * (self.I.astype(float) @ c["u"].T).reshape(-1)
-        return np.append(shift, self.omega * self.ref_hours)
+        shift = self.dt * (self.I.astype(float) @ c["u"].T).reshape(-1)  # index h*R + r
+        out = np.empty((X.shape[0], self.A))
+        out[:, :-1] = shift
+        out[:, -1] = self._off_omegas(X.shape[0]) * self.ref_hours
+        return out
+
+    def action_payoffs(self, policy, x) -> np.ndarray:
+        """Payoffs U_a: shape (A,) for a single class, (L, A) for several rows."""
+        U = self.class_payoffs(policy, x)
+        return U[0] if U.shape[0] == 1 else U
 
     def platform_payoff(self, policy, x) -> float:
         """Pi = dt * sum[kappa p Fbar Q - b m]."""
@@ -265,28 +332,37 @@ class FluidModel:
         return float(self.dt * (rev - bonus))
 
     def potential(self, policy, x) -> float:
-        """Phi(x) = dt * sum[(1-kappa) p Fbar D G(mu m / D) + (b-c) m] + U_off * x_off."""
-        m = self.cell_masses(x)
+        """Phi(x) = dt * sum[(1-kappa) p Fbar D G(mu m / D) + (b-c) m] + sum_l omega_l*ref * x_{l,off}."""
+        X = self._states(x)
+        m = self.cell_masses(X)
         c = self._cells(policy, m)
         D = c["D"]
         Ds = np.maximum(D, 1e-12)
         y = np.minimum(self.mu * m / Ds, 1e12)
         coef = (1.0 - c["kappa"]) * c["p"] * self.Fbar
         term = coef * D * match_G(y, self.match_sharpness) + (c["b"] - self.c) * m
-        return float(self.dt * np.sum(term) + self.omega * self.ref_hours * np.asarray(x)[self.off])
+        off = float(np.sum(self._off_omegas(X.shape[0]) * self.ref_hours * X[:, self.off]))
+        return float(self.dt * np.sum(term) + off)
 
     def welfare(self, policy, x) -> dict:
-        """Rider, driver and platform surplus, and their sum (per day, in population units)."""
-        m = self.cell_masses(x)
+        """Rider, driver and platform surplus, and their sum (per day, in population units).
+
+        Driver surplus = net earnings - sum_l omega_l * (active hours of class l).
+        """
+        X = self._states(x)
+        mc = self.class_masses(X)
+        m = mc.sum(axis=0)
         c = self._cells(policy, m)
         p, Q = c["p"], c["Q"]
         req_frac = self.rider.surplus_per_request_fraction(p)
         rider = float(self.dt * np.sum(Q * self.Fbar * req_frac))
-        platform = self.platform_payoff(policy, x)
-        net_earn = self.dt * np.sum((1.0 - c["kappa"]) * p * self.Fbar * Q + (c["b"] - self.c) * m)
-        driver = float(net_earn - self.omega * self.dt * np.sum(m))
+        platform = self.platform_payoff(policy, X)
+        net_earn = float(self.dt * np.sum((1.0 - c["kappa"]) * p * self.Fbar * Q + (c["b"] - self.c) * m))
+        off_cost = float(self.dt * np.sum(self._off_omegas(X.shape[0]) * mc.sum(axis=(1, 2))))
+        driver = net_earn - off_cost
         total = rider + driver + platform
-        return {"rider": rider, "driver": driver, "platform": platform, "total": total}
+        return {"rider": rider, "driver": driver, "platform": platform, "total": total,
+                "net_earnings": net_earn}
 
     def served_trips_per_day(self, policy, x) -> float:
         """Trips served per day: dt * sum_{r,k} Q[r,k]."""
@@ -297,23 +373,23 @@ class FluidModel:
         """Equilibrium outcomes at masses x for reporting.
 
         utilisation = trip-hours / active driver-hours, where a trip occupies trip_time_min
-        (mean trip plus pickup minutes in its cell). mean_hourly_net_earnings = (driver surplus
-        + omega * active hours) / active hours.
+        (mean trip plus pickup minutes in its cell). mean_hourly_net_earnings = net earnings
+        per active driver-hour (before the outside option).
         """
-        x = np.asarray(x, dtype=float)
-        m = self.cell_masses(x)
+        X = self._states(x)
+        m = self.cell_masses(X)
         c = self._cells(policy, m)
         active_hours = float(self.dt * m.sum())
         trip_hours = float(self.dt * np.sum(c["Q"] * self.trip_time_min) / 60.0)
-        wel = self.welfare(policy, x)
+        wel = self.welfare(policy, X)
         served = float(self.dt * c["Q"].sum())
+        total = float(X.sum())
         return {
-            "off_share": float(x[self.off] / x.sum()),
+            "off_share": float(X[:, self.off].sum() / total) if total > 0 else 0.0,
             "active_driver_hours": active_hours,
             "utilisation": trip_hours / active_hours if active_hours > 0 else 0.0,
             "served_per_day": served,
-            "mean_hourly_net_earnings": (wel["driver"] + self.omega * active_hours) / active_hours
-            if active_hours > 0 else 0.0,
+            "mean_hourly_net_earnings": wel["net_earnings"] / active_hours if active_hours > 0 else 0.0,
             "rider_surplus": wel["rider"],
             "platform_payoff": wel["platform"],
             "driver_surplus": wel["driver"],
@@ -321,59 +397,97 @@ class FluidModel:
         }
 
     def driver_mean_payoff(self, policy, x) -> float:
-        """Average per-driver day payoff over all drivers including off (sum x_a U_a / M)."""
-        x = np.asarray(x, dtype=float)
-        M = x.sum()
-        return float(np.dot(x, self.action_payoffs(policy, x)) / M) if M > 0 else 0.0
-
-    # ------------------------------------------------------------------ equilibrium
-    def eq_gap(self, policy, x, relative: bool = False) -> float:
-        """Equilibrium violation for masses x.
-
-        gap = max(max_used U - min_used U, max_unused U - min_used U), where used actions have
-        x_a > 1e-6 * M. Zero means a Wardrop equilibrium. ``relative`` divides by payoff_scale().
-        """
-        x = np.asarray(x, dtype=float)
-        M = x.sum()
+        """Average per-driver day payoff over all drivers including off (sum x U / M)."""
+        X = self._states(x)
+        M = float(X.sum())
         if M <= 0:
             return 0.0
-        U = self.action_payoffs(policy, x)
-        used = x > 1e-6 * M
-        if not np.any(used):
-            return 0.0
-        umin = U[used].min()
-        gap = U[used].max() - umin
-        unused = ~used
-        if np.any(unused):
-            gap = max(gap, U[unused].max() - umin)
-        return float(gap / self.payoff_scale() if relative else gap)
+        return float(np.sum(X * self.class_payoffs(policy, X)) / M)
+
+    def class_mean_payoffs(self, policy, x) -> np.ndarray:
+        """Average payoff of the drivers of each class row, shape (L,)."""
+        X = self._states(x)
+        M = X.sum(axis=1)
+        P = self.class_payoffs(policy, X)
+        with np.errstate(invalid="ignore", divide="ignore"):
+            out = np.where(M > 0, np.sum(X * P, axis=1) / np.maximum(M, 1e-300), 0.0)
+        return out
+
+    # ------------------------------------------------------------------ equilibrium
+    def class_eq_gaps(self, policy, x, relative: bool = False) -> np.ndarray:
+        """Per-class equilibrium violation, shape (L,).
+
+        For row l with mass M_l: gap_l = max(max_used U_l - min_used U_l, max_unused U_l - min_used U_l),
+        where used actions have x_la > 1e-6 * M_l. Zero means the class is in equilibrium.
+        """
+        X = self._states(x)
+        P = self.class_payoffs(policy, X)
+        out = np.zeros(X.shape[0])
+        for l in range(X.shape[0]):
+            Ml = X[l].sum()
+            if Ml <= 0:
+                continue
+            used = X[l] > 1e-6 * Ml
+            if not np.any(used):
+                continue
+            umin = P[l, used].min()
+            gap = P[l, used].max() - umin
+            unused = ~used
+            if np.any(unused):
+                gap = max(gap, P[l, unused].max() - umin)
+            out[l] = gap
+        return out / self.payoff_scale() if relative else out
+
+    def eq_gap(self, policy, x, relative: bool = False) -> float:
+        """Largest per-class equilibrium violation (zero means a Wardrop equilibrium).
+
+        ``relative`` divides by payoff_scale().
+        """
+        return float(np.max(self.class_eq_gaps(policy, x, relative=relative)))
 
     def equilibrium(self, policy, M: float, max_restarts: int = 3, tol: float = 1e-7):
-        """Wardrop equilibrium x* = argmax Phi over {x >= 0, sum x = M}.
+        """Wardrop equilibrium: x* = argmax Phi over {x >= 0, sum_a x_{l,a} = M_l for each class l}.
 
-        Solved with SLSQP on y = x / M in the simplex, with analytic gradient
-        grad_y(-Phi/M) = -U. Restarts from the last iterate while the relative gap exceeds ``tol``.
+        Class masses are M_l = M * share_l (equal shares by default). Solved with SLSQP on
+        y_l = x_l / M_l in the product of simplices, with analytic gradient
+        d(-Phi/M)/dy_{l,a} = -M_l U_{l,a} / M. Restarts while the relative gap exceeds ``tol``.
+        Returns an array of shape (A,) for a single class, otherwise (C, A).
         """
-        A = self.A
+        C, A = self.C, self.A
         M = float(M)
+        Mc = M * self.class_shares
 
-        def f(y):
-            return -self.potential(policy, M * y) / M
+        def states(z):
+            return z.reshape(C, A) * Mc[:, None]
 
-        def g(y):
-            return -self.action_payoffs(policy, M * y)
+        def f(z):
+            return -self.potential(policy, states(z)) / M
 
-        cons = [{"type": "eq", "fun": lambda y: np.sum(y) - 1.0, "jac": lambda y: np.ones(A)}]
-        y = np.full(A, 1.0 / A)
-        best_y, best_gap = y, np.inf
+        def g(z):
+            P = self.class_payoffs(policy, states(z))
+            return -(P * (Mc[:, None] / M)).ravel()
+
+        J = np.zeros((C, C * A))
+        for l in range(C):
+            J[l, l * A:(l + 1) * A] = 1.0
+        cons = [{"type": "eq", "fun": lambda z: z.reshape(C, A).sum(axis=1) - 1.0,
+                 "jac": lambda z: J}]
+        z = np.full(C * A, 1.0 / A)
+        best_z, best_gap = z, np.inf
         for _ in range(max_restarts):
-            res = minimize(f, y, jac=g, method="SLSQP", bounds=[(0.0, 1.0)] * A,
+            res = minimize(f, z, jac=g, method="SLSQP", bounds=[(0.0, 1.0)] * (C * A),
                            constraints=cons, options={"maxiter": 500, "ftol": 1e-15})
-            y = np.clip(res.x, 0.0, None)
-            y = y / y.sum()
-            gap = self.eq_gap(policy, M * y, relative=True)
+            Y = np.clip(res.x.reshape(C, A), 0.0, None)
+            Y = Y / Y.sum(axis=1, keepdims=True)
+            z = Y.ravel()
+            gap = self.eq_gap(policy, Y * Mc[:, None], relative=True)
             if gap < best_gap:
-                best_y, best_gap = y, gap
+                best_z, best_gap = z, gap
             if gap <= tol:
                 break
-        return M * best_y
+        X = best_z.reshape(C, A) * Mc[:, None]
+        return X[0] if C == 1 else X
+
+    def served_at_equilibrium(self, policy, M: float) -> float:
+        """Served trips per day at the equilibrium with total mass M."""
+        return self.served_trips_per_day(policy, self.equilibrium(policy, M))

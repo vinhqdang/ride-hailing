@@ -15,6 +15,8 @@ dimensionless.
 
 from __future__ import annotations
 
+import warnings
+
 import numpy as np
 
 
@@ -39,7 +41,7 @@ class _Base:
     def sample(self, rng: np.random.Generator, n: int = 1) -> np.ndarray:
         return rng.choice(self.n_actions, size=n, p=self.probs())
 
-    def update(self, payoff_vector=None, own_action=None, own_payoff=None) -> None:  # pragma: no cover
+    def update(self, payoff_vector=None, own_action=None, own_payoff=None, played_dist=None) -> None:  # pragma: no cover
         raise NotImplementedError
 
 
@@ -60,7 +62,7 @@ class Hedge(_Base):
     def probs(self) -> np.ndarray:
         return _softmax(self.logw)
 
-    def update(self, payoff_vector=None, own_action=None, own_payoff=None) -> None:
+    def update(self, payoff_vector=None, own_action=None, own_payoff=None, played_dist=None) -> None:
         if payoff_vector is None:
             raise ValueError("Hedge needs the full payoff vector")
         self.logw = self.logw + self.eta * np.asarray(payoff_vector, float) / self.payoff_scale
@@ -71,29 +73,47 @@ class EXP3(_Base):
     """EXP3 bandit learner with uniform exploration rate gamma.
 
     p_a = (1 - gamma) * softmax(logw)_a + gamma / A.
-    The own realised payoff is mapped to a reward r = clip(0.5 + payoff / (2 * payoff_scale), 0, 1)
-    so that a payoff of zero maps to 1/2. The importance-weighted update is
+    The realised payoff U is mapped to a reward r = clip((U - lo) / (hi - lo), 0, 1) with explicit
+    bounds lo (default -payoff_scale) and hi (default 3 * payoff_scale), so that the reward is not
+    saturated for payoffs in [lo, hi]. The importance-weighted update is
     logw_a <- logw_a + eta * r / p_a for the played action a.
+
+    Stability: the update is well behaved when eta <= gamma / A. A larger eta is capped at gamma / A
+    with a warning.
     """
 
     full_info = False
 
-    def __init__(self, n_actions: int, eta: float, gamma: float, payoff_scale: float = 1.0):
+    def __init__(self, n_actions: int, eta: float, gamma: float, payoff_scale: float = 1.0,
+                 lo: float | None = None, hi: float | None = None):
         self.n_actions = int(n_actions)
-        self.eta = float(eta)
         self.gamma = float(gamma)
+        if not 0.0 < self.gamma <= 1.0:
+            raise ValueError("gamma must lie in (0, 1]")
         self.payoff_scale = float(payoff_scale)
+        self.lo = -self.payoff_scale if lo is None else float(lo)
+        self.hi = 3.0 * self.payoff_scale if hi is None else float(hi)
+        if not self.hi > self.lo:
+            raise ValueError("hi must exceed lo")
+        cap = self.gamma / self.n_actions
+        if eta > cap:
+            warnings.warn(f"EXP3 eta={eta:g} exceeds gamma/A={cap:g}; capped at gamma/A", stacklevel=2)
+            eta = cap
+        self.eta = float(eta)
         self.logw = np.zeros(self.n_actions)
+
+    def reward(self, payoff: float) -> float:
+        return float(np.clip((float(payoff) - self.lo) / (self.hi - self.lo), 0.0, 1.0))
 
     def probs(self) -> np.ndarray:
         n = self.n_actions
         return (1.0 - self.gamma) * _softmax(self.logw) + self.gamma / n
 
-    def update(self, payoff_vector=None, own_action=None, own_payoff=None) -> None:
+    def update(self, payoff_vector=None, own_action=None, own_payoff=None, played_dist=None) -> None:
         if own_action is None or own_payoff is None:
             raise ValueError("EXP3 needs own_action and own_payoff")
         p = self.probs()
-        r = np.clip(0.5 + np.asarray(own_payoff, float) / (2.0 * self.payoff_scale), 0.0, 1.0)
+        r = self.reward(own_payoff)
         a = int(own_action)
         self.logw[a] += self.eta * r / p[a]
         self.logw -= self.logw.max()
@@ -119,7 +139,7 @@ class NoSwapHedge(_Base):
     def probs(self) -> np.ndarray:
         return stationary_distribution(self.transition())
 
-    def update(self, payoff_vector=None, own_action=None, own_payoff=None) -> None:
+    def update(self, payoff_vector=None, own_action=None, own_payoff=None, played_dist=None) -> None:
         if payoff_vector is None:
             raise ValueError("NoSwapHedge needs the full payoff vector")
         p = self.probs()
@@ -165,7 +185,7 @@ class FictitiousPlay(_Base):
         mask = self.cum >= best - 1e-12 * max(1.0, abs(best))
         return mask / mask.sum()
 
-    def update(self, payoff_vector=None, own_action=None, own_payoff=None) -> None:
+    def update(self, payoff_vector=None, own_action=None, own_payoff=None, played_dist=None) -> None:
         if payoff_vector is None:
             raise ValueError("FictitiousPlay needs the full payoff vector")
         self.cum = self.cum + np.asarray(payoff_vector, float)
@@ -199,8 +219,20 @@ class Inertia(_Base):
     def sample(self, rng: np.random.Generator, n: int = 1) -> np.ndarray:
         return rng.choice(self.n_actions, size=n, p=self.probs())
 
-    def update(self, payoff_vector=None, own_action=None, own_payoff=None) -> None:
-        played = _onehot(own_action, self.n_actions) if own_action is not None else self.probs()
+    def update(self, payoff_vector=None, own_action=None, own_payoff=None, played_dist=None) -> None:
+        """Record the distribution played today, then update the base rule.
+
+        ``played_dist`` (if given) is the class's played distribution, used for class-level updates;
+        otherwise the one-hot of ``own_action`` (agent-based drivers) is used. Deviation from passing
+        own_action=None for class-level updates: EXP3 needs own_action to update, so the played
+        distribution is passed separately.
+        """
+        if played_dist is not None:
+            played = np.asarray(played_dist, dtype=float)
+        elif own_action is not None:
+            played = _onehot(own_action, self.n_actions)
+        else:
+            played = self.probs()
         self.base.update(payoff_vector=payoff_vector, own_action=own_action, own_payoff=own_payoff)
         self._last = played
 

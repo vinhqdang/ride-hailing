@@ -97,7 +97,7 @@ def test_dynamics_runs_both_modes():
     sched = periodic([flat(model.R, model.K, 0.2), flat(model.R, model.K, 0.45)])
     hist, probs = run_repeated(
         model, sched,
-        [(Hedge(model.A, 0.5, s), 12000.0), (EXP3(model.A, 0.05, 0.05, s), 6000.0)],
+        [(Hedge(model.A, 0.5, s), 12000.0), (EXP3(model.A, 0.002, 0.05, s), 6000.0)],
         T=5, mode="fsm", entry_exit=dict(phi=0.1), seed=0)
     assert len(hist) == 5
     assert all(np.isclose(p.sum(), 1.0) for p in probs)
@@ -108,7 +108,7 @@ def test_dynamics_runs_both_modes():
     sim = AgentSim(city, scale=0.05, shifts=model.shifts, K=model.K, seed=4)
     hist2, probs2 = run_repeated(
         model, sched,
-        [(Inertia(Hedge(model.A, 0.5, s), 0.2), 3000.0), (EXP3(model.A, 0.05, 0.05, s), 3000.0)],
+        [(Inertia(Hedge(model.A, 0.5, s), 0.2), 3000.0), (EXP3(model.A, 0.002, 0.05, s), 3000.0)],
         T=3, mode="abs", seed=4, sim=sim)
     assert len(hist2) == 3
     assert all(np.isclose(p.sum(), 1.0) for p in probs2)

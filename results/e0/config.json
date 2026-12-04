@@ -1,15 +1,21 @@
 {
   "data_dir": "data/nyc",
-  "omegas": [
+  "omegas_single": [
     15.0,
     20.0,
     25.0
   ],
+  "omegas_hetero": [
+    12.0,
+    16.0,
+    20.0,
+    24.0,
+    28.0
+  ],
+  "hetero_masses": "equal",
   "elasticities": [
-    -0.1,
     -0.2,
-    -0.5,
-    -1.0
+    -0.5
   ],
   "alpha": 2.5,
   "M": 60000.0,
@@ -51,17 +57,11 @@
     2.0,
     8.0
   ],
-  "abs_repositioning": "deadhead to home region when outside; Stay inside region (default)",
+  "abs_repositioning": "deadhead to home region when outside; LogitReposition/Stay inside (default Stay)",
+  "abs_busy_rounding": "nearest step, at least one",
+  "abs_patience": "abandon at age >= patience after matching",
   "calibration": {
-    "15|-0.1": {
-      "theta": 1.090728759765625,
-      "served_per_day": 178267.0964405585,
-      "target": 178266.09722277895,
-      "bracket_ok": true,
-      "latent_requests": 194439.95913206,
-      "fraction_served": 0.9168233589242981
-    },
-    "15|-0.2": {
+    "omega=15|-0.2": {
       "theta": 1.090728759765625,
       "served_per_day": 178267.09644056548,
       "target": 178266.09722277895,
@@ -69,31 +69,7 @@
       "latent_requests": 194439.95913206,
       "fraction_served": 0.916823358924334
     },
-    "15|-0.5": {
-      "theta": 1.090728759765625,
-      "served_per_day": 178267.0964405578,
-      "target": 178266.09722277895,
-      "bracket_ok": true,
-      "latent_requests": 194439.95913206,
-      "fraction_served": 0.9168233589242945
-    },
-    "15|-1": {
-      "theta": 1.090728759765625,
-      "served_per_day": 178267.09644056618,
-      "target": 178266.09722277895,
-      "bracket_ok": true,
-      "latent_requests": 194439.95913206,
-      "fraction_served": 0.9168233589243376
-    },
-    "20|-0.1": {
-      "theta": 1.170379638671875,
-      "served_per_day": 178265.85665409657,
-      "target": 178266.09722277895,
-      "bracket_ok": true,
-      "latent_requests": 208639.01045504137,
-      "fraction_served": 0.8544224604272183
-    },
-    "20|-0.2": {
+    "omega=20|-0.2": {
       "theta": 1.170379638671875,
       "served_per_day": 178265.85693792094,
       "target": 178266.09722277895,
@@ -101,31 +77,7 @@
       "latent_requests": 208639.01045504137,
       "fraction_served": 0.8544224617875793
     },
-    "20|-0.5": {
-      "theta": 1.170379638671875,
-      "served_per_day": 178265.856689576,
-      "target": 178266.09722277895,
-      "bracket_ok": true,
-      "latent_requests": 208639.01045504137,
-      "fraction_served": 0.8544224605972701
-    },
-    "20|-1": {
-      "theta": 1.170379638671875,
-      "served_per_day": 178265.85693792097,
-      "target": 178266.09722277895,
-      "bracket_ok": true,
-      "latent_requests": 208639.01045504137,
-      "fraction_served": 0.8544224617875794
-    },
-    "25|-0.1": {
-      "theta": 1.3186798095703125,
-      "served_per_day": 178266.32933971973,
-      "target": 178266.09722277895,
-      "bracket_ok": true,
-      "latent_requests": 235075.90313857695,
-      "fraction_served": 0.7583351885906908
-    },
-    "25|-0.2": {
+    "omega=25|-0.2": {
       "theta": 1.3186798095703125,
       "served_per_day": 178266.3293485366,
       "target": 178266.09722277895,
@@ -133,7 +85,31 @@
       "latent_requests": 235075.90313857695,
       "fraction_served": 0.7583351886281973
     },
-    "25|-0.5": {
+    "hetero5|-0.2": {
+      "theta": 1.103668212890625,
+      "served_per_day": 178267.38906909424,
+      "target": 178266.09722277895,
+      "bracket_ok": true,
+      "latent_requests": 196746.62494085086,
+      "fraction_served": 0.9060759701605445
+    },
+    "omega=15|-0.5": {
+      "theta": 1.090728759765625,
+      "served_per_day": 178267.0964405578,
+      "target": 178266.09722277895,
+      "bracket_ok": true,
+      "latent_requests": 194439.95913206,
+      "fraction_served": 0.9168233589242945
+    },
+    "omega=20|-0.5": {
+      "theta": 1.170379638671875,
+      "served_per_day": 178265.856689576,
+      "target": 178266.09722277895,
+      "bracket_ok": true,
+      "latent_requests": 208639.01045504137,
+      "fraction_served": 0.8544224605972701
+    },
+    "omega=25|-0.5": {
       "theta": 1.3186798095703125,
       "served_per_day": 178266.32934853624,
       "target": 178266.09722277895,
@@ -141,14 +117,14 @@
       "latent_requests": 235075.90313857695,
       "fraction_served": 0.7583351886281958
     },
-    "25|-1": {
-      "theta": 1.3186798095703125,
-      "served_per_day": 178266.32934849252,
+    "hetero5|-0.5": {
+      "theta": 1.103668212890625,
+      "served_per_day": 178267.3908181408,
       "target": 178266.09722277895,
       "bracket_ok": true,
-      "latent_requests": 235075.90313857695,
-      "fraction_served": 0.7583351886280099
+      "latent_requests": 196746.62494085086,
+      "fraction_served": 0.9060759790503873
     }
   },
-  "runtime_s": 109.15846347808838
+  "runtime_s": 211.73160409927368
 }

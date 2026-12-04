@@ -14,13 +14,25 @@ import pandas as pd
 
 
 def driver_benchmark(model, policy, M: float) -> float:
-    """W* = driver average payoff at the Wardrop equilibrium of ``policy`` with total mass M."""
+    """Pooled W* = average driver payoff at the Wardrop equilibrium of ``policy`` with total mass M.
+
+    Policy dependent: W* is evaluated at the equilibrium induced by the policy, not at a fixed state.
+    """
     x = model.equilibrium(policy, M)
-    return float(np.dot(x, model.action_payoffs(policy, x)) / M)
+    return float(model.driver_mean_payoff(policy, x))
+
+
+def class_benchmarks(model, policy, M: float) -> np.ndarray:
+    """Per-class W*_l = average payoff of class l's drivers at the equilibrium, shape (C,)."""
+    x = np.atleast_2d(model.equilibrium(policy, M))
+    return model.class_mean_payoffs(policy, x)
 
 
 def exploitation(W_star: float, history: pd.DataFrame, column: str = "driver_mean_payoff") -> float:
-    """E_T = W* - mean of the daily driver average payoff over the run."""
+    """E_T = W* - mean of the daily driver average payoff over the run.
+
+    Per class, pass W*_l and column "payoff_<class name>".
+    """
     return float(W_star - history[column].mean())
 
 
@@ -38,8 +50,12 @@ def average_regret(U: np.ndarray, played: np.ndarray) -> float:
 
 
 def class_regret(history: pd.DataFrame, class_index: int) -> float:
-    """Average regret of one class, using the arrays stored by ``dynamics.run_repeated``."""
-    U = history.attrs["U"]
+    """Average regret of one class, using the arrays stored by ``dynamics.run_repeated``.
+
+    Uses the payoff vectors of the class's own outside option when stored (U_class).
+    """
+    U_all = history.attrs.get("U_class")
+    U = U_all[:, class_index, :] if U_all is not None else history.attrs["U"]
     probs = history.attrs["probs"]
     return average_regret(U, probs[:, class_index, :])
 

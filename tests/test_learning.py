@@ -43,7 +43,7 @@ def test_hedge_moves_mass_to_better_action():
 
 
 def test_exp3_exploration_floor_and_bandit_update():
-    e = EXP3(4, eta=0.5, gamma=0.1, payoff_scale=1.0)
+    e = EXP3(4, eta=0.025, gamma=0.1, payoff_scale=1.0)
     assert np.all(e.probs() >= 0.1 / 4 - 1e-12)
     e.update(own_action=2, own_payoff=1.0)
     assert e.probs()[2] > 0.25

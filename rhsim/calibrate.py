@@ -35,23 +35,31 @@ def served_at_omega(model, policy, M: float, omega: float) -> float:
         model.omega = saved
 
 
-def model_with_theta(model, theta: float, omega: float):
-    """Copy of ``model`` with demand theta * lam and outside option omega."""
+def model_with_theta(model, theta: float, omega=None):
+    """Copy of ``model`` with demand theta * lam.
+
+    omega=None keeps the model's outside-option classes and weights; a scalar omega replaces them
+    with a single class.
+    """
     from .fsm import FluidModel
 
     city = dataclasses.replace(model.city, lam=model.city.lam * float(theta))
-    return FluidModel(city, K=model.K, shifts=model.shifts, cost_per_hour=model.c, omega=omega,
+    if omega is None:
+        classes = dict(omega_classes=model.omega_classes, class_weights=model.class_shares)
+    else:
+        classes = dict(omega=float(omega))
+    return FluidModel(city, K=model.K, shifts=model.shifts, cost_per_hour=model.c,
                       pickup_minutes=model.pickup_minutes, ref_shift_hours=model.ref_hours,
-                      rider=model.rider, match_sharpness=model.match_sharpness)
+                      rider=model.rider, match_sharpness=model.match_sharpness, **classes)
 
 
-def served_at_theta(model, policy, M: float, theta: float, omega: float) -> float:
+def served_at_theta(model, policy, M: float, theta: float, omega=None) -> float:
     """Served trips per day at the equilibrium with demand scale theta and outside option omega."""
     mdl = model_with_theta(model, theta, omega)
     return mdl.served_trips_per_day(policy, mdl.equilibrium(policy, M))
 
 
-def calibrate_latent(model, M: float, policy, omega: float, target_served: float,
+def calibrate_latent(model, M: float, policy, omega, target_served: float,
                      lo: float = 1.0, hi: float = 5.0, tol: float = 1e-5, max_iter: int = 60) -> dict:
     """Latent demand multiplier theta_D in [lo, hi] with served trips per day equal to the target.
 
