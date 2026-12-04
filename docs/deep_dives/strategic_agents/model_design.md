@@ -414,3 +414,38 @@ Results are in `results/e0/`.
   reported above.
 - **FSM conclusions need confirmation.** They are reported as findings only if the ABS reproduces them
   qualitatively (E4).
+
+---
+
+## 9. Round-1 results (E1, E2) and redesign
+
+### 9.1 What round 1 found
+
+Results are in `results/e1/` and `results/e2_round1/`.
+
+- **E1, convergence.**
+  - Hedge and NoSwapHedge converge to the Wardrop equilibrium at response half-lives of 7–30 days.
+  - Hedge with a 3-day half-life does not converge. It oscillates, with drivers' external regret of
+    about $125 per driver-day.
+  - Population-level fictitious play is best-response dynamics, and it cycles.
+  - EXP3 applied to a whole class is not meaningful in the FSM: one bandit draw per class per day leaves
+    it frozen at the step-size cap.
+  - Bandit learners are therefore studied only in the ABS, where each driver learns individually.
+- **E2, exploitation.** No switching policy beat V*. The comparison was not informative, for two reasons.
+  1. The static optimum sat at the corner of Π_set (κ = 0.50, p = 1.60). A harvest phase above the
+     static optimum was therefore impossible by construction.
+  2. With 5 widely spaced ω_c, the marginal class pinned working pay. W* barely moved, and the
+     exploitation metric was weakly identified.
+
+### 9.2 Redesign for round 2
+
+- **Price fixed at observed practice (p = 1).** Rider prices are disciplined by competition between
+  platforms. The levers that platforms change over time are driver pay terms: commission and bonuses
+  [assumption].
+- **Commission κ ∈ [0.10, 0.90], plus region bonuses.** At p = 1 the static platform optimum is interior,
+  at κ ≈ 0.6. The scan gives platform payoff of $1.62M/day at κ = 0.5, $1.71M at 0.6 and $1.36M at 0.7.
+  This leaves room above the static optimum for a harvest phase.
+- **25 driver classes, ω_c evenly spaced on [$8, $40] per hour.** This smooths the supply curve, so the
+  marginal class, and hence W*, changes with policy. θ_D re-calibrates to 1.087.
+- **Learning rules in the FSM:** Hedge and NoSwapHedge, at half-lives τ½ ∈ {3, 7, 14, 30}. Fast learners
+  are kept, because their oscillation is itself a finding.

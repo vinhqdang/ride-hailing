@@ -148,3 +148,51 @@ def static_stackelberg(model, M: float, parametrisation: str = "commission_unifo
         best_pol = flat_pol
         best_pol.label = "stackelberg(flat fallback)"
     return best_pol
+
+
+class StateFeedbackSchedule:
+    """Bang-bang policy on the observed active share (spec 6.5, family ii).
+
+    Day d plays ``harvest`` if the active share observed at the end of day d-1 exceeds ``threshold``,
+    and ``attract`` otherwise; day 0 attracts. ``observe(day, x)`` receives the population state (L, A)
+    of the day just played, where the last action index is ``off``. The platform commits before the
+    drivers act, so the decision uses only past states.
+    """
+
+    def __init__(self, attract: Policy, harvest: Policy, threshold: float):
+        self.attract = attract
+        self.harvest = harvest
+        self.threshold = float(threshold)
+        self._harvest_next = False
+
+    def __call__(self, day: int) -> Policy:
+        return self.harvest if self._harvest_next else self.attract
+
+    def observe(self, day: int, x) -> None:
+        pooled = np.asarray(x, dtype=float).reshape(-1, np.asarray(x).shape[-1]).sum(axis=0)
+        total = pooled.sum()
+        share = 1.0 - pooled[-1] / total if total > 0 else 0.0
+        self._harvest_next = bool(share > self.threshold)
+
+
+class RecordedSchedule:
+    """Wrap a schedule and log the commission and bonus played each day (for reporting).
+
+    Forwards ``observe`` to the wrapped schedule when it has one.
+    """
+
+    def __init__(self, schedule):
+        self.schedule = schedule
+        self.kappa: list[float] = []
+        self.bonus_mean: list[float] = []
+
+    def __call__(self, day: int) -> Policy:
+        pol = self.schedule(day)
+        self.kappa.append(float(pol.commission))
+        self.bonus_mean.append(float(pol.bonus.mean()))
+        return pol
+
+    def observe(self, day: int, x) -> None:
+        obs = getattr(self.schedule, "observe", None)
+        if obs is not None:
+            obs(day, x)

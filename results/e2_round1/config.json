@@ -1,0 +1,98 @@
+{
+  "spec": "docs/deep_dives/strategic_agents/model_design.md sections 6.1-6.5",
+  "theta_D": 1.103668212890625,
+  "M": 60000.0,
+  "K": 24,
+  "elasticity": -0.2,
+  "alpha": 2.5,
+  "match_sharpness": 4.0,
+  "cost_per_hour": 8.0,
+  "omega_classes": [
+    12,
+    16,
+    20,
+    24,
+    28
+  ],
+  "pi_set": {
+    "price": [
+      0.8,
+      1.6
+    ],
+    "commission": [
+      0.2,
+      0.5
+    ],
+    "bonus_per_region": [
+      0.0,
+      5.0
+    ]
+  },
+  "T": 3000,
+  "averaging_window_days": [
+    1001,
+    3000
+  ],
+  "static_starts": 3,
+  "static_optimiser": "L-BFGS-B (scipy), multi-start via rhsim.platform",
+  "p_star_used_by_families": 1.5999999999999999,
+  "two_phase": {
+    "grid": "kappa_A {0.2,0.5} x bonus_A {0,5} x kappa_H {0.2,0.5} x (L_A,L_H) {(2,2),(10,2)}",
+    "bounds": {
+      "L": [
+        1,
+        13
+      ],
+      "L_sum_max": 14
+    }
+  },
+  "state_feedback": {
+    "grid": "kappa_A {0.2,0.5} x bonus_A {0,5} x kappa_H {0.2,0.5} x threshold {0.15,0.25}",
+    "threshold_bounds": [
+      0.1,
+      0.4
+    ],
+    "observes": "active share of the previous day"
+  },
+  "nelder_mead": {
+    "maxfev": 25,
+    "xatol": 0.001,
+    "fatol": 1.0,
+    "clipping": "bounds enforced inside the objective"
+  },
+  "learners": [
+    {
+      "rule": "Hedge",
+      "tau": 7.0,
+      "eta": 1.7782794100389234
+    },
+    {
+      "rule": "Hedge",
+      "tau": 30.0,
+      "eta": 0.4067944321083049
+    },
+    {
+      "rule": "NoSwapHedge",
+      "tau": 7.0,
+      "eta": 2.0535250264571467
+    },
+    {
+      "rule": "NoSwapHedge",
+      "tau": 30.0,
+      "eta": 0.453158363760082
+    },
+    {
+      "rule": "FictitiousPlay",
+      "tau": 1.0,
+      "eta": null
+    },
+    {
+      "rule": "EXP3",
+      "tau": Infinity,
+      "eta": 0.002631578947368421
+    }
+  ],
+  "seed": 0,
+  "start_state": "class weights = equilibrium mixed strategy of pi* (bonus benchmark)",
+  "runtime_s": 460.2491629123688
+}

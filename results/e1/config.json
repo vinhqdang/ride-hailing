@@ -1,0 +1,60 @@
+{
+  "spec": "docs/deep_dives/strategic_agents/model_design.md sections 4.2, 4.4, 6.4, 6.5",
+  "theta_D": 1.103668212890625,
+  "theta_calibration": {
+    "theta": 1.103668212890625,
+    "served_per_day": 178267.38906909424,
+    "target": 178266.09722277895,
+    "bracket_ok": 1.0,
+    "latent_requests": 196746.62494085086,
+    "fraction_served": 0.9060759701605445
+  },
+  "M": 60000.0,
+  "K": 24,
+  "elasticity": -0.2,
+  "alpha": 2.5,
+  "match_sharpness": 4.0,
+  "cost_per_hour": 8.0,
+  "omega_classes": [
+    12,
+    16,
+    20,
+    24,
+    28
+  ],
+  "class_shares": "equal",
+  "payoff_scale": 224.0,
+  "flat_commission": 0.32707355242566505,
+  "shock": 0.05,
+  "targets_days": [
+    3.0,
+    7.0,
+    14.0,
+    30.0
+  ],
+  "half_life_definition": "first day t>=1 with |active_t - active_new_eq| <= 0.5 |active_start - active_new_eq|",
+  "horizon_calibration_days": 1000,
+  "horizon_convergence_days": 2000,
+  "bisection": {
+    "eta_lo": 0.01,
+    "eta_hi": 100.0,
+    "steps": 22,
+    "scale": "log"
+  },
+  "exp3": {
+    "gamma": 0.05,
+    "eta_cap": 0.002631578947368421,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "reward_lo": -224.0,
+    "reward_hi": 672.0
+  },
+  "start_states": "Hedge, NoSwapHedge: exact equilibrium; EXP3: floor-corrected equilibrium; FictitiousPlay: uniform over equilibrium support (not representable exactly)",
+  "fixed_mass": true,
+  "runtime_s": 325.5166058540344
+}

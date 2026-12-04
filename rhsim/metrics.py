@@ -79,3 +79,41 @@ def summarise(history: pd.DataFrame, last: int = 100) -> dict:
         "welfare_total": float(tail["welfare_total"].mean()),
         "eq_gap_rel": float(tail["eq_gap_rel"].mean()),
     }
+
+
+def swap_regret(U, played) -> float:
+    """Average swap regret (1/T) sum_a max_b sum_t p_t(a) [U_t(b) - U_t(a)]  (Blum and Mansour).
+
+    U : (T, A) payoff vectors, played : (T, A) play distributions. The maximum over swap functions
+    decomposes over the played action a, and b = a gives zero, so every term is non-negative.
+    """
+    U = np.asarray(U, float)
+    P = np.asarray(played, float)
+    T = U.shape[0]
+    S = P.T @ U                      # S[a, b] = sum_t p_t(a) U_t(b)
+    gain = S - np.diag(S)[:, None]   # gain[a, b] = sum_t p_t(a) (U_t(b) - U_t(a))
+    return float(np.sum(np.max(gain, axis=1)) / T)
+
+
+def half_life(series, start: float, target: float, fraction: float = 0.5) -> float:
+    """Response half-life in days: the first day t >= 1 with |series[t] - target| <= fraction |start - target|.
+
+    series[t] is the quantity played on day t after a permanent change (day 0 is the first day under
+    the new policy, before any update of the day-to-day rule). Returns np.inf if the band is never reached
+    within the series, and 0.0 if start already equals target.
+    """
+    s = np.asarray(series, dtype=float)
+    d0 = abs(float(start) - float(target))
+    if d0 == 0.0:
+        return 0.0
+    if s.size < 2:
+        return float(np.inf)
+    hit = np.flatnonzero(np.abs(s[1:] - target) <= fraction * d0)
+    return float(hit[0] + 1) if hit.size else float(np.inf)
+
+
+def cell_distance(cell_masses, cell_masses_eq) -> float:
+    """Normalised L1 distance sum |m - m*| / sum m* between region-hour cell masses."""
+    m = np.asarray(cell_masses, float)
+    ms = np.asarray(cell_masses_eq, float)
+    return float(np.abs(m - ms).sum() / ms.sum())

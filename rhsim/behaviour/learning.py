@@ -251,3 +251,35 @@ class AdaptiveTarget:
         obs = np.asarray(observed, dtype=float)
         self.value = (1.0 - self.alpha) * self.value + self.alpha * obs
         return self.value
+
+
+def set_initial_distribution(learner, dist, floor: float = 1e-300):
+    """Set a learner's weights so that its play distribution is ``dist`` (start states of E1 and E2).
+
+    Exact for Hedge and NoSwapHedge: every copy of NoSwapHedge starts at ``dist``, so its stationary
+    law is ``dist``. EXP3: the exploration floor gamma/A is removed before taking logs, so the start
+    is exact wherever dist >= gamma/A; zero-mass actions can only receive the floor.
+    FictitiousPlay: the cumulative payoff becomes the indicator of the support of ``dist``, so the best
+    response is uniform over that support (a mixed law is not a best response in general).
+    Inertia: the base rule is set and the memory is cleared.
+    """
+    d = np.clip(np.asarray(dist, dtype=float), 0.0, None)
+    d = d / d.sum()
+    if isinstance(learner, Inertia):
+        set_initial_distribution(learner.base, d, floor)
+        learner._last = None
+    elif isinstance(learner, Hedge):
+        learner.logw = np.log(np.maximum(d, floor))
+    elif isinstance(learner, NoSwapHedge):
+        for copy in learner.copies:
+            copy.logw = np.log(np.maximum(d, floor))
+    elif isinstance(learner, EXP3):
+        g = learner.gamma
+        t = np.maximum(d - g / learner.n_actions, 0.0) / (1.0 - g)
+        learner.logw = np.log(np.maximum(t, floor))
+    elif isinstance(learner, FictitiousPlay):
+        learner.cum = (d > 1e-12).astype(float)
+        learner.n = 1
+    else:
+        raise TypeError(f"no initialisation rule for {type(learner).__name__}")
+    return learner

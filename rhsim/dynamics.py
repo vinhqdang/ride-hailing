@@ -179,6 +179,11 @@ def run_repeated(model, platform_schedule, learner_classes, T: int, mode: str = 
                                   for l in range(L)])
             x_state = X
 
+        # optional feedback hook: a schedule may observe the state it is about to be followed by
+        observe = getattr(platform_schedule, "observe", None)
+        if observe is not None:
+            observe(d, x_state)
+
         wel_total = platform + rider_s + driver_s
         pooled = x_state.sum(axis=0)
         off_share = float(pooled[model.off] / pooled.sum()) if pooled.sum() > 0 else 0.0
