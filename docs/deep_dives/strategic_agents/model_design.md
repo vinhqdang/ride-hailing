@@ -102,7 +102,12 @@ With 6 regions, |S| = 18 + 1. This is the action set for the day-to-day learning
 Let m_{r,k} be the mass of drivers active in region r during period k. Trips served follow a smooth
 matching function:
 
-  Q_{r,k} = D_{r,k}(p_{r,k}) · (1 − exp(−μ_{r,k}·m_{r,k} / D_{r,k}(p_{r,k}))),
+  Q_{r,k} = D_{r,k}(p_{r,k}) · g(μ_{r,k}·m_{r,k} / D_{r,k}(p_{r,k})),  g(y) = y / (1 + yⁿ)^{1/n},
+
+a generalised smooth minimum with sharpness n (default 4; n → ∞ gives min(D, μm)). An earlier choice,
+g(y) = 1 − e^{−y}, lost too many trips: it served only about half of latent demand at the observed
+policy. That is inconsistent with Manhattan's median wait of about 3.7 minutes. n is swept over
+{2, 4, 8}.
 
 where μ_{r,k} is trips per driver-hour at full utilisation, 1/(mean trip minutes + mean pickup
 minutes)·60, from data. Earnings per driver-hour in a cell are
@@ -131,7 +136,7 @@ demand, so observed trips can only be matched by scaling latent demand up.
 An earlier attempt to calibrate ω against the trip count failed. The trip count cannot be reached with
 θ_D = 1 at any ω ≥ 0.
 
-- **[claim] Cell earnings fall as supply rises.** g(y) = 1 − e^{−y} gives g(y)/y strictly decreasing, so
+- **[claim] Cell earnings fall as supply rises.** g(y)/y = (1 + yⁿ)^{−1/n} is strictly decreasing, so
   u_{r,k} is strictly decreasing in m_{r,k}.
 - **[claim] It is a potential game.** Each strategy uses a set of cells and its payoff is additive over
   cells, so the game is a nonatomic congestion game (resources = cells) with potential
