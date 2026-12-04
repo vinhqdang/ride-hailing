@@ -1,0 +1,17 @@
+{
+  "model": "OLS base_passenger_fare ~ 1 + trip_miles + trip_time_minutes",
+  "b0": 5.577034370629996,
+  "b_miles": 1.519272520901145,
+  "b_minutes": 0.7109001834944843,
+  "r2": 0.5581599123514025,
+  "n_fit": 2000000,
+  "n_kept": 5768519,
+  "fit_seed": 0,
+  "median_driver_pay_ratio": 0.672926447574335,
+  "commission_hat": 0.32707355242566505,
+  "log_ratio_std": 0.23533943567046356,
+  "n_ratio": 5767068,
+  "v_fit_mph": 9.02097902097902,
+  "month": "2024-03",
+  "source_url": "https://d37ci6vzurychx.cloudfront.net/trip-data/fhvhv_tripdata_2024-03.parquet"
+}
