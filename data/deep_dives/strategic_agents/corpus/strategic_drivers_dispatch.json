@@ -1,0 +1,717 @@
+{
+ "theme": "strategic_drivers_dispatch",
+ "query": "(\"ride-hailing\" OR \"ride-sourcing\" OR \"ride-sharing\" OR taxi OR \"on-demand\") AND (\"strategic drivers\" OR \"strategic behavior\" OR \"self-interested drivers\" OR \"driver incentives\" OR \"incentive compatible\" OR \"incentive-compatible\")",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W4382985772",
+   "doi": "https://doi.org/10.1287/msom.2023.1221",
+   "title": "Ride-Hailing Networks with Strategic Drivers: The Impact of Platform Control Capabilities on Performance",
+   "year": 2023,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 200,
+   "authors": [
+    "Philipp Afèche",
+    "Zhe Liu",
+    "Costis Maglaras"
+   ],
+   "abstract": "Problem definition: Motivated by ride-hailing platforms such as Uber, Lyft and Didi, we study the problem of matching riders with self-interested drivers over a spatial network. We focus on the performance impact of two operational platform controls—demand-side admission control and supply-side repositioning control—considering the interplay with two practically important challenges: (i) spatial demand imbalances prevail for extended periods of time; and (ii) self-interested drivers strategically decide whether to join the network, and, if so, whether to reposition when not serving riders. Methodology/results: We develop and analyze the steady-state behavior of a novel game-theoretic fluid model of a two-location, four-route loss network. First, we fully characterize and compare the steady-state system equilibria under three control regimes, from minimal control to centralized control. Second, we provide insights on how and why platform control impacts equilibrium performance, notably with new findings on the role of admission control: the platform may find it optimal to strategically reject demand at the low-demand location even if drivers are in excess supply, to induce repositioning to the high-demand location. We provide necessary and sufficient conditions for this policy. Third, we derive upper bounds on the platform’s and drivers’ benefits caused by increased platform control; these are more significant under moderate capacity and significant cross-location demand imbalance. Managerial implications: Our results contribute important guidelines on the optimal operations of ride-hailing networks. Our model can also inform the design of driver compensation structures that support more centralized network control. Supplemental Material: The e-companion and Supplemental Material are available at https://doi.org/10.1287/msom.2023.1221 .",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3127588010",
+   "doi": "https://doi.org/10.1287/msom.2020.0960",
+   "title": "Surge Pricing and Two-Sided Temporal Responses in Ride Hailing",
+   "year": 2021,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 196,
+   "authors": [
+    "Bin Hu",
+    "Ming Hu",
+    "Zhu Han"
+   ],
+   "abstract": "Problem definition: We investigate surge pricing in ride-hailing platforms from a temporal perspective, highlighting strategic behavior by riders and drivers and that drivers respond to surge pricing much more slowly than riders do. Academic/practical relevance: Surge pricing in ride-hailing platforms is a pivotal and controversial subject. Despite abundant anecdotal evidence, strategic behavior by riders and drivers has not been formally studied in the literature. Methodology: We adopt and analyze a classic two-period, game-theoretical model as in the strategic consumer literature. Results: We identify two types of equilibrium pricing strategies. The first consists of a short-lived, sharp price surge followed by a lower price, which we refer to as skimming surge pricing (SSP). The second consists of a low initial price followed by a higher price, which we refer to as penetration surge pricing (PSP). We find that PSP equilibria are generally superior to SSP equilibria when both exist but require platforms to share demand–supply information with drivers. Managerial implications: The SSP equilibrium rationalizes the controversial sharp surge-pricing practice: the short-lived sharp price surge causes many high-value riders to voluntarily wait out the initial surge period, which attracts additional drivers to the region to serve riders at a much lower price than the initial surge price. The theoretically superior PSP equilibrium suggests that a vastly different approach may improve surge pricing and highlights the potential value and importance for platforms to share demand–supply information with drivers.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2944293639",
+   "doi": "https://doi.org/10.1016/j.trb.2019.04.004",
+   "title": "Model and analysis of labor supply for ride-sharing platforms in the presence of sample self-selection and endogeneity",
+   "year": 2019,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 140,
+   "authors": [
+    "Hao Sun",
+    "Hai Wang",
+    "Zhixi Wan"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3041136447",
+   "doi": "https://doi.org/10.1287/mnsc.2021.4058",
+   "title": "Driver Surge Pricing",
+   "year": 2020,
+   "venue": "Management Science",
+   "cited_by": 136,
+   "authors": [
+    "Nikhil Garg",
+    "Hamid Nazerzadeh"
+   ],
+   "abstract": "Ride-hailing marketplaces like Uber and Lyft use dynamic pricing, often called surge, to balance the supply of available drivers with the demand for rides. We study pricing mechanisms for such marketplaces from the perspective of drivers, presenting the theoretical foundation that has informed the design of Uber's new additive driver surge mechanism. We present a dynamic stochastic model to capture the impact of surge pricing on driver earnings and their strategies to maximize such earnings. In this setting, some time periods (surge) are more valuable than others (non-surge), and so trips of different time lengths vary in the induced driver opportunity cost. First, we show that multiplicative surge, historically the standard on ride-hailing platforms, is not incentive compatible in a dynamic setting. We then propose a structured, incentive-compatible pricing mechanism. This closed-form mechanism has a simple form and is well-approximated by Uber's new additive surge mechanism. Finally, through both numerical analysis and real data from a ride-hailing marketplace, we show that additive surge is more incentive compatible in practice than is multiplicative surge.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W934996805",
+   "doi": "https://doi.org/10.1016/j.ejor.2015.07.031",
+   "title": "Optimization and strategic behavior in a passenger–taxi service system",
+   "year": 2015,
+   "venue": "European Journal of Operational Research",
+   "cited_by": 96,
+   "authors": [
+    "Ying Shi",
+    "Zhaotong Lian"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3034556659",
+   "doi": "https://doi.org/10.1080/07421222.2020.1759349",
+   "title": "In the Realm of Hungry Ghosts: Multi-Level Theory for Supplier Participation on Digital Platforms",
+   "year": 2020,
+   "venue": "Journal of Management Information Systems",
+   "cited_by": 86,
+   "authors": [
+    "Abhishek Kathuria",
+    "Prasanna P. Karhade",
+    "Benn R. Konsynski"
+   ],
+   "abstract": "Digital platforms have transformed various industries, with profound changes witnessed in settings characterized by repeated, low value, and novel transactions, such as ride sharing, household services, and food delivery. Platform providers need to understand the factor(s) that suppliers consider before choosing to participate on their platforms. We argue that multi-level theorizing is necessary to explain the patterns of decision criteria that constitute the complex, yet boundedly-rational decision of platform participation. We draw on multiple theoretical perspectives which include predictors from firm-level strategic behavior, firm-level digital predictors, institutional predictors, and platform level, competition and contextual (environmental) predictors to model restaurant’s decision to participate on food delivery platforms, which are an exemplar of platforms that digitize transactions of ubiquitous and episodic nature. The population of 95,735 restaurants, serving a total of 135 different cuisines, located in the 37 largest cities of India, forms the dataset for developing our multi-level theory. Our decision tree induction methodology, which employs high levels of pruning, empowers us to discover context-specific rules that serve as credible approximations of the partial ordering of decision flows tacitly used by restaurants in deciding to participate on platforms. We identify six combinations of predictors, that is, decision rules, which are situated in at least four theoretical perspectives, to succinctly explain supplier participation on digital platforms. Finally, we abduct away from these specific decision rules to develop generalizable theoretical propositions. The decision trees, context-specific rules, general forms of the rules, and generalized propositions together form our multi-level theory for supplier participation on digital platforms. Our findings aid platform providers identify suppliers who can be the focus of efforts to increase platform participation, and help suppliers identify the participation status of competitors. For policymakers, our findings imply that incentives at the ends of the pricing spectrum can increase supplier participation on digital platforms.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2572187299",
+   "doi": "https://doi.org/10.1109/mcs.2016.2621482",
+   "title": "Studies on Robust Social Influence Mechanisms: Incentives for Efficient Network Routing in Uncertain Settings",
+   "year": 2017,
+   "venue": "IEEE Control Systems",
+   "cited_by": 57,
+   "authors": [
+    "Philip N. Brown",
+    "Jason R. Marden"
+   ],
+   "abstract": "Many of today's engineered systems are tightly interconnected with their users, and in many cases, system performance depends greatly on user behavior [1]. As a result, the traditional lines between engineering and the social sciences are becoming increasingly blurred, and analytical tools such as game theory are finding new applications in engineering [2], [3]. It is often insufficient to judge an engineered system on its technical merits alone since strategic user behavior can lead to unpredictable and/or undesirable results [4]. Of particular importance to this article are socially integrated engineering problems in which users' strategic behavior has a significant impact on overall system performance. These types of systems appear in a variety of contexts in theory and practice; transportation networks [5], ride-sharing applications [6], [7], supply-chain management [8], cloud computing [9], and electric power grids [10] are immediate examples. A common problem in these settings is that individual user incentives may not be aligned with the objectives of the central planner. Thus, in addition to the technical challenges of a socially integrated engineering problem, an engineer may need to consider methods of influencing individual user behavior to effect positive change on aggregate system performance [11]. These behavior-influencing mechanisms often take the form of offering users a tradeoff between quality of service and monetary incentive.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4220935623",
+   "doi": "https://doi.org/10.1111/deci.12561",
+   "title": "Driver collusion in ride‐hailing platforms",
+   "year": 2022,
+   "venue": "Decision Sciences",
+   "cited_by": 34,
+   "authors": [
+    "Manish Tripathy",
+    "Jiaru Bai",
+    "Hans Sebastian Heese"
+   ],
+   "abstract": "Many on‐demand service platforms employ state‐dependent pricing strategies to balance supply capacity and customer demand. In the context of ride‐hailing platforms, it has been observed that drivers strategically exploit the structure of such pricing policies by coordinating with each other to deactivate some drivers in order to create an artificial shortage of supply capacity and trigger so‐called surge pricing. We develop a simple and high‐level analytical framework to structurally characterize the drivers of such collusive behavior and the consequences for drivers and the platform. We find that collusive driver behavior is more likely in settings where customers exhibit moderate sensitivity to waiting time. For some of these cases, if customers continue to request service under driver collusion, the platform may benefit from the higher surge prices. For settings where driver collusion is harmful to the platform, we consider two possible mitigation strategies: a bonus payment structure to eliminate the drivers' incentives to collude, which comes at a direct cost to the platform, and a freeze period after deactivating the app during which drivers cannot reactivate. We show that with the appropriate duration, such a freeze period can effectively eliminate driver collusion without any direct costs to the platform.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4287115898",
+   "doi": "https://doi.org/10.1016/j.tra.2022.11.001",
+   "title": "Planning of integrated mobility-on-demand and urban transit networks",
+   "year": 2022,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 30,
+   "authors": [
+    "Pramesh Kumar",
+    "Alireza Khani"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4388994754",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104427",
+   "title": "Demand forecasting and predictability identification of ride-sourcing via bidirectional spatial-temporal transformer neural processes",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 29,
+   "authors": [
+    "Chuanjia Li",
+    "Maosi Geng",
+    "Yong Chen",
+    "Zeen Cai",
+    "Zheng Zhu",
+    "Xiqun Michael Chen"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2793770515",
+   "doi": "https://doi.org/10.1016/j.compenvurbsys.2018.01.008",
+   "title": "Modeling taxi driver anticipatory behavior",
+   "year": 2018,
+   "venue": "Computers Environment and Urban Systems",
+   "cited_by": 29,
+   "authors": [
+    "Zhong Zheng",
+    "Soora Rasouli",
+    "Harry J.P. Timmermans"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4413102519",
+   "doi": "https://doi.org/10.1287/msom.2023.0416",
+   "title": "The Impact of Automation on Workers When Workers Are Strategic: The Case of Ride-Hailing",
+   "year": 2025,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 26,
+   "authors": [
+    "Saif Benjaafar",
+    "Zicheng Wang",
+    "Xiaotang Yang"
+   ],
+   "abstract": "Problem definition: Motivated by the behavior of drivers on ride-hailing platforms (individual drivers decide whether to work based on the offered wage and where to locate themselves in anticipation of future fares), we examine how the introduction of autonomous vehicles impacts the strategic behavior of human drivers and driver welfare. Specifically, we consider a setting in which a ride-hailing platform deploys a mixed fleet of conventional vehicles (CVs) and autonomous vehicles (AVs). The CVs are operated by human drivers who make independent decisions about whether to work for the platform and where to position themselves when they become idle. The AVs are under the control of the platform. The platform decides on the wage it pays the drivers, the size of the AV fleet, and how the AVs are positioned spatially when they are idle. The platform can also make decisions on whether to prioritize the AVs or the CVs in assigning vehicles to customer requests. Methodology/results: We use a fluid model to characterize the optimal decisions of the platform and contrast those with the optimal decisions in the absence of AVs. We examine the impact of automation on strategic drivers and the ride-hailing platform. We show that, although the introduction of AVs can displace drivers and depress effective wages, there are settings in which the introduction of AVs leads to higher effective wages and more drivers being hired. We discuss how these results can, in part, be explained by the interplay of two counteracting effects: (i) the introduction of AVs provides the platform with an additional source of supply and renders human driver substitutable (displacement effect), and (ii) having access to and control over AVs enables the platform to influence the strategic behavior of CVs, thereby reducing the inefficiency from self-interested behavior (incentive effect). The relative strength of these two effects depends on the cost of AVs and the vehicle dispatching policy. Managerial implications: Our results uncover a new effect through which the introduction of AVs affects the welfare of human drivers (the incentive effect) and another mechanism to mitigate inefficiencies because of human drivers acting strategically. Our results have potentially broader applications to other areas in which automation is introduced and workers are strategic. Funding: This work was supported by the National Science Foundation [Grant SCC-1831140]. The Guangdong (China) Provincial Key Laborator",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4401104013",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103680",
+   "title": "Control of dynamic ride-hailing networks with a mixed fleet of autonomous vehicles and for-hire human drivers",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 22,
+   "authors": [
+    "Di Ao",
+    "Zhijie Lai",
+    "Sen Li"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4389964813",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104450",
+   "title": "Strategic Driver Repositioning in Ride-Hailing Networks with Dual Sourcing",
+   "year": 2022,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 21,
+   "authors": [
+    "Tingting Dong",
+    "Qi Luo",
+    "Zhengtian Xu",
+    "Yafeng Yin",
+    "Jian Wang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3094459184",
+   "doi": "https://doi.org/10.1016/j.ijpe.2020.107960",
+   "title": "Time-based or fixed-fee? How to penalize cancellation of orders of car-hailing applications",
+   "year": 2020,
+   "venue": "International Journal of Production Economics",
+   "cited_by": 21,
+   "authors": [
+    "Xin Li",
+    "Qingying Li",
+    "Pengfei Guo"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4391246721",
+   "doi": "https://doi.org/10.1016/j.engappai.2024.107954",
+   "title": "A vehicle value based ride-hailing order matching and dispatching algorithm",
+   "year": 2024,
+   "venue": "Engineering Applications of Artificial Intelligence",
+   "cited_by": 16,
+   "authors": [
+    "Bing Shi",
+    "Yiming Xia",
+    "Shuai Xu",
+    "Yikai Luo"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3157579470",
+   "doi": "https://doi.org/10.1109/tcns.2021.3077830",
+   "title": "Rebalancing Self-Interested Drivers in Ride-Sharing Networks to Improve Customer Wait-Time",
+   "year": 2021,
+   "venue": "IEEE Transactions on Control of Network Systems",
+   "cited_by": 12,
+   "authors": [
+    "Armin Sadeghi",
+    "Stephen L. Smith"
+   ],
+   "abstract": "In this article, we address the problem of controlling self-interested drivers in ride-sharing applications. The objective of the ride-sharing company is to improve the customer experience by minimizing the wait-time before pickup. Meanwhile, the drivers attempt to maximize their profit by choosing the best location to wait in the environment between the ride requests assigned to them. The objectives of the ride-sharing company and the drivers are not aligned, and the company has no direct control over the waiting locations of the drivers. The focus of this article is to provide two indirect control methods for the ride-sharing company to optimize the set of waiting locations of the drivers, thereby minimizing one of two objectives: 1) the expected wait-time of the customers or 2) the maximum wait-time of customers. The proposed indirect control methods are: 1) sharing information to a subset of the drivers on the location of other waiting drivers and 2) paying drivers to relocate. We show that the problem of finding the optimal control is NP-hard for both objectives and both control methods. For the information sharing method, we provide an LP-rounding algorithm to minimize the expected wait-time and a three-approximation algorithm to minimize the maximum wait-time. To incentivize the drivers to relocate with payments, we provide three-approximation algorithms for both objectives. Finally, we evaluate the proposed control methods on real-world data and show that we can achieve up to 80% improvement for both objectives.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4404528208",
+   "doi": "https://doi.org/10.1007/s42524-024-4198-0",
+   "title": "The impact of ride-hailing in city transportation",
+   "year": 2024,
+   "venue": "Frontiers of Engineering Management",
+   "cited_by": 11,
+   "authors": [
+    "Costas Courcoubetis",
+    "Yunpeng Li",
+    "Shuqin Gao",
+    "Qisheng Huang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2398738877",
+   "doi": "https://doi.org/10.1109/mis.2017.2581324",
+   "title": "Game Theoretic Considerations for Optimizing Efficiency of Taxi Systems",
+   "year": 2017,
+   "venue": "IEEE Intelligent Systems",
+   "cited_by": 11,
+   "authors": [
+    "Jiarui Gan",
+    "Bo An"
+   ],
+   "abstract": "Taxi service is an indispensable part of public transport in modern cities. To support its unique features, a taxi system adopts a decentralized operation mode in which thousands of taxis freely decide their working schedules and routes. Taxis compete with each other for individual profits regardless of system-level efficiency, making the taxi system inefficient and hard to optimize. Most research into the management and economics of taxi markets has focused on modeling from a macro level the effects of and relationships between various market factors. Less has been done regarding a more important component--drivers' strategic behavior under the decentralized operation mode. The authors propose looking at the problem from a game-theoretic perspective. Combining game-theoretic solution concepts with existing models of taxi markets, they model taxi drivers' strategy-making process as a game and transform the problem of optimizing taxi system efficiency into finding a market policy that leads to the desired equilibrium.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4401054510",
+   "doi": "https://doi.org/10.1016/j.tranpol.2024.07.020",
+   "title": "Urban passenger-and-package sharing transportation by e-hailing taxis: A simulation-based pricing analysis in shanghai",
+   "year": 2024,
+   "venue": "Transport Policy",
+   "cited_by": 10,
+   "authors": [
+    "Yuxiong Ji",
+    "Minhang Zhou",
+    "Yujing Zheng",
+    "Yu Shen",
+    "Yuchuan Du"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3176707477",
+   "doi": "https://doi.org/10.48550/arxiv.2008.03762",
+   "title": "Near Optimal Control in Ride Hailing Platforms with Strategic Servers",
+   "year": 2020,
+   "venue": "arXiv",
+   "cited_by": 8,
+   "authors": [
+    "Sushil Mahavir Varma",
+    "Francisco Castro",
+    "Siva Theja Maguluri"
+   ],
+   "abstract": "Motivated by applications in online marketplaces such as ride-hailing, we study how strategic servers impact the system performance. We consider a discrete-time process in which, heterogeneous types of customers and servers arrive. Each customer joins their type's queue, while servers might join a different type's queue depending on the prices posted by the system operator and an inconvenience cost. Then the system operator, constrained by a compatibility graph, decides the matching. The objective is to design an optimal control (pricing and matching scheme) to maximize the profit minus the expected waiting times. We develop a general framework that enables us to analyze a broad range of strategic behaviors. In particular, we encode servers' behavior in a properly defined \\emph{cost function} that can be tailored to various settings. Using this general cost function, we introduce a novel probabilistic fluid problem. The probabilistic fluid model provides an upper bound on the achievable net profit. We then study the system under a large market regime in which the arrival rates are scaled by $η$ and present a probabilistic two-price policy and a max-weight matching policy which results in a net profit-loss of at most $O(η^{1/3})$. In addition, under a broad class of customer pricing policies, we show that any matching policy has net profit-loss of at least $Ω(η^{1/3})$. To show generality of our framework, we present multiple extensions to our model and analysis. We conclude the discussion by presenting numerical simulations comparing different cost models and analyzing performance of the proposed pricing and matching policies.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4391554585",
+   "doi": "https://doi.org/10.1016/j.eswa.2024.123377",
+   "title": "A second-pricing based incentive-compatible mechanism for matching and pricing in ride-sharing",
+   "year": 2024,
+   "venue": "Expert Systems with Applications",
+   "cited_by": 7,
+   "authors": [
+    "Bing Shi",
+    "Longyu Fu",
+    "Zhi Cao",
+    "Liquan Zhu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2885238151",
+   "doi": "https://doi.org/10.1016/j.seps.2018.08.001",
+   "title": "Misalignment between societal well-being and business profit maximization: The case of New York taxis drivers’ incentive system",
+   "year": 2018,
+   "venue": "Socio-Economic Planning Sciences",
+   "cited_by": 7,
+   "authors": [
+    "Andrew Steven Manikas",
+    "James R. Kroes",
+    "Thomas F. Gattiker"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4413800306",
+   "doi": "https://doi.org/10.1177/10591478251376798",
+   "title": "Efficiency and Interventions of Strategic Driver Relocation for Ride-Hailing Platforms",
+   "year": 2025,
+   "venue": "Production and Operations Management",
+   "cited_by": 4,
+   "authors": [
+    "Yineng Wang",
+    "Xi Lin",
+    "Fang He",
+    "Zhengtian Xu",
+    "Zuo‐Jun Max Shen"
+   ],
+   "abstract": "Idle drivers’ spontaneous relocation, when provided with sufficient information, has the potential to mitigate the supply–demand imbalance in ride-hailing services. As this potential remains ambiguous, this study aims to address two fundamental questions and derive managerial insights: Q1: To what extent can drivers’ spontaneous relocation resolve the supply-demand imbalance? Q2: How can subsidies be designed to induce the platform optimum? We propose a leader-follower game-theoretic framework to investigate the dynamic relocation game on arbitrary service networks. The platform, as the leader, designs relocation subsidies to achieve service-oriented or interest-oriented goals, while idle drivers, as followers, decide relocation and compete for individual returns in a multi-stage context. Despite the inherent problem complexity, we investigate the existence, uniqueness, transformation, and solution of the driver equilibrium, providing insights into these critical questions. First, the platform should avoid issuing subsidies purely for relocation purposes when drivers’ actions align with platform goals, such as (1) when the supply and demand are sufficiently imbalanced in volume, eliminating drivers’ gambling behavior, and (2) when commission rates are low—a plausible case in practice—due to the tension between the platform and drivers. Second, we present the potential of the platform intervention in other cases, providing theoretical references for the platform expectations. Notably, due to the extra responsibility gap, the subsidy impact on completed trips exceeds that on platform profits, with the latter at most doubling. Third, we investigate the imbalance in demand that values the platform’s intervention. While a certain spatial imbalance or a demand surge in peak hours emphasizes subsidies for platform goals, the spatial and temporal imbalance can possibly complement each other, inducing coupled demand that directly achieves platform-optimal goals. These results comprehensively answer Q1 along with practical suggestions. Fourth, for Q2, we confirm its feasibility and provide actionable subsidy configurations that induce platform-optimal goals to aid platform management. Numerical examples demonstrate that sparse network structures can lead to larger realized gaps. Additionally, drivers with appropriately random behavior can enhance platform performance, suggesting careful information disclosure by platforms.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4408804226",
+   "doi": "https://doi.org/10.1016/j.tre.2025.104071",
+   "title": "Joint matching and pricing for taxi drive-by sensing",
+   "year": 2025,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 4,
+   "authors": [
+    "Binzhou Yang",
+    "Ke Han",
+    "Shenglin Liu",
+    "Ruijie Li"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W7135030984",
+   "doi": "https://doi.org/10.2139/ssrn.6271598",
+   "title": "Phantom Capacity: Informational Cost of Multi-homing on Ride-hailing Platforms",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 3,
+   "authors": [
+    "Kaitlin M. Daniels",
+    "Jaelynn Oh"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3193470345",
+   "doi": "https://doi.org/10.3390/cli9080131",
+   "title": "Transportation Network Companies: Drivers’ Perceptions of Ride-Sharing Regarding Climate Change and Extreme Weather",
+   "year": 2021,
+   "venue": "Climate",
+   "cited_by": 3,
+   "authors": [
+    "Sandra O. Brugger",
+    "Theresa Watts"
+   ],
+   "abstract": "The transportation sector is a major factor contributing to climate change. Transportation Network Companies (TNC) may become part of solutions to reduce emissions and their drivers play an important role in doing so. This study aims to understand TNC driver’s perceptions of climate change, to understand how climate change and extreme weather affects their business and how they see their role in contributing to or mitigating climate change. We conducted an in-person survey of TNC drivers in Nevada, USA, and analyzed the derived information with descriptive statistics and content analysis. Among the 75 TNC drivers, almost half believe climate change is happening and is caused by human activities. We found TNC drivers and their business are affected by extreme weather events. Currently the drivers do not see their role in mitigating climate change and lack the awareness of green initiatives already in place by TNCs’. We conclude that TNCs could increase their climate change responsibility by providing driver incentives for cars with reduced emissions or by geographically expanding customer incentives for using sustainable TNC options such as car-pooling. By doing so, TNC may play a role in reducing global greenhouse gas emissions and traffic congestion; thus, contributing to improved sustainable transportation practices.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3087664479",
+   "doi": null,
+   "title": "Incentive-compatible mechanisms for continuous resource allocation in mobility-as-a-service: Pay-as-You-Go and Pay-as-a-Package.",
+   "year": 2020,
+   "venue": null,
+   "cited_by": 3,
+   "authors": [
+    "Haoning Xi",
+    "Wei Liu",
+    "David Rey",
+    "Steven Travis Waller",
+    "Philip Kilby"
+   ],
+   "abstract": "Mobility as a Service (MaaS) has recently received a significant attention from researchers, industry stakeholders, and the public sector. The vast majority of existing MaaS paradigms are articulated based on the traditional segmentation of travel modes, e.g. private vehicle, public transportation (bus, metro, light rail) and shared mobility (car/bike/ride-sharing, ride-sourcing). In the context of `Everything-as-a-Service' (XaaS), service providers have evolved from product-based models towards less segmented representations in which resources are priced in a continuous fashion. Yet, such continuous resource allocation formulations are inexistent for MaaS systems. This study attempts to address this gap by introducing innovative MaaS mechanisms that allocate mobility resources to users without any form of travel mode segmentation. We introduce an online auction framework where travelers have the possibility to bid for continuous mobility resources based on their requirements and willingness to pay. We propose two MaaS mechanisms, Pay-as-You-Go (PAYG) and Pay-as-a-Package (PAAP), which allow travelers to either pay for the immediate use of mobility services or to subscribe to mobility service packages for a more protracted usage. Both MaaS mechanisms are based on mixed-integer or linear programming formulations designed to maximize social welfare. We show that the proposed PAYG and PAAP mechanisms are incentive-compatible, develop efficient online primal-dual algorithms to implement the proposed MaaS mechanisms and derive theoretical bounds on the worst-case performance of these algorithms. Moreover, we design a rolling horizon framework to incorporate booking flexibility. Numerical results on extensive problem instances generated from realistic mobility data highlight the benefits of the proposed MaaS mechanisms, and quantify the trade-offs among the proposed approaches.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W7164052815",
+   "doi": "https://doi.org/10.1016/j.tra.2026.105100",
+   "title": "Profit-aware graph framework for cross-platform ride-sharing: Analyzing allocation mechanisms and efficiency gains",
+   "year": 2026,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 1,
+   "authors": [
+    "Xin Dong",
+    "José A. Ventura",
+    "Vikash V. Gayah"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7161779947",
+   "doi": "https://doi.org/10.48550/arxiv.2605.20036",
+   "title": "D$^3$-Subsidy: Online and Sequential Driver Subsidy Decision-Making for Large-Scale Ride-Hailing Market",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 1,
+   "authors": [
+    "Taijie Chen",
+    "Rui Su",
+    "Siyuan Feng",
+    "Laoming Zhang",
+    "Hongyang Zhang",
+    "Haijiao Wang",
+    "Zhaofeng Ma",
+    "Jintao Ke"
+   ],
+   "abstract": "Ride-hailing platforms like DiDi Chuxing operate in highly dynamic environments where balancing driver supply and passenger demand is critical. Although driver-side subsidies serve as a primary lever to align these forces and improve key KPIs like completed rides (\\texttt{Rides}) and gross merchandise value (\\texttt{GMV}), optimizing them in production requires simultaneously meeting three constraints: (i) responsiveness to stochastic shocks, (ii) strict subsidy-rate caps, and (iii) low-latency execution at city scale. These requirements rule out expensive per-order optimization, calling for a forward-looking, constraint-aware city-level controller for online sequential decision making. To meet these requirements, we introduce D$^3$-Subsidy (Dynamic Driver-side Diffusion-based Subsidy), a hierarchical diffusion-based framework for deployable city-wide subsidy control. To bridge the train-inference gap, D$^3$-Subsidy employs a prefix-conditioned diffusion model that samples plausible future trajectories from immutable historical observations, ensuring the training protocol aligns with the fixed-history nature of online deployment. These generated plans are then decoded by a context-conditioned inverse module into low-dimensional city-level control signals. For scalable execution, we bridge the gap between city-level planning and fine-grained dispatch via a Lagrangian-dual-derived mapping, which embeds subsidy-rate caps directly into order-driver incentives without iterative optimization. Additionally, a multi-city pretraining strategy with parameter-efficient fine-tuning enables robust transfer across heterogeneous cities. Extensive offline evaluations demonstrate that D$^3$-Subsidy improves \\texttt{Rides} and \\texttt{GMV} while enhancing cap compliance, and a real-world A/B test confirms significant uplift while keeping budget-related violation metrics within operational thresholds.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7128530877",
+   "doi": "https://doi.org/10.2139/ssrn.6205978",
+   "title": "Platform Design, Earnings Transparency and Minimum Wage Policies: Evidence from A Natural Experiment on Lyft",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 1,
+   "authors": [
+    "Rubing Li",
+    "Xiao Liu",
+    "Arun Sundararajan"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4416411553",
+   "doi": "https://doi.org/10.1177/10591478251403250",
+   "title": "Incentivizing Flexible Workers in the Gig Economy: The Case of Ride-Hailing",
+   "year": 2025,
+   "venue": "Production and Operations Management",
+   "cited_by": 1,
+   "authors": [
+    "Cemil Selcuk",
+    "Bilal Gokpinar"
+   ],
+   "abstract": "On-demand platforms such as ride-sharing services rely heavily on economic incentives to attract, retain, and manage independent workers who have significant discretion over whether and where to work. Using an analytically tractable spatial model, we explore the impact of different pricing and commission strategies on customer demand, driver entry and retention, and their location choices. Our model yields several unique results and actionable insights. We find that flexible commission policies are more effective than fixed commission policies in allocating drivers efficiently across locations, reducing bottlenecks, and improving driver retention. We also show that commission-based interventions are more effective than price interventions in responding to labor market changes, as they directly affect driver incentives without distorting customer demand. Finally, if fairness-sensitive customers are prevalent in the market, then fixed pricing, combined with flexible commissions, becomes the optimal rule. Simulations based on actual ride patterns from New York City and Los Angeles confirm our insights.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4411074090",
+   "doi": "https://doi.org/10.1016/j.tranpol.2025.05.033",
+   "title": "Regulating the ride-sourcing platform under asymmetric information: A mechanism design approach",
+   "year": 2025,
+   "venue": "Transport Policy",
+   "cited_by": 1,
+   "authors": [
+    "Jiyuan Guo",
+    "Shoufeng Ma",
+    "Shuai Ling"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7225894670",
+   "doi": "https://doi.org/10.21203/rs.3.rs-11409488/v1",
+   "title": "The Opt-In Radius Auction: An Exact Two-Sided Hypergraph- VCG Mechanism for Multi-Passenger Ride-Sharing",
+   "year": 2026,
+   "venue": "Research Square",
+   "cited_by": 0,
+   "authors": [
+    "Mario Verdyguer Cuevas",
+    "Shailendra Kumar Tiwari",
+    "Sandhya Parasnath Dubey"
+   ],
+   "abstract": "Ride-sharing platforms usually apply a single pickup radius to every passenger and price pooled trips with one common rule, although passengers differ in how far they will travel to be picked up and in how much they value sharing. This paper proposes the Opt-In Radius Auction (ORA), an exact two-sided hypergraph Vickrey–Clarke–Groves (VCG) mechanism in which each passenger reports a solo valuation, a shared-ride valuation, a maximum pickup distance, and a maximum detour, and each driver reports a private reservation value. Under exact winner determination, quasi-linear utilities, and genuine hard acceptability bounds, ORA is dominant-strategy incentive compatible and ex-post individually rational on both sides; budget balance is not imposed and the platform deficit is reported as an outcome. The mechanism is evaluated on paired synthetic markets and on semi-synthetic Manhattan demand estimated from 15.15 million New York City Taxi and Limousine Commission trip records. At a 2.0 km global radius, a VCG ablation raises nominal welfare from 92.85 to 112.25 and the match rate from 59.17% to 75.50%, but serves 33.23% of its passengers beyond their true pickup limits, against 0% for ORA. The computational bottleneck at larger scale is the Clarke-payment counterfactuals rather than the allocation itself.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7225074971",
+   "doi": "https://doi.org/10.48550/arxiv.2610.41132",
+   "title": "When Disclosure Is Compulsory: Evaluating Ride-Hailing Rebalancing Policies with Self-Interested LLM Driver Agents",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "authors": [
+    "Xinyu Wang",
+    "Andrés Fielbaum"
+   ],
+   "abstract": "The EU Platform Work Directive, to be transposed by December 2026, requires ride-hailing platforms to state in plain language the main parameters of their automated decisions and how a worker's behaviour affects them. Such rules are exactly what a large language model (LLM) can read, so drivers will be able to let one decide for them. We compare two main families of rebalancing policy once their rules are public: a reactive policy (R) that sends idle drivers to cover requests just lost, and an anticipatory policy (A) that plans moves on a demand forecast. Each driver is an LLM agent maximizing its own net income, given no rules (N) or the rules at the directive's level of detail (L). We test two LLMs, Claude Haiku 5.5 and Jev, which understand the rules equally well, in a three-zone model and in Manhattan. With the rules disclosed, drivers follow the platform more closely: in Manhattan, the share of relocation offers they decline falls from about four in five to one in four under both policies. Yet the effects differ by policy. For the platform, disclosure costs R 3.7% of its profit in Manhattan, as R now pays for moves drivers used to make for free, while A's profit is unchanged; the two policies, which tie on profit under full compliance, end 6.1% apart. For drivers, disclosure raises income in the small model under both policies and LLMs; for users, it raises the service rate there by 10 to 18 percentage points. In Manhattan, self-interested drivers also make A a win-win-win against full compliance, raising driver income, platform profit and service rate by 10 to 12% each. Rebalancing policies that perform equally well under full compliance can thus show opposite results under mandatory disclosure. The study offers a framework to evaluate such policies under the new requirement and is, to our knowledge, the first to do so with LLM agents.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7221613189",
+   "doi": "https://doi.org/10.1016/j.retrec.2026.101847",
+   "title": "Strategic work behaviors of female taxi drivers and gender pay gap",
+   "year": 2026,
+   "venue": "Research in Transportation Economics",
+   "cited_by": 0,
+   "authors": [
+    "Sumit Agarwal",
+    "Shih-Fen Cheng",
+    "Tien Foo Sing",
+    "Mahanaaz Sultana"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7214917850",
+   "doi": "https://doi.org/10.48550/arxiv.2609.36311",
+   "title": "Arrival-Time Incentive Compatibility in Random Order Online Bipartite Matching",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "authors": [
+    "Arghya Chakraborty",
+    "Varun Gupta"
+   ],
+   "abstract": "In this work we initiate the study of competitive algorithms with arrival-time incentive compatibility for random-order online bipartite matching in settings where the users care only about receiving service (matched vs. unmatched) and not which offline resource serves them, while the platform's objective is to maximize total matching reward. This captures applications such as ride-sharing where the users primarily care about being matched to a ride while the platform internalizes the cost of dispatching a distant driver; dispatching homogeneous service requests to heterogeneous servers (cloud/edge routing); and assigning customer requests to a pool of providers with different flexibility (e.g., English-only vs. bilingual agents). Our main question is: \\textit{Is constant-competitive matching possible for incentive-compatible, random-order edge-weighted matching on complete bipartite graphs?} Motivated by the LP-based treatment of incentive compatibility in the classical secretary problem by Buchbinder et al., we impose a constraint that the ex ante probability of selection is equalized across all arrival positions. We answer our main question in the affirmative and propose the first constant-competitive algorithm for incentive compatible edge-weighted random-order online matching on complete bipartite graphs. The competitive ratio of our algorithm is parameterized by the imbalance factor $k := n/m$ -- where $n$ and $m$ are the numbers of online and offline nodes, respectively, and $k$ is a positive integer. In particular, we obtain a competitive guarantee of the form $c_k - O(1/\\sqrt{m})$ where $c_1 \\approx 0.162$ and $c_k \\to 0.02308\\ldots$ as $k \\to \\infty$. We also present algorithms with strictly improved competitive ratio of $\\approx 0.07 + O(1/m)$ for the binary-weighted case ($0$-$1$ rewards).",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7197014710",
+   "doi": "https://doi.org/10.1111/obes.70116",
+   "title": "Distinct Surcharge Effects in Taxi Markets: Evidence From New York City Yellow Cabs",
+   "year": 2026,
+   "venue": "Oxford Bulletin of Economics and Statistics",
+   "cited_by": 0,
+   "authors": [
+    "Gyure Kim",
+    "Ji-Hyun Kim"
+   ],
+   "abstract": "This paper examines how alternative surcharge designs affect market outcomes in the New York City (NYC) Yellow Cab system. We study two distinct policies: a congestion surcharge that raises passenger fares without directly compensating drivers, and a rush‐hour surcharge that provides time‐based incentives to drivers during periods of high demand. Using a regression discontinuity in time framework, we exploit discrete changes in fares to identify the causal effects of these surcharges on trip volume. We find that the congestion surcharge reduces demand for short‐distance trips but does not generate measurable improvements in traffic conditions, suggesting a shift in trip composition rather than effective congestion mitigation. In contrast, the rush‐hour surcharge leads to an immediate increase in trip volume at the policy threshold, consistent with a supply‐side response to driver incentives. Although both policies increase fares, they operate through distinct economic mechanisms and are identified from different sources of variation. Our findings highlight that the effects of fare increases depend critically on policy design‐specifically, whether pricing operates as a tax on passengers or as an incentive for drivers. More broadly, the results underscore the importance of distinguishing between demand‐ and supply‐side channels when evaluating pricing interventions in regulated transportation markets.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7128490202",
+   "doi": "https://doi.org/10.48550/arxiv.2602.08955",
+   "title": "Platform Design, Earnings Transparency and Minimum Wage Policies: Evidence from A Natural Experiment on Lyft",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "authors": [
+    "Rubing Li",
+    "Xiao Liu",
+    "Arun Sundararajan"
+   ],
+   "abstract": "We study the effects of a significant design and policy change at a major ridesharing platform that altered both provider earnings and platform transparency, examining how it affected outcomes for drivers, riders, and the platform, and providing managerial insights on balancing competing stakeholder interests while avoiding unintended consequences. In February 2024, Lyft introduced a policy guaranteeing drivers a minimum fraction of rider payments while increasing per-ride earnings transparency. The staggered rollout, first in major markets, created a natural experiment to examine how earnings guarantees and transparency affect ride availability and driver engagement. Using trip-level data from over 47 million rides across a major market and adjacent markets over six months, we apply dynamic staggered difference-in-differences models combined with a geographic border strategy to estimate causal effects on supply, demand, ride production, and platform performance. We find that the policy led to substantial increases in driver engagement, with distinct effects from the guarantee and transparency. Drivers increased working hours and utilization, resulting in more completed trips and higher per-hour and per-trip earnings, with stronger effects among drivers with lower pre-policy earnings and greater income uncertainty. Increased supply also generated positive spillovers on demand. We also find evidence that greater transparency may induce strategic driver behavior. In ongoing work, we develop a counterfactual simulation framework linking driver supply and rider intents to ride production, illustrating how small changes in driver choices could further amplify policy effects. Our study shows how platform-led interventions present an intriguing alternative to government-led minimum pay regulation and provide new strategic insights into managing platform change.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7224129736",
+   "doi": "https://doi.org/10.12677/aam.2026.1510416",
+   "title": "Demand Forecast Analysis and Operational Model Exploration of “Mobile Ambulances”—A Case Study of Ride-Hailing Services",
+   "year": 2026,
+   "venue": "Advances in Applied Mathematics",
+   "cited_by": 0,
+   "authors": [
+    "晓敏 谢"
+   ],
+   "abstract": "To explore the operational model of ride-hailing services as “mobile ambulances” and to optimize the allocation of transportation capacity for non-emergency medical travel in small and medium-sized cities, this study takes Loudi City as the research area, selects GDP and resident population data from various districts and counties spanning the period 2020~2024, employs extreme value normalization combined with the entropy weight method to construct a demand intensity index to quantify regional disparities in medical travel demand; utilizes the grey prediction GM (1, 1) model to forecast demand trends for the period 2025~2026, evaluates the model’s accuracy using the posterior difference ratio and small-error probability tests, and validates the predictive reliability through the leave-one-out cross-validation method; based on the static demand classification results and dynamic growth forecast data, this study designs differentiated spatial operational schemes tailored for high-, medium-, and low-demand districts and counties; it further establishes a time-based capacity dispatching model by incorporating the dual-peaked commuting pattern, along with long-term operational support mechanisms such as driver incentives and service standardization. The results indicate that Louxing District is the high-demand core zone, Xinhua County, Lianyuan City, and Shuangfeng County are medium-demand zones, while Lengshuijiang City is the low-demand zone; the GM (1, 1) model achieved first-level prediction accuracy for Louxing District, Shuangfeng County, Xinhua County, and Lianyuan City, and second-level accuracy for Lengshuijiang City. This study has established a comprehensive analytical framework encompassing demand quantification, trend forecasting, and operational implementation, providing quantitative data support and practical decision-making references for the regional and temporal allocation of ride-hailing “mobile ambulance” capacity and the implementation of sustainable operational models in Loudi City.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7110050142",
+   "doi": "https://doi.org/10.5281/zenodo.17847276",
+   "title": "OPTIMIZING THE BALANCE: A PRESCRIPTIVE ANALYTICS FRAMEWORK FOR DYNAMIC PRICING IN THE RIDE-SHARING GIG ECONOMY IN KARACHI",
+   "year": 2025,
+   "venue": "Journal of Business and Management Research",
+   "cited_by": 0,
+   "authors": [
+    "Abdul Saboor"
+   ],
+   "abstract": "Dynamic‍‌‍‍‌ pricing or surge is a very important process to balance supply and demand in the ride-sharing environment of the gig economy. Nevertheless, its execution is the main cause of irritation among users and raises ethical questions. The purpose of this research is to create a prescriptive analytics framework that not only predicts prices but also suggests that pricing strategies maintain a balance between the platform's profit, the driver's income, and the customer's satisfaction. The methodology is implemented in two phases. In phase one, a look at real-life data for four weeks from various places and times through monitoring the fare prices of a popular ride-sharing service in Karachi. To that end, a multiple linear regression model is constructed to discover the most influential factors that impact demand and supply (e.g. time of day, day of week, weather conditions, local events). In phase two, an instrument for decision-making is designed that utilizes system dynamics simulation. This system dynamics simulation is used here to identify the best pricing multipliers that will maximize a composite utility function made up of platform revenue, driver incentive, and rider price elasticity. The regression model is instrumental in predicting fare prices (R² = .72), with time-based and event-based variables as the most significant contributors. The prescriptive simulation showed that a well-thought-out pricing strategy, which slightly elevates prices during peak times and also utilizes a \"fairness cap,\" could not only keep the driver supply at the same level but also, by cutting down on the extreme price surges by 15%, bring about an increase in rider retention over the longer term. The results of the study are a call to action for gig economy platforms to use multi-objective prescriptive analytics models as a tool to boost their sustainability. This method serves as a data-driven means to overcome the negative feelings associated with dynamic pricing while at the same time keeping its essential economic functions ‍‌‍‍‌intact. Keywords: prescriptive analytics, dynamic pricing, gig economy, ride-sharing, regression analysis, system dynamics, ethical AI",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7108209532",
+   "doi": "https://doi.org/10.5281/zenodo.17778508",
+   "title": "Top 10 Feature-Rich Uber Clone Platforms for Modern Transportation Businesses",
+   "year": 2025,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "cited_by": 0,
+   "authors": [
+    "Francois"
+   ],
+   "abstract": "The transportation industry is undergoing rapid digital transformation, and more businesses than ever are adopting Uber-like models to stay competitive. Whether it’s city taxis, chauffeur-driven services, moto rides, or corporate mobility platforms, entrepreneurs now rely on feature-rich Uber clone solutions to launch and scale operations quickly. These advanced systems replicate the core functionality of Uber while offering far more customization for region-specific needs. Modern transportation businesses require more than a simple ride-booking app. They need strong real-time tracking, intelligent dispatching, dynamic pricing tools, multiple ride categories, and scalable backends capable of supporting thousands of daily trips. A feature-heavy clone script ensures your platform remains efficient, stable, and competitive even in saturated markets. One major advantage of modern Uber clone platforms is their flexibility. Businesses can integrate loyalty points, rental modules, in-app wallets, SOS features, subscription billing, and more—features that help create a richer, more user-centric experience. These extras not only enhance convenience but also help startups and fleets differentiate themselves from traditional taxi companies and global ride-hailing giants. 1. Uberclone.co Uberclone.co offers one of the most comprehensive and feature-dense Uber clone platforms designed for professional transportation businesses. Equipped with intelligent dispatch algorithms, live driver navigation, and support for multi-category rides, it stands out as an all-in-one solution for both startups and large-scale operators. The platform integrates rental services, outstation rides, corporate accounts, and digital wallet systems while maintaining a sleek and modern interface. Uberclone.co’s modular architecture makes feature additions seamless, ensuring the app evolves easily with business needs. Signature Capabilities Multi-service ride modules Rental & outstation support In-app wallet and smart billing 2. Appscrip Appscrip delivers a power-packed Uber clone system that includes everything from route optimization to intelligent fare calculations. Their platform is designed for transportation companies that want flexibility and operational control. Appscrip supports advanced features such as heatmaps, driver incentives, subscription-based rides, and multiple ride categories—from cars to two-wheelers and EVs. Its backend allows real-time monitoring, ensuring businesses can man",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4412189802",
+   "doi": "https://doi.org/10.54254/2753-7048/2024.24821",
+   "title": "Moral Hazard in Ride Hailing Services: Provide Disincentives from Ratings System Failures",
+   "year": 2025,
+   "venue": "Lecture Notes in Education Psychology and Public Media",
+   "cited_by": 0,
+   "authors": [
+    "Kunying Xin",
+    "Lingwen Kong",
+    "Lintao Zhong",
+    "Siyu Chen"
+   ],
+   "abstract": "This study investigates the inadequacies of rating systems in ride-hailing platforms such as Uber and Lyft and their contribution to moral hazards that affect driver motivation. Utilizing Herzberg’s Two-Factor Theory, it identifies and analyzes key hygiene factors—like platform security, fair compensation, and driver support—that establish a foundation for driver contentment. Additionally, it explores motivators such as performance recognition and growth opportunities, essential for fostering a motivated and efficient workforce. The research highlights the necessity of overhauling rating systems to more accurately reflect actual driver performance, advocating for a shift from customer-centric to driver-centric evaluation metrics. This method addresses the problem of biased evaluations and improves the quality of service in general. Through focusing on the optimization of driver incentives, practical recommendations are made for ride hailing platforms in this study, which increases their effort towards viable operational strategies in the platform economy.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7161092554",
+   "doi": null,
+   "title": "Dynamic Driver Pricing Optimization: A Multi-Objective, Multi-Armed Bandit Approach in Last-Mile Logistics",
+   "year": 2025,
+   "venue": "Journal of the Arkansas Academy of Science",
+   "cited_by": 0,
+   "authors": [
+    "Winston J Boston"
+   ],
+   "abstract": "Traditional static pricing models in last-mile delivery platforms often fail to adapt to fluctuating market conditions, leading to driver shortages or inflated operational costs. To address this challenge, we propose a Multi-Objective, Multi-Armed Learning System (MOMAB) for dynamic driver pricing that learns from real-time market feedback. Leveraging a Multi-Armed Bandit (MAB) framework with an epsilon-greedy exploration strategy, the system iteratively adjusts driver incentive multipliers to balance cost efficiency with driver acceptance rates. This adaptive pricing mechanism produces a responsive regionally adaptive pricing structure aligned with current demand across diverse delivery environments, such as those seen in other crowd-sourced platforms like DoorDash or Uber. Due to limited access to proprietary data from Company A, we generated a synthetic dataset to simulate realistic delivery scenarios. This dataset captures key trip-level attributes, including regional conditions, delivery complexity, and fluctuating demand, providing a controlled model development and testing environment. The study involved training a baseline MAB agent with a multi-objective reward function optimized for cost and driver acceptance. Phase 2 extended the model to combine with our Synthetic Data, Environment, and Plotting classes. Performance was assessed through cumulative regret and pull counts, emphasizing maintaining a minimum acceptance rate while minimizing cost. Results demonstrate that the learned policy meets the required driver acceptance threshold while significantly reducing regret compared to a static pricing baseline. Overall, this research delivers a technically grounded, data-driven framework for dynamic pricing in last-mile logistics, offering a scalable solution for improving efficiency, enhancing driver engagement, and maintaining operational cost-effectiveness across on-demand delivery systems.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7114806405",
+   "doi": "https://doi.org/10.1016/j.ifacol.2025.12.093",
+   "title": "VCG-Based Incentive-Compatible LQ Control for Truthful and Efficient Vehicle Platooning",
+   "year": 2025,
+   "venue": "IFAC-PapersOnLine",
+   "cited_by": 0,
+   "authors": [
+    "Sabato Manfredi",
+    "Leonardo Molino",
+    "David Angeli",
+    "Giacomo Innocenti",
+    "Davide Martini"
+   ],
+   "abstract": "Vehicle platooning enhances fuel efficiency, traffic flow, and safety by maintaining a common velocity and minimizing acceleration fluctuations. However, strategic misreporting in cooperative control can lead to inefficiencies. To address this, the present work proposes a pricing-based Vickrey–Clarke–Groves (VCG) mechanism that ensures truthful cost reporting, aligning individual incentives with collective goals. Applied to platooning, the approach optimizes velocity and spacing while minimizing energy use and discomfort. A supervisor solves a linear quadratic (LQ) control problem based on declared costs, with a pricing mechanism penalizing misreporting. This method is particularly relevant for freight convoys, ride-sharing fleets, and autonomous vehicle formations, where operators or autonomous agents may have competing priorities. By enforcing truthful participation, the framework enhances sustainability, efficiency, and stability in cooperative driving, benefiting commercial and public transportation networks.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403443415",
+   "doi": "https://doi.org/10.48550/arxiv.2408.04272",
+   "title": "On Rider Strategic Behavior in Ride-Sharing Platforms",
+   "year": 2024,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "authors": [
+    "Jay Mulay",
+    "Diptangshu Sen",
+    "Juba Ziani"
+   ],
+   "abstract": "Over the past decade, ride-sharing services have become increasingly important, with U.S. market leaders such as Uber and Lyft expanding to over 900 cities worldwide and facilitating billions of rides annually. This rise reflects their ability to meet users' convenience, efficiency, and affordability needs. However, in busy areas and surge zones, the benefits of these platforms can diminish, prompting riders to relocate to cheaper, more convenient locations or seek alternative transportation. While much research has focused on the strategic behavior of drivers, the strategic actions of riders, especially when it comes to riders walking outside of surge zones, remain under-explored. This paper examines the impact of rider-side strategic behavior on surge dynamics. We investigate how riders' actions influence market dynamics, including supply, demand, and pricing. We show significant impacts, such as spillover effects where demand increases in areas adjacent to surge zones and prices surge in nearby areas. Our theoretical insights and experimental results highlight that rider strategic behavior helps redistribute demand, reduce surge prices, and clear demand in a more balanced way across zones.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4375934742",
+   "doi": "https://doi.org/10.2139/ssrn.4441140",
+   "title": "Optimal Pricing and Vehicle Allocation in Ride-Sharing Platforms with User Heterogeneity",
+   "year": 2023,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 0,
+   "authors": [
+    "Wenxiang Wu",
+    "Xiaoming Liu",
+    "Hai Huang",
+    "Lijun Tian",
+    "Hua-Yan Shang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  }
+ ]
+}

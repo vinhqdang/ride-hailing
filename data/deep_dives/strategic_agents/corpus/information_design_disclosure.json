@@ -1,0 +1,507 @@
+{
+ "theme": "information_design_disclosure",
+ "query": "(\"ride-hailing\" OR \"ride-sourcing\" OR \"gig\" OR \"on-demand platform\") AND (\"information design\" OR \"information disclosure\" OR \"Bayesian persuasion\" OR \"transparency\" OR \"recommendation\" OR \"compliance\")",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W3200093307",
+   "doi": "https://doi.org/10.1080/0960085x.2021.1977729",
+   "title": "Algorithmic control and gig workers: a legitimacy perspective of Uber drivers",
+   "year": 2021,
+   "venue": "European Journal of Information Systems",
+   "cited_by": 383,
+   "authors": [
+    "Martin J. Wiener",
+    "W. Alec Cram",
+    "Alexander Benlian"
+   ],
+   "abstract": "Organisations increasingly rely on algorithms to exert automated managerial control over workers, referred to as algorithmic control (AC). The use of AC is already commonplace with platform-based work in the gig economy, where independent workers are paid for completing a given task (or “gig”). The combination of independent work alongside intensive managerial monitoring and guidance via AC raises questions about how gig workers perceive AC practices and judge their legitimacy, which could help explain critical worker behaviours such as turnover and non-compliance. Based on a three-dimensional conceptualisation of micro-level legitimacy tailored to the gig work context (autonomy, fairness, and privacy), we develop a research model that links workers’ perceptions of two predominant forms of AC (gatekeeping and guiding) to their legitimacy judgements and behavioural reactions. Using survey data from 621 Uber drivers, we find empirical support for the central role of micro-level legitimacy judgements in mediating the relationships between gig workers’ perceptions of different AC forms and their continuance intention and workaround use. Contrasting prior work, our study results show that workers do not perceive AC as a universally “bad thing” and that guiding AC is in fact positively related to micro-level legitimacy judgements. Theoretical and practical implications are discussed.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4281623989",
+   "doi": "https://doi.org/10.1080/07421222.2022.2063556",
+   "title": "Examining the Impact of Algorithmic Control on Uber Drivers’ Technostress",
+   "year": 2022,
+   "venue": "Journal of Management Information Systems",
+   "cited_by": 345,
+   "authors": [
+    "W. Alec Cram",
+    "Martin J. Wiener",
+    "Monideepa Tarafdar",
+    "Alexander Benlian"
+   ],
+   "abstract": "This study examines how the use of algorithmic control within gig economy platforms relates to the well-being and behavior of workers. Specifically, we explore how two different forms of algorithmic control—gatekeeping and guiding—correspond with (positive) challenge technostressors and (negative) threat technostressors experienced by Uber drivers. We also examine the moderating impact of algorithmic control transparency on these relationships, as well as the outcomes of technostressors in terms of continuance intentions and workaround use. Based on a survey of 621 U.S.-based Uber drivers, we find that gatekeeping and guiding algorithmic control positively relate to both challenge and threat technostressors. The study bridges the literature on control and technostress by conceptualizing algorithmic control as a condition that puts workers under stress. This stress is found to contribute to important behavioral consequences pertaining to both continuance intentions and workaround use. Findings from our work suggest that gig economy organizations can use algorithmic control to enhance challenge technostressors for their workers, thereby contributing to the cultivation of a more committed workforce. Furthermore, we find evidence disputing the assumption that algorithmic control transparency can mitigate the negative effects of threat technostressors.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4225984100",
+   "doi": "https://doi.org/10.1016/j.tre.2022.102694",
+   "title": "Deep dispatching: A deep reinforcement learning approach for vehicle dispatching on online ride-hailing platform",
+   "year": 2022,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 182,
+   "authors": [
+    "Yang Liu",
+    "Fanyou Wu",
+    "Cheng Lyu",
+    "Shen Li",
+    "Jieping Ye",
+    "Xiaobo Qu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2998673126",
+   "doi": "https://doi.org/10.1016/j.jtrangeo.2019.102629",
+   "title": "Measuring when Uber behaves as a substitute or supplement to transit: An examination of travel-time differences in Toronto",
+   "year": 2019,
+   "venue": "Journal of Transport Geography",
+   "cited_by": 150,
+   "authors": [
+    "Mischa Young",
+    "Jeff Allen",
+    "Steven Farber"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4223531856",
+   "doi": "https://doi.org/10.1177/14614448221079028",
+   "title": "Gamification and work games: Examining consent and resistance among Uber drivers",
+   "year": 2022,
+   "venue": "New Media & Society",
+   "cited_by": 142,
+   "authors": [
+    "Krishnan Vasudevan",
+    "Ngai Keung Chan"
+   ],
+   "abstract": "In 2018, Uber released an overhauled mobile application for its independent contractor workforce, who had become increasingly dissatisfied by the lack of autonomy, transparency, and flexibility while working on the platform. Based on the gamification of work, the application linked individualized rewards with Uber’s need to maintain a frictionless marketplace. However, as recent studies of gig economy have revealed, workers resist gamified algorithmic management by developing work games. Our findings, based upon analysis of driver accounts of using Uber’s application, presents a typology of player modes and work games that drivers play. We identified two distinctive player modes, grinding and oppositional play, which, respectively, illustrate how drivers consent and resist gamification. We also describe several work games that Uber drivers play in resistance to Uber’s gamification. This study contributes to the understanding of how the (re)design of worker-facing apps shape the power dynamics underpinning platform-initiated algorithmic governance and worker-initiated games.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3039508205",
+   "doi": "https://doi.org/10.1007/s11116-020-10127-7",
+   "title": "The sharing economy and the job market: the case of ride-hailing drivers in Chile",
+   "year": 2020,
+   "venue": "Transportation",
+   "cited_by": 135,
+   "authors": [
+    "Andrés Fielbaum",
+    "Alejandro Tirachini"
+   ],
+   "abstract": "Ride-hailing (ridesourcing) companies such as Uber, Lyft, and Didi Chuxing have been a disruptive force in the urban mobility landscape around the world during the past decade. In this paper, we analyse the working conditions, earnings, and job satisfaction of ride-hailing drivers. We begin by discussing the regulatory, labour, financial, and urban mobility effects of ride-hailing companies. Then, we present the results of a self-administered survey to ride-hailing drivers in Chile, which is complemented with the use of online tools for the estimation of driving earnings. Our findings show that the flexibility to choose work times is the most appreciated attribute of this job, even though most drivers follow a somewhat fixed routine each week. By contrast, the level of transparency with which ride-hailing apps determine driver pay is the attribute with the lowest satisfaction score. A large number of respondents drive for long daily and weekly periods, which is a health and safety hazard. Current drivers are not concerned about the future deployment of driverless vehicles for on-demand mobility services. Ordered probit models for job satisfaction show that ride-hailing was better evaluated by drivers who use it as a complement to another part-time job, by those who earn more money per week, and by those who have not experienced undesirable situations while working, such as harassment or traffic crashes.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3158356234",
+   "doi": "https://doi.org/10.1016/j.trf.2021.03.016",
+   "title": "Antecedents of consumer loyalty in ride-hailing",
+   "year": 2021,
+   "venue": "Transportation Research Part F Traffic Psychology and Behaviour",
+   "cited_by": 110,
+   "authors": [
+    "Carmen Kar Hang Lee",
+    "Amy Wong"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3133955264",
+   "doi": "https://doi.org/10.1016/j.trip.2021.100326",
+   "title": "Perceived risk of infection while traveling during the COVID-19 pandemic: Insights from Columbus, OH",
+   "year": 2021,
+   "venue": "Transportation Research Interdisciplinary Perspectives",
+   "cited_by": 108,
+   "authors": [
+    "Basar Ozbilen",
+    "Kristina M. Slagle",
+    "Gulsah Akar"
+   ],
+   "abstract": "The COVID-19 outbreak caused major disruptions on individuals' out-of-home activities. Worldwide mandates to slow down the spread of the disease resulted in significant reductions in travel. This study analyzes the changes in individuals' travel outcomes and their risk perceptions related to exposure and specific travel modes during the COVID-19 pandemic. We use data collected through an online survey with residents of Columbus, OH from April 30 to May 7, 2020. Employing multiple generalized estimating equations (GEEs) with a logit link function, we analyze the perceived risk of infection while traveling with different modes controlling for socio-demographics. The findings show that on average individuals are more likely to find shared modes (i.e., transit, ride-hailing, carsharing) riskier as compared to individual ones (i.e., walking, autos) when it comes to COVID-19 exposure. This study also suggests that the associations between perceptions related to exposure and various travel modes vary across groups with (1) different primary mode preferences (auto users vs non-auto users (e.g., transit users, bicyclists, etc.)), and (2) different socio-demographics. For example, auto users are more likely to find shared modes such as ride-hailing or transit riskier as compared to personal car. The conclusions present recommendations for future transportation policies in the post-COVID era. These include building upon the emerging positive perceptions towards non-motorized modes as an opportunity to promote sustainable transportation as well as formulating viable solutions to address the high-risk perceptions associated with transit.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2964825114",
+   "doi": "https://doi.org/10.1002/poi3.217",
+   "title": "Safeguarding Public Interests in the Platform Economy",
+   "year": 2019,
+   "venue": "Policy & Internet",
+   "cited_by": 101,
+   "authors": [
+    "Koen Frenken",
+    "Arnoud van Waes",
+    "Peter Pelzer",
+    "Magda Smink",
+    "Rinie van Est"
+   ],
+   "abstract": "This article examines the main public interests at stake with the rise of online platforms in the sharing economy and the gig economy. We do so by analyzing platforms in five sectors in the Netherlands: domestic cleaning (Helpling), taxi rides (UberPop), home restaurants (AirDnD), home sharing (Airbnb), and car sharing (SnappCar). The most salient public interests are a level playing field between platforms and industry incumbents, tax compliance, consumer protection, labor protection, and privacy protection. We develop four policy options (enforce, new regulation, deregulation, and toleration), and discuss the rationales for each option in safeguarding each public interest. We further stress that arguments supporting a particular policy option should take into account the sectoral context. We finally highlight the tension between the subsidiarity principle, which would call for local regulations as platforms mostly concern local transactions and innovation policies that aim to support innovation and a single digital market.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4405889407",
+   "doi": "https://doi.org/10.1080/09585192.2024.2441448",
+   "title": "Do algorithms play fair? Analysing the perceived fairness of HR-decisions made by algorithms and their impacts on gig-workers",
+   "year": 2024,
+   "venue": "The International Journal of Human Resource Management",
+   "cited_by": 98,
+   "authors": [
+    "Nura Jabagi",
+    "Anne‐Marie Croteau",
+    "Luc K. Audebrand",
+    "Josianne Marsan"
+   ],
+   "abstract": "On digital labour platforms, algorithms execute a wide range of human resource (HR) decisions including work allocation and performance evaluation. Despite their growing use, our understanding of how people perceive such algorithms, particularly in terms of fairness, is less developed. Using Organisational Justice Theory, we explore how workers perceive the fairness of HR-decisions made by algorithms and how those perceptions impact job satisfaction and perceived organisational support (POS). Results from a survey of 435 Uber drivers indicate that perceptions of algorithmic fairness – and their formation – differ based on the type of HR-decision enacted by an algorithm and whether those decisions are considered to require mechanical or human skills. Results also demonstrate positive significant relationships between perceived algorithmic fairness, POS, and job satisfaction. This study answers calls to investigate perceptions of algorithmic fairness across different HR-decisions and their impacts in real-world settings. Our results suggest that algorithms play an important role in shaping platform-workers’ experiences and attitudes as both technological artefacts and social agents of the organisation. Recommendations for improving the perceived fairness of algorithms for HR-decisions by focusing on transparency and high impact/value fairness indicators are offered.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3205291501",
+   "doi": "https://doi.org/10.1016/j.tbs.2021.09.011",
+   "title": "Identifying latent shared mobility preference segments in low-income communities: Ride-hailing, fixed-route bus, and mobility-on-demand transit",
+   "year": 2021,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 88,
+   "authors": [
+    "Xinyi Wang",
+    "Xiang “Jacob” Yan",
+    "Xilei Zhao",
+    "Zhuoxuan Cao"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3016360720",
+   "doi": "https://doi.org/10.1038/s41598-020-63171-9",
+   "title": "Understanding Inequalities in Ride-Hailing Services Through Simulations",
+   "year": 2020,
+   "venue": "Scientific Reports",
+   "cited_by": 86,
+   "authors": [
+    "Eszter Bokányi",
+    "Anikó Hannák"
+   ],
+   "abstract": "Despite the potential of ride-hailing services to democratize the labor market, they are often accused of fostering unfair working conditions and low wages. This paper investigates the effect of algorithm design decisions on wage inequality in ride-hailing platforms. We create a simplified city environment where taxis serve passengers to emulate a working week in a worker's life. Our simulation approach overcomes the difficulties stemming from both the complexity of transportation systems and the lack of data and algorithmic transparency. We calibrate the model based on empirical data, including conditions about locations of drivers and passengers, traffic, the layout of the city, and the algorithm that matches requests with drivers. Our results show that small changes in the system parameters can cause large deviations in the income distributions of drivers, leading to an unpredictable system that often distributes vastly different incomes to identically performing drivers. As suggested by recent studies about feedback loops in algorithmic systems, these short-term income differences may result in enforced and long-term wage gaps.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2804388277",
+   "doi": "https://doi.org/10.17645/mac.v6i2.1316",
+   "title": "Mediatization of Social Space and the Case of Uber Drivers",
+   "year": 2018,
+   "venue": "Media and Communication",
+   "cited_by": 86,
+   "authors": [
+    "Ngai Keung Chan",
+    "Lee Humphreys"
+   ],
+   "abstract": "Digital data have become a form of “objectivation”, which affect how we construct social knowledge and organize social space (Couldry & Hepp, 2017). The workplace is one sphere that is increasingly datafied. This study explores how Uber drivers, a form of digitally-enabled service workers, contribute to the normalization of the social production of space through their interpretative practices of digital data in an online forum. Drawing on Uber’s corporate discourse and an Uber driver online forum, we analyze two facets of the Uber app and drivers’ mediated experiences: (1) the quantification and discipline of drivers’ performance through Uber’s rating system and (2) the coordination of spatial movement through location-related metrics. We argue that the underlying workings of the Uber app premediate expectations of service encounters and spatial movement. Uber drivers meanwhile develop practices which respond to and circumvent their own data contributions to the system. Drivers’ practices, we argue, are largely in compliance with the calculative logics set by Uber. The article addresses implications of Uber drivers’ practices for the reproduction of social space and power-relations in digitally-enabled service work and the gig economy.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2983966980",
+   "doi": "https://doi.org/10.1145/3359199",
+   "title": "Cash, Digital Payments and Accessibility: A Case Study from Metropolitan India",
+   "year": 2019,
+   "venue": "Proceedings of the ACM on Human-Computer Interaction",
+   "cited_by": 80,
+   "authors": [
+    "Vaishnav Kameswaran",
+    "Srihari Hulikal Muralidhar"
+   ],
+   "abstract": "Despite the growing interest in digitization and money in HCI and CSCW, the use of cash and digital payments by people with disabilities has received scant attention. We present findings from a qualitative study of people with visual impairments' use of cash and digital payments in metropolitan India. Using ride-hailing services as an exemplar, we find that both cash and digital payments were inaccessible to participants. We use Perry and Ferreira's \"moneywork\" as a theoretical framework to highlight the \"added\" work necessitated by this inaccessibility; that is, the work done in addition to the interactional work necessary to complete financial transactions. We argue that this \"added\" work is instrumental in \"making\" payments accessible. We discuss how ride-hailing platforms mediated collaborations between drivers and riders in relation to payments, while still making \"moneywork\" essential. We provide recommendations to improve the accessibility of digital payments to facilitate greater economic inclusion.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3084423993",
+   "doi": "https://doi.org/10.1109/tmc.2020.3022173",
+   "title": "Joint Charging and Relocation Recommendation for E-Taxi Drivers via Multi-Agent Mean Field Hierarchical Reinforcement Learning",
+   "year": 2020,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "cited_by": 76,
+   "authors": [
+    "Enshu Wang",
+    "Rong Gui Ding",
+    "Zhaoxing Yang",
+    "Haiming Jin",
+    "Chenglin Miao",
+    "Lü Su",
+    "Fan Zhang",
+    "Chunming Qiao"
+   ],
+   "abstract": "Nowadays, most of the taxi drivers have become users of the relocation recommendation service offered by online ride-hailing platforms (e.g., Uber and Didi Chuxing), which could oftentimes lead drivers to places with profitable orders. At the same time, electric taxis (e-taxis) are increasingly adopted and gradually replacing gasoline taxis in today’s public transportation systems due to their environmental-friendly nature. Though effective for traditional gasoline taxis, existing relocation recommendation schemes are rather suboptimal for e-taxi drivers’ user experience. On one hand, the existing schemes take no account of taxis’ refueling decisions, as the refueling durations of gasoline taxis are usually short enough to be ignored. However, the charging duration of the e-taxis spent at charging stations can be as long as hours. Obviously, an e-taxi’s battery could be easily depleted by the continuous relocations suggested by existing schemes, and thus will have to be charged for a long time afterwards, making the e-taxi driver miss numerous order-serving opportunities. On the other hand, charging posts are typically sparsely and unevenly distributed across a city. With no consideration of charging opportunities, existing schemes could probably send an e-taxi to an area with no charging post around, even though its battery is running low. To optimize e-taxi drivers’ user experience, in this paper, we design a jointcharging and relocation recommendation system for e-taxi drivers (CARE). We take the perspective of e-taxi drivers and formulate their decision making as a multi-agent reinforcement learning problem where each e-taxi driver aims to maximize his own cumulative rewards. More specifically, we propose a novelmulti-agent mean field hierarchical reinforcement learning (MFHRL)framework. The hierarchical architecture of MFHRL helps the proposed CARE provide far-sighted charging and relocation recommendations for e-taxi drivers. Besides, we integrate each hierarchical level of MFHRL separately with the mean field approximation to incorporate e-taxis’ mutual influences in decision making. We set up a simulator with one of the largest real-world e-taxi datasets in Shenzhen, China, which contains the GPS trajectory data and transaction data of 3848 e-taxis from June 1st to June 30th, 2017, coupled with 165 charging stations including 317 fast charging posts and 1421 slow charging posts. We adopt this simulator to generate 6 dynamic urban environments, whic",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2593288983",
+   "doi": "https://doi.org/10.1093/indlaw/dww041",
+   "title": "Some Reflections on the ‘Personal Scope’ of Collective Labour Law",
+   "year": 2017,
+   "venue": "Industrial Law Journal",
+   "cited_by": 74,
+   "authors": [
+    "Mark R. Freedland",
+    "Nicola Countouris"
+   ],
+   "abstract": "The purpose of this article is to focus on a very topical aspect of labour/employment law, namely that of its personal or relational scope, which is usually regarded as an individual one, but which we argue has a significant and largely neglected collective dimension. A first introductory section proposes a normative framework for this inquiry, arguing for a more inclusive approach to relational scope where collective labour rights are engaged and finding a basis for this approach in ILO Recommendation No 198. A second section demonstrates the way in which the relevant jurisprudence of UK labour/employment law has seemed to be out of accord with that normative approach. A third section demonstrates how the case law of the ECJ and CJEU has also in its own way been unsympathetic to claims that self-employed workers should be brought within the fold of collective labour law, particularly with regard to collective bargaining. A fourth section further develops a supranational perspective upon these arguments, concentrating on arguments and pronouncements emanating from the European Committee for Social Rights. A fifth section considers ways in which novel scenarios of differentiation between ‘labour’ and ‘capital’ are presenting themselves in the context of the so-called ‘gig economy’, focusing on the very recent UK Employment Tribunal decision in the Uber case. A sixth concluding section expresses the hope that the article has opened up a largely untrodden path towards an authentically collective view of the debate about the personal scope of labour/employment law.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3086125023",
+   "doi": "https://doi.org/10.1177/0885412220955197",
+   "title": "Equity Analysis and New Mobility Technologies: Toward Meaningful Interventions",
+   "year": 2020,
+   "venue": "Journal of Planning Literature",
+   "cited_by": 70,
+   "authors": [
+    "Matthew J. Palm",
+    "Steven Farber",
+    "Amer S Shalaby",
+    "Mischa Young"
+   ],
+   "abstract": "Transit agencies in multiple countries have started piloting the integration of new mobility technologies (NMTs) into their transit services. This article reviews the emerging evidence from NMT-based transit pilots to identify the social equity impacts of NMT–transit integration. We focus on ride-hailing, on-demand transit, microtransit, and active travel NMTs like dockless bike share. We find evidence that three of these technologies have the potential to improve the social equity of transit systems, but we note that most agency pilots do not explicitly measure equity impacts. We offer recommendations on how future pilots should frame equity measurement to yield policy-relevant insights.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4283390308",
+   "doi": "https://doi.org/10.1016/j.tre.2022.102780",
+   "title": "Personalized route recommendation for ride-hailing with deep inverse reinforcement learning and real-time traffic conditions",
+   "year": 2022,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 61,
+   "authors": [
+    "Shan Liu",
+    "Hai Jiang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3163649056",
+   "doi": "https://doi.org/10.1016/j.jtrangeo.2021.103135",
+   "title": "Ride-sourcing compared to its public-transit alternative using big trip data",
+   "year": 2021,
+   "venue": "Journal of Transport Geography",
+   "cited_by": 56,
+   "authors": [
+    "Yuan Jiang Liao"
+   ],
+   "abstract": "Ride-sourcing risks increasing GHG emissions by replacing public transit (PT) for some trips therefore, understanding the relation of ride-sourcing to PT in urban mobility is crucial. This study explores the competition between ride-sourcing and PT through the lens of big data analysis. This research uses 4.3 million ride-sourcing trip records collected from Chengdu, China over a month, dividing these into two categories, transit-competing (48.2%) and non-transit-competing (51.8%). Here, a ride-sourcing trip is labelled transit-competing if and only if it occurs during the day and there is a PT alternative such that the walking distance associated with it is less than 800 m for access and egress alike. We construct a glass-box model to characterise the two ride-sourcing trip categories based on trip attributes and the built environment from the enriched trip data. This study provides a good overview of not only the main factors affecting the relationship between ride-sourcing and PT, but also the interactions between those factors. The built environment, as characterised by points of interest (POIs) and transit-stop density, is the most important aspect followed by travel time, number of transfers, weather, and a series of interactions between them. Competition is more likely to arise if: (1) the travel time by ride-sourcing <15 min or the travel time by PT is disproportionately longer than ride-sourcing; (2) the PT alternative requires multiple transfers, especially for the trips happening within the transition area between the central city and the outskirts; (3) the weather is good; (4) land use is high-density and high-diversity; (5) transit access is good, especially for the areas featuring a large number of business and much real estate. Based on the main findings, we discuss a few recommendations for transport planning and policymaking.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3111584382",
+   "doi": "https://doi.org/10.1109/tvt.2020.3043434",
+   "title": "On Extracting Regular Travel Behavior of Private Cars Based on Trajectory Data Analysis",
+   "year": 2020,
+   "venue": "IEEE Transactions on Vehicular Technology",
+   "cited_by": 52,
+   "authors": [
+    "Zhu Qiang Xiao",
+    "Shenyuan Xu",
+    "Tao Li",
+    "Hongbo Jiang",
+    "Rui Zhang",
+    "Amelia Regan",
+    "Hongyang Chen"
+   ],
+   "abstract": "Individuals driving private cars in the urban environments to fulll their travel needs have become one of the major daily activities. In particular, unlike the travel with floating cars such as taxis or ride-hailing vehicles, the travel behaviors of private cars exhibit a certain degree of regularity based on daily travel demands. Understanding such travel behavior facilitates many applications, e.g., intelligent transportation, smart city planning, and location-based services (LBS). In this paper, we focus on extracting the regular travel behavior of private cars based on trajectory data analysis. Specifically, first, we construct a trajectory similarity matrix since the similarity of trajectories reflects regular travel behavior. To achieve this, we introduce the stay time and propose an Improved Edit distance with Real Penalty (IERP) to measure the temporal-spatial distance between trajectories. Then, we employ Kernel Principal Component Analysis (KPCA) to reduce the feature dimension of the similarity matrix. Finally, to identify the travel regularity from large set of unlabeled trajectory data, we propose a classification method based on transfer learning to migrate existing knowledge with the purpose of solving learning problems in the target domain with only a small amount of labeled trajectory data or even no data. Extensive experiments using large-scale real-world trajectory data demonstrate that the proposed method can effectively identify the regular travel pattern of private cars and obtain superior accuracy when compared with the existing methods. Our findings on discovering regular travel behaviors of private cars can be directly applied to applications including destination prediction, PoI recommendation and route planning.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4410049758",
+   "doi": "https://doi.org/10.1145/3711059",
+   "title": "Rideshare Transparency: Translating Gig Worker Insights on AI Platform Design to Policy",
+   "year": 2025,
+   "venue": "Proceedings of the ACM on Human-Computer Interaction",
+   "cited_by": 39,
+   "authors": [
+    "Varun Nagaraj Rao",
+    "Samantha Dalal",
+    "Eesha Agarwal",
+    "Dan Calacci",
+    "Andrés Monroy‐Hernández"
+   ],
+   "abstract": "Rideshare platforms exert significant control over workers through algorithmic systems that can result in financial, emotional, and physical harm. What steps can platforms, designers, and practitioners take to mitigate these negative impacts and meet worker needs? In this paper, we identify transparency-related harms, mitigation strategies, and worker needs while validating and contextualizing our findings within the broader worker community. We use a novel mixed-methods study combining an LLM-based analysis of over 1 million comments posted to online platform worker communities with semi-structured interviews with workers. Our findings expose a transparency gap between existing platform designs and the information drivers need, particularly concerning promotions, fares, routes, and task allocation. Our analysis suggests that rideshare workers need key pieces of information, which we refer to as indicators, to make informed work decisions. These indicators include details about rides, driver statistics, algorithmic implementation details, and platform policy information. We argue that instead of relying on platforms to include such information in their designs, new regulations requiring platforms to publish public transparency reports may be a more effective solution to improve worker well-being. We offer recommendations for implementing such a policy.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4406149785",
+   "doi": "https://doi.org/10.3390/smartcities8010009",
+   "title": "Integrating Blockchain Technology into Mobility-as-a-Service Platforms for Smart Cities",
+   "year": 2025,
+   "venue": "Smart Cities",
+   "cited_by": 35,
+   "authors": [
+    "Radu Miron",
+    "Mihai Hulea",
+    "Vlad Mureşan",
+    "Iulia Clitan",
+    "Andrei Rusu"
+   ],
+   "abstract": "As cities evolve into smarter and more connected environments, there is a growing need for innovative solutions to improve urban mobility. This study examines the potential of integrating blockchain technology into passenger transportation systems within smart cities, with a particular emphasis on a blockchain-enabled Mobility-as-a-Service (MaaS) solution. In contrast to traditional technologies, blockchain’s decentralized structure improves data security and guarantees transaction transparency, thus reducing the risk of fraud and errors. The proposed MaaS framework enables seamless collaboration between key transportation stakeholders, promoting more efficient utilization of services like buses, trains, bike-sharing, and ride-hailing. By improving integrated payment and ticketing systems, the solution aims to create a smoother user experience while advancing the urban goals of efficiency, environmental sustainability, and secure data handling. This research evaluates the feasibility of a Hyperledger Fabric-based solution, demonstrating its performance under various load conditions and proposing scalability adjustments based on pilot results. The conclusions indicate that blockchain-enabled MaaS systems have the potential to transform urban mobility. Further exploration into pilot projects and the expansion to freight transportation are needed for an integrated approach to city-wide transport solutions.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4407093840",
+   "doi": "https://doi.org/10.47198/jnaker.v19i3.416",
+   "title": "The Ambiguity of Employment Relationship in Indonesia's Gig Economy: A Study of Online Motorcycle Taxi Drivers",
+   "year": 2024,
+   "venue": "Jurnal Ketenagakerjaan",
+   "cited_by": 35,
+   "authors": [
+    "Muhyiddin Muhyiddin",
+    "Nur Siti Annazah",
+    "Henriko Tobing",
+    "Nugroho Habibi",
+    "Fahimah Fauziyah",
+    "Riesa Istiqamah Putri Harsiwie"
+   ],
+   "abstract": "The rise of the gig economy in Indonesia, driven by digital platforms such as Gojek and Grab, has created significant employment opportunities through online motorcycle taxis (ojek online). However, the employment relationship between digital platforms and online motorcycle taxi drivers remains ambiguous. Currently, no explicit regulation defines the status of gig workers within Indonesia's legal framework. The absence of recognition as formal employees leaves these workers in precarious conditions, devoid of social security, minimum wage guarantees, and collective bargaining rights. This policy paper reviews existing regulations, evaluates international approaches, and identifies the benefits and challenges of unregulated gig work in Indonesia. Comparative benchmarks from Spain, the United States, and Malaysia highlight potential solutions to balance worker protection and platform flexibility. This study proposes a hybrid employment relationship that integrates core labor protections while maintaining work flexibility. Key regulatory components include social security access, algorithm transparency, and dispute resolution mechanisms. Short-term (1-year) and medium-term (5-year) strategies are outlined to achieve comprehensive regulations for Indonesia’s gig economy. Ultimately, this research provides actionable policy recommendations for the Indonesian government to establish fair and sustainable employment relations in the digital era.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4377694166",
+   "doi": "https://doi.org/10.1093/cjres/rsad011",
+   "title": "The power of platforms—precarity and place",
+   "year": 2023,
+   "venue": "Cambridge Journal of Regions Economy and Society",
+   "cited_by": 35,
+   "authors": [
+    "Anna Ray Davies",
+    "Betsy Donald",
+    "Mia Gray"
+   ],
+   "abstract": "The expanding scale and scope of digital platforms in our lives seem undeniable as they restructure commerce, communication, work, finance, popular culture, and private and public services. However, despite their ubiquity in our lives, platforms’ relationship to increasing inequality and precarity and its implications for places, democracies and civil society remains underexplored. Kenney and Zysman (2020) consider the concentrated power of digital platforms arguing that regional scholars have failed to examine the implications of key internet platforms ‘connecting massive numbers of users/customers with service providers, advertisers or other users’. Some of these firms create profit by selling a commodity, but many others sell labour, capital and attention within the nation-state or globally (Christophers 2020). Kenney and Zysman (2020) call on researchers to study how platforms wield power, paying particular attention to how the practices of platforms impact on the spatial organization of the economy. The urgent need to study the concentration of economic, social and cultural power became even more acute under Covid-19 as a range of platform firms (for example, Amazon, Facebook, Google, Apple and Uber) were able to consolidate market power and market valuation under lockdown as mobility and spending patterns changed both rapidly and radically. Around the world, the prevalence of online purchasing and delivery services increased, resulting in fundamental changes to flows of capital, goods, labour and people (Batty et al., 2022). With the economic and social impacts of the pandemic spread unevenly, many people, firms and regions faced increased precarity and uncertainty under lockdown and beyond (Gray et al., 2023; Montgomerie, 2023). At the same time, the major platforms are being publicly scrutinised and criticised over monopoly practices, tax avoidance and poor labour practices, with many questioning their role and the lack of regulatory oversight. Recently, scholars have begun to theorise this form of capitalism, arguing that these platforms represent new forms of rentier capitalism (Christophers, 2020), labour precariousness (Sadowski, 2020) and surveillance capitalism (Zuboff, 2019). The platforms’ role in reshaping, reorganizing and possibly reclaiming civil society and democratic access is also becoming an urgent question (Diebert, 2020). Lyon (2023) explores these issues and raises troubling questions about platform companies’ ability to create n",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4398763463",
+   "doi": "https://doi.org/10.1016/j.tbs.2024.100836",
+   "title": "Unraveling the travel patterns of ride-hailing users: A latent class cluster analysis across income groups in Yogyakarta, Indonesia",
+   "year": 2024,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 31,
+   "authors": [
+    "Muchlisin Muchlisin",
+    "Jaime Soza‐Parra",
+    "Yusak Octavius Susilo",
+    "Dick Ettema"
+   ],
+   "abstract": "This study provides valuable insights into ride-hailing trip patterns among various income groups, including lower-income groups and those living below the poverty line, groups often overlooked in previous research. Using latent class cluster analysis (LCCA) based on a survey in Yogyakarta Province, Indonesia, we examine how variations in trip pattern characteristics are influenced by socio-demographics, household characteristics, and travel-related attitudes toward ride-hailing usage. Our results establish that six distinct clusters representing different ride-hailing travel patterns can be identified. We found dominant clusters for short and less expensive trips using motorcycle-based ride-hailing services (RH MC). In contrast, longer and more expensive trips are associated with car-based ride-hailing (RH CAR). Moreover, ride-hailing plays an important role in essential trips such as returning home, commuting, and maintenance activities, highlighting its importance in addressing transportation challenges, particularly in regions with limited public transportation access. Lower-income individuals and those living in poverty tend to use ride-hailing primarily for shorter and cheaper trips with RH MC, while those from higher-income brackets utilize it for a broader range of purposes. These findings highlight the diverse effects of ride-hailing across income groups and suggest the potential for ride-hailing to enhance accessibility for low-income individuals in Indonesia. We propose policy recommendations to alleviate transport poverty and enhance transport equity in light of these findings.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4400182051",
+   "doi": "https://doi.org/10.1016/j.tbs.2024.100842",
+   "title": "The impact of shared mobility on metro ridership: The non-linear effects of bike-sharing and ride-hailing services",
+   "year": 2024,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 29,
+   "authors": [
+    "Fan Gao",
+    "Sylvia Y. He",
+    "Chunyang Han",
+    "Jian Liang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4411033992",
+   "doi": "https://doi.org/10.1080/01441647.2025.2512251",
+   "title": "Risk factors and safety strategies for mitigating violations, harassment and assault in taxi and ride-hailing services",
+   "year": 2025,
+   "venue": "Transport Reviews",
+   "cited_by": 25,
+   "authors": [
+    "Saeed Jaydarifard",
+    "Tan Yiğitcanlar",
+    "Alexander Paz"
+   ],
+   "abstract": "Recent evidence highlights an alarming rise in violations, assaults, and harassment targeting both drivers and passengers in taxi and ride-hailing services, prompting concerns about the adequacy of current safety measures. This systematic review identifies key risk factors and proposes strategies to enhance safety and security in these services. We analysed documents from Scopus, Web of Science, and PubMed, published between January 2014 and June 2024. Of the 1,783 documents screened, 41 met the inclusion criteria. The review identified several risk factors contributing to increased incidents for both passengers and drivers, including nighttime operations, intoxicated passengers, high-crime areas, lack of surveillance, racial and gender biases, anonymity, inadequate training, and high-stress environments. Strategies to mitigate these risks include installing video and audio recording systems, enhancing app features (e.g. emergency alerts, real-time tracking, verification systems), offering women-only services, keeping interior lights on during dark hours, and displaying signage about surveillance. Training programmes focused on preventing sexual harassment and improving communication were also recommended. Video and audio recordings were identified as particularly effective but must adhere to local legal frameworks. Proper handling and storage of recordings by transportation agencies were emphasised to ensure security and privacy compliance. This paper underscores the need for comprehensive, legally compliant guidelines to address safety concerns in both taxi and ride-hailing services.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4404366455",
+   "doi": "https://doi.org/10.1016/j.tourman.2024.105086",
+   "title": "Passengers as defenders: Unveiling the role of customer-company identification in the trust-customer citizenship behaviour relationship within ride-hailing context",
+   "year": 2024,
+   "venue": "Tourism Management",
+   "cited_by": 24,
+   "authors": [
+    "Linlin Su",
+    "Xusen Cheng",
+    "Alex Zarifis"
+   ],
+   "abstract": "Ride-hailing platforms such as Didi, Uber, and Lyft have changed the travel industry . Promoting the passengers' trust in platform and customer citizenship behaviour (CCB) is both challenging and important. This study employed a mixed-methods design, consisting of 21 interviews and 351 online surveys, to develop and examine the trust-CCB model in the ride-hailing context. Our findings reveal that platforms can foster passengers' trust by sending service-related signals (i.e., service quality and structure assurance) and a firm-related signal (i.e., platform reputation). Customer-company identification (CCI) mediates the relationship between passengers' trust and CCB, where passengers engage in CCB by providing recommendations, exhibiting forgiving behaviour, providing feedback, and participating in research in ride-hailing. Additionally, firm-related signals, including platform size and reputation, enhance the positive relationship between trust and CCI. These findings contribute to the body of knowledge on trust, CCB, and signaling theory, providing potential practical implications for ride-hailing platforms.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4360850961",
+   "doi": "https://doi.org/10.1080/19427867.2023.2192581",
+   "title": "On the Relocation Behavior of Ride-sourcing Drivers",
+   "year": 2023,
+   "venue": "Transportation Letters",
+   "cited_by": 24,
+   "authors": [
+    "Peyman Ashkrof",
+    "Gonçalo Homem de Almeida Correia",
+    "Oded Cats",
+    "Bart van Arem"
+   ],
+   "abstract": "Ride-sourcing drivers, as individual service suppliers, can freely adopt their own relocation strategies, including waiting, cruising freely, or following the platform recommendations. These decisions substantially impact the balance between supply and demand, and consequently affect system performance. We conducted a stated choice experiment to study the searching behaviour of ride-sourcing drivers and examine novel policies. A unique dataset of 576 ride-sourcing drivers working in the US was collected and a choice modelling approach was used to estimate the effects of multiple existing and hypothetical attributes. The results suggest that ride-sourcing drivers’ relocation strategies vary considerably between different drivers groups. Surge pricing significantly stimulates drivers to head toward the designated areas. However, the distance between the driver’s location and surge or high-demand areas demotivates them from following the platform repositioning recommendations. We discuss the implications of our findings for various platform policies on real-time information sharing and platform repositioning guidance.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386736778",
+   "doi": "https://doi.org/10.1109/tits.2023.3312048",
+   "title": "A Reinforcement Learning and Prediction-Based Lookahead Policy for Vehicle Repositioning in Online Ride-Hailing Systems",
+   "year": 2023,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 22,
+   "authors": [
+    "Honghao Wei",
+    "Zixian Yang",
+    "Xin Liu",
+    "Zhiwei Tony Qin",
+    "Xiaocheng Tang",
+    "Lei Ying"
+   ],
+   "abstract": "Existing approaches for vehicle repositioning on large-scale ride-hailing platforms either ignore the spatial-temporal mismatch between supply and demand in real-time or overlook the long-term balance of the system. To account for both, we propose a lookahead repositioning policy in this paper, which is a novel approach to repositioning idle vehicles from both a dynamic system and a long-term performance perspective. Our method consists of two parts; the first part utilizes linear programming (LP) to formulate the nonstationary system as a time-varying,$T$-step lookahead optimization problem and explicitly models the fraction of drivers who follow repositioning recommendations (called the repositioning rate). The second step is to incorporate a reinforcement learning (RL) method to maximize long-term return based on learned value functions after the$T$time slots. Extensive studies utilizing a real-world dataset on both small-scale and large-scale simulators show that our method outperforms previous baseline methods and is robust to prediction errors.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390300210",
+   "doi": "https://doi.org/10.1108/sjme-12-2022-0252",
+   "title": "The role of mindfulness in promoting purchase intention",
+   "year": 2023,
+   "venue": "Spanish Journal of Marketing - ESIC",
+   "cited_by": 20,
+   "authors": [
+    "Thuy Dam Luong Hoang",
+    "Ha Thu Nguyen",
+    "Dung Tri Vu",
+    "Anh Thi Tu Le"
+   ],
+   "abstract": "Purpose This study aims to examine the role of mindfulness in promoting customers’ purchase intentions, especially with the mediation effects of perceived ease of use and perceived usefulness toward online ride-hailing services. As such, several recommendations for ride-hailing service providers and researchers are suggested for better implementation in a practical and theoretical context. Design/methodology/approach The data collection process is carried out online during the period of February 2022 to March 2022, with a sample of 237 respondents being analyzed by the covariance-based structural equation modeling approach. Findings First of all, mindfulness had a direct influence on perceived ease of use and perceived usefulness, as well as an indirect influence on purchase intention through the mediation role of perceived usefulness. Besides, perceived usefulness is found to have a positive influence on the customer’s purchase intention, while perceived ease of use positively affects both perceived usefulness and intention. Research limitations/implications This study just ends with customers’ intentions to adopt ride-hailing services; nevertheless, the actual behavior has not been examined. Further research might consider actual usage as a dependent factor when investigating the topic of ride-hailing services. Originality/value This study is notably different from the existing literature by filling the literature gap on the role of mindfulness in promoting customers’ purchase intentions toward ride-hailing services.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4408658010",
+   "doi": "https://doi.org/10.1016/j.cpa.2025.102790",
+   "title": "Stories of resistance: The role of online forums in response to Uber’s algorithmic management",
+   "year": 2025,
+   "venue": "Critical Perspectives on Accounting",
+   "cited_by": 17,
+   "authors": [
+    "Emma McDaid",
+    "Clinton Wallace Free"
+   ],
+   "abstract": "This study investigates the dynamics of worker resistance within the gig economy . Drawing on a combination of 36 qualitative interviews with Uber drivers and a netnographic analysis of the forum Uberpeople.net , we investigate how drivers use digital communities to challenge precarity. Despite Uber’s efforts to individualize and control their labour, we reveal that resisting drivers use online forums to share experiences, develop resistance strategies, and foster collective identity. Specifically, we identify three primary mechanisms through which online forums facilitate resistance: (1) fostering in-group solidarity through shared grievances and collective identity formation; (2) enabling information exchange that empowers drivers to navigate and challenge platform constraints; and (3) providing discursive justifications for non-compliance with platform rules. This study contributes to research on labour resistance and algorithmic management by demonstrating how gig workers leverage digital spaces to contest control, highlighting the central role of storytelling and online communities in shaping contemporary labour struggles within the gig economy.",
+   "pull": "recent"
+  }
+ ]
+}

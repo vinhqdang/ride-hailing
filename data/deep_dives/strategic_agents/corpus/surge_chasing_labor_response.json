@@ -1,0 +1,343 @@
+{
+ "theme": "surge_chasing_labor_response",
+ "query": "(\"ride-hailing\" OR \"ride-sourcing\" OR Uber OR Lyft OR Didi) AND (\"surge\" OR \"incentive\" OR \"bonus\" OR \"quest\") AND (\"labor supply\" OR \"driver response\" OR \"driver behavior\" OR \"work hours\" OR \"entry and exit\")",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W4322775743",
+   "doi": "https://doi.org/10.1287/msom.2023.1191",
+   "title": "The Impact of Behavioral and Economic Drivers on Gig Economy Workers",
+   "year": 2023,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 190,
+   "authors": [
+    "Gad Allon",
+    "Maxime C. Cohen",
+    "Wichinpong Park Sinchaisri"
+   ],
+   "abstract": "Problem definition: Gig economy companies benefit from labor flexibility by hiring independent workers in response to real-time demand. However, workers’ flexibility in their work schedule poses a great challenge in terms of planning and committing to a service capacity. Understanding what motivates gig economy workers is thus of great importance. In collaboration with a ride-hailing platform, we study how on-demand workers make labor decisions; specifically, whether to work and work duration. Our model revisits competing theories of labor supply regarding the impact of financial incentives and behavioral motives on labor decisions. We are interested in both improving how to predict the behavior of flexible workers and understanding how to design better incentives. Methodology/results: Using a large comprehensive data set, we develop an econometric model to analyze workers’ labor decisions and responses to incentives while accounting for sample selection and endogeneity. We find that financial incentives have a significant positive influence on the decision to work and on the work duration—confirming the positive income elasticity posited by the standard income effect. We also find support for a behavioral theory as workers exhibit income-targeting behavior (working less when reaching an income goal) and inertia (working more after working for a longer period). Managerial implications: We demonstrate via numerical experiments that incentive optimization based on our insights can increase service capacity by 22% without incurring additional cost, or maintain the same capacity at a 30% lower cost. Ignoring behavioral factors could lead to understaffing by 10%–17% below the optimal capacity level. Lastly, our insights inform the design of platform strategy to manage flexible workers amidst an intensified competition among gig platforms. Funding: This study was supported by The Jay H. Baker Retailing Center, The William and Phyllis Mack Institute for Innovation Management, The Wharton Risk Management and Decision Processes Center, and The Fishman-Davidson Center for Service and Operations Management. Supplemental Material: The online appendices are available at https://doi.org/10.1287/msom.2023.1191 .",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4230397650",
+   "doi": "https://doi.org/10.1016/j.trb.2017.09.010",
+   "title": "Surge pricing and labor supply in the ride-sourcing market",
+   "year": 2017,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 145,
+   "authors": [
+    "Liteng Zha",
+    "Yafeng Yin",
+    "Yuchuan Du"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2625525922",
+   "doi": "https://doi.org/10.1016/j.trpro.2017.05.002",
+   "title": "Surge Pricing and Labor Supply in the Ride-Sourcing Market",
+   "year": 2017,
+   "venue": "Transportation research procedia",
+   "cited_by": 143,
+   "authors": [
+    "Liteng Zha",
+    "Yafeng Yin",
+    "Yuchuan Du"
+   ],
+   "abstract": "This study proposes equilibrium models under different behavioral assumptions of labor supply in a ride-sourcing market and then investigates the performance of surge pricing. A time-expanded network is first proposed to delineate possible work schedules of drivers. Based on the proposed network, we provide formulations and algorithms for both neoclassical and income-targeting hypotheses to characterize the labor supply of ride-sourcing drivers, i.e., their choices of work hours. We then investigate the impact of surge pricing using a bi-level programing framework, with the lower-level problem capturing the equilibrium work hour choices while the upper-level one representing revenue-maximizing surge pricing. Compared to static pricing, the platform and drivers in general enjoy higher revenue while customers may be made worse off during highly surged periods. A simple regulation scheme to reduce market power is discussed.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2806812693",
+   "doi": "https://doi.org/10.1371/journal.pone.0198605",
+   "title": "An empirical investigation of taxi driver response behavior to ride-hailing requests: A spatio-temporal perspective",
+   "year": 2018,
+   "venue": "PLoS ONE",
+   "cited_by": 54,
+   "authors": [
+    "Ke Xu",
+    "Luping Sun",
+    "Jingchen Liu",
+    "Hansheng Wang"
+   ],
+   "abstract": "Using data provided by a ride-hailing platform, this paper examines the factors that affect taxi driver response behavior to ride-hailing requests. The empirical investigation from a driver's perspective is of great importance for ride-hailing service providers, given that approximately 40% of the hailing requests receive no response from any driver. To comprehensively understand taxi driver response behavior, we use a rich dataset to generate variables related to the spatio-temporal supply-demand intensities, the economic incentives, the requests' and the drivers' characteristics. The results show that drivers are more likely to respond to requests with economic incentives (especially a firm subsidy), and those with a lower spatio-temporal demand intensity or a higher spatio-temporal supply intensity. In addition, drivers are more likely to respond to requests involving rides covering a greater geographical distance and to those with a smaller number of repeated submissions. The drivers' characteristics, namely, the number of requests received and the number of requests responded, however, have relatively little impacts on their response probability to the current request. Our findings contribute to the related literature and provide managerial implications for ride-hailing service providers.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3108844372",
+   "doi": "https://doi.org/10.25300/misq/2021/16367",
+   "title": "Surge Pricing and Short-Term Wage Elasticity of Labor Supply in Real-Time Ridesharing Markets",
+   "year": 2022,
+   "venue": "MIS Quarterly",
+   "cited_by": 47,
+   "authors": [
+    "Shu He",
+    "Liangfei Qiu",
+    "Xusen Cheng"
+   ],
+   "abstract": "The prominence of real-time ridesharing services, such as Uber and Lyft, has dramatically changed the landscape of traditional industries. This study provides a comprehensive analysis of the short-term wage elasticity of labor supply in real-time ridesharing markets using data from a major ridesharing platform in China. By exploiting an exogenous shock from uneven driving restrictions as an instrumental variable, we find a negative labor supply elasticity for ridesharing drivers, suggesting that drivers tend to drive less during days with a higher average hourly wage. Specifically, a percent increase in hourly wage will lead to a 0.931 percent decrease in daily working hours. This surprising finding is consistent with the behavioral income-targeting model based on the theory of reference-dependent preferences: Drivers have heuristic daily targets for total earnings and are more motivated to supply labor when they are below their income target than when they are above it. Therefore, they work less on days when earnings per hour are high and quit the market once their income target is reached. In addition, we find that taxi drivers are more rational and have positive labor supply elasticity, which implies that drivers are more rational when they have repeated opportunities for learning. Estimating labor supply elasticity is critical to understanding the economic efficiency of various surge pricing algorithms and driver subsidization programs for ridesharing platforms and policymakers. Our research suggests that a uniform price surging or driver subsidization approach for all ridesharing drivers may not incentivize the labor supply of drivers effectively.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3158866381",
+   "doi": "https://doi.org/10.1016/j.trf.2021.03.017",
+   "title": "Exploring multi-homing behavior of ride-sourcing drivers via real-world multiple platforms data",
+   "year": 2021,
+   "venue": "Transportation Research Part F Traffic Psychology and Behaviour",
+   "cited_by": 40,
+   "authors": [
+    "Jingru Yu",
+    "Dong Mo",
+    "Ningke Xie",
+    "Simon Hu",
+    "Xiqun Michael Chen"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4362560982",
+   "doi": "https://doi.org/10.1287/isre.2023.1212",
+   "title": "Ridesharing and Digital Resilience for Urban Anomalies: Evidence from the New York City Taxi Market",
+   "year": 2023,
+   "venue": "Information Systems Research",
+   "cited_by": 34,
+   "authors": [
+    "Yingjie Zhang",
+    "Beibei Li",
+    "Sean Qian"
+   ],
+   "abstract": "This article investigates how and why the traditional on-demand service (i.e., taxies) and ridesharing platforms (e.g., Uber) perform in contexts of urban uncertainty. We consider different types of unexpected urban anomalies and collect large-scale trip data on taxi and ridesharing services. Empirically, we employ a difference-in-differences econometric model to compare the platform-level performances (measured by the number of fulfilled trips) of a traditional taxi system and a ridesharing platform after urban anomaly shocks. We observe that the ridesharing platform significantly outperforms the traditional taxi platform in coping with the uncertainties brought about by unexpected anomalies. We conclude, conservatively, that the technological effect and technology-enabled supply elasticity, are the main factors determining the differences between the platforms during an urban anomaly. This work offers important insights into the design of platform strategies, especially for stimulation of the labor supply and incentivization of the adoption and use of technology in urban transportation systems in response to anomalous urban upheavals.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4220935623",
+   "doi": "https://doi.org/10.1111/deci.12561",
+   "title": "Driver collusion in ride‐hailing platforms",
+   "year": 2022,
+   "venue": "Decision Sciences",
+   "cited_by": 34,
+   "authors": [
+    "Manish Tripathy",
+    "Jiaru Bai",
+    "Hans Sebastian Heese"
+   ],
+   "abstract": "Many on‐demand service platforms employ state‐dependent pricing strategies to balance supply capacity and customer demand. In the context of ride‐hailing platforms, it has been observed that drivers strategically exploit the structure of such pricing policies by coordinating with each other to deactivate some drivers in order to create an artificial shortage of supply capacity and trigger so‐called surge pricing. We develop a simple and high‐level analytical framework to structurally characterize the drivers of such collusive behavior and the consequences for drivers and the platform. We find that collusive driver behavior is more likely in settings where customers exhibit moderate sensitivity to waiting time. For some of these cases, if customers continue to request service under driver collusion, the platform may benefit from the higher surge prices. For settings where driver collusion is harmful to the platform, we consider two possible mitigation strategies: a bonus payment structure to eliminate the drivers' incentives to collude, which comes at a direct cost to the platform, and a freeze period after deactivating the app during which drivers cannot reactivate. We show that with the appropriate duration, such a freeze period can effectively eliminate driver collusion without any direct costs to the platform.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2593057918",
+   "doi": "https://doi.org/10.1145/3055589.3055594",
+   "title": "Observing algorithmic marketplaces in-the-wild",
+   "year": 2017,
+   "venue": "ACM SIGecom Exchanges",
+   "cited_by": 22,
+   "authors": [
+    "Le Chen",
+    "Christo Wilson"
+   ],
+   "abstract": "In this letter, we briefly summarize two recent works from our group that use observational data to study the mechanisms used by two large markets. First, we examine Uber's surge price algorithm, and observe that its incentive model may not be effective at changing driver behavior. Second, we study the adoption of dynamic pricing strategies by sellers on Amazon Marketplace, and investigate how these strategies interact with Amazon's \"Buy Box\" matching algorithm. We make our data available to the research community.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4386718352",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104323",
+   "title": "Threshold-based incentives for ride-sourcing drivers: Implications on supply management and welfare effects",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 15,
+   "authors": [
+    "Tianming Liu",
+    "Zhengtian Xu",
+    "Daniel Vignon",
+    "Yafeng Yin",
+    "Zhiwei Tony Qin",
+    "Qingyang Li"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3012475597",
+   "doi": "https://doi.org/10.1097/jom.0000000000001849",
+   "title": "Acute Musculoskeletal Pain Reported Among Rideshare Drivers in the Health/Safety Investigation Among Non-Standard Workers in the Gig Economy (H.I.N.G.E.) Pilot Study",
+   "year": 2020,
+   "venue": "Journal of Occupational and Environmental Medicine",
+   "cited_by": 15,
+   "authors": [
+    "Alberto Juan Caban-Martinez",
+    "Katerina M. Santiago",
+    "Paola Louzado Feliciano",
+    "Kemi Ogunsina",
+    "Hannah E. Kling",
+    "Kevin Griffin",
+    "Natasha Schaefer Solle"
+   ],
+   "abstract": "Readers are invited to submit letters for publication in this department. Submit letters online at http://joem.edmgr.com. Choose “Submit New Manuscript.” A signed copyright assignment and financial disclosure form must be submitted with the letter. Form available at www.joem.org under Author and Reviewer information. To the Editor: In the United States, on-demand employment, also known as the “gig economy” is on the rise.1–3 The proportion of individuals employed as gig workers, that is, individuals who provide contracted, freelance work on a short-term basis via digital platform technologies is growing rapidly.4 Gig workers can include individuals who are employed as delivery-personnel, personal assistants, drivers, handymen, cleaners, cooks, dog-sitters, and babysitters, but increasingly are also more specialized professionals, including tutors, teachers, programmers, nurses, doctors, freelance writers, and lawyers.4 It is estimated that the rideshare industry alone has nearly half a million drivers in its fleet.5,6 Despite the growth of this gig industry, little is known about the health and safety concerns of individuals who engage in non-standard work arrangements, particularly where traditional organizational-levels policies, benefits, and resources do not exist (ie, health insurance, retirement benefits, workers compensation). The rideshare business (ie, Uber/Lyft) is a type of gig economy that allows individuals to contract or provide freelance car transportation services on a short-term basis via digital platform technologies.7 Some rideshare companies refer to their drivers as “partners” as a way to emphasize they are not company employees and lack certain work-related benefits.8 Non-standard work arrangements among rideshare drivers can give rise to precarious working conditions such as limited health insurance options, wage volatility, job insecurity due to rating systems, and costly car maintenance expenditures.9,10 These challenging working conditions can have a negative impact on the driver's health. Despite the growth and popularity of ride share services in US economy, little is known of the musculoskeletal health of this rather nomadic worker population that share many attributes to professions who drive for a living, such as taxicab drivers, chauffeurs, and truckers. In the present pilot study, we use the quantitative data collected as part of the “Health/Safety Investigation Among Non-standard Workers in the Gig Economy (H.I.N.G.E.) Pil",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3032915740",
+   "doi": null,
+   "title": "Flexible Labor Supply Behavior on Ride-Sourcing Platforms",
+   "year": 2019,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 9,
+   "authors": [
+    "Hao Sun",
+    "Hai Wang",
+    "Zhixi Wan"
+   ],
+   "abstract": "With the popularization of ride-sharing services, drivers working as freelancers on ride-sourcing platforms can design their schedules flexibly. They make decisions regarding whether to participate in work, and if so, how many hours to work. Understanding flexible labor supply behaviour is critical for the platform to manage service capacity. It also helps to evaluate the effects of platform incentives on service capacity and driver welfare. We propose a labor supply model to describe how freelance drivers rationally optimize their labor supply decisions on the platform. Specifically, we model drivers’ participation decision at the extensive margin and hours worked decision at the intensive margin, with an objective to maximize their utility from income and leisure time. We analyze the effects of drivers’ heterogeneity in terms of their other income, idle time, and participation cost. The analytical results show that both the participation decision and the working-hours decision depend on all these drivers’ types, and participating drivers’ working-hour elasticity may be negative under some conditions. With data-driven estimated parameters using inverse optimization, we also propose a framework to design the multi-dimensional incentives on ride-sourcing platforms.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4415405127",
+   "doi": "https://doi.org/10.1108/tqm-03-2025-0135",
+   "title": "Impact of dynamic pricing and driver behavior on service quality in ride-hailing operations: a study of Bangalore’s urban dynamics",
+   "year": 2025,
+   "venue": "The TQM Journal",
+   "cited_by": 7,
+   "authors": [
+    "Siva Kumar Pujari",
+    "Sangita Panda"
+   ],
+   "abstract": "Purpose The study evaluates the influence of the dynamic pricing factors, price transparency, seasonality and driver behavior on the ride-hailing services’ perceived quality. While many technological changes are detected in the service, dissatisfaction continues to persist between customers about prices surging higher and dangerous practices of driving in the service. Design/methodology/approach In the context of an urban area such as Bangalore, service quality and customer satisfaction are mostly a result of dynamic pricing and driver behavior. In order to better understand the associations in these relations, the study utilizes PLS-SEM in quantitative. Findings The study identifies the user-ride-hailing survey key service quality drivers – reliability, comfort, responsiveness and safety. Although the results indicate that dynamic pricing can successfully manage demand, this is contingent on whether it is implemented in a transparent manner and with a sense of equity perceived by customers. Driver professionalism is the important variable that strengthens or weakens the effect of pricing policies on customer satisfaction. Research limitations/implications This study contributes to the expanding body of knowledge on urban mobility and provides actionable insights for improving ride-hailing operations in developing economies. Practical implications Implications to industrial stakeholders entail reorienting in driver training and refining algorithms and strategies about dynamic pricing that boost customer trust and loyalty. Originality/value This is one of the few studies that explore the dynamics of urban mobility from developing countries perspective like India.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4406917877",
+   "doi": "https://doi.org/10.47772/ijriss.2025.9010017",
+   "title": "Risky Riding Behaviors and Safety Challenges in Malaysia’s Gig Economy: A Comprehensive Review",
+   "year": 2025,
+   "venue": "International Journal of Research and Innovation in Social Science",
+   "cited_by": 2,
+   "authors": [
+    "Muhammad Safizal Abdullah",
+    "Adi Anuar Azmin",
+    "Muhammad Asyraf Mohd Kassim"
+   ],
+   "abstract": "The rapid growth of the gig economy, particularly in Malaysia’s P-hailing sector, has brought with it significant safety challenges, as evidenced by the prevalence of risky riding behaviors among delivery riders. This review synthesizes findings from recent literature to identify key determinants of these behaviors, including individual factors such as impulsivity and emotional regulation, economic pressures tied to delivery quotas, and work environments shaped by algorithmic management. These challenges differ notably from those in other sectors of the gig economy, such as ride-hailing or freelance platforms. For instance, in ride-hailing, safety concerns often revolve around vehicle maintenance, passenger interactions, or route optimization, while freelance platforms prioritize data security and work-hour regulation. In contrast, P-hailing uniquely emphasizes high-speed navigation through dense traffic under stringent time constraints, highlighting the distinct operational pressures and safety implications within this sector. The implications of these behaviors are far-reaching, impacting public health, urban mobility, and platform ethics. High accident rates and environmental inefficiencies highlight the urgent need for intervention. To mitigate these challenges, this paper proposes a multifaceted strategy encompassing platform-level changes, such as algorithm redesign and rider incentives; policy-level reforms, including mandated rest periods and improved urban infrastructure; and technological advancements like AI-driven safety tools and drone deliveries. Despite these efforts, research gaps remain, particularly in understanding regional variations and long-term behavioral trends. Addressing these gaps through interdisciplinary and longitudinal studies is critical to fostering a safer and more sustainable gig economy. This review provides actionable insights for policymakers, gig platforms, and researchers aiming to enhance rider safety and operational efficiency.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W7147577855",
+   "doi": "https://doi.org/10.1177/10591478261441928",
+   "title": "Turbocharging the competitor: Unintended spillovers of personnel on-road insurance implementation in ride-sourcing industry",
+   "year": 2026,
+   "venue": "Production and Operations Management",
+   "cited_by": 1,
+   "authors": [
+    "Sukrit Pal",
+    "Thu Trang Hoang"
+   ],
+   "abstract": "In response to social protests, transportation network companies introduced incentive programs to improve hourly utilization and retain drivers. While such initiatives assume increased driver commitment, their impact on labor allocation across competing gig economy platforms remains unexplored. This study uses a quasi-experimental design and analyzes 20 weeks of data comprising over 75 million trips to examine spillover effects of an East Asian platform's comprehensive personnel on-road insurance (PI) policy on a competitor platform. The research uncovers significant changes in labor allocation patterns by identifying multihoming and dedicated drivers through license plate matches. A difference-in-difference analysis provides evidence of cross-platform spillovers of PI: multihoming drivers allocated 16.4% more hours to food delivery and reduced ride-hailing hours by 10.69% on the competitor platform, while dedicated drivers reduced food-delivery hours by 34.6% but added 12.81% more ride-hailing hours. These shifts in hours corresponded to changes in earnings. To explore the mechanisms of such spillover effects, the study observes multihoming drivers’ labor allocation patterns on the implementing platform: Multihoming drivers shifted toward food delivery, increasing hours by 17.3% and decreasing ride-hailing hours by 11.2% on the platform. The study further links such cross-platform shifts in drivers’ labor allocation by estimating job aggregation among multihoming drivers and provides multiple robustness analyses to validate these effects. The study highlights the interconnectedness of gig economy stakeholders by empirically linking policy changes on one platform to cross-platform labor dynamics. Practical insights are provided on how the PI policy influenced platform utilization, driver behavior, and productivity, emphasizing that gig-economy platforms operate within a highly interdependent ecosystem rather than in isolation.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W7140329703",
+   "doi": "https://doi.org/10.1016/j.trc.2026.105635",
+   "title": "Extensive and intensive margin labor supply on ride-sourcing platforms",
+   "year": 2026,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 1,
+   "authors": [
+    "Hao Sun",
+    "Hai Wang",
+    "Zhixi Wan"
+   ],
+   "abstract": "The rapid expansion of ride-sourcing platforms has enabled freelance drivers to flexibly determine both their participation and working hours. Understanding this flexible labor supply behavior is essential for managing platform capacity and evaluating the impacts of pricing and incentive policies on driver welfare. This study develops a labor supply model in which drivers optimally choose whether to participate (extensive margin) and how long to work (intensive margin) to maximize their utility from consumption and leisure. The model incorporates heterogeneity in drivers’ other income, idle time, and participation costs, allowing us to analytically characterize equilibrium labor supply decisions. The results show that participation occurs only when the income rate exceeds a threshold. Participating drivers work all of their idle time when the income rate lies within an intermediate range, but allocate less time to work when the rate is very low or very high. Lower other income or higher participation costs increase the optimal working hours. Moreover, the working-hour elasticity becomes negative when the income rate is sufficiently high. Using real-world operational data, we estimate key model parameters and find that most drivers exhibit positive working-hour elasticity, whereas a smaller but non-negligible group show negative elasticity. These findings suggest that an increase in the income rate always expands platform capacity through greater participation but may either augment or reduce capacity through changes in working hours, depending on driver heterogeneity.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3102130244",
+   "doi": "https://doi.org/10.48550/arxiv.2011.07673",
+   "title": "Spatiotemporal Characteristics of Ride-sourcing Operation in Urban Area",
+   "year": 2020,
+   "venue": "arXiv",
+   "cited_by": 1,
+   "authors": [
+    "Simon Oh",
+    "Dániel Kondor",
+    "Ravi Seshadri",
+    "Meng Zhou",
+    "Diem-Trinh Le",
+    "Moshe E Ben-Akiva"
+   ],
+   "abstract": "The emergence of ride-sourcing platforms has brought an innovative alternative in transportation, radically changed travel behaviors, and suggested new directions for transportation planners and operators. This paper provides an exploratory analysis on the operations of a ride-sourcing service using large-scale data on service performance. Observations over multiple days in Singapore suggest reproducible demand patterns and provide empirical estimates of fleet operations over time and space. During peak periods, we observe significant increases in the service rate along with surge price multipliers. We perform an in-depth analysis of fleet utilization rates and are able to explain daily patterns based on drivers' behavior by involving the number of shifts, shift duration, and shift start and end time choices. We also evaluate metrics of user experience, namely waiting and travel time distribution, and explain our empirical findings with distance metrics from driver trajectory analysis and congestion patterns. Our results of empirical observations on actual service in Singapore can help to understand the spatiotemporal characteristics of ride-sourcing services and provide important insights for transportation planning and operations.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3125678502",
+   "doi": null,
+   "title": "Disruptive Change in the Taxi Business: The Case of Uber",
+   "year": 2016,
+   "venue": "RePEc: Research Papers in Economics",
+   "cited_by": 1,
+   "authors": [
+    "Judd Cramer",
+    "Alan B. Krueger"
+   ],
+   "abstract": "In most cities, the taxi industry is highly regulated and utilizes technology developed in the 1940s. Ride sharing services such as Uber and Lyft, which use modern internet-based mobile technology to connect passengers and drivers, have begun to compete with traditional taxis. This paper examines the efficiency of ride sharing services vis-a-vis taxis by comparing the capacity utilization rate of UberX drivers with that of traditional taxi drivers in five cities. The capacity utilization rate is measured by the fraction of time a driver has a fare-paying passenger in the car while he or she is working, and by the share of total miles that drivers log in which a passenger is in their car. The main conclusion is that, in most cities with data available, UberX drivers spend a significantly higher fraction of their time, and drive a substantially higher share of miles, with a passenger in their car than do taxi drivers. Four factors likely contribute to the higher capacity utilization rate of UberX drivers: 1) Uber's more efficient driver-passenger matching technology; 2) the larger scale of Uber than taxi companies; 3) inefficient taxi regulations; and 4) Uber's flexible labor supply model and surge pricing more closely match supply with demand throughout the day.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W7239753246",
+   "doi": "https://doi.org/10.48550/arxiv.2611.32001",
+   "title": "Driver Surge Maps for Supply Rebalancing with Downstream Matching",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "authors": [
+    "Yida Xu",
+    "Baichuan Mo",
+    "Zhengzhong Ricky You",
+    "Yuan Zhou",
+    "Hao Yi Ong",
+    "Zuo-Jun Max Shen"
+   ],
+   "abstract": "Ride-hailing platforms use driver-facing surge maps to rebalance spatial supply by offering zone-level bonuses. These bonuses can reshape supply by inducing nearby drivers to relocate and encouraging latent drivers to become dispatchable, but both responses are voluntary. Within short decision windows, platforms risk offering bonuses that reshape driver supply without generating sufficient downstream matching value to justify the associated payments. We formulate the driver surge map design problem (DSMDP) to optimize zone-level bonuses while anticipating voluntary driver responses and downstream matching. To assess how bonus adjustments affect net operating profit, we conduct a marginal analysis that identifies when small bonuses improve on the no-bonus map and how spatial smoothness links bonus decisions across zones. Using these marginal values, we develop an iterative solution approach (ISA) to sample dual sensitivities of the matching linear program across nearby matching regimes and guide real-time bonus updates. Theoretical analysis provides certificates of approximate stationarity and establishes conditions for stationary limits. Computational experiments show that ISA improves net operating profit over the best-performing feasible benchmark by up to 19.37% on the generated instances and by up to 8.43% in the New York City study. Local shortage alone is not a sufficient basis for bonus allocation. Platforms should target responsive supply whose downstream matching value justifies the associated bonus payments. Latent-driver activation can support higher-value matches even when all demand is served, but the resulting gains must also cover additional payments to drivers who would already be matched without incentives. Results indicate diminishing returns to bonus spending and show that moderate spatial smoothness can preserve most of the gains from spatial targeting.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W7214308321",
+   "doi": "https://doi.org/10.65579/sijri.2026.v2i8.05",
+   "title": "Gig Economy Dynamics: Wage Volatility and Job Satisfaction Among Platform Workers",
+   "year": 2026,
+   "venue": "Scriptora International Journal of Research and Innovation (SIJRI)",
+   "cited_by": 0,
+   "authors": [
+    "Akash Kiran Deshmukh"
+   ],
+   "abstract": "Digital labour platforms have transformed jobs and work themselves and created new opportunities for flexible and on-demand employment. Meanwhile, platform workers often face volatility in earnings, inconsistent workloads, irregular work hours and shifting platform incentives, that can impact their job satisfaction. The study examines the relationship between wage volatility and job satisfaction among the platform workers, and looks at the factors affecting the employment experiences of platform workers including the economic factors and work-related factors. The study focuses on the wage variability as a central aspect of gig work and explores how wage variability relates to income security, work-life balance, autonomy, workload, platform dependence and satisfaction with work conditions. It also examines how factors such as flexibility, hours worked, platform support and dependence on gig work impact the relationship between earnings instability and job satisfaction. This study is quantitative, data collected from primary sources on platforms, and platform workers in different kinds of jobs such as ride hailing, food delivery, logistics, online freelancing and other apps mediated services. Descriptive statistics, correlation or regression can be used to analyse the relationships between the study variables. The overall study will probably contribute to the existing literature on platform labour, and will give insights into how income insecurity relates to workers' experience of flexibility and quality of work. The research explores both the economic and subjective aspects of gig work to gain a deeper understanding of job satisfaction in digitally mediated labour markets. Results also have implications for platform companies and policy-makers and labour scholars interested in considering alternative models of more sustainable and worker-friendly platform work.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W7156785772",
+   "doi": "https://doi.org/10.59256/ijire.20260702044",
+   "title": "Sentiment Analysis of Uber Customer Reviews Using Machine Learning and Deep Learning Techniques",
+   "year": 2026,
+   "venue": "International Journal of Innovative Research in Engineering",
+   "cited_by": 0,
+   "authors": [
+    "Sailaja Pandiri",
+    "Suneel Kumar Duvvuri"
+   ],
+   "abstract": "In recent years, ride-hailing platforms such as Uber have significantly transformed the transportation industry by offering convenient, flexible, and technology-driven services. These platforms have made travel more accessible by enabling users to book rides instantly through mobile applications. However, customer satisfaction is not always consistent, as users frequently report issues related to pricing, driver behavior, service reliability, and application performance. Understanding these concerns is essential for improving service quality and enhancing user experience. This study focuses on analyzing customer reviews collected from Uber using sentiment analysis techniques. Since customer feedback is typically unstructured and large in volume,manual analysis is inefficient. Therefore, Natural Language Processing (NLP) techniques are used to process and interpret the textual data. The research applies both machine learning and deep learning models, including Logistic Regression, Naïve Bayes, Random Forest, and Long Short-Term Memory (LSTM), to classify reviews into positive, negative, and neutral sentiments. The dataset used in this study consists of approximately 12,000 customer reviews, which provide a diverse representation of user experiences. Data preprocessing techniques such as cleaning, tokenization, stopword removal, and stemming are applied to improve data quality. The experimental results demonstrate that deep learning models, particularly LSTM,outperform traditional machine learning approaches in terms of accuracy and contextual understanding. The proposed model achieved an overall accuracy of 90%, indicating its effectiveness in correctly classifying customer sentiments. The analysis also reveals key factors influencing customer satisfaction, including frequent ride cancellations, surge pricing, driver-related issues, and technical problems within the application. Overall, this research highlights the importance of sentiment analysis as a powerful tool for understanding customer opinions in ride-hailing platforms. The insights obtained from this study can help companies make data-driven decisions, improve service quality, and enhance customer satisfaction.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W7117652564",
+   "doi": "https://doi.org/10.54097/macnat29",
+   "title": "Analysis on the Commercial Competition Mode of Online Car Rental-Taking Didi and Uber as Examples",
+   "year": 2025,
+   "venue": "Academic journal of management and social sciences",
+   "cited_by": 0,
+   "authors": [
+    "Wenyan Xian"
+   ],
+   "abstract": "In recent years, ride-hailing has reshaped how people move through cities. With the help of mobile technology and algorithm-driven dispatch, platforms like Didi and Uber have grown into integral parts of urban mobility systems. However, their expansion also raises important questions about pricing, regulation, and long-term sustainability. This study takes a close look at Didi and Uber, examining how the structure of their operating markets and the rules they face influence their business choices and performance. Drawing from published research and selected operational indicators, this study compares their approaches across four areas: how they define their markets, the range of services they offer, how they generate revenue, and how they respond to regulatory demands. This study finds that Didi builds depth within a single domestic market, while Uber spreads risk across regions. These strategies lead to different outcomes when dealing with pricing pressure, driver behavior, and policy constraints. The study also shows how pricing tools like surge must be balanced with fairness, and how commission or incentive changes affect supply dynamics. Ultimately, the findings offer insights for both platform managers and regulators trying to navigate complex, fast-moving digital marketplaces.",
+   "pull": "foundational"
+  }
+ ]
+}

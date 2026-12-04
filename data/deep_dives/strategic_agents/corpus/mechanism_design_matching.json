@@ -1,0 +1,393 @@
+{
+ "theme": "mechanism_design_matching",
+ "query": "(\"ride-hailing\" OR \"ride-sharing\" OR ridesharing OR \"ride-sourcing\" OR \"two-sided\") AND (\"mechanism design\" OR \"truthful\" OR \"auction\" OR \"spatio-temporal pricing\" OR \"subgame perfect\" OR \"strategyproof\" OR \"incentive compatibility\")",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W3088881913",
+   "doi": "https://doi.org/10.1109/tmc.2020.3025116",
+   "title": "Partial Computation Offloading and Adaptive Task Scheduling for 5G-Enabled Vehicular Networks",
+   "year": 2020,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "cited_by": 228,
+   "authors": [
+    "Zhaolong Ning",
+    "Peiran Dong",
+    "Xiaojie Wang",
+    "Xiping Hu",
+    "Jiangchuan Liu",
+    "Lei Guo",
+    "Bin Hu",
+    "Ricky Y. K. Kwok"
+   ],
+   "abstract": "A variety of novel mobile applications are developed to attract the interests of potential users in the emerging 5G-enabled vehicular networks. Although computation offloading and task scheduling have been widely investigated, it is rather challenging to decide the optimal offloading ratio and perform adaptive task scheduling in high-dynamic networks. Furthermore, the scheduling policy made by the network operator may be violated, since vehicular users are rational and selfish to maximize their own profits. By considering the incentive compatibility and individual rationality of vehicular users, we present POETS, an efficient partial computation offloading and adaptive task scheduling algorithm to maximize the overall system-wide profit. Specially, a two-sided matching algorithm is first proposed to derive the optimal transmission scheduling discipline. After that, the offloading ratio of vehicular users can be obtained through convex optimization, without any information of other users. Furthermore, a non-cooperative game is constructed to derive the payoff of vehicular users that can reach the equilibrium between users and the network operator. Theoretical analyses and performance evaluations based on real-world traces of taxies demonstrate the effectiveness of our proposed solution.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W614789457",
+   "doi": "https://doi.org/10.1016/j.trc.2015.07.016",
+   "title": "Agent based model for dynamic ridesharing",
+   "year": 2015,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 200,
+   "authors": [
+    "Mehdi Nourinejad",
+    "Matthew J. Roorda"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2751927106",
+   "doi": "https://doi.org/10.14778/3137765.3137827",
+   "title": "Spatial crowdsourcing: challenges, techniques, and applications",
+   "year": 2017,
+   "venue": "Proceedings of the VLDB Endowment",
+   "cited_by": 126,
+   "authors": [
+    "Yongxin Tong",
+    "Lei Chen",
+    "Cyrus Shahabi"
+   ],
+   "abstract": "Crowdsourcing is a new computing paradigm where humans are actively enrolled to participate in the procedure of computing, especially for tasks that are intrinsically easier for humans than for computers. The popularity of mobile computing and sharing economy has extended conventional web-based crowdsourcing to spatial crowdsourcing (SC), where spatial data such as location, mobility and the associated contextual information, plays a central role. In fact, spatial crowdsourcing has stimulated a series of recent industrial successes including Citizen Sensing (Waze), P2P ride-sharing (Uber) and Real-time Online-To-Offline (O2O) services (Instacart and Postmates). In this tutorial, we review the paradigm shift from web-based crowdsourcing to spatial crowdsourcing. We dive deep into the challenges and techniques brought by the unique spatio-temporal characteristics of spatial crowdsourcing. Particularly, we survey new designs in task assignment, quality control, incentive mechanism design and privacy protection on spatial crowdsourcing platforms, as well as the new trend to incorporate crowdsourcing to enhance existing spatial data processing techniques. We also discuss case studies of representative spatial crowdsourcing systems and raise open questions and current challenges for the audience to easily comprehend the tutorial and to advance this important research area.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4206697157",
+   "doi": "https://doi.org/10.1287/opre.2021.2178",
+   "title": "Spatio-Temporal Pricing for Ridesharing Platforms",
+   "year": 2021,
+   "venue": "Operations Research",
+   "cited_by": 97,
+   "authors": [
+    "Hongyao Ma",
+    "Fei Fang",
+    "David C. Parkes"
+   ],
+   "abstract": "Ridesharing platforms have radically changed the way people get around in urban areas, but there remain challenges undercutting the mission of “making transportation as reliable as running water.” A particular concern is that drivers strategize: calling riders to find out their destinations and canceling trips that are not worthwhile, declining trips and chasing surge prices in neighboring areas, and going off-line before large events will end in anticipation of a price increase. In this work, we show that such strategic behaviors are symptoms of inefficiencies in the pricing and dispatching rules governing today's platforms. We propose the Spatio-Temporal Pricing mechanism, which solves for the welfare-optimal matching of drivers to trips, and sets prices that are appropriately smooth in both space and time such that the best thing for drivers to do is accept any proposed trip dispatch. This demonstrates that ridesharing platforms can succeed in optimally orchestrating trips and providing reliable transpiration for riders, while still leaving drivers with the flexibility to decide how to work.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2911098723",
+   "doi": "https://doi.org/10.1016/j.trb.2018.12.009",
+   "title": "Mechanism design for first-mile ridesharing based on personalized requirements part I: Theoretical analysis in generalized scenarios",
+   "year": 2019,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 88,
+   "authors": [
+    "Zheyong Bian",
+    "Xiang Liu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2343724996",
+   "doi": "https://doi.org/10.1109/tits.2015.2506660",
+   "title": "A Discounted Trade Reduction Mechanism for Dynamic Ridesharing Pricing",
+   "year": 2015,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 64,
+   "authors": [
+    "Jie Zhang",
+    "Ding Wen",
+    "Shuai Zeng"
+   ],
+   "abstract": "Dynamic ridesharing arranges shared rides for passengers and drivers in real time. Since, in many dynamic ridesharing services, drivers are crowdsourced, the price mechanism design for such services is a fundamental problem. In this paper, a discounted trade reduction mechanism is designed for dynamic ridesharing pricing. Properties of the proposed mechanism are investigated. We also conduct experiments to evaluate the price mechanism. Experimental results show that our mechanism outperforms three double auction baseline mechanisms and illustrate the effect of adjusting the parameter values of our mechanism.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3033532834",
+   "doi": "https://doi.org/10.1016/j.trb.2020.03.011",
+   "title": "Mechanism design for on-demand first-mile ridesharing",
+   "year": 2020,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 56,
+   "authors": [
+    "Zheyong Bian",
+    "Xiang Liu",
+    "Yun Bai"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2973682705",
+   "doi": "https://doi.org/10.1109/tits.2020.2988356",
+   "title": "Assignment and Pricing of Shared Rides in Ride-Sourcing Using Combinatorial Double Auctions",
+   "year": 2020,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 46,
+   "authors": [
+    "Renos Karamanis",
+    "Eleftherios Anastasiadis",
+    "Panagiotis Angeloudis",
+    "Marc E. J. Stettler"
+   ],
+   "abstract": "Transportation Network Companies employ dynamic pricing methods at periods of peak travel to incentivise driver participation and balance supply and demand for rides. Surge pricing multipliers are commonly used and are applied following demand and estimates of customer and driver trip valuations. Combinatorial double auctions have been identified as a suitable alternative, as they can achieve maximum social welfare in the allocation by relying on customers and drivers stating their valuations. A shortcoming of current models, however, is that they fail to account for the effects of trip detours that take place in shared trips and their impact on the accuracy of pricing estimates. To resolve this, we formulate a new shared-ride assignment and pricing algorithm using combinatorial double auctions. We demonstrate that this model is reduced to a maximum weighted independent set model, which is known to be APX-hard. A fast local search heuristic is also presented, which is capable of producing results that lie within 10% of the exact approach for practical implementations. Our proposed algorithm could be used as a fast and reliable assignment and pricing mechanism of ride-sharing requests to vehicles during peak travel times.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3107222670",
+   "doi": "https://doi.org/10.1145/3440968.3440975",
+   "title": "Spatio-temporal pricing for ridesharing platforms",
+   "year": 2020,
+   "venue": "ACM SIGecom Exchanges",
+   "cited_by": 42,
+   "authors": [
+    "Hongyao Ma",
+    "Fei Fang",
+    "David C. Parkes"
+   ],
+   "abstract": "Ridesharing platforms match drivers and riders to trips, using dynamic prices to balance supply and demand. A challenge is to set prices that are appropriately smooth in space and time, so that drivers will choose to accept their dispatched trips, rather than drive to another area or wait for higher prices or a better trip. We work in a complete information, discrete time, multi-period, multi-location model, and introduce the Spatio-Temporal Pricing (STP) mechanism. The mechanism is incentive-aligned, in that it is a subgame-perfect equilibrium for drivers to always accept their trip dispatches. The mechanism is also welfare-optimal, envy-free, individually rational, budget balanced and core-selecting in equilibrium from any history onward. The proof of incentive alignment makes use of the M ♯ concavity of minimum cost flow objectives. We also give an impossibility result, that there can be no dominant-strategy mechanism with the same economic properties. Simulation results suggest that the STP mechanism can achieve significantly higher social welfare than a myopic pricing mechanism.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4366998567",
+   "doi": "https://doi.org/10.1007/s13235-023-00503-0",
+   "title": "A Self-Contained Karma Economy for the Dynamic Allocation of Common Resources",
+   "year": 2023,
+   "venue": "Dynamic Games and Applications",
+   "cited_by": 41,
+   "authors": [
+    "Ezzat Elokda",
+    "Saverio Bolognani",
+    "Andrea Censi",
+    "Florian Dörfler",
+    "Emilio Frazzoli"
+   ],
+   "abstract": "This paper presents karma mechanisms, a novel approach to the repeated allocation of a scarce resource among competing agents over an infinite time. Examples include deciding which ride hailing trip requests to serve during peak demand, granting the right of way in intersections or lane mergers, or admitting internet content to a regulated fast channel. We study a simplified yet insightful formulation of these problems where at every instant two agents from a large population get randomly matched to compete over the resource. The intuitive interpretation of a karma mechanism is “If I give in now, I will be rewarded in the future.” Agents compete in an auction-like setting where they bid units of karma, which circulates directly among them and is self-contained in the system. We demonstrate that this allows a society of self-interested agents to achieve high levels of efficiency without resorting to a (possibly problematic) monetary pricing of the resource. We model karma mechanisms as dynamic population games and guarantee the existence of a stationary Nash equilibrium. We then analyze the performance at the stationary Nash equilibrium numerically. For the case of homogeneous agents, we compare different mechanism design choices, showing that it is possible to achieve an efficient and ex-post fair allocation when the agents are future aware. Finally, we test the robustness against agent heterogeneity and propose remedies to some of the observed phenomena via karma redistribution.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392891131",
+   "doi": "https://doi.org/10.3982/ecta18838",
+   "title": "Personalized Pricing and the Value of Time: Evidence From Auctioned Cab Rides",
+   "year": 2025,
+   "venue": "Econometrica",
+   "cited_by": 40,
+   "authors": [
+    "Nicholas Buchholz",
+    "Laura Doval",
+    "Jakub Kastl",
+    "Filip Matějka",
+    "Tobias Salz"
+   ],
+   "abstract": "We recover valuations of time using detailed data from a large ride‐hail platform, where drivers bid on trips and consumers choose between a set of rides with different prices and wait times. Leveraging a consumer panel, we estimate demand as a function of both prices and wait times and use the resulting estimates to recover heterogeneity in the value of time across consumers. We study the welfare implications of personalized pricing and its effect on the platform, drivers, and consumers. Taking into account drivers' optimal reaction to the platform's pricing policy, personalized pricing lowers consumer surplus by 2.5% and increases overall surplus by 5.2%. Like the platform, drivers benefit from personalized pricing. By conditioning prices on drivers' wait times and not on consumers' data, the platform can capture a significant portion of the profits garnered from personalized pricing, and simultaneously benefit consumers.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4381059775",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104200",
+   "title": "Spatio-temporal pricing algorithm for ride-hailing platforms where drivers can decline ride requests",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 31,
+   "authors": [
+    "Mana Meskar",
+    "Shirin Aslani",
+    "Mohammad Modarres"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389330933",
+   "doi": "https://doi.org/10.1016/j.ejor.2023.12.004",
+   "title": "Truthful online double auctions for on-demand integrated ride-sourcing platforms",
+   "year": 2023,
+   "venue": "European Journal of Operational Research",
+   "cited_by": 24,
+   "authors": [
+    "Xiaoshu Ding",
+    "Qi Qi",
+    "Sisi Jian"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391235419",
+   "doi": "https://doi.org/10.1109/tits.2024.3353545",
+   "title": "D-SPAC: Double-Sided Preference-Aware Carpooling of Private Cars for Maximizing Passenger Utility",
+   "year": 2024,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 10,
+   "authors": [
+    "Long Chen",
+    "Hong‐Ning Dai",
+    "Xingyi Yuan",
+    "Jiale Huang",
+    "Yalan Wu",
+    "Jigang Wu"
+   ],
+   "abstract": "Private car-based carpooling (PCC) has become an important transportation mode in our daily life. Unlike ride-hailing or taxi-based carpooling, PCC has two unique features that have yet to be fully explored: (i) A private-car driver has more bargaining space than a non-private car driver; (ii) There exists unfriendly congestion in private car-based carpooling if not handled well. Existing carpooling schemes are not tailored for PCC services with an oversimplified assumption that passengers pay detour fees and there is no guarantee on the passenger’s travel time. Consequently, such limitations not only harm the passenger’s carpooling incentive but also hurt the passenger’s quality of experience as well as the driver’s utility. We propose a novel framework for the double-sided preference-aware carpooling (D-SPAC) problem, after comprehensively addressing the above two unique features. We formulate the D-SPAC problem as a mixed-integer non-linear programming problem, which is proved to be NP-hard, to maximize the total utility of passengers while meeting the driver’s buyout asking price, traversal radius, passenger’s waiting time, budget and both sides’ detour length constraints. We design a coalitional double auction-based scheme that can better motivate both sides with guaranteed economic properties. We further design a deep reinforcement learning algorithm to cope with the position dynamics and the changing user requests. Extensive experimental results based on real-world data sets demonstrate the effectiveness of proposed algorithms over three benchmark algorithms.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4416124519",
+   "doi": "https://doi.org/10.1287/msom.2024.1301",
+   "title": "On-Demand Service Sharing via Collective Dynamic Pricing",
+   "year": 2025,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 8,
+   "authors": [
+    "Mustafa Dogan",
+    "Alexandre Jacquillat"
+   ],
+   "abstract": "Problem definition: This paper studies an on-demand service sharing problem, motivated by emerging operating models in ride-sharing, food delivery, and made-to-order manufacturing. Time-sensitive customers arrive dynamically onto a platform with heterogenous willingness to pay and private information. The platform can serve each customer individually or pool customers together, giving rise to interdependencies between customers and over time. This goal is to optimize who to serve, when, and at what price. Methodology/results: We formulate a dynamic allocation and pricing mechanism to maximize the platform’s expected discounted profits, subject to incentive compatibility and individual rationality constraints. We prove that the problem can be decomposed via dynamic programming, based on the novel notion of collective virtual value, defined as the marginal revenue that the platform can extract from all customers. The optimal mechanism follows a simple, easily implementable index rule: service is provided whenever the collective virtual value exceeds a threshold that decreases with the number of available suppliers. Managerial implications: Service sharing enables temporal discrimination: the platform provides immediate or delayed services based on customers’ own willingness to pay, but also on the time of their requests and demand from other customers. In practice, on-demand service sharing can be managed via a dynamic menu to offer differentiated service levels and prices, trading off cost-minimization, demand-supply management, and discriminatory objectives. Our results show that even simple dynamic menus can outperform benchmarks based on posted prices and can lead to win-win outcomes for the platform and consumers. Supplemental Material: The online appendix is available at https://doi.org/10.1287/msom.2024.1301 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391554585",
+   "doi": "https://doi.org/10.1016/j.eswa.2024.123377",
+   "title": "A second-pricing based incentive-compatible mechanism for matching and pricing in ride-sharing",
+   "year": 2024,
+   "venue": "Expert Systems with Applications",
+   "cited_by": 7,
+   "authors": [
+    "Bing Shi",
+    "Longyu Fu",
+    "Zhi Cao",
+    "Liquan Zhu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4415123967",
+   "doi": "https://doi.org/10.1109/tmc.2025.3620587",
+   "title": "Aggregative Online Task Assignment in Spatial Crowdsourcing: An Auction-Aware Approach",
+   "year": 2025,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "cited_by": 6,
+   "authors": [
+    "Guanglei Zhu",
+    "Yafei Li",
+    "Shuaiqi Du",
+    "Jianliang Xu",
+    "Shaojie Ding",
+    "Mingliang Xu"
+   ],
+   "abstract": "Spatial crowdsourcing (SC) services, such as ridesharing and food delivery, are increasingly shaping people's daily lives. A key issue in SC is online task assignment, which involves assigning tasks to appropriate workers in real time. Most existing studies focus on task assignment within independent platforms but still face the limitation of spatial-temporal imbalance between tasks and workers. Recently, aggregation platforms (e.g., AMap's ride-hailing) have emerged, enabling tasks to be completed by workers from multiple cooperating platforms. However, effectively incentivizing these cooperating platforms to deliver high-quality services remains an open challenge. In this paper, we study a novel Aggregative Online Task Assignment (AOTA) problem, where the aggregation platform assigns tasks to suitable cooperating providers with the goal of maximizing overall quality-aware social welfare. To address the AOTA problem, we design an efficient Context-aware Online Bidding Task Assignment (COBTA) framework, which integrates a reverse sealed Vickrey auction to promote truthful bidding for public tasks among platforms. COBTA employs an exploration-exploitation strategy for efficient and effective public task assignment and leverages a multi-agent reinforcement learning method to enable cooperating platforms to make adaptive bid-or-not decisions based on their internal status. Extensive experiments on three real-world datasets validate the effectiveness and efficiency of our proposed solution.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4410304316",
+   "doi": "https://doi.org/10.1016/j.trc.2025.105151",
+   "title": "Mechanism design for coordinating vehicle-based mobile sensing tasks within the ride-hailing platform",
+   "year": 2025,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 6,
+   "authors": [
+    "Shenglin Liu",
+    "Qian Ge",
+    "Ke Han",
+    "Daisuke Fukuda",
+    "Takao Dantsuji"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4393312374",
+   "doi": "https://doi.org/10.55859/ijiss.1399189",
+   "title": "A Smart Contract Based Secure Ride Sharing System",
+   "year": 2024,
+   "venue": "International Journal of Information Security Science",
+   "cited_by": 5,
+   "authors": [
+    "Özgür Öksüz"
+   ],
+   "abstract": "A ride-sharing system provides many advantages. It reduces energy consumption. Moreover, it mitigates traffic congestion. Furthermore, it provides benefits to drivers and passengers in that they share travel costs (gas, toll ticket). Ride-sharing has been getting very popular since the COVID-19 pandemic. Since COVID-19 is very contagious and spread by infected people via coughs, sneezes, or talking, people avoid using public transportation to get the disease. People prefer to travel with a few people to protect their health. To prevent people from getting the disease and to have the advantages of a ride-sharing system, we introduce a ride-sharing system in which a driver only travels with a passenger for each event. Traveling with only one person provides advantages to both the driver and passenger. The driver (passenger) not only shares the cost of the trip but also reduces the risk of getting or spreading the disease. This paper proposes a smart-contract-based ride-sharing system that uses a $Vickrey$ (second highest bid) auction mechanism during a pandemic to determine the passenger. The system provides a decentralized, transparent, trackable, verifiable, and secure ride-sharing with the help of consortium blockchain. Using smart contracts in the system allows users’ bids to be transparent and verifiable. Furthermore, the proposed system provides a secure and lightweight mechanism to protect users' (drivers and passengers) travel data (locations and cost of travel). Their travel data for each event is going to be unlinkable.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4406164282",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104991",
+   "title": "The VCG pricing policy with unit reserve prices for ride-sourcing is 34 -individual compatibility",
+   "year": 2025,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 4,
+   "authors": [
+    "Ruijie Li",
+    "Haiyuan Chen",
+    "Xiaobo Liu",
+    "Kenan Zhang"
+   ],
+   "abstract": "We consider a customized matching and pricing mechanism for ride-sourcing services in which drivers and riders disclose their willingness to accept (WTA) per unit distance and their willingness to pay (WTP) per unit distance, respectively. The platform then matches drivers and riders based on their reports to maximize the total social surplus. While this strategy is motivated to promote transparency, fair pricing, and participant satisfaction, it faces a particular challenge to ensure riders and drivers truthfully report their valuations, which are considered private information . To encourage truthful reports, we implement the Vickrey–Clarke–Groves pricing policy augmented with unit reserve prices, referred to as VCG-URP. For the riders, the reserve price is set as the minimum WTP per unit distance, while for the drivers, it is the maximum WTA per unit distance. We demonstrate that VCG-URP ensures that riders provide truthful valuations. However, it does not guarantee the same level of honesty from drivers in reporting their valuations. While drivers cannot enhance their utility by overstating their unit WTA, they may benefit from understating it. These theoretical results are confirmed by numerical experiments with several additional findings: (i) although the under-reporting strategy of the drivers theoretically has an opportunity to achieve a higher utility, it always leads to a decrease in expected utility over randomly generated matching scenarios; (ii) the introduction of reserve prices has larger impacts on riders than drivers and benefits the platform in excluding less profitable trips; and (iii) the performance of VCG-URP is reasonably robust towards the market density, while the VCG price is less applied when the market becomes sparse, mainly due to the loss of substitutability among participants. All these findings bring valuable insights into ride-sourcing services in practice.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4361802029",
+   "doi": "https://doi.org/10.1109/access.2023.3262984",
+   "title": "Information Disclosure for Increasing User Satisfaction From a Shared Ride",
+   "year": 2023,
+   "venue": "IEEE Access",
+   "cited_by": 4,
+   "authors": [
+    "David Zar",
+    "Noam Hazon",
+    "Amos Azaria"
+   ],
+   "abstract": "On-demand ridesharing services play a crucial part in the development of modern smart cities. Unfortunately, despite their advantages, not many people opt to use them. We believe that increasing the user satisfaction from the services will cause more people to utilize them. Sometimes, it is possible to increase user satisfaction by providing accurate information related to the alternative modes of transportation, such as a private taxi ride and public transportation. For example, a passenger may be more satisfied with a shared-ride if she is told that a private taxi ride would have cost her 50% more. The challenge is thus to decide which information should be revealed to the user in order to increase the user satisfaction. To address this problem, we model our environment as a signaling game and analyze the perfect Bayesian equilibria for three agents’ classes: (1) the honest agent model, in which the agent must only provide truthful information, (2) a no utility for lying model, in which the agent receives no utility if it elects to provide false information, and (3) a penalized false information model, in which the agent is penalized for providing false information. We show that in the honest agent model and in the no utility for lying model, the agent must reveal all the information regarding the possible alternatives to the passenger. However, in the penalized false information model, there are two types of equilibria, one in which she is truthful (but must keep silent sometimes), and the other, in which the agent provides false information. The latter equilibrium type includes equilibria that seem unreasonable. Therefore, we propose a novel criterion to filter out such equilibria, and demonstrate its usefulness in another game.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4360584482",
+   "doi": "https://doi.org/10.2139/ssrn.4390362",
+   "title": "A Decentralised Auction-Based Framework to Proactively Rebalance Ride-Hailing Fleets under Demand Uncertainty",
+   "year": 2023,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 2,
+   "authors": [
+    "Manon Seppecher",
+    "Ludovic Leclercq",
+    "Nikolas Gerolimins"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7163747874",
+   "doi": "https://doi.org/10.1080/18824889.2026.2680718",
+   "title": "Mechanism design-based matching and pricing for multi-passenger ride-sharing",
+   "year": 2026,
+   "venue": "SICE Journal of Control Measurement and System Integration",
+   "cited_by": 1,
+   "authors": [
+    "Rino Someya",
+    "Toru Namerikawa"
+   ],
+   "abstract": "This paper proposes an integrated algorithm for matching and pricing in multi-passenger ride-sharing systems. We construct a framework to solve the group formation problem, ensuring that social welfare is maximized even when passengers act strategically. To achieve this, we develop a matching method using a hypergraph structure that allows for the simultaneous optimization of passenger-driver assignments. Additionally, we design a pricing mechanism based on the Vickrey-Clarke-Groves (VCG) theory to guarantee strategy-proofness and individual rationality. Finally, the proposed algorithm is validated through theoretical analysis and numerical simulations.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7152044140",
+   "doi": "https://doi.org/10.4018/joeuc.406688",
+   "title": "Dynamic Pricing Strategy Optimization Based on a Reinforcement Learning PPO Algorithm: An Empirical Study on Ride-Hailing Platforms",
+   "year": 2026,
+   "venue": "Journal of Organizational and End User Computing",
+   "cited_by": 1,
+   "authors": [
+    "Zhaozhi Zhang"
+   ],
+   "abstract": "Dynamic pricing has become a cornerstone of ride-hailing platforms, yet designing strategies that simultaneously maximize revenue, ensure fairness, and maintain operational efficiency remains a formidable challenge. Traditional reinforcement learning approaches often optimize a single dimension—such as profitability or fairness—at the expense of others, limiting their applicability in real-world markets. To address this gap, the authors propose PRIME-PPO (Pricing with Repositioning Integration, Mechanism-awareness, and Equity via Proximal Policy Optimization), a unified reinforcement learning framework tailored for dynamic pricing. PRIME-PPO extends the PPO backbone with five innovations: a primal–dual mechanism for fairness and budget enforcement, mechanism-aware action masking to preserve incentive compatibility, auxiliary signals from dispatch and repositioning tasks to capture system-level dynamics, hierarchical grouping with parameter sharing for scalability, and dual-critic value distillation from TD3 and DQN for improved sample efficiency.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7152119018",
+   "doi": "https://doi.org/10.2139/ssrn.6540150",
+   "title": "Economic Incentives and Routing Behavior of LLM-Based Driver Agents in Ride-Hailing Markets",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 1,
+   "authors": [
+    "Beiming Hu",
+    "Paul Chung",
+    "Jason Fang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  }
+ ]
+}

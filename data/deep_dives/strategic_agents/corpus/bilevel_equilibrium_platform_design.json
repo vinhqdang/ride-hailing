@@ -1,0 +1,668 @@
+{
+ "theme": "bilevel_equilibrium_platform_design",
+ "query": "(\"ride-hailing\" OR \"ride-sourcing\" OR \"on-demand\") AND (\"bilevel\" OR \"bi-level\" OR \"equilibrium constraints\" OR \"MPEC\" OR \"leader-follower\") AND (pricing OR wage OR commission OR dispatch OR fleet)",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W3123031201",
+   "doi": "https://doi.org/10.1287/mnsc.2020.3622",
+   "title": "Surge Pricing and Its Spatial Supply Response",
+   "year": 2020,
+   "venue": "Management Science",
+   "cited_by": 212,
+   "authors": [
+    "Omar Besbes",
+    "Francisco Castro",
+    "Ilan Lobel"
+   ],
+   "abstract": "We consider the pricing problem faced by a revenue-maximizing platform matching price-sensitive customers to flexible supply units within a geographic area. This can be interpreted as the problem faced in the short term by a ride-hailing platform. We propose a two-dimensional framework in which a platform selects prices for different locations and drivers respond by choosing where to relocate, in equilibrium, based on prices, travel costs, and driver congestion levels. The platform’s problem is an infinite-dimensional optimization problem with equilibrium constraints. We elucidate structural properties of supply equilibria and the corresponding utilities that emerge and establish a form of spatial decomposition, which allows us to localize the analysis to regions of movement. In turn, uncovering an appropriate knapsack structure to the platform’s problem, we establish a crisp local characterization of the optimal prices and the corresponding supply response. In the optimal solution, the platform applies different treatments to different locations. In some locations, prices are set so that supply and demand are perfectly matched; overcongestion is induced in other locations, and some less profitable locations are indirectly priced out. To obtain insights on the global structure of an optimal solution, we derive in quasi-closed form the optimal solution for a family of models characterized by a demand shock. The optimal solution, although better balancing supply and demand around the shock, quite interestingly also ends up inducing movement away from it. This paper was accepted by David Simchi-Levi, optimization.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4230397650",
+   "doi": "https://doi.org/10.1016/j.trb.2017.09.010",
+   "title": "Surge pricing and labor supply in the ride-sourcing market",
+   "year": 2017,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 145,
+   "authors": [
+    "Liteng Zha",
+    "Yafeng Yin",
+    "Yuchuan Du"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2625525922",
+   "doi": "https://doi.org/10.1016/j.trpro.2017.05.002",
+   "title": "Surge Pricing and Labor Supply in the Ride-Sourcing Market",
+   "year": 2017,
+   "venue": "Transportation research procedia",
+   "cited_by": 143,
+   "authors": [
+    "Liteng Zha",
+    "Yafeng Yin",
+    "Yuchuan Du"
+   ],
+   "abstract": "This study proposes equilibrium models under different behavioral assumptions of labor supply in a ride-sourcing market and then investigates the performance of surge pricing. A time-expanded network is first proposed to delineate possible work schedules of drivers. Based on the proposed network, we provide formulations and algorithms for both neoclassical and income-targeting hypotheses to characterize the labor supply of ride-sourcing drivers, i.e., their choices of work hours. We then investigate the impact of surge pricing using a bi-level programing framework, with the lower-level problem capturing the equilibrium work hour choices while the upper-level one representing revenue-maximizing surge pricing. Compared to static pricing, the platform and drivers in general enjoy higher revenue while customers may be made worse off during highly surged periods. A simple regulation scheme to reduce market power is discussed.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4251508673",
+   "doi": "https://doi.org/10.1016/j.trb.2019.01.017",
+   "title": "Path-based dynamic pricing for vehicle allocation in ridesharing systems with fully compliant drivers",
+   "year": 2019,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 49,
+   "authors": [
+    "Chao Lei",
+    "Zhoutong Jiang",
+    "Yanfeng Ouyang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2915653173",
+   "doi": "https://doi.org/10.1016/j.trpro.2019.05.006",
+   "title": "Path-based Dynamic Pricing for Vehicle Allocation in Ridesharing Systems with Fully Compliant Drivers",
+   "year": 2019,
+   "venue": "Transportation research procedia",
+   "cited_by": 44,
+   "authors": [
+    "Chao Lei",
+    "Zhoutong Jiang",
+    "Yanfeng Ouyang"
+   ],
+   "abstract": "Rapidly advancing on-demand ridesharing services, including those with self-driving technologies, hold the promise to revolutionize delivery of mobility. Yet, significant imbalance between spatiotemporal distributions of vehicle supply and travel demand poses a pressing challenge. This paper proposes a multi-period game-theoretic model that addresses dynamic pricing and idling vehicle dispatching problems in the on-demand ridesharing systems with fully compliant drivers/vehicles. A dynamic mathematical program with equilibrium constraints (MPEC) is formulated to capture the interdependent decision-making processes of the mobility service provider (e.g., regarding vehicle allocation) and travelers (e.g., regarding ride-sharing and travel path options). An algorithm based on approximate dynamic programming (ADP), with customized subroutines for solving the MPEC, is developed to solve the overall problem. It is shown with numerical experiments that the proposed dynamic pricing and vehicle dispatching strategy can help ridesharing service providers achieve better system performance (as compared with myopic policies) while facing spatial and temporal variations in ridesharing demand.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4213214711",
+   "doi": "https://doi.org/10.1016/j.tre.2022.102631",
+   "title": "Pricing strategy of ride-sourcing services under travel time variability",
+   "year": 2022,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 43,
+   "authors": [
+    "Manzi Li",
+    "Gege Jiang",
+    "Hong Kam Lo"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4285306989",
+   "doi": "https://doi.org/10.1109/tii.2022.3172985",
+   "title": "Quality-of-Service Aware Battery Swapping Navigation and Pricing for Autonomous Mobility-on-Demand System",
+   "year": 2022,
+   "venue": "IEEE Transactions on Industrial Informatics",
+   "cited_by": 42,
+   "authors": [
+    "Zhaohao Ding",
+    "Wenrui Tan",
+    "Wenbing Lu",
+    "Wei‐Jen Lee"
+   ],
+   "abstract": "The autonomous mobility-on-demand (AMoD) system is regarded as a promising shared mobility method for the sustainable transportation system. In addition, battery swapping could become an efficient energy-refueling means for electric vehicles (EVs). The quality-of-service aware battery swapping price determined by the battery swapping stations (BSSs) considers the interaction between AMoD fleet and BSSs, which is formulated as a bilevel optimization problem in this article. The interdependence between two systems is bridged by the swapping price that is both time-varying and location-varying. In the upper level, the swapping pricing is optimized to reflect the battery inventory so that the EV fleet could be navigated for the BSS strategically, the queue time would be reduced consequently. BSS operator optimizes swapping pricing scheme and battery charging management with the objective of minimizing the cost induced by the queue process and battery charging. In the lower level, a unified network flow model incorporating queue procedure in BSSs is proposed in order to characterize the operational decision of AMoD fleet. The AMoD operator develops fleet scheduling strategies with the objective of maximizing the AMoD system profit. An iteration-based algorithm is applied to attain the results and the effectiveness of the algorithm is validated by the real-world data from New York.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4389916218",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104457",
+   "title": "Charging autonomous electric vehicle fleet for mobility-on-demand services: Plug in or swap out?",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 38,
+   "authors": [
+    "Jing Gao",
+    "Sen Li"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4385786240",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104284",
+   "title": "Leveraging ride-hailing services for social good: Fleet optimal routing and system optimal pricing",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 35,
+   "authors": [
+    "Zemian Ke",
+    "Sean Qian"
+   ],
+   "abstract": "With the penetration of ride-hailing services, the impacts of transportation network companies (TNC) on network performance grow. TNC comes with a ubiquitous sensing and pricing system that may be leveraged by public agencies to improve transportation system performance. This study first formulates and solves a mixed equilibrium (ME) of personal driving vehicles and ride-hailing vehicles, where TNCs centrally assign routes to ride-hailing vehicles to achieve fleet-wide optimum. We propose a novel fleet behavior desired by TNCs, named fleet-optimal behavior with service constraint (FOSC), which provides a good compromise between total fleet cost minimization and fairness among riders. However, we show that the system state of FOSC can be far from the system optimum state. To this end, we propose a novel Optimal Ride-hailing Pricing (ORHP) scheme for public agencies as an efficient manner to intervene ride-hailing online platforms. The essential idea of ORHP is to regulate and subsidize TNCs, in exchange for guaranteed network performance improvement. Under ORHP, public agencies set the value of a subsidy for each link for any TNC rider using this link. The subsidies are provided to TNCs, not directly to riders. TNC receives subsidies, and determines the best way to provide compensations for each rider who deviates from his/her ”shortest” route, determined by FOSC. TNC’s ultimate goal is to reduce their total cost, including total fleet vehicle travel time and total compensations, subtracted by the total subsidy received from public agencies. The ORHP is likely less controversial than other pricing schemes, since it calls for voluntary participation of travelers who are provided with multiple route options. Because it is built into the TNCs’ fare system, it is cost effective to implement and hard to game. This would be a win-win: a win for public agencies to cost-effectively improve system performance leveraging TNC’s platform without building physical infrastructure or services; and a win for TNC to profit from subsidies and improve service quality. ORHP is formulated as a bi-level optimization problem, solved with a sensitivity analysis based algorithm and tested on two networks implying the ORHP scheme can be effective: a small total subsidy provided to TNC can lead to significant improvement in system performance.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4391731152",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103451",
+   "title": "Outsourcing service price for crowd-shipping based on on-demand mobility services",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 27,
+   "authors": [
+    "Shouguo Peng",
+    "Jin‐Kyu Park",
+    "Abdelrahman E. E. Eltoukhy",
+    "Min Xu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4399389761",
+   "doi": "https://doi.org/10.1287/trsc.2024.0507",
+   "title": "Dynamic Usage Allocation and Pricing for Curb Space Operation",
+   "year": 2024,
+   "venue": "Transportation Science",
+   "cited_by": 25,
+   "authors": [
+    "Jisoon Lim",
+    "Neda Masoud"
+   ],
+   "abstract": "The importance of curbside management is quickly growing in a modernized urban setting. Dynamic allocation of curb space to different usages and dynamic pricing for those usages can help meet the growing demand for curb space more effectively and promote user turnover. To model curbside operations, we formulate a Stackelberg leader-follower game between a leader operating curbside spaces, who sets space allocation and pricing of each curbside usage, and multi-followers, one for each type of curbside usage, who accept the proposed prices or reject them in favor of outside options. The proposed model offers flexible adaptability to manage curb space usages characterized by high turnover rates, such as parking and ride-sourcing pickup and drop-off, alongside accommodating usages that require more permanent infrastructure allocation, such as micromobility stations. Furthermore, the proposed model is able to capture the sensitivity of users to both prices, which are determined solely by the operator, and the occupancy levels of the curb space, which are determined by the complex interactions between the curbside operator and the users. We model a Stackelberg leader-follower game as a bilevel nonlinear optimization problem and reconstruct the problem into a single-level convex program by applying the Karush-Kuhn-Tucker conditions, objective function transformation, and constraint linearization. Then, we develop a solution algorithm that leverages valid inequalities produced via Benders decomposition. We validate the practicability of the model and draw insights into curbside management using numerical experiments. History: This paper has been accepted for the Transportation Sci. Special Issue on the ISTTT25 Conference. Funding: This work was supported by the National Science Foundation, Division of Civil, Mechanical and Manufacturing Innovation [Grant 2046372]. Supplemental Material: The online appendix is available at https://doi.org/10.1287/trsc.2024.0507 .",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4387717566",
+   "doi": "https://doi.org/10.1109/tsg.2023.3325102",
+   "title": "Stochastic Optimization of Coupled Power Distribution-Urban Transportation Network Operations With Autonomous Mobility on Demand Systems",
+   "year": 2023,
+   "venue": "IEEE Transactions on Smart Grid",
+   "cited_by": 25,
+   "authors": [
+    "Han Wang",
+    "Xiaoyuan Xu",
+    "Yue Chen",
+    "Zheng Yan",
+    "Mohammad Shahidehpour",
+    "Jiaqi Li",
+    "Shaolun Xu"
+   ],
+   "abstract": "Autonomous mobility on demand systems (AMoDS) will significantly affect the operation of coupled power distribution-urban transportation networks (PTNs) by the optimal dispatch of electric vehicles (EVs). This paper proposes an uncertainty method to analyze the operational states of PTNs with AMoDS. First, a PTN operation framework is designed considering the controllable EVs dispatched by AMoDS as well as the uncontrollable driving behaviors of other vehicle users. Then, a bi-level power-traffic flow (PTF) model is proposed to characterize the interaction of power distribution networks (PDNs) and urban transportation networks (UTNs). In the upper level, a social optimum model is established to minimize the operating cost of PDNs and UTNs embedded with controllable EVs. In the lower level, a stochastic user equilibrium (SUE) model is established to minimize the operating cost of uncontrollable EVs and gasoline vehicles (GVs) in UTNs. Finally, a probabilistic PTF analysis method is developed to evaluate PTN operations under environmental and human uncertainties. A regional sensitivity analysis method is proposed to identify the critical uncertainties and quantify the impacts of their distribution ranges on PTN operations. The effectiveness of the proposed method is verified by the PTN consisting of a 21-bus PDN and a 20-node UTN.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4386275709",
+   "doi": "https://doi.org/10.1109/tits.2023.3306589",
+   "title": "Optimal Zonal Design for Flexible Bus Service Under Spatial and Temporal Demand Uncertainty",
+   "year": 2023,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 21,
+   "authors": [
+    "Enoch Lee",
+    "Hong Kam Lo",
+    "Manzi Li"
+   ],
+   "abstract": "This paper jointly optimizes the zoning, scheduling, and pricing of a zonal-based flexible bus service (ZBFBS). ZBFBS categorizes and groups the origin-destination (OD) pairs of ride requests by geographical zones to provide door-to-door transit services while considering dynamic stochastic elastic demand volume, stochastic ride request locations, and time window constraints. The integrated problem can be formulated in two ways, either by designing the bus service routing in response to the realized demand, referred to as the demand-responsive method, or by a stochastic programming approach that accounts for the demand distribution. The former first clusters the realized requests into zones through the k-means algorithm, and then solves the joint vehicle scheduling and passenger assignment problem. As for the latter, a bi-level framework is proposed: the upper level optimizes the zoning, and the lower level maximizes the profit by scheduling and pricing the ZBFBS service. For this purpose, hexagonal and rectangular zonings are considered, whose positions and dimensions are optimized by a line search algorithm, with a deterministic approximation approach to significantly reduce the solution time. This framework is applied to a scenario based on actual ride-hailing data in Chengdu, China. The results demonstrate the benefit of the bi-level framework in producing an optimal zonal design. Also, the proposed bi-level stochastic zonal design framework outperforms the demand-responsive method in a tight planning time.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3215680536",
+   "doi": "https://doi.org/10.1109/tits.2021.3103199",
+   "title": "Dynamic Pricing Mechanism Design for Electric Mobility-on-Demand Systems",
+   "year": 2021,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 19,
+   "authors": [
+    "Liang Ni",
+    "Bo Sun",
+    "Su Wang",
+    "Danny H. K. Tsang"
+   ],
+   "abstract": "With the popularization of ride-sharing transportation and increasing penetration of electric vehicles (EVs) in recent years, the electric mobility-on-demand (EMoD) system is emerging as a promising means to provide ride-sharing services in the context of sustainable cities. In this paper, we focus on sequential decision-making for the operator of an EMoD system by considering both the passengers’ utility and system revenue. Specifically, we design a pricing mechanism to incentivize passengers with spatially and temporally different demand to make different mobility choices. After the passengers’ demand is realized, the operator makes operational decisions, including dispatching and repositioning EVs between service regions, and recharging EVs to maintain their energy levels. Therefore, a bi-level and dynamic programming problem is formulated to model these decisions. To solve this problem, we first transform the bi-level problem into a single-level one based on the structural properties of the formulation. Furthermore, we rigorously prove the coordinate-wise concavity of the single-level formulation and efficiently obtain near-optimal solutions based on approximation. Numerical tests show that the proposed dynamic pricing mechanism achieves a significantly better performance than static pricing and other existing model-free approaches (e.g., Q-learning).",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4390968223",
+   "doi": "https://doi.org/10.1016/j.ejor.2024.01.017",
+   "title": "A bi-level framework for heterogeneous fleet sizing of ride-hailing services considering an approximated mixed equilibrium between automated and non-automated traffic",
+   "year": 2024,
+   "venue": "European Journal of Operational Research",
+   "cited_by": 18,
+   "authors": [
+    "Qiaochu Fan",
+    "J. Theresia van Essen",
+    "Gonçalo Homem de Almeida Correia"
+   ],
+   "abstract": "E-hailing companies will face the emergence and gradual expansion of AVs-only zones in urban areas where only automated vehicles (AVs) are allowed to circulate. When owning a mixed fleet (automated and conventional taxis), an e-hailing company has to determine the optimal fleet size as a function of the gradually expanding coverage of AVs-only zones while taking into account interactions with privately-owned human-driven vehicles. To model this problem, we propose a bi-level framework in which the lower level captures the mixed routing behaviour of the vehicles and the endogenous traffic congestion, and the upper level determines fleet sizes to maximise profit. A parallel genetic algorithm is introduced to solve this bi-level framework, which is embedded with a tailored algorithm for solving the lower-level model. Numerical experiments are conducted on instances based on a small network and the network of the city of Delft, The Netherlands, to demonstrate the performance of the proposed solution method and investigate the impacts of AVs-only zones on traffic and e-hailing operations. Results indicate that the fleet size of automated taxis increases nonlinearly with the expansion of the AVs-only zone while that of conventional taxis decreases as demand shifts from human-driven vehicles to automated taxis. The fleet size decision depends heavily on the fleet’s cost structure, the location and the distribution of parking depots. Furthermore, the existence of an AVs-only zone leads to detours for human-driven vehicles in the early stages, but it will bring major benefits by reducing congestion as its size increases.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4413780626",
+   "doi": "https://doi.org/10.1016/j.trc.2025.105301",
+   "title": "Decision-focused learning for optimal subsidy allocation in ride-hailing services",
+   "year": 2025,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 17,
+   "authors": [
+    "Jiaqi Yang",
+    "Lexiao Chen",
+    "Zicheng Su",
+    "Wanjing Ma",
+    "Zhichao Zou",
+    "Kun An"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4381384119",
+   "doi": "https://doi.org/10.1016/j.tranpol.2023.06.008",
+   "title": "An economic analysis of a multi-modal transportation system with ride-sourcing services and multi-class users",
+   "year": 2023,
+   "venue": "Transport Policy",
+   "cited_by": 16,
+   "authors": [
+    "Mingyou Ma",
+    "Yuhui Chen",
+    "Wei Liu",
+    "Steven Travis Waller"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4404576376",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103871",
+   "title": "Fleet sizing and pricing for hybrid ownership of shared autonomous vehicles in a multimodal transportation system",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 13,
+   "authors": [
+    "Qing Li",
+    "Feixiong Liao",
+    "Wei Xu",
+    "Hai Huang"
+   ],
+   "abstract": "Shared privately-owned autonomous vehicles (SPAVs) are expected to be a primary alternative to existing car-sharing and on-demand mobility services when fully automated vehicles are soon to be privatized. In this paradigm, PAV owners make decisions on whether/when/where/for how long to share their PAVs, which would make a dynamic fleet of SPAVs. To improve the effectiveness of such a mobility system, a certain fleet of shared business-owned autonomous vehicles (SBAVs) may also be required. This study proposes a bi-level programming model considering the hybrid ownership of shared autonomous vehicles (SAVs). The upper level optimizes the fleet size of SBAVs and rental price of SAVs involving an endogenous fleet of SPAVs, and the lower level involves an SAV self-relocation strategy and attends to travelers’ daily activity-travel scheduling behaviors. A memetic algorithm involving iterative adjustments of the supply and demand sides is developed for the bi-level model. Results from numerical examples indicate that SBAVs provided by the operator complement SPAVs to serve the mobility demand to improve system performance, while PAVs owners adapt sharing behaviors and daily schedules to reduce activity-travel disutilities.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3127285091",
+   "doi": "https://doi.org/10.2139/ssrn.3464228",
+   "title": "Optimal Spatial Pricing for an On-demand Ride-sourcing Service Platform",
+   "year": 2019,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 13,
+   "authors": [
+    "Xiqun Michael Chen",
+    "Chuqiao Chen",
+    "Weijun Xie"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4403024327",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103797",
+   "title": "Modeling and regulating a ride-sourcing market integrated with vehicle rental services",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 11,
+   "authors": [
+    "Dong Mo",
+    "Hai Wang",
+    "Zeen Cai",
+    "Wai Yuen Szeto",
+    "Xiqun Michael Chen"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4401837826",
+   "doi": "https://doi.org/10.1016/j.trb.2024.103056",
+   "title": "Allocation problem in cross-platform ride-hail integration",
+   "year": 2024,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 11,
+   "authors": [
+    "Ruijie Li",
+    "Yang Liu",
+    "Xiaobo Liu",
+    "Yu Marco Nie"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4382359494",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104222",
+   "title": "Dynamic equilibrium analyses in a ride-sourcing market under travel time uncertainty",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 11,
+   "authors": [
+    "Zheng Liang",
+    "Gege Jiang",
+    "Hong Kam Lo"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4214532979",
+   "doi": "https://doi.org/10.1155/2022/9120129",
+   "title": "A Bi-Level Optimization Model for Ride-Sourcing Platform’s Spatial Pricing Strategy",
+   "year": 2022,
+   "venue": "Journal of Advanced Transportation",
+   "cited_by": 11,
+   "authors": [
+    "Wei Tang",
+    "Heng Wang",
+    "Yang Wang",
+    "Chuqiao Chen",
+    "Xiqun Michael Chen"
+   ],
+   "abstract": "This article investigates a long-term optimal spatial pricing strategy for a ride-sourcing platform that serves a particular (possibly populated) area with profit-driven service providers (i.e., drivers) and time- and price-sensitive customers (i.e., passengers). By observing that oftentimes, the price strategy is anisotropic and spatial-dependent, both the supply and request are endogenous, and we build an analytical bi-level optimization mode. In the upper-level formulation, the ride-sourcing platform aims at setting up the spatially heterogeneous pricing strategy to maximize its total profit. However, in the lower level, we solve the trip distribution model that characterizes the flow rates among zones given the travel demand rate at each zone. We prove that when the platform seeks to expand its business, the optimal number of participating drivers and their optimal wages will be influenced not only by the pricing strategy but also by the level of service of the entire platform. Our further investigation shows that the profit at a particular zone can be influenced by the potential customers’ service requests from other zones. Finally, we use the real-world data provided by DiDi Chuxing to numerically illustrate our model and theoretical results.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4415296748",
+   "doi": "https://doi.org/10.1016/j.tre.2025.104498",
+   "title": "Dynamic game-theoretic pricing for urban rail transit and feeder ride-hailing services: A case study in Hangzhou",
+   "year": 2025,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 6,
+   "authors": [
+    "Haochun Yang",
+    "Yunyi Liang",
+    "Hongxu Yang",
+    "Zhizhou Wu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4414092878",
+   "doi": "https://doi.org/10.1016/j.trc.2025.105326",
+   "title": "The impact of autonomous vehicles on ride-hailing platforms with strategic human drivers",
+   "year": 2025,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 5,
+   "authors": [
+    "Shuqin Gao",
+    "Xinyuan Wu",
+    "Antonis Dimakis",
+    "Costas Courcoubetis"
+   ],
+   "abstract": "We consider a ride-hailing platform that operates a mixed fleet of autonomous vehicles (AVs) and conventional vehicles (CVs), where AVs are fully controlled by the platform and CVs are operated by self-interested human drivers. Each vehicle is modeled using a Markov Decision Process where the vehicle maximizes long-run average rewards by choosing its repositioning actions. The behavior of CVs corresponds to a large-scale game in which agents interact through resource constraints that result in fluid queues. To optimize the mixed AV–CV system for arbitrary networks, we formulate a bi-level optimization problem OPT in which the platform moves first by controlling the demand revealed to the CVs and subsequently assigning the optimal actions to the AVs, while the CVs react by forming an equilibrium characterized by the solution to a convex optimization problem. We prove several structural properties of the optimal solution and analyze simple heuristics, such as AV-first, where we solve for the optimal dispatch of AVs without taking into account the subsequent reaction of CVs. We also propose three numerical algorithms to solve OPT , which is a non-convex non-smooth problem, and evaluate their performance for large networks. Finally, we use our computational tools to show some interesting trends in the optimal AV–CV fleet dimensioning when vehicle supply is exogenous and endogenous, and apply these results to New York City using demand and trip-time data from real-world taxi service datasets. Our results suggest that our model can be used to predict traffic behavior and optimize mixed-fleet deployment given topology and cost/reward information.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4385338907",
+   "doi": "https://doi.org/10.1109/tiv.2023.3299692",
+   "title": "Real-Time Operations of Autonomous Mobility- on-Demand Services With Inter-and Intra-Zonal Relocation",
+   "year": 2023,
+   "venue": "IEEE Transactions on Intelligent Vehicles",
+   "cited_by": 5,
+   "authors": [
+    "Jiho Yeo",
+    "Sujin Lee",
+    "Kitae Jang",
+    "Jinwoo Lee"
+   ],
+   "abstract": "In the context of shared connected autonomous vehicles (SCAVs), the relocation of idle vehicles is a crucial issue for the operation of autonomous mobility-on-demand (AMoD) services. Unlike traditional human-chauffeured taxis, AMoD operations are fully controllable by central systems and not affected by unpredictable human driver behavior. To address the spatial-temporal imbalance between supply and demand and optimize the level of service while minimizing agency costs, we propose a real-time AMoD relocation model. However, vehicle-specific control every second for large fleet sizes may cause computational burdens for the control center. To overcome this, we present a bi-level framework that decomposes the original system-level problem into an inter-zonal relocation problem for the entire service area and an intra-zonal relocation problem for each zone. This reduces the decision space to periodic inter- and intra-zonal relocation of idle vehicles. Using real-world taxi operation data from Daejeon City, Korea, we demonstrate the proposed method via agent-based simulations, assuming that SCAVs replace existing taxis. The results show that the method can significantly reduce the total generalized cost for both users and the agency. Through a sensitivity analysis, we investigate how the performance varies depending on the zone size, inter- and intra-zonal relocation interval, and demand uncertainty and discuss the observed tradeoff. The intended contribution is twofold: first, we propose a novel computationally feasible method that can efficiently operate AMoD systems in real time; second, we provide a closed-form analytical formulation that can help decision-makers explicitly understand the relationship between the cost components and the decision factors.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4413800306",
+   "doi": "https://doi.org/10.1177/10591478251376798",
+   "title": "Efficiency and Interventions of Strategic Driver Relocation for Ride-Hailing Platforms",
+   "year": 2025,
+   "venue": "Production and Operations Management",
+   "cited_by": 4,
+   "authors": [
+    "Yineng Wang",
+    "Xi Lin",
+    "Fang He",
+    "Zhengtian Xu",
+    "Zuo‐Jun Max Shen"
+   ],
+   "abstract": "Idle drivers’ spontaneous relocation, when provided with sufficient information, has the potential to mitigate the supply–demand imbalance in ride-hailing services. As this potential remains ambiguous, this study aims to address two fundamental questions and derive managerial insights: Q1: To what extent can drivers’ spontaneous relocation resolve the supply-demand imbalance? Q2: How can subsidies be designed to induce the platform optimum? We propose a leader-follower game-theoretic framework to investigate the dynamic relocation game on arbitrary service networks. The platform, as the leader, designs relocation subsidies to achieve service-oriented or interest-oriented goals, while idle drivers, as followers, decide relocation and compete for individual returns in a multi-stage context. Despite the inherent problem complexity, we investigate the existence, uniqueness, transformation, and solution of the driver equilibrium, providing insights into these critical questions. First, the platform should avoid issuing subsidies purely for relocation purposes when drivers’ actions align with platform goals, such as (1) when the supply and demand are sufficiently imbalanced in volume, eliminating drivers’ gambling behavior, and (2) when commission rates are low—a plausible case in practice—due to the tension between the platform and drivers. Second, we present the potential of the platform intervention in other cases, providing theoretical references for the platform expectations. Notably, due to the extra responsibility gap, the subsidy impact on completed trips exceeds that on platform profits, with the latter at most doubling. Third, we investigate the imbalance in demand that values the platform’s intervention. While a certain spatial imbalance or a demand surge in peak hours emphasizes subsidies for platform goals, the spatial and temporal imbalance can possibly complement each other, inducing coupled demand that directly achieves platform-optimal goals. These results comprehensively answer Q1 along with practical suggestions. Fourth, for Q2, we confirm its feasibility and provide actionable subsidy configurations that induce platform-optimal goals to aid platform management. Numerical examples demonstrate that sparse network structures can lead to larger realized gaps. Additionally, drivers with appropriately random behavior can enhance platform performance, suggesting careful information disclosure by platforms.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7154941255",
+   "doi": "https://doi.org/10.1016/j.trc.2026.105708",
+   "title": "Dynamic pricing and scheduling for V2G-enabled electric ride-hailing Fleets: A Bi-Level optimization approach",
+   "year": 2026,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 3,
+   "authors": [
+    "Zhenning Niu",
+    "Kun An",
+    "Hai L. Vu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4416046574",
+   "doi": "https://doi.org/10.1016/j.trc.2025.105427",
+   "title": "The emergence of rideshare buddy-pooling behavior: Dynamic user choices and mobility platform operation decisions",
+   "year": 2025,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 3,
+   "authors": [
+    "Zhuoye Zhang",
+    "Jie Lin",
+    "Zhenwei Gong",
+    "Fangni Zhang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4400447346",
+   "doi": "https://doi.org/10.1109/tits.2024.3420751",
+   "title": "Stackelberg Pricing Game for Ride-Hailing Platforms With Combined Travel Modes",
+   "year": 2024,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 2,
+   "authors": [
+    "Weina Xu",
+    "Gui-Hua Lin",
+    "Tingsong Wang",
+    "Xide Zhu"
+   ],
+   "abstract": "This paper proposes a pricing strategy based on the variable-ratio charging-compensation scheme for a ride-hailing platform with combined travel modes (Express or Carpool) of riders in a general network composed of multiple corridors. We establish a Stackelberg game model with the platform as a leader and the riders as followers to capture the decision-making process of stakeholders, in which the pricing decision is determined by the platform in the upper level taking each rider’s optimal response into account and travel modes are selected by riders independently in the lower level. The built model is a mixed-integer bilevel programming problem, which is difficult to solve due to its inherent hierarchical structure and discrete variables. By means of some mathematical techniques, we transform the bilevel model equivalently into a single-level mixed-integer nonlinear programming problem. Based on the numerical examples and results analysis, we bring some interesting managerial insights into the pricing of ride-hailing platforms, one of which is that booking fees of Express, unit time and distance fees of Express, compensations for Express riders and Express drivers are the core pricing factors to affect travel mode choices of riders.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4405842891",
+   "doi": "https://doi.org/10.2139/ssrn.5074218",
+   "title": "The Impact of Autonomous Vehicles on Ride-Hailing Platforms with Strategic Human Drivers",
+   "year": 2024,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 2,
+   "authors": [
+    "Shuqin Gao",
+    "Xinyuan Wu",
+    "Antonis Dimakis",
+    "Costas Courcoubetis"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7151045428",
+   "doi": "https://doi.org/10.1016/j.tre.2026.104792",
+   "title": "Optimizing multi-modal travel with ride-sourcing services: a bi-level modeling approach with a credit-based charge-reward scheme",
+   "year": 2026,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 1,
+   "authors": [
+    "Xiaoran Qin",
+    "Zewei Xie",
+    "Yushi Chen",
+    "Baicheng Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4410355797",
+   "doi": "https://doi.org/10.1016/j.trb.2026.103649",
+   "title": "Optimizing service quality in mobility-on-demand systems",
+   "year": 2026,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 0,
+   "authors": [
+    "Umut Ermağan",
+    "Okan Arslan",
+    "Sibel A. Alumur"
+   ],
+   "abstract": "This paper develops models and algorithms to determine pricing and service quality levels for mobility-on-demand systems. A subscription-based model is considered, wherein a service provider offers transportation services to customers over a planning horizon. Customers choose among service levels based on pricing and service guarantees or opt for alternative transportation modes. To model the interaction between the service provider and customers, a bilevel optimization model is developed in which the service provider maximizes profit through pricing and service guarantee decisions, while customers minimize their costs by selecting their best option. The bilevel model is reformulated into a single-level equivalent by leveraging the structure of the customer decision problem, and a linearization is presented to facilitate its solution via a branch-and-price algorithm. Unlike the standard branch-and-price, the proposed method handles the nonlinearity introduced by endogenous service level decisions. Algorithmic efficiency is further enhanced through a customer-driven batch column generation strategy that addresses the decoupling of customer choices from the pricing problem. A tailored labeling algorithm is developed to solve the pricing problem, thereby improving solution quality and computational efficiency. A computational study demonstrates that solving the problem at the root node of the branch-and-bound tree yields high-quality, near-optimal solutions with significantly reduced computational effort. The impact of key model parameters, such as inconvenience and travel time costs, is analyzed through sensitivity analysis.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7221550842",
+   "doi": "https://doi.org/10.1016/j.tre.2026.105293",
+   "title": "Proactive hybrid fleet allocation for ride-hailing platforms during rush hour",
+   "year": 2026,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 0,
+   "authors": [
+    "Guowei Zhang",
+    "manni cong",
+    "Zhu Meng",
+    "Luqiu Zhao",
+    "Jianjun Wu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7221139717",
+   "doi": "https://doi.org/10.3390/systems14101273",
+   "title": "Coordinating Fleet Sizing and Management for Mixed On-Demand Ride Services of Autonomous and Human-Driven Vehicles",
+   "year": 2026,
+   "venue": "Systems",
+   "cited_by": 0,
+   "authors": [
+    "Qunbo Ma",
+    "Zhen Hua Guo",
+    "Peng Jia"
+   ],
+   "abstract": "With the advent of mixed on-demand ride services where autonomous vehicles (AVs) are jointly managed with human-driven vehicles (HVs), the purpose of this study is to size and operate a mixed fleet of AVs and HVs, as well as to explore the influence of AV penetration rate on mixed ride services. In light of the decision interaction between the service provider (i.e., the platform) and HV drivers, a bi-level model is formulated to coordinate strategic fleet sizing and tactical operations. The upper-level problem aims to determine the fleet sizing, vehicle assignment and centralized rebalancing of AVs, thereby increasing the total profit of the mixed ride service system. Upon the determination of upper-level decisions, the decentralized passenger-searching movements of HVs are modeled by the lower-level problem, where each HV aims to maximize its own utility. A tailored reformulation algorithm is presented to address the bi-level programming problem. The real-world case study in Chengdu illustrates the potential benefits of incorporating AVs into on-demand ride services. The findings provide case-specific insights into developing a mixed ride service system throughout the prolonged transition phase.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7214901401",
+   "doi": "https://doi.org/10.1177/03611981261481527",
+   "title": "Cooperative Optimization for Public Transit and Ride-Hailing Services Incorporated with Mode Loyalty and Heterogeneity",
+   "year": 2026,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 0,
+   "authors": [
+    "Wei Wei",
+    "Muqing Du",
+    "Zhong Wu",
+    "Weifeng Wang"
+   ],
+   "abstract": "Accompanied by the rise in ride-hailing (RH) market share, its competition with conventional public transit (PT) has become increasingly pronounced. Consequently, administrators have been placing greater emphasis on how to enhance system revenue and service efficiency through effective fare coordination between the two modes. This study aims to propose a bilevel cooperative pricing model between the PT and RH operators. The upper-level model represents the cooperative decision-making between the two operators, aiming to maximize their joint revenue under the target PT share and accessibility constraint. The lower-level model describes travelers’ mode and route choices using a dogit–nested weibit–path size weibit (DNW–PSW) model, which explicitly captures mode heterogeneity, traveler loyalty, and route overlap. The proposed model is applied to diverse travel scenarios. The results show that, in most scenarios, cooperative pricing can increase the revenue of both PT and RH modes while ensuring the PT share and travel accessibility.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7207731332",
+   "doi": "https://doi.org/10.1016/j.tre.2026.105202",
+   "title": "Targeting ride-sourcing services: Credit charge-cum-reward schemes for sustainable multi-modal mobility",
+   "year": 2026,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 0,
+   "authors": [
+    "Xiaoran Qin",
+    "Yushi Chen",
+    "Hai Yang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7204453742",
+   "doi": "https://doi.org/10.1080/03081060.2026.2720457",
+   "title": "Joint optimization of customized bus and ride-hailing services in multi-site tourist areas",
+   "year": 2026,
+   "venue": "Transportation Planning and Technology",
+   "cited_by": 0,
+   "authors": [
+    "Congying Han",
+    "Jing Teng",
+    "Yang Hongxu"
+   ],
+   "abstract": "In multi-site tourist areas, tourist movements show trip-chain characteristics and dynamic travel demands, which can be satisfied by customized buses and ride-hailing. Existing studies mostly optimize these two travel modes separately. This paper establishes a bi-level model for the joint optimization of customized bus and ride-hailing services, aiming to maximize operators’ total profit and minimize passengers’ generalized travel cost. The upper level optimizes customized bus routes, frequencies, pricing together with ride-hailing fleet allocation and pricing. The lower level adopts a multinomial logit model to characterize tourists’ mode-choice behavior. A heuristic algorithm combining genetic algorithm and simulated annealing with upper-lower iterative coordination is proposed to solve the mixed-integer nonlinear programming problem. Case study of Chongming Island, Shanghai is conducted. Results show that the joint optimization increases operator profit by 12.55% and reduces total passenger cost by 4.00% compared with independent optimization. Sensitivity analyses offer operational insights for multi-site tourist transportation systems.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7169791985",
+   "doi": "https://doi.org/10.1016/j.tra.2026.105139",
+   "title": "Ride-hailing markets with mixed autonomy: how will path choice modes of idle vehicles affect repositioning schemes?",
+   "year": 2026,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 0,
+   "authors": [
+    "Yingying Ma",
+    "Ziyan Guan",
+    "Xiaoran Qin"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7162255343",
+   "doi": "https://doi.org/10.3390/ijgi15060232",
+   "title": "A Bi-Level Optimization Method Integrating Evolutionary Game Theory and Deep Reinforcement Learning: A Novel Intelligent Dispatch Model for Ride-Hailing",
+   "year": 2026,
+   "venue": "ISPRS International Journal of Geo-Information",
+   "cited_by": 0,
+   "authors": [
+    "Liping Yan",
+    "Peiran Wu",
+    "Shaofeng Wang",
+    "Haojie Jia",
+    "Jingkai Huang"
+   ],
+   "abstract": "Ride-hailing dispatch systems face significant challenges under fluctuating demand and dynamic traffic conditions, where efficient coordination is essential for both platform performance and driver income among large-scale ride-hailing vehicles. This paper constructs a grid-based ride-hailing vehicle dispatch decision model (GRV-DDM), which provides a structured and quantifiable representation of vehicles and orders, effectively capturing spatio-temporal heterogeneity in dynamic traffic environments. Based on this model, a Bi-Level Optimization Multi-Directional Dispatch Decision Algorithm (BO-MDDA) is proposed. At the macro level, evolutionary game theory is employed to adaptively guide collective vehicle strategies toward supply–demand equilibrium, while at the micro level, deep reinforcement learning optimizes individual drivers’ real-time dispatch decisions to maximize long-term profits. A bidirectional feedback mechanism is further designed to integrate macro-level collective intelligence with micro-level individual decision-making. Experimental results across diverse traffic scenarios demonstrate that the proposed approach outperforms classical dispatch algorithms in terms of efficiency and robustness.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4401176875",
+   "doi": "https://doi.org/10.1177/03611981261443186",
+   "title": "Differentiated Service Pricing Strategies for Ride Hailing Considering Rational Inattentive Passengers",
+   "year": 2026,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 0,
+   "authors": [
+    "Chuan-Lin Zhao",
+    "Dongbao Niu",
+    "Hui Zhang",
+    "Yikun Wang",
+    "Yangqi Sun"
+   ],
+   "abstract": "Considering the ambiguity of passengers’ perception of the real service level of ride hailing, this paper establishes a bi-level optimization model for the pricing strategies of differentiated services on ride-hailing platforms based on the theory of rational inattention. It explores the pricing mechanism of ride-hailing platforms for two optimization objectives (profit maximization and social welfare maximization) under three service strategies (providing both high and low differentiated services, providing a single low service, and providing a single high service). The model is solved using a combination of the particle swarm optimization (PSO) algorithm and the method of successive averages (MSA). Numerical examples have verified the effectiveness and robustness of the model and algorithm. The results show that under three strategies, the platform profit shows a trend of first increasing and then decreasing with the increase in the unit information cost. To ensure maximum profit, the platform should disclose the service information of ride hailing as much as possible but also maintain the unknownness of ride-hailing services appropriately. When the goal is to maximize social welfare, when the unit information cost is low, compared with providing a single service strategy, a differentiated service strategy can better meet the differentiated choices of drivers and passengers, thereby ensuring higher social welfare. As the unit information cost increases, the platform needs to reduce the service prices to attract rational inattentive passengers to choose ride-hailing services, thereby improving social welfare. The results can provide references for ride-hailing platforms in formulating pricing strategies for differentiated services.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7124436297",
+   "doi": "https://doi.org/10.1109/jiot.2026.3654586",
+   "title": "Algorithm Aversion-Aware Optimization of Integrated Electricity Charging and Hydrogen Refueling Pricing",
+   "year": 2026,
+   "venue": "IEEE Internet of Things Journal",
+   "cited_by": 0,
+   "authors": [
+    "Jiwei Zhang",
+    "Chenxi Sun",
+    "Jie Liu",
+    "Lianmin Zhang",
+    "Xiaoying Tang"
+   ],
+   "abstract": "The operation and scheduling of taxi fleets remain a key application area of Internet of Things (IoT) technologies. However, the operational strategies for new energy taxis—particularly hydrogen-powered and hydrogen-electric hybrid vehicles—are still underexplored. This paper investigates the deployment of plug-in hybrid hydrogen and electric taxis (PH2ETs) in ride-hailing services and proposes a bilevel optimization framework that jointly addresses PH2ETs’ hybrid charging decisions and the pricing strategy of integrated electricity and hydrogen refueling stations (IEHSs). PH2ETs determine charging options based on energy prices and time costs, while IEHSs dynamically adjust pricing in response to aggregate charging behaviors. To reduce the prediction error caused by uncertain behavior of drivers in actual scenarios, the model incorporates algorithm aversion, capturing drivers’ reluctance to follow platform-generated recommendations. An improved whale optimization algorithm (WOA) is developed to solve the multi-objective problem. Simulation results validate the effectiveness of the proposed charging strategy and demonstrate that incorporating algorithm aversion significantly improves the pricing performance of IEHSs over conventional approaches.",
+   "pull": "recent"
+  }
+ ]
+}

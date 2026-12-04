@@ -6,7 +6,7 @@ most-cited recent works (2023 onward), so that both foundations and the
 current frontier are represented. Abstracts are rebuilt from OpenAlex's
 inverted index.
 
-Usage: python3 scripts/harvest_openalex.py [--per-pull 40]
+Usage: python3 scripts/harvest_openalex.py [--per-pull 50] [--themes-file f.json --out dir]
 """
 import argparse, json, re, time, urllib.parse, urllib.request, pathlib
 
@@ -86,16 +86,19 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--per-pull", type=int, default=50)
     ap.add_argument("--out", default="data/corpus")
+    ap.add_argument("--themes-file", help="JSON file mapping theme name to boolean query; replaces built-in THEMES")
+    ap.add_argument("--no-core-filter", action="store_true", help="keep works without ride-hailing terms (for cross-domain themes)")
     a = ap.parse_args()
+    themes = json.load(open(a.themes_file)) if a.themes_file else THEMES
     out = pathlib.Path(a.out); out.mkdir(parents=True, exist_ok=True)
-    for theme, q in THEMES.items():
+    for theme, q in themes.items():
         seen, rows = set(), []
         for label, f in (("foundational", ""), ("recent", "from_publication_date:2023-01-01")):
             for w in fetch(q, a.per_pull, f):
                 if w["id"] in seen or not w.get("title"):
                     continue
                 seen.add(w["id"]); r = slim(w); r["pull"] = label
-                if relevant(r):
+                if a.no_core_filter or relevant(r):
                     rows.append(r)
             time.sleep(0.3)
         (out / f"{theme}.json").write_text(json.dumps({"theme": theme, "query": q, "works": rows}, indent=1, ensure_ascii=False))

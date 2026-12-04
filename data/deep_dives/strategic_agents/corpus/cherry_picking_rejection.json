@@ -1,0 +1,579 @@
+{
+ "theme": "cherry_picking_rejection",
+ "query": "(\"ride-hailing\" OR \"ride-sourcing\" OR Uber OR Lyft OR taxi OR Didi) AND (\"cherry-picking\" OR \"trip rejection\" OR \"order rejection\" OR \"acceptance rate\" OR \"declin\" OR \"destination discrimination\" OR \"destination information\")",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W2910952060",
+   "doi": "https://doi.org/10.1145/3293317",
+   "title": "A Simple Baseline for Travel Time Estimation using Large-scale Trip Data",
+   "year": 2019,
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "cited_by": 180,
+   "authors": [
+    "Hongjian Wang",
+    "Xianfeng Tang",
+    "Yu-Hsuan Kuo",
+    "Daniel Kifer",
+    "Zhenhui Li"
+   ],
+   "abstract": "The increased availability of large-scale trajectory data provides rich information for the study of urban dynamics. For example, New York City Taxi 8 Limousine Commission regularly releases source/destination information of taxi trips, where 173 million taxi trips released for Year 2013 [29]. Such a big dataset provides us potential new perspectives to address the traditional traffic problems. In this article, we study the travel time estimation problem. Instead of following the traditional route-based travel time estimation, we propose to simply use a large amount of taxi trips without using the intermediate trajectory points to estimate the travel time between source and destination. Our experiments show very promising results. The proposed big-data-driven approach significantly outperforms both state-of-the-art route-based method and online map services. Our study indicates that novel simple approaches could be empowered by big data and these approaches could serve as new baselines for some traditional computational problems.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3184330397",
+   "doi": "https://doi.org/10.1016/j.trc.2022.103783",
+   "title": "Ride acceptance behaviour of ride-sourcing drivers",
+   "year": 2022,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 85,
+   "authors": [
+    "Peyman Ashkrof",
+    "Gonçalo Homem de Almeida Correia",
+    "Oded Cats",
+    "Bart van Arem"
+   ],
+   "abstract": "The performance of ride-sourcing services such as Uber and Lyft is determined by the collective choices of individual drivers who are not only chauffeurs but private fleet providers. In such a context, ride-sourcing drivers are free to decide whether to accept or decline ride requests assigned by the ride-hailing platform. Drivers’ ride acceptance behaviour can significantly influence system performance in terms of riders’ waiting time (associated with the level of service), drivers’ occupation rate and idle time (related to drivers’ income), and platform revenue and reputation. Hence, it is of great importance to identify the underlying determinants of the ride acceptance behaviour of drivers. To this end, we collected a unique dataset from ride-sourcing drivers working in the United States and the Netherlands through a cross-sectional stated preference experiment designed based upon disparate information conveyed to the respondents. Using a choice modelling approach, we estimated the effects of various existing and hypothetical attributes influencing the ride acceptance choice. Employment status, experience level with the platform, and working shift are found to be the key individual-specific determinants. Part-time and beginning drivers who work on midweek days (Monday-Thursday) have a higher tendency to accept ride offers. Results also reveal that pickup time, which is the travel time between the driver’s location and the rider’s waiting spot, has a negative impact on ride acceptance. Moreover, the findings suggest that a guaranteed tip (i.e., the minimum amount of tip that is indicated upfront by the prospective rider, a feature that is currently not available) and an additional income due to surge pricing are valued noticeably higher than trip fare. The provided insights can be used to develop customised matching and pricing strategies to improve system efficiency. Since the study has been conducted during the COVID-19 crisis, the potential implications of the pandemic on ride acceptance behaviour have been examined using an Integrated Choice and Latent Variable (ICLV) model. The results show that drivers with a higher sensitivity to the COVID-19 effects tend to have a lower acceptance rate.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2911619360",
+   "doi": "https://doi.org/10.1016/j.cose.2019.01.007",
+   "title": "DriverAuth: A risk-based multi-modal biometric-based driver authentication scheme for ride-sharing platforms",
+   "year": 2019,
+   "venue": "Computers & Security",
+   "cited_by": 68,
+   "authors": [
+    "Sandeep Gupta",
+    "Attaullah Buriro",
+    "Bruno Crispo"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2945114765",
+   "doi": "https://doi.org/10.1177/0361198119841031",
+   "title": "Fusing Multiple Sources of Data to Understand Ride-Hailing Use",
+   "year": 2019,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 64,
+   "authors": [
+    "Felipe F. Dias",
+    "Patrícia Sauri Lavieri",
+    "Taehooie Kim",
+    "Chandra R. Bhat",
+    "Ram M. Pendyala"
+   ],
+   "abstract": "The rise of ride-hailing services has presented a number of challenges and opportunities in the urban mobility sphere. On the one hand, they allow travelers to summon and pay for a ride through their smartphones while tracking the vehicle’s location. This helps provide mobility for many who are traditionally transportation disadvantaged and not well served by public transit. Given the convenience and pricing of these mobility-on-demand services, their tremendous growth in the past few years is not at all surprising. However, this growth comes with the risk of increased vehicular travel and reduced public transit use, increased congestion, and shifts in mobility patterns which are difficult to predict. Unfortunately, data about ride-hailing service usage are hard to find; service providers typically do not share data and traditional survey data sets include too few trips for these new modes to develop significant behavioral models. As a result, transport planners have been unable to adequately account for these services in their models and forecasting processes. In an effort to better understand the use of these services, this study employs a data fusion process to gain deeper insights about the characteristics of ride-hailing trips and their users. Trip data made publicly available by RideAustin is fused with census and parcel data to infer trip purpose, origin/destination information, and user demographics. The fused data is then used to estimate a model of frequency of ride-hailing trips by multiple purposes.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3209329110",
+   "doi": "https://doi.org/10.1109/tits.2021.3119662",
+   "title": "Deep Reinforcement Learning With Graph Representation for Vehicle Repositioning",
+   "year": 2021,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 46,
+   "authors": [
+    "Zishun Yu",
+    "Mengqi Hu"
+   ],
+   "abstract": "On-demand ride services, e.g., taxi companies, ridesourcing/transportation network companies (TNCs), play a vital role in nowadays transportation modes. The relocation/repositioning of idle vehicles is an important operational problem for service providers. With the recent success of deep learning, a large and growing body of literature emerged on learning-based transportation problems, including the relocation problem. In this work, we study the idle vehicle relocation problem to achieve better drivers’ profits and customers’ satisfaction. In detail, we formulate the learning problem on real-world road networks while recent repositioning works under a deep reinforcement learning scheme formulate the environment as grids. Meanwhile, a graph formulation enables learning with Graph Neural Network (GNN), which shows promising results in recent transportation studies. We empirically show that preserving the road network structure and learning the data representation with GNN contribute to improving the repositioning decision policy. Our simulation experiments are conducted on two real-world datasets, in New York City and Austin, respectively. The results show our formulation’s advantages in terms of reductions of order rejection rates and passenger waiting time, and increasing of vehicle occupancy rates and driver revenues.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4312639836",
+   "doi": "https://doi.org/10.1016/j.trpro.2022.12.009",
+   "title": "The public acceptance of drones – Challenges for advanced aerial mobility (AAM)",
+   "year": 2022,
+   "venue": "Transportation research procedia",
+   "cited_by": 39,
+   "authors": [
+    "Hinnerk Eißfeldt",
+    "Marcus Biella"
+   ],
+   "abstract": "In recent years, civil drones have become increasingly present in the media and in everyday life. However, public acceptance of drones still seems limited, with acceptance rates usually ranging around 50%. This contribution reports recent findings about the acceptance of civilian drones. Several factors influencing the public attitude towards drones are described here, such as the acceptance of certain drone applications and concerns about civil drones in general, with special consideration given to concerns about noise. Moreover, an effect of NIMBYism is confirmed, as even residents who envision using drones for the delivery of parcels or as air taxis frequently report that they would not agree to flights over their own homes. Special attention is paid to the problem of increasing noise annoyance among residents near airports and its implications for the upscaling of drone operations, as well as potential countermeasures. Finally, the need for regulation is discussed, as well as potential measures to meet certain challenges of advanced aerial mobility. Providing consistent and transparent information about drones by stakeholders is seen as basic measure to increase acceptance. Besides defining aspects like topographical conditions, urban areas and time restrictions by regulation, providing residents with tools for participatory noise sensing can also be a viable measure to increase public support for advanced air mobility.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2975866074",
+   "doi": "https://doi.org/10.1287/mksc.2019.1187",
+   "title": "Mobile Hailing Technology and Taxi Driving Behaviors",
+   "year": 2019,
+   "venue": "Marketing Science",
+   "cited_by": 37,
+   "authors": [
+    "Yanwen Wang",
+    "Chunhua Wu",
+    "Ting Zhu"
+   ],
+   "abstract": "This paper investigates the impact of mobile hailing technology with destination information on taxi driving behaviors and productivity change.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2963821361",
+   "doi": "https://doi.org/10.1007/s10479-019-03316-w",
+   "title": "Ex-ante versus ex-post destination information model for on-demand service ride-sharing platform",
+   "year": 2019,
+   "venue": "Annals of Operations Research",
+   "cited_by": 29,
+   "authors": [
+    "Daozhi Zhao",
+    "Mingyang Chen"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4206430212",
+   "doi": "https://doi.org/10.1016/j.cstp.2021.11.010",
+   "title": "An in-depth spatiotemporal analysis of ride-hailing travel: The Chicago case study",
+   "year": 2021,
+   "venue": "Case Studies on Transport Policy",
+   "cited_by": 22,
+   "authors": [
+    "Jianhe Du",
+    "Hesham A. Rakha",
+    "Helena Breuer"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4289913123",
+   "doi": "https://doi.org/10.1109/access.2022.3196684",
+   "title": "A Pricing Mechanism for Ride-Hailing Systems in the Presence of Driver Acceptance Uncertainty",
+   "year": 2022,
+   "venue": "IEEE Access",
+   "cited_by": 17,
+   "authors": [
+    "Jie Gao",
+    "Xiaoming Li",
+    "Wang Chun",
+    "Xiao Huang"
+   ],
+   "abstract": "Freelance drivers in ride-hailing systems may strategically accept or reject ride requests based on their projection of the profitability of the assigned rides. This driver acceptance uncertainty is mainly caused by the flat rate payment and the blind ride acceptance rule adopted by most ride-hailing platforms. As a result, a high driver rejection rate has been observed, causing a negative impact on the service quality and matching efficiency for the ride-hailing systems. In this paper, we propose a pricing mechanism to improve drivers’ average ride acceptance rate by offering personalized payments computed based on the characteristics of individual riders and the estimated acceptance rates of the drivers. Specifically, we model and predict the drivers’ ride acceptance rates through a binary choice model and incorporate it into the stochastic optimization problem for the ride-hailing system. This provides personalized payment for each driver in connection with the characteristics of the assigned ride and the preferences of the drivers. We then evaluate the performance of the proposed pricing mechanism through extensive numerical experiments based on RideAustin trip data from June 2016 to April 2017. The results suggest that our proposed pricing mechanism improves the drivers’ average acceptance rate by an average of 60% compared to some commonly used pricing schemes. It also significantly increases the platform’s expected profit and matching rate.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2317284162",
+   "doi": "https://doi.org/10.2307/3321186",
+   "title": "Le déclin de l'armée de masse en France: Note sur quelques paramètres organisationnels",
+   "year": 1981,
+   "venue": "Revue Française de Sociologie",
+   "cited_by": 17,
+   "authors": [
+    "Michel Louis Martin"
+   ],
+   "abstract": "Michel L. Martin : Der Rückgang der Massenarmee in Frankreich. Notizen zu einigen organisationellen Parametern. Das Modell der Massenarmee, gegründet auf die allgemeine Mobilisierung und Aushebung, und geboren aus der revolutionären Ideologie der bewaffneten Nation, wird in der westlichen Welt mehr und mehr durch neue militärische, mehr « freiwillige » Organisationsformen ersetzt. Der Aufsatz versucht den grosser werdenden Rückgang des Modells der Massenarmee in Frankreich aufzuzeigen, im Hinblick auf drei Variable-systeme organisationellen Charakters : Bestand und Bestandsverànderungen ; die militärische Teilnahme des Burgers uber die Aushebung und die Mobilisierung ; das Niveau der strukturellen Differenzierung uber die interne Arbeitsteilung, die hierarchische Verteilung, die zivil /militärische Konvergenz, die Beziehung Kampfer/Nicht-kämpfer und die Feminisierung. In einer diachronischen Perspektive scheint es, dass dieser Rückgang eine jahrhundertelange Entwicklung darstellt ; es ist jedoch schwer zu sagen, ob diese Tendenz zu einer Berufsarmee führen wird.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3046088653",
+   "doi": "https://doi.org/10.3917/flux1.119.0192",
+   "title": "Entretien. Quelles perspectives pour le covoiturage en France ?",
+   "year": 2020,
+   "venue": "Flux",
+   "cited_by": 10,
+   "authors": [
+    "Éléonore Pigalle",
+    "Jean-Baptiste Ray",
+    "Sylvanie Godillon"
+   ],
+   "abstract": "Déclin et survie des mobilités automobiles ?(Godillon, Lesteven) Entretien Quelles perspectives pour le covoiturage en France ?Entretien croisé avec Éléonore Pigalle (Laboratoire Ville Mobilité Transport) et Jean-Baptiste Ray (Start Up Ecov) par Sylvanie Godillon (Géographie-cités) Le covoiturage est l'utilisation commune d'un véhicule par un conducteur non professionnel et un ou plusieurs passagers, dans le but d'effectuer tout ou une partie d'un trajet commun. La définition du covoiturage est encadrée par le Code des transports en France qui précise que l'utilisation en commun d'un véhicule est effectuée « à titre non onéreux, excepté le partage des frais ». L'encadrement législatif permet de distinguer le covoiturage du transport individuel de personnes proposé par des services professionnels de taxis ou de voiture de transport avec chauffeur (VTC), comme Uber, Kapten, Marcel, Lecab, ou encore Snapcar. Le covoiturage est une version contemporaine de l'auto-stop, pratiqué jusque dans les années 1970 (Vincent, 2008). Le numérique a démultiplié les possibilités d'apparier les usagers partageant un même itinéraire aux mêmes horaires et est aujourd'hui perçu comme un moyen de dynamiser le partage de trajets entre particuliers. L'organisation du covoiturage consiste à optimiser le véhicule en mettant en relation des individus qui effectuent un même trajet. Si le covoiturage n'est pas une pratique nouvelle, le développement de plateformes numériques et l'augmentation des préoccupations environnementales ont renforcé l'intérêt pour le covoiturage. Pour réduire les émissions de gaz à effet de serre liées aux déplacements, la question de la rationalisation des déplacements en automobile se pose. Un des leviers pourrait être une hausse des usages partagés de la voiture, notamment pour se rendre au travail. En France, le conducteur est seul à bord dans 7 véhicules sur 10 (CEREMA, 2019). Le chiffre atteint 9 sur 10 à l'heure de pointe. Le potentiel de covoiturage est important. Mais les pratiques restent marginales : environ 3% des trajets entre le domicile et le travail sont réalisés en covoiturage (ADEME, 2015 ; Bonnet, 2014). Les freins à la pratique du covoiturage, documentés depuis une quinzaine d'années (CERTU, 2007 ; Vincent, 2008 ; Correia et Viegas, 2011), sont notamment liés à une organisation personnelle complexe et à une peur de perte d'autonomie. La hausse des préoccupations environnementales ne conduit pas les automobilistes à pratiquer le covoiturage ",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2794961298",
+   "doi": "https://doi.org/10.26467/2079-0619-2017-20-4-78-87",
+   "title": "COLLABORATIVE DECISION-MAKING ON THE INBOUND AND OUTBOUND AIR TRAFFIC FLOW IN AIR TRAFFIC MANAGEMENT",
+   "year": 2017,
+   "venue": "Civil Aviation High TECHNOLOGIES",
+   "cited_by": 10,
+   "authors": [
+    "Anna V. Lugovaya",
+    "Alexandr E. Konovalov"
+   ],
+   "abstract": "The article introduces the general solution – to regulate air traffic flow through the implementation of a set of operational procedures and automated processes for tactical airspace planning and collaborative decision-making (AMAN, DMAN, CDM, A-CDM). The specific solution – to unite all airport operators in gross productivity is suggested. It gives them a single image of the air and ground space and the decision-making effectiveness. The acceptance rate of loaded aerodromes depends on the ability of ATS units at these aerodromes providing approach, arrival and departure for the required airspace capacity of the aerodrome area. The basis of module is a manual procedure, in which the air traffic controller arranges departures or arrivals in real time. Furthermore, there are problems that lead to sub-optimal control decisions especially in taxi procedures planning for departure and holding arrival/departure. According to the experience of airports workload in Europe, the optimal decision-making is successful implementation of new operational procedures and automated processes for tactical airspace planning and collaborative decisionmaking (AMAN, DMAN, CDM, A-CDM). Arrival Manager (AMANs) systems are primarily designed to provide automated sequencing support for the ATCOs handling traffic arriving at an airport, continuously calculating arrival sequences and times for flights, taking into account the locally defined landing rate, the required spacing for flights arriving to the runway. AMAN system can be an integral part of the A-CDM process for interested operators. Departure Manager (DMAN) is a planning system to improve departure flows at airports. Nowadays, the information on airport operations and aircraft readiness is used partly when ATMF is planning the traffic flow throughout the entire ATM system. The most important decision is the information exchange between the interested operators who are criticized for achieving performance indicators for the busiest airports. Airport Collaborative Decision Making (A-CDM) and Collaborative Decision Making (CDM) both contribute to solve all these problems.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4406063977",
+   "doi": "https://doi.org/10.1016/j.tra.2024.104362",
+   "title": "The implications of drivers’ ride acceptance decisions on the operations of ride-sourcing platforms",
+   "year": 2025,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 9,
+   "authors": [
+    "Peyman Ashkrof",
+    "Farnoud Ghasemi",
+    "Rafał Kucharski",
+    "Gonçalo Homem de Almeida Correia",
+    "Oded Cats",
+    "Bart van Arem"
+   ],
+   "abstract": "As a two-sided digital platform, ride-sourcing has disruptively penetrated the mobility market. Ride-sourcing companies provide door-to-door transport services by connecting passengers with independent service suppliers labelled as “driver-partners”. Once a passenger submits a ride request, the platform attempts to match the request with a nearby available driver. Drivers have the freedom to accept or decline ride requests. The consequences of this decision, which is made at the operation level, have remained largely unknown in the literature. Using agent-based simulation modelling on the realistic case study of the city of Amsterdam, the Netherlands, we study the impacts of drivers’ ride acceptance behaviour, estimated from unique empirical data, on the ride-sourcing system where the platform applies regular and surge pricing strategies, and riders may revoke their requests and reject the received offers. Furthermore, we delve into the implications of various supply–demand intensities, a centralised fleet (i.e., mandatory acceptance on each ride request) versus a decentralised fleet (i.e., ride acceptance decision by each driver), ride acceptance rates, and surge pricing settings. We find that the ride acceptance decision of ride-sourcing drivers has far-reaching consequences for system performance in terms of passengers’ waiting time, driver’s revenue, operating costs, and profit, all of which are highly dependent on the ratio between demand and supply. As the system undergoes a transition from undersupplied (i.e., real-time demand locally exceeds available drivers) to balanced and then oversupplied state (i.e., more available drivers than real-time demand), ride acceptance decisions result in higher income inequality . A high acceptance rate among drivers may lead to more rides, but it does not necessarily increase their profit. Surge pricing is found to be asymmetrically in favour of all the parties despite adverse effects on the demand side due to higher trip fare. This study offers insights into both the aggregated and disaggregated levels of ride-sourcing system operations and outlines a series of transport policy and practice implications in cities that offer such ride-sourcing systems.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4315796583",
+   "doi": "https://doi.org/10.1108/jes-12-2021-0617",
+   "title": "Accept or reject a ride? This is the problem",
+   "year": 2023,
+   "venue": "Journal of Economic Studies",
+   "cited_by": 9,
+   "authors": [
+    "Elaheh Fatemi Pour",
+    "Seyed Ali Madanizadeh",
+    "Hosein Joshaghani"
+   ],
+   "abstract": "Purpose Online ride-hailing platforms match drivers with passengers by receiving ride requests from passengers and forwarding them to the nearest driver. In this context, the low acceptance rate of offers by drivers leads to friction in the process of driver and passenger matching. What policies by the platform may increase the acceptance rate and by how much? What factors influence drivers' decisions to accept or reject offers and how much? Are drivers more likely to turn down a ride offer because they know that by rejecting it, they can quickly receive another offer, or do they reject offers due to the availability of outside options? This paper aims to answer such questions using a novel dataset from Tapsi, a ride-hailing platform located in Iran. Design/methodology/approach The authors specify a structural discrete dynamic programming model to evaluate how drivers decide whether to accept or reject a ride offer. Using this model, the authors quantitatively measure the effect of different policies that increase the acceptance rate. In this model, drivers compare the value of each ride offer with the value of outside options and the value of waiting for better offers before making a decision. The authors use the simulated method of moments (SMM) method to match the dynamic model with the data from Tapsi and estimate the model's parameters. Findings The authors find that the low driver acceptance rate is mainly due to the availability of a variety of outside options. Therefore, even hiding information from or imposing fines on drivers who reject ride offers cannot motivate drivers to accept more offers and does not affect drivers' welfare by a large amount. The results show that by hiding the information, the average acceptance rate increases by about 1.81 percentage point; while, it is 4.5 percentage points if there were no outside options. Moreover, results show that the imposition of a 10-min delay penalty increases acceptance rate by only 0.07 percentage points. Originality/value To answer the questions of the paper, the authors use a novel and new dataset from a ride-hailing company, Tapsi, located in a Middle East country, Iran and specify a structural discrete dynamic programming model to evaluate how drivers decide whether to accept or reject a ride offer. Using this model, the authors quantitatively measure the effect of different policies that could potentially increase the acceptance rate.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4220689777",
+   "doi": "https://doi.org/10.1145/3517232",
+   "title": "SkillFence: A Systems Approach to Practically Mitigating Voice-Based Confusion Attacks",
+   "year": 2022,
+   "venue": "Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies",
+   "cited_by": 9,
+   "authors": [
+    "Ashish Hooda",
+    "Matthew Wallace",
+    "Kushal Jhunjhunwalla",
+    "Earlence Fernandes",
+    "Kassem Fawaz"
+   ],
+   "abstract": "Voice assistants are deployed widely and provide useful functionality. However, recent work has shown that commercial systems like Amazon Alexa and Google Home are vulnerable to voice-based confusion attacks that exploit design issues. We propose a systems-oriented defense against this class of attacks and demonstrate its functionality for Amazon Alexa. We ensure that only the skills a user intends execute in response to voice commands. Our key insight is that we can interpret a user's intentions by analyzing their activity on counterpart systems of the web and smartphones. For example, the Lyft ride-sharing Alexa skill has an Android app and a website. Our work shows how information from counterpart apps can help reduce dis-ambiguities in the skill invocation process. We build SkilIFence, a browser extension that existing voice assistant users can install to ensure that only legitimate skills run in response to their commands. Using real user data from MTurk (N = 116) and experimental trials involving synthetic and organic speech, we show that SkillFence provides a balance between usability and security by securing 90.83% of skills that a user will need with a False acceptance rate of 19.83%.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3185396944",
+   "doi": "https://doi.org/10.1177/03611981211017898",
+   "title": "Benefits Derived from Arrival Management and Wake Turbulence Re-Categorization in China",
+   "year": 2021,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 9,
+   "authors": [
+    "Zihan Peng",
+    "Junfeng Zhang",
+    "Tong Xiang",
+    "Bin Wang",
+    "Haipeng Guo"
+   ],
+   "abstract": "Air traffic administration requires evidence when promoting new technology or a new concept of operation. Therefore, when decision support tools are applied, it is necessary to analyze the costs and benefits quantitatively. This paper focuses on the evaluation of Key Performance Indicators (KPIs) correlated with the improvement of arrival operations after the implementation of the Arrival Management (AMAN) system and Wake Turbulence Re-categorization in China (RECAT-CN). Firstly, we give an overview of the implementation of the AMAN system and RECAT in China. Secondly, the KPIs related to the arrival operation are established according to the characteristics of AMAN and RECAT-CN, based on the existing KPI systems in the field of Air Traffic Management (ATM). The proposed KPIs are: airport acceptance rate; final approach interval; flight time within the terminal area (TMA); and taxi-in time. Thirdly, arrival operation within the TMA around Guangzhou International Airport is used as an example to carry out the quantitative analysis. The region and time range were defined for the performance comparison, and external factors were also examined. Finally, using descriptive and inferential statistics, the proposed KPIs’ comparison results are presented and visualized. Such results indicate a significant improvement in arrival operation with the AMAN system and RECAT-CN at Guangzhou International Airport.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4401344601",
+   "doi": "https://doi.org/10.24198/jmk.v8i2.52636",
+   "title": "Beyond digital international tourism communication network for tourism quality improvement",
+   "year": 2024,
+   "venue": "Jurnal Manajemen Komunikasi",
+   "cited_by": 6,
+   "authors": [
+    "Maya Diah Nirwana",
+    "Ali Maksum",
+    "Fitria Avicenna",
+    "Ratu Aulia Fidarijanthi"
+   ],
+   "abstract": "Collaboration is essential for any tourism location to be successful in solving difficulties. The study aims to explore the motivations behind the collaboration of Malang Raya (Greater Malang), Indonesia. We focus on the prerequisites organizations must meet to participate in collaborative international tourism initiatives. We applied the qualitative technique. There are 30 informants from public relations, governments, scholars, media, international tourists, travel agents, communities, and tourism associations. We conducted semi-structured interviews and observations. The results demonstrate that the digital network of international tourism communication collaboration in Malang Raya is not optimal yet. The efforts made by the Destination Management Organization (DMO) in Malang Raya in the future will become a ‘diamond’ for improving the quality of tourism. International tourism will be brilliant, valuable, and of good quality. The international tourism communication collaboration digital network implemented: a) the digital collaboration between tourism departments at some universities in Malang Raya with some hotel companies and the Association of the Indonesian Tours and Travel Agencies; b) the digitalization of small and medium enterprises collaboration in Malang Raya, Indonesia such Batu Local Guide; c) online taxi which operated in Malang Raya destinations namely Grab and Uber to facilitate international tourists reach the destinations; d) for improving digital tourism communication network, Malang Raya has Malang Tourism Information Centre; e) Malang Raya destinations collaborated with smartphone sim card providers in tourism information services; f) Malang Raya has ngalam.co, and gumebyar.malangkab.go.id to integrate destination information and accommodations.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4310015133",
+   "doi": "https://doi.org/10.1016/j.jisa.2022.103357",
+   "title": "RiderAuth: A cancelable touch-signature based rider authentication scheme for driverless taxis",
+   "year": 2022,
+   "venue": "Journal of Information Security and Applications",
+   "cited_by": 6,
+   "authors": [
+    "Sandeep Gupta",
+    "Kiran Bylappa Raja",
+    "Fabio Martinelli",
+    "Bruno Crispo"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2973262936",
+   "doi": "https://doi.org/10.1109/tsc.2019.2941680",
+   "title": "A Novel Demand Dispatching Model for Autonomous On-Demand Services",
+   "year": 2019,
+   "venue": "IEEE Transactions on Services Computing",
+   "cited_by": 6,
+   "authors": [
+    "Lei Yang",
+    "Xi Yu",
+    "Jiannong Cao",
+    "Wengen Li",
+    "Yuqi Wang",
+    "Michal Szczecinski"
+   ],
+   "abstract": "Recent on-demand services, such as Uber and DiDi, provide a platform for users to request services on the spot and for suppliers to meet such demand. In such platforms, demands are dispatched to suppliers round by round, and suppliers have autonomy to decide whether to accept demands or not. Existing approaches dispatch a demand to multiple suppliers in each round, while a supplier can only receive one demand. However, by using these approaches, pended demands can not be fully dispatched in a round specially when suppliers are not sufficient, and thus need to wait for many rounds to be dispatched, leading to long response time. In this paper, we propose a novel demand dispatching model, named by many-to-many model. The novelty of the model is that a supplier could receive multiple demands in a round, such that the demand has high chance to be dispatched and answered within short time. More specifically, we first learn the probability distribution function of the response time of a supplier to a given demand, by considering the features of both the demand and the supplier. Taking the learned results as input, our model generates an optimal matching between the demands and suppliers to minimize the overall response time of the demands via solving an optimization problem. Experiments on real-world datasets show that our model is better than the start-of-art models in terms of successful acceptance rate and response time.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4391819558",
+   "doi": "https://doi.org/10.1613/jair.1.15170",
+   "title": "Exploring the Tradeoff Between System Profit and Income Equality Among Ride-hailing Drivers",
+   "year": 2024,
+   "venue": "Journal of Artificial Intelligence Research",
+   "cited_by": 5,
+   "authors": [
+    "Evan Yifan Xu",
+    "Xu Dong Pan"
+   ],
+   "abstract": "This paper examines the income inequality among rideshare drivers resulting from discriminatory cancellations by riders, considering the impact of demographic factors such as gender, age, and race. We investigate the tradeoff between income inequality, referred to as the fairness objective, and system efficiency, known as the profit objective. To address this issue, we propose an online bipartite-matching model that captures the sequential arrival of riders according to a known distribution. The model incorporates the notion of acceptance rates between driver-rider types, which are defined based on demographic characteristics. Specifically, we analyze the probabilities of riders accepting or canceling their assigned drivers, reflecting the level of acceptance between different rider and driver types. We construct a bi-objective linear program as a valid benchmark and propose two LP-based parameterized online algorithms. Rigorous analysis of online competitive ratios is conducted to illustrate the flexibility and efficiency of our algorithms in achieving a balance between fairness and profit. Furthermore, we present experimental results based on real-world and synthetic datasets, validating the theoretical predictions put forth in our study.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4380088455",
+   "doi": "https://doi.org/10.1177/03611981231179168",
+   "title": "Evaluation of the Trade-Off between Ground Delays and Intersecting Departures under Various Pilot Acceptance Rate Scenarios",
+   "year": 2023,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 5,
+   "authors": [
+    "Kadir Dönmez"
+   ],
+   "abstract": "The increasing demand for air traffic at airports necessitates the efficient utilization of ground facilities such as runways and taxiways. Intersecting departures, in which one or more aircraft take off from intersecting points on the runway, is a commonly used approach to increase runway capacity and reduce ground delays and taxi times, as well as noise and air pollution. However, the procedure carries potential risks such as runway incursion and excursion. This creates a trade-off between minimizing the number of intersecting departures and minimizing ground delays. In practice, the decision to perform an intersecting departure is ultimately up to the pilot, resulting in uncertainty in the acceptance rate of these types of takeoffs. In this study, a departure sequencing model was developed for a single-runway airport that considers intersecting departures and various pilot acceptance rate scenarios. The primary objective of the model is to minimize total ground delay, including taxi delays, runway holds, and conflict holds. The secondary objective is to minimize the number of intersecting departures by directing the most operationally critical aircraft to the intersection takeoff. The epsilon constraint method—a multi-objective scalarization method—was used to reveal the trade-offs between the objective functions. The results of the model were compared with a traditional scenario that only allows take offs from the beginning of the runway. As a result, average delay savings ranged from 17.1% to 31.5% in various acceptance rate scenarios, as well as average taxi time savings ranging from 4.9% to 8.4% compared with the traditional scenario.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4416400431",
+   "doi": "https://doi.org/10.1016/j.tra.2025.104762",
+   "title": "Exploring influential factors of fleet and parking management in shared autonomous vehicle systems: An agent-based simulation framework",
+   "year": 2025,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 4,
+   "authors": [
+    "Yuqian Lin",
+    "Kenan Zhang",
+    "Dániel Kondor",
+    "Zhan Zhao",
+    "Carlo Ratti",
+    "Yang Xu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4394977499",
+   "doi": "https://doi.org/10.2139/ssrn.4801437",
+   "title": "Learning-Augmented Vehicle Dispatching with Slack Times for High-Capacity Ride-Pooling",
+   "year": 2024,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 4,
+   "authors": [
+    "Youngseo Kim",
+    "Vindula Jayawardana",
+    "Samitha Samaranayake"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2938990076",
+   "doi": "https://doi.org/10.3917/ecorev.045.0139",
+   "title": "André Gorz face à Uber: Le travail autonome au risque du capitalisme de plate-forme",
+   "year": 2017,
+   "venue": "EcoRev",
+   "cited_by": 3,
+   "authors": [
+    "Patrick Dieuaide"
+   ],
+   "abstract": "Le déclin du capitalisme industriel a permis de dégager des moments de hors travail à partir desquels pouvait naître un espace de luttes pour que le « prolétaire postindustriel » puisse exister sous des formes de vie alternatives. L’avènement du capitalisme cognitif a donné carrière à une production de soi à la fois autonome et soumise au travail. Après avoir résumé ces deux temps de l’analyse gorzienne, Patrick Dieuaide, lui-même spécialiste du « capitalisme cognitif », pose la question : est-ce qu’en dépit des espoirs d’André Gorz, l’économie collaborative, qui est issue de ce dernier avatar du système, ne s’est pas principalement transformée en un « capitalisme de plate-forme », attestant que le capitalisme aspire à devenir « un fait social total » ?",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4399038809",
+   "doi": "https://doi.org/10.46799/jsa.v5i5.1148",
+   "title": "Case Study in Indonesia: Does the Behavior of Online Transportation Service Drivers Influence Driver Operational Performance?",
+   "year": 2024,
+   "venue": "Jurnal Syntax Admiration",
+   "cited_by": 2,
+   "authors": [
+    "Adieb Rayhan",
+    "B. W. Bramantio",
+    "Erlangga Pranowo",
+    "Falih Rengga",
+    "Hanindito Herbowo"
+   ],
+   "abstract": "This research invests the impact of ride-hailing driver behavior on the operational performance of drivers in Indonesia. Previous research in Texas, America (Idug, 2023) objectively research the preexisting impacts of a ride-hailing driver's operational performance. The research showed that there is a significant impact of the driver’s intention to comply with rules to the rating, acceptance rate and declination rate of the drivers. However, based on this study, further research is required in Indonesia to determine if the same variables are also significant to the driver understanding of a companies’ guideline of operation and their intentions to comply with the company’s rule thorugh a random sampling of 302 respondents. General deterrence theory, understanding resource vulnerability of information, protection motivation and intention to comply do not affect the rating, indicating bias in ratings, drivers acceptance affected by intention to comply and significant influence between protection motivation and cancellation rate, despite the drivers have an understanding of data vulnerabilities, fear of penalties and motivated to protect themselves it has no effect on how many orders they complete, Drivers tend to cancel the order to protect themselves. The result of this research have some unique findings on the ride-hailing operation dynamics in Indonesia, the relationship between drivers, rider, and system through ride-hailing platforms that have much insight for ride-hailing company management to be applied for performance improvement.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4243237911",
+   "doi": "https://doi.org/10.4314/gjedr.v14i2.4",
+   "title": "Marketing Destination Information in a Tourism Driven Economy: The Cross River State Example",
+   "year": 2015,
+   "venue": "Global Journal of Educational Research",
+   "cited_by": 2,
+   "authors": [
+    "ET Ofre",
+    "RS Bassey",
+    "FE Inyokwe"
+   ],
+   "abstract": "This paper studies the destination information marketing as an aid to the Cross River Tourism bid. A questionnaire was designed to elicit responses from the stakeholders in the tourism industry. Out of 69 questionnaire copies administered on tourist and workers in three popular hotels in Calabar (University of Calabar Hotel, Marian hotel and the Transcorp, Calabar) 50 unusable copies were retrieved and used in the analyses. The findings showed a predominance of domestic tourists in Cross River State. The sites/events most frequently visited included Christmas Festival, Obudu Mountain Race, Tinapa Holiday/Business Resort, Obudu Mountain Resort, Marina Resort (Water Front) and Leboku New Yam Festival. The single bedroom accommodation and double rooms are the most preferred accommodations. The most preferred tourist means of transportation included public mass transit, chartered taxis and car hire services. The most popular sources of tourism information in Cross River State were tourist guide books, internet and the Tourism Bureau. The most preferred souvenirs on Cross River State included indigenous art works and utilities. The most frequent complaint of tourists was the bad state of the roads. The most frequent complementary remarks were: “the state is very clean and beautiful”, “the people are very friendly”; “the state is very, very peaceful”. Suggestions were given for improvement.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W7234416234",
+   "doi": "https://doi.org/10.1016/j.trc.2026.106158",
+   "title": "A three-stage framework for suspected taxi fraud detection and multi-dimensional interpretation on taxi order data",
+   "year": 2026,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 0,
+   "authors": [
+    "Haobo Sun",
+    "Yu Dong",
+    "Rui Zhang",
+    "Weiping Tong",
+    "Xiangyu Xu",
+    "Zhiyuan Liu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7165761032",
+   "doi": "https://doi.org/10.5281/zenodo.20824500",
+   "title": "Beyond the Tragedy of the Alleged Monopoly: A Commons-Based Cooperation Model with Weighted Reciprocity in the Taxi Sector",
+   "year": 2026,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "cited_by": 0,
+   "authors": [
+    "Antonio Lucca"
+   ],
+   "abstract": "The non-scheduled public transport sector (taxis) offers considerable scope for structural optimisation, linked primarily to the development of synergistic regional coordination between licence holders from different cooperatives. The introduction of a targeted incentive model for cooperation, explored in detail in this article, offers the opportunity to significantly improve the overall conditions of the transport system, reducing empty runs and overcoming market fragmentation for the benefit of both operators and the wider community. This article analyses the issue through the lens of Prospect Theory and Mental Accounting, suggesting that the marked loss aversion, cognitive non-fungibility of revenue, and biases fuelled by anecdotal cherry-picking explain the structural frictions and resistance encountered. The tendency of individual agents to overestimate the risk of losing market share relative to aggregate benefits is, in fact, consistent with behavioural economics, explaining their operational mistrust even when faced with win-win scenarios. Furthermore, we highlight how inequity aversion leads agents to reject mutually advantageous solutions when market physics generate an asymmetric surplus. To overcome this impasse, we propose a model of weighted reciprocity based on a stable, agreed internal exchange mechanism that rebalances the distribution of the expected benefits by structurally segregating cooperative accounting. This model fits within Elinor Ostrom’s theoretical framework of the commons, refuting the inevitability of the ‘tragedy of the commons’ thanks to the ability of actors to structure autonomous cooperative agreements. Finally, we introduce an event-sourced software infrastructure as a digital implementation of traditional monitoring registers, which historically ensured transparency, mutual trust, and the long-term sustainability of reciprocity agreements.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7131801918",
+   "doi": "https://doi.org/10.3917/graph1.093.0165",
+   "title": "Moins d’Intelligence artificielle pour préserver et développer l’hippocampe des travailleurs sociaux",
+   "year": 2026,
+   "venue": "Sociographe",
+   "cited_by": 0,
+   "authors": [
+    "Gauthier Steyer"
+   ],
+   "abstract": "Le célèbre examen « The Knowledge of London » montre que l’entraînement intensif à la navigation modifie physiquement le cerveau, en particulier l’hippocampe, essentiel à la mémoire spatiale. Les chauffeurs de taxi, dont l’activité exige observation, repérage, curiosité et interactions sociales, développent davantage de matière grise. À l’inverse, l’usage systématique du GPS appauvrit nos compétences cognitives en déléguant la navigation à une machine. Les études indiquent que l’activité spatiale protège du déclin neurologique, tandis que les environnements monotones le favorisent. L’auteur plaide pour une utilisation mesurée de l’IA, afin de préserver l’autonomie, l’expérience humaine et nos capacités cérébrales.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7118820677",
+   "doi": "https://doi.org/10.1177/10591478261415704",
+   "title": "Street Orders as an Outside Option: Incentives and Information Disclosure of Taxi-Hailing Platforms",
+   "year": 2026,
+   "venue": "Production and Operations Management",
+   "cited_by": 0,
+   "authors": [
+    "Baolong Liu",
+    "Rowan Wang",
+    "Xuege Wang",
+    "Lina Bao"
+   ],
+   "abstract": "Taxi drivers face intensified competition in the private transport industry following the entry of independent contractor drivers on ride-hailing platforms. To secure demand, taxi drivers increasingly join platforms, yet differ from ride-hailing drivers in that they can serve both platform orders and street orders (e.g., roadside hailing or taxi stands) and switch between them. The availability of street orders as an outside option creates a decision problem for taxi drivers and compels platforms to carefully design incentives-such as commissions and subsidies-to attract participation. A key distinction is that while ride-hailing platforms typically do not disclose trip destinations before pick-up to prevent cherry-picking behaviors, many platforms provide trip information to taxi drivers to compete against street-order opportunities. Consequently, taxi drivers need to choose between platform orders with known trip information but positive pick-up time and street orders without advance information but zero pick-up time. This article studies how taxi drivers optimally choose between platform and street orders and how platforms should design incentive schemes to maximize profit. To this end, we develop a game-theoretical model and characterize equilibrium strategies. We show that allowing taxi drivers to serve both platform and street orders is optimal for the platform, whereas enforcing exclusivity limits platform profit because street orders exist as an outside option and protect drivers' surplus. Furthermore, disclosing trip distance reduces the platform's subsidy burden relative to nondisclosure. These results remain robust across alternative settings, including homogeneous orders, zero commissions and subsidies, distance-based subsidy schemes, and heterogeneous pick-up times.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7160264976",
+   "doi": "https://doi.org/10.2139/ssrn.6717518",
+   "title": "A Hybrid Data Mining Approach for Real-Time Ride-Sharing Recommendations in Urban Transportation Networks",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 0,
+   "authors": [
+    "Jeffery Podolski",
+    "Oliver Owen",
+    "Greg Johansson"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7216694665",
+   "doi": null,
+   "title": "Estimating the Causal Effects of Pricing Interventions in Two-Sided Marketplaces Under Interference and Spillovers",
+   "year": 2025,
+   "venue": "Frontiers in Health Informatics",
+   "cited_by": 0,
+   "authors": [
+    "Nihar Vipulkumar Patel"
+   ],
+   "abstract": "Two-sided marketplaces such as ride-hailing, food delivery, and home-sharing platforms connect buyers (riders, diners, guests) with sellers (drivers, couriers, hosts). A price change aimed at one side of the market often affects both sides. For example, raising rider prices can dampen rider demand and simultaneously influence driver earnings and availability. These cross-side effects are commonly called spillovers. This paper estimates effects that can be interpreted causally from naturally occurring price variations (such as surge pricing events or promotional discounts). Three sources of information are combined: (1) a short online survey of roughly three hundred participants (both buyers and sellers) asking which price changes they observed and how they reacted; (2) public information on dynamic pricing events (surges and discounts) in the marketplace; and (3) time-based proxies (peak hours, weekends, holidays) that correlate with shifts in prices or pay. Using these signals, the study constructs an indicator for an “own” price change and a measure of the share of neighboring areas that also experienced price changes at the same time. We then estimate an ordinary least squares (OLS) regression for each outcome of interest, regressing the outcome on the own price change indicator and the neighbor price change measure, controlling for routine factors and including fixed effects for areas and time periods. We carry out this analysis for five buyer-side outcomes (number of orders, wait time, cancellation rate, switching to a competing app, and spending per order) and five seller-side outcomes (earnings per hour, utilization of working time, number of jobs completed, acceptance rate of job offers, and short-run retention on the platform). According to the regression results, a 10 % increase in prices on the buyer side is associated with approximately a 6 % drop in the number of orders, about a 1 percentage point increase in the order cancellation rate, around a 5 percentage point increase in the probability that buyers switch to an alternative app, and a slight decrease in the average spend per order. Price increases in neighboring areas contribute additional negative impacts: for example, if all adjacent areas raise prices, local orders decline by roughly another 2 %, and switching to other apps rises by about 2 percentage points. On the seller side, a 10 % increase in pay (through surge pricing or bonuses) corresponds to roughly a 4 % increase in earnings ",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7161092554",
+   "doi": null,
+   "title": "Dynamic Driver Pricing Optimization: A Multi-Objective, Multi-Armed Bandit Approach in Last-Mile Logistics",
+   "year": 2025,
+   "venue": "Journal of the Arkansas Academy of Science",
+   "cited_by": 0,
+   "authors": [
+    "Winston J Boston"
+   ],
+   "abstract": "Traditional static pricing models in last-mile delivery platforms often fail to adapt to fluctuating market conditions, leading to driver shortages or inflated operational costs. To address this challenge, we propose a Multi-Objective, Multi-Armed Learning System (MOMAB) for dynamic driver pricing that learns from real-time market feedback. Leveraging a Multi-Armed Bandit (MAB) framework with an epsilon-greedy exploration strategy, the system iteratively adjusts driver incentive multipliers to balance cost efficiency with driver acceptance rates. This adaptive pricing mechanism produces a responsive regionally adaptive pricing structure aligned with current demand across diverse delivery environments, such as those seen in other crowd-sourced platforms like DoorDash or Uber. Due to limited access to proprietary data from Company A, we generated a synthetic dataset to simulate realistic delivery scenarios. This dataset captures key trip-level attributes, including regional conditions, delivery complexity, and fluctuating demand, providing a controlled model development and testing environment. The study involved training a baseline MAB agent with a multi-objective reward function optimized for cost and driver acceptance. Phase 2 extended the model to combine with our Synthetic Data, Environment, and Plotting classes. Performance was assessed through cumulative regret and pull counts, emphasizing maintaining a minimum acceptance rate while minimizing cost. Results demonstrate that the learned policy meets the required driver acceptance threshold while significantly reducing regret compared to a static pricing baseline. Overall, this research delivers a technically grounded, data-driven framework for dynamic pricing in last-mile logistics, offering a scalable solution for improving efficiency, enhancing driver engagement, and maintaining operational cost-effectiveness across on-demand delivery systems.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4413277691",
+   "doi": "https://doi.org/10.1109/access.2025.3599795",
+   "title": "Environment Friendly Ride-Sharing Route Planning via Deep Learning Approaches",
+   "year": 2025,
+   "venue": "IEEE Access",
+   "cited_by": 0,
+   "authors": [
+    "Zikai Hu",
+    "Xiaoping Miao",
+    "Cuicui Zheng",
+    "Hao Wu"
+   ],
+   "abstract": "Ride-sharing platforms face significant supply-demand imbalances, resulting in unsustainable road planning caused by substantial energy waste and environmental pollution. Prevailing repositioning methods based on deep reinforcement learning (DRL) typically assume homogeneous drivers who unconditionally obey dispatch instructions, overlooking their diverse and dynamic cruising preferences, which leads to low instruction acceptance rates, reduced driver satisfaction, and suboptimal matching. Incorporating these personalized preferences is crucial for minimizing idle cruising, enhancing driver retention, and achieving better equilibrium. To address this, we propose E-Plan, a novel driver-centric repositioning framework employing a sequential dual-agent DRL strategy: a Grid Agent optimizes the dispatch sequence of idle vehicles to balance global supply-demand, while a Vehicle Agent generates personalized recommendations for each driver based on their predicted preferences and real-time demand within this sequence. This design efficiently navigates the complex action space while respecting driver autonomy. Evaluated on real-world trajectory data, E-Plan significantly increases driver acceptance rates by 38.07% and boosts overall driver income by 9.97%, demonstrating its effectiveness in promoting sustainable and efficient ride-hailing.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4394989102",
+   "doi": "https://doi.org/10.55041/ijsrem31138",
+   "title": "Unravelling Transportation Trends with Data Engineering and Analytics",
+   "year": 2024,
+   "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+   "cited_by": 0,
+   "authors": [
+    "N Uday Kumar"
+   ],
+   "abstract": "The Unravelling Transportation Trends with Data Engineering and Analytics project delves into the correlation between driver behavior and customer ratings within ride-hailing platforms. Utilizing a dataset akin to Uber's, the study investigates the impact of acceptance rates and cancellation rates on customer satisfaction, aiming to glean valuable business insights for enhancing service quality and fostering business growth. Meticulous data collection and preprocessing ensure data accuracy and reliability, while secure cloud-based storage facilitates efficient data processing. By analyzing driver behavior metrics and customer ratings, the project uncovers pivotal patterns and trends, offering essential guidance for optimizing driver performance. This data-driven approach empowers ride-hailing services to implement targeted strategies for improving service quality, enhancing customer retention, and cultivating a loyal customer base. Keywords—Ride-hailing platforms, Driver behavior, Customer ratings, Data engineering Analytics, Service quality, Customer satisfaction, Data accuracy, Driver performance, optimization",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4382931609",
+   "doi": "https://doi.org/10.5406/19346018.75.2.03",
+   "title": "The Paradox of Steve Coogan: Performing Class in British Film Acting",
+   "year": 2023,
+   "venue": "Journal of Film and Video",
+   "cited_by": 0,
+   "authors": [
+    "Neil Archer"
+   ],
+   "abstract": "“there should be a cull on posh actors.” This is an idea put forward by the English actor Steve Coogan, or to be more accurate, “Steve”: the fictionalized version of himself that he plays in Michael Winterbottom's television series The Trip to Spain (Sky Atlantic 2017). Steve is listing, grudgingly, the number of old Etonians—former pupils of the exclusive and ancient English private school—taking lead roles in British and Hollywood film and television. Steve's list includes actors such as Eddie Redmayne, Damien Lewis, and Tom Hiddleston and could also include, among others, Hugh Laurie and Dominic West. (Another British A-lister, Benedict Cumberbatch, attended Eton's rival school, Harrow.) At a later point in the same series, Steve, speaking on the phone to his agent, rails against the idea that some other actor might take the role in a new film he has written for himself: for example, “Tom Hoddleston [sic]” or, as Steve then puts it, “some other posh twat.” While this outburst is technically coming from Steve, Coogan himself offers similar opinions in his 2015 autobiography, Easily Distracted. Here, one finds frequent references to the types of actors from whom Coogan distinguishes himself and whom he also perceives as having an unfair advantage in the screen-acting marketplace. Early on in his career, Coogan tells us, he came “into contact with an endless stream of people who were uber-confident and educated at Britain's finest universities,” while Coogan himself was a “kid from a Manchester suburb who had failed English O-level not once, but twice” (18). Coogan's self-narrative paints a picture of failed access to prestigious London drama schools such as the Central School of Speech and Drama and the Royal Academy of Dramatic Art, both breeding grounds for future stage and screen stars. Although he secured a place in the theater course at what was then Manchester Polytechnic (now Manchester Metropolitan University), Coogan still claims to have been out of place, given that he did not “know anyone at the BBC,” and adds that he had not “been to fucking finishing school” but was “state-educated” (238–39). Despite this apparent adversity, Coogan has gone on to achieve household-name status in the UK and a degree of international celebrity as a movie actor, starring in films such as Around the World in 80 Days (Frank Coraci, 2004), Tropic Thunder (Ben Stiller, 2008), and, in his recent critically praised turn as Stan Laurel, Stan and Ollie (Jon S. Baird, 20",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4328054427",
+   "doi": "https://doi.org/10.35227/hylr.2023.2.34.1.189",
+   "title": "Transaction Status and Improvement Measures for Taxi Platforms (Calling Services)",
+   "year": 2023,
+   "venue": "Han Yang Law Review",
+   "cited_by": 0,
+   "authors": [
+    "Young Hoa Son"
+   ],
+   "abstract": "In the era of the 4th Industrial Revolution, with the revitalization of smartphones, it has various channels and is facing a new environment where the boundaries between online and offline areas disappear due to the advent of technologies such as sensor-based beacons. The so-called Online to Offline (O2O) industry is growing. O2O refers to a new business model that stimulates consumers’ purchases through marketing that literally connects online and offline to integrate consumption channels. With the growth of the O2O industry, taxi platforms that call taxis through mobile apps are rapidly spreading into daily consumption. The use of taxi applications (taxi platforms) that allow simple taxi calls by entering the departure and destination in advance is also increasing. Instead of catching a taxi with your hands up on the street, calling a taxi with a smartphone taxi calling app has become more familiar. A considerable number of calls are made using Kakao Taxi. Consumers can check real-time calling vehicle information and estimated fees through the taxi platform and use the service through the automatic payment function in the app. Currently, Kakao T, which has the highest market share, has a nationwide taxi driver subscription rate of 92.8% (220,000 out of 240,000), and Kakao T\"s monthly active users (MAU) reached 10.16 million as of August 2021. At a time when the number of taxi calls using Kakao T is increasing, the abuse of the platform monopoly by Kakao, which operates the so-called taxi platform, is often reported in the media. Therefore, it is necessary to accurately understand the specific method of calling and using taxis through Kakao T and the current state of dissatisfaction of consumers who are customers in such use, and to regulate unfair trade practices using so-called platforms. In particular, algorithm information for the call allocation scheme needs to be disclosed. The algorithm information itself is a trade secret of a company, so it is not necessary to disclose all of it, but at least information about the vehicle allocation method should be disclosed. It is a question of whether there is discrimination against allocation by rating or grade. Many taxi drivers recognize that there is discrimination against allotment by rating or grade. Ratings for taxi drivers, or evaluation scores, may be necessary for good service. However, if fairness and objectivity are not guaranteed, discrimination based on the evaluation should also be recognized as",
+   "pull": "recent"
+  }
+ ]
+}

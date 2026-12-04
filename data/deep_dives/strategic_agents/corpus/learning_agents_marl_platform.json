@@ -1,0 +1,1001 @@
+{
+ "theme": "learning_agents_marl_platform",
+ "query": "(\"ride-hailing\" OR \"ride-sharing\" OR taxi OR \"mobility on demand\") AND (\"multi-agent reinforcement learning\" OR \"learning agents\" OR \"no-regret\" OR \"bandit\" OR \"inverse reinforcement learning\" OR \"behavior model\") AND (drivers OR pricing OR dispatch)",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W2998590388",
+   "doi": "https://doi.org/10.1016/j.trc.2019.12.005",
+   "title": "Optimal passenger-seeking policies on E-hailing platforms using Markov decision process and imitation learning",
+   "year": 2019,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 109,
+   "authors": [
+    "Zhenyu Shou",
+    "Xuan Sharon Di",
+    "Jieping Ye",
+    "Hongtu Zhu",
+    "Hua Zhang",
+    "Robert Cornelius Hampshire"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3084423993",
+   "doi": "https://doi.org/10.1109/tmc.2020.3022173",
+   "title": "Joint Charging and Relocation Recommendation for E-Taxi Drivers via Multi-Agent Mean Field Hierarchical Reinforcement Learning",
+   "year": 2020,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "cited_by": 76,
+   "authors": [
+    "Enshu Wang",
+    "Rong Gui Ding",
+    "Zhaoxing Yang",
+    "Haiming Jin",
+    "Chenglin Miao",
+    "Lü Su",
+    "Fan Zhang",
+    "Chunming Qiao"
+   ],
+   "abstract": "Nowadays, most of the taxi drivers have become users of the relocation recommendation service offered by online ride-hailing platforms (e.g., Uber and Didi Chuxing), which could oftentimes lead drivers to places with profitable orders. At the same time, electric taxis (e-taxis) are increasingly adopted and gradually replacing gasoline taxis in today’s public transportation systems due to their environmental-friendly nature. Though effective for traditional gasoline taxis, existing relocation recommendation schemes are rather suboptimal for e-taxi drivers’ user experience. On one hand, the existing schemes take no account of taxis’ refueling decisions, as the refueling durations of gasoline taxis are usually short enough to be ignored. However, the charging duration of the e-taxis spent at charging stations can be as long as hours. Obviously, an e-taxi’s battery could be easily depleted by the continuous relocations suggested by existing schemes, and thus will have to be charged for a long time afterwards, making the e-taxi driver miss numerous order-serving opportunities. On the other hand, charging posts are typically sparsely and unevenly distributed across a city. With no consideration of charging opportunities, existing schemes could probably send an e-taxi to an area with no charging post around, even though its battery is running low. To optimize e-taxi drivers’ user experience, in this paper, we design a jointcharging and relocation recommendation system for e-taxi drivers (CARE). We take the perspective of e-taxi drivers and formulate their decision making as a multi-agent reinforcement learning problem where each e-taxi driver aims to maximize his own cumulative rewards. More specifically, we propose a novelmulti-agent mean field hierarchical reinforcement learning (MFHRL)framework. The hierarchical architecture of MFHRL helps the proposed CARE provide far-sighted charging and relocation recommendations for e-taxi drivers. Besides, we integrate each hierarchical level of MFHRL separately with the mean field approximation to incorporate e-taxis’ mutual influences in decision making. We set up a simulator with one of the largest real-world e-taxi datasets in Shenzhen, China, which contains the GPS trajectory data and transaction data of 3848 e-taxis from June 1st to June 30th, 2017, coupled with 165 charging stations including 317 fast charging posts and 1421 slow charging posts. We adopt this simulator to generate 6 dynamic urban environments, whic",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2945114765",
+   "doi": "https://doi.org/10.1177/0361198119841031",
+   "title": "Fusing Multiple Sources of Data to Understand Ride-Hailing Use",
+   "year": 2019,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 64,
+   "authors": [
+    "Felipe F. Dias",
+    "Patrícia Sauri Lavieri",
+    "Taehooie Kim",
+    "Chandra R. Bhat",
+    "Ram M. Pendyala"
+   ],
+   "abstract": "The rise of ride-hailing services has presented a number of challenges and opportunities in the urban mobility sphere. On the one hand, they allow travelers to summon and pay for a ride through their smartphones while tracking the vehicle’s location. This helps provide mobility for many who are traditionally transportation disadvantaged and not well served by public transit. Given the convenience and pricing of these mobility-on-demand services, their tremendous growth in the past few years is not at all surprising. However, this growth comes with the risk of increased vehicular travel and reduced public transit use, increased congestion, and shifts in mobility patterns which are difficult to predict. Unfortunately, data about ride-hailing service usage are hard to find; service providers typically do not share data and traditional survey data sets include too few trips for these new modes to develop significant behavioral models. As a result, transport planners have been unable to adequately account for these services in their models and forecasting processes. In an effort to better understand the use of these services, this study employs a data fusion process to gain deeper insights about the characteristics of ride-hailing trips and their users. Trip data made publicly available by RideAustin is fused with census and parcel data to infer trip purpose, origin/destination information, and user demographics. The fused data is then used to estimate a model of frequency of ride-hailing trips by multiple purposes.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4283390308",
+   "doi": "https://doi.org/10.1016/j.tre.2022.102780",
+   "title": "Personalized route recommendation for ride-hailing with deep inverse reinforcement learning and real-time traffic conditions",
+   "year": 2022,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 61,
+   "authors": [
+    "Shan Liu",
+    "Hai Jiang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3013077068",
+   "doi": "https://doi.org/10.1145/3360312",
+   "title": "DHPA: Dynamic Human Preference Analytics Framework: A Case Study on Taxi Drivers’ Learning Curve Analysis",
+   "year": 2020,
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "cited_by": 46,
+   "authors": [
+    "Menghai Pan",
+    "Weixiao Huang",
+    "Yanhua Li",
+    "Xun S. Zhou",
+    "Zhenming Liu",
+    "Rui Song",
+    "Hui Dong Lu",
+    "Zhihong Tian"
+   ],
+   "abstract": "Many real-world human behaviors can be modeled and characterized as sequential decision-making processes, such as a taxi driver’s choices of working regions and times. Each driver possesses unique preferences on the sequential choices over time and improves the driver’s working efficiency. Understanding the dynamics of such preferences helps accelerate the learning process of taxi drivers. Prior works on taxi operation management mostly focus on finding optimal driving strategies or routes, lacking in-depth analysis on what the drivers learned during the process and how they affect the performance of the driver. In this work, we make the first attempt to establish Dynamic Human Preference Analytics. We inversely learn the taxi drivers’ preferences from data and characterize the dynamics of such preferences over time. We extract two types of features (i.e., profile features and habit features) to model the decision space of drivers. Then through inverse reinforcement learning, we learn the preferences of drivers with respect to these features. The results illustrate that self-improving drivers tend to keep adjusting their preferences to habit features to increase their earning efficiency while keeping the preferences to profile features invariant. However, experienced drivers have stable preferences over time. The exploring drivers tend to randomly adjust the preferences over time.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2787088871",
+   "doi": "https://doi.org/10.1109/jproc.2018.2790841",
+   "title": "Transactive Control in Smart Cities",
+   "year": 2018,
+   "venue": "Proceedings of the IEEE",
+   "cited_by": 41,
+   "authors": [
+    "Anuradha M. Annaswamy",
+    "Yue Guan",
+    "H. Eric Tseng",
+    "Hao Zhou",
+    "T.T. Huyen Phan",
+    "Diana Yanakiev"
+   ],
+   "abstract": "One of the important goals of a smart city is to increase the quality of urban mobility. This paper will explore the use of dynamic tariffs for this purpose. Transactive control, the concept of feedback through economic transactions, is a promising concept for accomplishing such dynamic tariffs, and is the focus of this paper. Two specific examples of transactive control are considered in this paper, the first of which is the synthesis of dynamic toll prices with the goal of reducing traffic congestion in highways. We examine how a model-based approach can result in optimal toll pricing schemes. Sociotechnical models that combine behavioral models of drivers and traffic flow models, together with real-time traffic information obtained from on-road sensors are used to determine the transactive control strategies. The overall pricing strategy is evaluated using real traffic data from an existing dynamic toll-pricing framework. The second example of transactive control is in the context of Mobility on Demand (MoD), where new modes of transportation other than private and public are being proposed, providing a smorgasbord of options for passengers. We investigate a dynamic routing concept for multipassenger transport, and propose a transactive control strategy to regulate the achievable performance around desired values. Numerical simulations using actual passenger data are carried out to demonstrate the advantages of the proposed concept.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3190405541",
+   "doi": "https://doi.org/10.1109/tits.2021.3096226",
+   "title": "META: A City-Wide Taxi Repositioning Framework Based on Multi-Agent Reinforcement Learning",
+   "year": 2021,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 38,
+   "authors": [
+    "Chenxi Liu",
+    "Chaoxiong Chen",
+    "Chao Chen"
+   ],
+   "abstract": "The popularity of online ride-hailing platforms has made people travel smarter than ever before. But people still frequently encounter the dilemma of “taxi drivers hunt passengers and passengers search for unoccupied taxis”. Many studies try to reposition idle taxis to alleviate such issues by using reinforcement learning based methods, as they are capable of capturing future demand/supply dynamics. However, they either coordinate all city-wide taxis in a centralized manner or treat all taxis in a region homogeneously, resulting in inefficient or inaccurate learning performance. In this paper, we propose a multi-agent reinforcement learning based framework namedMETA(MakETaxiAct differently in each agent) to mitigate the disequilibrium of supply and demand via repositioning taxis at the city scale. We decompose it into two subproblems, i.e., taxi demand/supply determination and taxi dispatching strategy formulation. Two components are wisely built inMETAto address the gap collaboratively, in which each region is regarded as an agent and taxis inside the region can make two different actions. Extensive experiments demonstrate thatMETAoutperforms existing methods.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2993883281",
+   "doi": "https://doi.org/10.2307/40904871",
+   "title": "Workplace Violence and Stress: The Case of Taxi Drivers",
+   "year": 2010,
+   "venue": "Transportation Journal",
+   "cited_by": 36,
+   "authors": [
+    "R. Keith Schwer",
+    "Michael C. Mejza",
+    "Michel Grun-Réhomme"
+   ],
+   "abstract": "As important as the taxi cab industry is to urban transportation systems, the homicide rate among U.S. occupations, measured per hundred thousand workers, is the highest for taxi drivers. Taxi drivers face the likelihood of workplace homicide at four times the rate for police and other law enforcement jobs, which are generally perceived as having high workplace risk. The high rate of workplace violence and stress may reflect asymmetric market conditions. These conditions may reflect power that is the systematic exploitation of the weak (referred to by the roving bandit metaphor in the public choice literature), the presence of asymmetric information between the driver and the passenger, and differing social norms. As such, these asymmetric market conditions offer alternative explanations for the high incidence of violent crimes and stress from possible threats, assaults, and robbery present for taxi drivers. This study reports findings from a survey of 401 taxi drivers in Las Vegas, Nevada, a city for which local transportation services are a relatively large contributor to the local economy, which is heavily dependent on tourism. We describe the patterns of drivers' experiences with occupational violence in terms of abuse, physical assault, robbery, fare evasion, and false allegations. Findings show marked differences between logit equations for native-born and foreign-born drivers (supporting the presence of asymmetry in social norms), statistical significance for a number of information symmetry measures for nativeborn drivers (reflecting correlation with the occurrence of violence), and limited significance for asymmetric measures of power.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4390480742",
+   "doi": "https://doi.org/10.1109/tkde.2023.3348491",
+   "title": "Optimizing Long-Term Efficiency and Fairness in Ride-Hailing Under Budget Constraint via Joint Order Dispatching and Driver Repositioning",
+   "year": 2024,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "cited_by": 35,
+   "authors": [
+    "Jiahui Sun",
+    "Haiming Jin",
+    "Zhaoxing Yang",
+    "Lü Su"
+   ],
+   "abstract": "Ride-hailing platforms (e.g., Uber and Didi Chuxing) have become increasingly popular in recent years. Efficiencyhas always been an important metric for such platforms. However, only focusing on efficiency inevitably ignores thefairnessof driver incomes, which could impair the sustainability of ride-hailing systems. To optimize such two essential objectives,order dispatchinganddriver repositioningplay an important role, as they impact not only the immediate, but also the future order-serving outcomes of drivers. In practice, the platform offers monetary incentives to drivers for completing the repositioning and has a budget for the repositioning cost. Therefore, in this paper, we aim to exploit joint order dispatching and driver repositioning to optimize both long-term efficiency and fairness in ride-hailing under the budget constraint. To this end, we propose JDRCL, a novel multi-agent reinforcement learning framework, which integrates a group-based action representation that copes with the variable action space, and a primal-dual iterative training algorithm to learn a constraint-satisfying policy that maximizes both the worst and the overall incomes of drivers. Furthermore, we prove the asymptotic convergence rate of our training algorithm. Extensive experiments based on three real-world ride-hailing order datasets show that JDRCL outperforms state-of-the-art baselines on both efficiency and fairness.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4406062702",
+   "doi": "https://doi.org/10.1016/j.neucom.2025.129343",
+   "title": "Optimal scheduling of shared autonomous electric vehicles with multi-agent reinforcement learning: A MAPPO-based approach",
+   "year": 2025,
+   "venue": "Neurocomputing",
+   "cited_by": 33,
+   "authors": [
+    "Jingjing Tian",
+    "Hongfei Jia",
+    "Guanfeng Wang",
+    "Qiuyang Huang",
+    "Ruiyi Wu",
+    "Heyao Gao",
+    "Chao Liu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2955052367",
+   "doi": "https://doi.org/10.1177/0361198119853553",
+   "title": "From Traditional to Automated Mobility on Demand: A Comprehensive Framework for Modeling On-Demand Services in SimMobility",
+   "year": 2019,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 33,
+   "authors": [
+    "Bat-hen Nahmias–Biran",
+    "Jimi B. Oke",
+    "Nishant Kumar",
+    "Kakali Basak",
+    "Andrea Araldo",
+    "Ravi Seshadri",
+    "Aditya Prakash",
+    "Carlos Lima Azevedo"
+   ],
+   "abstract": "Mobility on demand (MoD) systems have recently emerged as a promising paradigm for sustainable personal urban mobility in cities. In the context of multi-agent simulation technology, the state-of-the-art lacks a platform that captures the dynamics between decentralized driver decision-making and the centralized coordinated decision-making. This work aims to fill this gap by introducing a comprehensive framework that models various facets of MoD, namely heterogeneous MoD driver decision-making and coordinated fleet management within SimMobility, an agent- and activity-based demand model integrated with a dynamic multi-modal network assignment model. To facilitate such a study, we propose an event-based modeling framework. Behavioral models were estimated to characterize the decision-making of drivers using a GPS dataset from a major MoD fleet operator in Singapore. The proposed framework was designed to accommodate behaviors of multiple on-demand services such as traditional MoD, Lyft-like services, and automated MoD (AMoD) services which interact with traffic simulators and a multi-modal transportation network. We demonstrate the benefits of the proposed framework through a large-scale case study in Singapore comparing the fully decentralized traditional MoD with the future AMoD services in a realistic simulation setting. We found that AMoD results in a more efficient service even with increased demand. Parking strategies and fleet sizes will also have an effect on user satisfaction and network performance.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3100997743",
+   "doi": null,
+   "title": "Multi-Agent Reinforcement Learning for Order-dispatching via Order-Vehicle Distribution Matching",
+   "year": 2019,
+   "venue": "ACM Proceedings",
+   "cited_by": 30,
+   "authors": [
+    "Ming Quan Zhou",
+    "Jin Jiarui",
+    "Weinan Zhang",
+    "Qin Zhi-wei",
+    "Yan Jiao",
+    "Chenxi Wang",
+    "Guobin Wu",
+    "Yong Hai Yu"
+   ],
+   "abstract": "Improving the efficiency of dispatching orders to vehicles is a research hotspot in online ride-hailing systems. Most of the existing solutions for order-dispatching are centralized controlling, which require to consider all possible matches between available orders and vehicles. For large-scale ride-sharing platforms, there are thousands of vehicles and orders to be matched at every second which is of very high computational cost. In this paper, we propose a decentralized execution order-dispatching method based on multi-agent reinforcement learning to address the large-scale order-dispatching problem. Different from the previous cooperative multi-agent reinforcement learning algorithms, in our method, all agents work independently with the guidance from an evaluation of the joint policy since there is no need for communication or explicit cooperation between agents. Furthermore, we use KL-divergence optimization at each time step to speed up the learning process and to balance the vehicles (supply) and orders (demand). Experiments on both the explanatory environment and real-world simulator show that the proposed method outperforms the baselines in terms of accumulated driver income (ADI) and Order Response Rate (ORR) in various traffic environments. Besides, with the support of the online platform of Didi Chuxing, we designed a hybrid system to deploy our model.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3109631476",
+   "doi": "https://doi.org/10.1109/tbdata.2020.3039810",
+   "title": "cGAIL: Conditional Generative Adversarial Imitation Learning—An Application in Taxi Drivers’ Strategy Learning",
+   "year": 2020,
+   "venue": "IEEE Transactions on Big Data",
+   "cited_by": 29,
+   "authors": [
+    "Xin Zhang",
+    "Yanhua Li",
+    "Xun S. Zhou",
+    "Jun Luo"
+   ],
+   "abstract": "Smart passenger-seeking strategies employed by taxi drivers contribute not only to drivers’ incomes, but also higher quality of service passengers received. Therefore, understanding taxi drivers’ behaviors and learning the good passenger-seeking strategies are crucial to boost taxi drivers’ well-being and public transportation quality of service. However, we observe that drivers’ preferences of choosing which area to find the next passenger are diverse and dynamic across locations and drivers. It is hard to learn the location-dependent preferences given the partial data (i.e., an individual driver’s trajectory may not cover all locations). In this article, we make the first attempt to develop conditional generative adversarial imitation learning (cGAIL) model, as a unifying collective inverse reinforcement learning framework that learns the driver’s decision-making preferences and policies by transferring knowledge across taxi driver agents and across locations. Our evaluation results on three months of taxi GPS trajectory data in Shenzhen, China, demonstrate that the driver’s preferences and policies learned from cGAIL are on average 36.2 percent more accurate than those learned from other state-of-the-art baseline approaches.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3031595747",
+   "doi": "https://doi.org/10.1177/2399808320925278",
+   "title": "A LUTI microsimulation framework to evaluate long-term impacts of automated mobility on the choice of housing-mobility bundles",
+   "year": 2020,
+   "venue": "Environment and Planning B Urban Analytics and City Science",
+   "cited_by": 27,
+   "authors": [
+    "Rounaq Basu",
+    "Joseph Ferreira"
+   ],
+   "abstract": "Land use–transportation interaction models can be useful planning support systems to assess the long-term implications of emerging transportation technologies like mobility-on-demand and automated vehicles. We propose an agent-based simulation framework ( SimMobility Long-Term) that uses econometrically robust behavioral models to model the potential impacts of accessibility changes in “car-lite” communities on the choice of housing-mobility bundles. Residential relocation and private mobility holding decisions are jointly considered in a sequential simulation modeling approach. Different types of market responses to the car-lite pilot are modeled through various scenarios via assumptions of changes in model parameters, and compared to a baseline where the car-lite pilot is never implemented. A comparatively vehicle-free study area with a low vacancy rate is chosen to obtain conservative estimates of policy impacts. Our findings indicate that initial awareness of the pilot is quite effective in making the study area more vehicle-free relative to the baseline. However, as market effects start impacting housing prices and bidding results, the vehicle-free gains are significantly reduced due to neighborhood gentrification. In conclusion, we highlight how land use–transportation interaction models can be used to explore market dynamics to see where market pressures matter, along with the need to align car-lite policies with market conditions regarding vacancy and car ownership rates.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2799969917",
+   "doi": "https://doi.org/10.1109/tits.2018.2825654",
+   "title": "A Game Theoretic Solution for the Territory Sharing Problem in Social Taxi Networks",
+   "year": 2018,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 26,
+   "authors": [
+    "Haitham Masaud Amar",
+    "Otman Basir"
+   ],
+   "abstract": "Recent years have witnessed a surge of new methods by which commuters are accessing transportation modals. The use of social taxi networks is one of the most promising door-to-door transportation methods. In social taxi networks, commuters use their smart devices to contact social taxi service providers based on their geographical proximity and the listed fare prices. These taxis can be traditional taxis or privately owned vehicles. However, with the success of this new car hailing mechanism, there is an emergence of a number of problems. One of these problems is the territory allocation problem. i.e., the majority of social taxi drivers choose areas in which the most likely number of customers will be present. Therefore, they negatively impact each other's profit by offering a high supply of services. This paper develops a cooperative territory allocation approach such that, through negotiation between service providers, can reduce the conflict between taxi drivers. Game theory is used to formulate the territory sharing problem, which can be solved using bargaining-based solution model. The solution model is designed to correspond to a no regret game for which the outcome corresponds to a coarse correlated equilibrium. Simulation work results are provided to support the findings in this paper.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3035846111",
+   "doi": "https://doi.org/10.48550/arxiv.2006.10897",
+   "title": "Efficient Ridesharing Dispatch Using Multi-Agent Reinforcement Learning",
+   "year": 2020,
+   "venue": "arXiv",
+   "cited_by": 23,
+   "authors": [
+    "de Lima, Oscar",
+    "Hansal Shah",
+    "Ting-Sheng Chu",
+    "Brian Fogelson"
+   ],
+   "abstract": "With the advent of ride-sharing services, there is a huge increase in the number of people who rely on them for various needs. Most of the earlier approaches tackling this issue required handcrafted functions for estimating travel times and passenger waiting times. Traditional Reinforcement Learning (RL) based methods attempting to solve the ridesharing problem are unable to accurately model the complex environment in which taxis operate. Prior Multi-Agent Deep RL based methods based on Independent DQN (IDQN) learn decentralized value functions prone to instability due to the concurrent learning and exploring of multiple agents. Our proposed method based on QMIX is able to achieve centralized training with decentralized execution. We show that our model performs better than the IDQN baseline on a fixed grid size and is able to generalize well to smaller or larger grid sizes. Also, our algorithm is able to outperform IDQN baseline in the scenario where we have a variable number of passengers and cars in each episode. Code for our paper is publicly available at: https://github.com/UMich-ML-Group/RL-Ridesharing.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4392908308",
+   "doi": "https://doi.org/10.1109/tits.2024.3370820",
+   "title": "A Clustering-Based Multi-Agent Reinforcement Learning Framework for Finer-Grained Taxi Dispatching",
+   "year": 2024,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 21,
+   "authors": [
+    "Taha M. Rajeh",
+    "Zhipeng Luo",
+    "Muhammad Hafeez Javed",
+    "Fares Alhaek",
+    "Tianrui Li"
+   ],
+   "abstract": "The rapid growth of Internet services dramatically drives the development of various intelligent technologies. As an important composition, modern ride-hailing platforms allow citizens to order taxis in a fast, simple, and secure manner. The key to developing a successful ride-hailing system largely depends on efficient fleet management that narrows the demand-supply gap. For this reason, many Deep Reinforcement Learning (DRL) frameworks are becoming increasingly popular for proactive taxi dispatching. However, existing approaches have very coarse formulations and solutions to the dispatching problem, which overly simplify the real situations. To this end, we propose a fine-grained DRL framework for effective taxi dispatching with tractable solutions. Our framework features three components 1) The basic model is a multi-agent DRL that optimizes the standard objectives (i.e., fulfilling the taxi orders). To reduce the status space and environment dynamics, we cluster regions based on their daily moving patterns and allow agents in the same cluster to learn cooperatively by sharing their policies, i.e., learning from like-pattern peers. 2) We further employ a recurrent neural network to forecast the demand and supply, which helps the agents make globally optimal decisions 3) Finally, we design a two-phase central dispatching strategy based on Maximum Network Flow to relocate taxis in fine granularity. We conduct extensive experiments in a realistic environment simulator using a real-world dataset, and the results demonstrate the superior performance of our new framework over existing approaches, promoting the average total order response rate by$2.67\\%$, taxi effort gain by$25.77\\%$, and decreasing the average number of repositions by$2.96\\%$.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4294936110",
+   "doi": "https://doi.org/10.1080/13658816.2022.2119477",
+   "title": "Multi-agent reinforcement learning to unify order-matching and vehicle-repositioning in ride-hailing services",
+   "year": 2022,
+   "venue": "International Journal of Geographical Information Science",
+   "cited_by": 20,
+   "authors": [
+    "Mingyue Xu",
+    "Peng Yue",
+    "Fan Yu",
+    "Can Yang",
+    "Mingda Zhang",
+    "Shangcheng Li",
+    "Hao Li"
+   ],
+   "abstract": "The popularity of ride-hailing platforms has significantly improved travel efficiency by providing convenient and personalized transportation services. Designing an effective ride-hailing service generally needs to address two tasks: order matching that assigns orders to available vehicles and proactive vehicle repositioning that deploys idle vehicles to potentially high-demand regions. Recent studies have intensively utilized deep reinforcement learning to solve the two tasks by learning an optimal dispatching strategy. However, most of them generate actions for the two tasks independently, neglecting the interactions between the two tasks and the communications among multiple drivers. To this end, this paper provides an approach based on multi-agent deep reinforcement learning where the two tasks are modeled as a unified Markov decision process, and the colossal state space and competition among drivers are addressed. Additionally, a modifiable agent-specific state representation is proposed to facilitate knowledge transferring and improve computing efficiency. We evaluate our approach on a public taxi order dataset collected in Chengdu, China, where a variable number of simulated vehicles are tested. Experimental results show that our approach outperforms seven existing baselines, reducing passenger rejection rate, driver idle time and improving total driver income.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3093708874",
+   "doi": "https://doi.org/10.1016/j.tbs.2020.09.008",
+   "title": "Modeling taxi driver search behavior under uncertainty",
+   "year": 2020,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 20,
+   "authors": [
+    "Zhong Zheng",
+    "Soora Rasouli",
+    "Harry J.P. Timmermans"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4402626863",
+   "doi": "https://doi.org/10.1109/tkde.2024.3464563",
+   "title": "Joint Optimization of Pricing, Dispatching and Repositioning in Ride-Hailing With Multiple Models Interplayed Reinforcement Learning",
+   "year": 2024,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "cited_by": 19,
+   "authors": [
+    "Zhongyun Zhang",
+    "Lei Yang",
+    "Jiajun Yao",
+    "Chao Ma",
+    "Jianguo Wang"
+   ],
+   "abstract": "Popular ride-hailing products, such as DiDi, Uber and Lyft, provide people with transportation convenience. Pricing, order dispatching and vehicle repositioning are three tasks with tight correlation and complex interactions in ride-hailing platforms, significantly impacting each other’s decisions and demand distribution or supply distribution. However, no past work considered combining the three tasks to improve platform efficiency. In this paper, we exploit to optimize pricing, dispatching and repositioning strategies simultaneously. Such a new multi-stage decision-making problem is quite challenging because it involves complex coordination and lacks a unified problem model. To address this problem, we propose a novelJoint optimization framework ofPricing,Dispatching andRepositioning (JPDR) integrating contextual bandit and multi-agent deep reinforcement learning. JPDR consists of two components, including a Soft Actor-Critic (SAC)-based centralized policy for dispatching and repositioning and a pricing strategy learned by a multi-armed contextual bandit algorithm based on the feedback from the former. The two components learn in a mutually guided way to achieve joint optimization because their updates are highly interdependent. Based on real-world data, we implement a realistic environment simulator. Extensive experiments conducted on it show our method outperforms state-of-the-art baselines in terms of both gross merchandise volume and success rate.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4385378498",
+   "doi": "https://doi.org/10.1016/j.tre.2023.103232",
+   "title": "AdaBoost-Bagging deep inverse reinforcement learning for autonomous taxi cruising route and speed planning",
+   "year": 2023,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 19,
+   "authors": [
+    "Shan Liu",
+    "Ya Zhang",
+    "Zhengli Wang",
+    "Shiyi Gu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4391669268",
+   "doi": "https://doi.org/10.1016/j.trd.2024.104079",
+   "title": "Understanding the daily operations of electric taxis from macro-patterns to micro-behaviors",
+   "year": 2024,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 16,
+   "authors": [
+    "Haiming Cai",
+    "Jiawei Wang",
+    "Binliang Li",
+    "Jian Wang",
+    "Lijun Sun"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4390598034",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104466",
+   "title": "Anomalous ride-hailing driver detection with deep transfer inverse reinforcement learning",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 15,
+   "authors": [
+    "Shan Liu",
+    "Zhengli Wang",
+    "Ya Zhang",
+    "Hai Yang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2964912293",
+   "doi": "https://doi.org/10.48550/arxiv.1907.13411",
+   "title": "Inverse Reinforcement Learning with Multiple Ranked Experts",
+   "year": 2019,
+   "venue": "arXiv",
+   "cited_by": 12,
+   "authors": [
+    "Pablo Samuel Castro",
+    "Shijian Li",
+    "Daqing Zhang"
+   ],
+   "abstract": "We consider the problem of learning to behave optimally in a Markov Decision Process when a reward function is not specified, but instead we have access to a set of demonstrators of varying performance. We assume the demonstrators are classified into one of k ranks, and use ideas from ordinal regression to find a reward function that maximizes the margin between the different ranks. This approach is based on the idea that agents should not only learn how to behave from experts, but also how not to behave from non-experts. We show there are MDPs where important differences in the reward function would be hidden from existing algorithms by the behaviour of the expert. Our method is particularly useful for problems where we have access to a large set of agent behaviours with varying degrees of expertise (such as through GPS or cellphones). We highlight the differences between our approach and existing methods using a simple grid domain and demonstrate its efficacy on determining passenger-finding strategies for taxi drivers, using a large dataset of GPS trajectories.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4387842353",
+   "doi": "https://doi.org/10.1016/j.asoc.2023.110965",
+   "title": "An three-in-one on-demand ride-hailing prediction model based on multi-agent reinforcement learning",
+   "year": 2023,
+   "venue": "Applied Soft Computing",
+   "cited_by": 11,
+   "authors": [
+    "Shaojie Qiao",
+    "Nan Han",
+    "Jiangtao Huang",
+    "Yuzhong Peng",
+    "Hongguo Cai",
+    "Xiao Qin",
+    "Zhengyi Lei"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4402386246",
+   "doi": "https://doi.org/10.48550/arxiv.2408.05233",
+   "title": "Electric Vehicle User Charging Behavior Analysis Integrating Psychological and Environmental Factors: A Statistical-Driven LLM based Agent Approach",
+   "year": 2024,
+   "venue": "arXiv",
+   "cited_by": 10,
+   "authors": [
+    "Zhang, Chuanlin",
+    "Junkang Feng",
+    "Chenggang Cui",
+    "Lin, Pengfeng",
+    "Chen, Hui",
+    "Xu, Yan",
+    "Ghias, A. M. Y. M.",
+    "Ma, Qianguang"
+   ],
+   "abstract": "With the growing adoption of electric vehicles (EVs), understanding user charging behavior has become critical for grid stability and transportation planning. This study investigates the behavioral heterogeneity of EV taxi drivers by analyzing the interaction between psychological traits and situational triggers within dynamic travel contexts. Leveraging large language models (LLMs) as a core simulation tool, a novel framework with statistical enhancement is developed to replicate and analyze the charging behaviors of taxi drivers. LLMs simulate personalized decision-making processes by leveraging natural language reasoning and role-playing capabilities, accounting for factors such as time sensitivity, price awareness, and range anxiety. Simulation results indicate that the framework reliably reproduces real-world charging behaviors across multiple urban environments. his fidelity arises from integrating statistical priors into the reasoning process, allowing the model to anchor its decisions in empirical behavioral patterns. Further analysis highlights the joint influence of environmental and psychological variables on charging decisions and reveals the heterogeneity of different user groups. The findings provide new insights into EV user behavior, offering a foundation for optimizing charging infrastructure, informing energy policy, and advancing the integration of EV behavioral models into smart transportation and energy management systems.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4396817399",
+   "doi": "https://doi.org/10.1109/access.2024.3399610",
+   "title": "Real-Time Multi-Vehicle Scheduling in Tasks With Dependency Relationships Using Multi-Agent Reinforcement Learning",
+   "year": 2024,
+   "venue": "IEEE Access",
+   "cited_by": 9,
+   "authors": [
+    "Shupei Zhang",
+    "Huapeng Shi",
+    "Wei Zhang",
+    "Ying Pang",
+    "Pengju Sun"
+   ],
+   "abstract": "With the advancement of technology in vehicle-road collaboration and autonomous driving, new commercial applications have surfaced. These include autonomous ride-hailing vehicles and unmanned delivery vehicles. As a result of the challenges presented by commercial applications, dispatching systems are moving towards being maintenance-free, centralized, multitasking, and real-time. Yet, most existing dispatching systems have been designed for single-task purposes and cannot tackle multitasking issues. Moreover, traditional optimization algorithms make it difficult to achieve timeliness in real-time changing traffic conditions. Therefore, this paper innovatively proposes a task allocation method based on Multi-Agent Reinforcement Learning (MARL). Firstly, this study introduces a classification model of task relationships through the binary assumption model of geographical areas and vehicles. Secondly, the study matches the classification model’s task cost state transition process with the Markov Decision Process, constructing a Multi-Agent Reinforcement Learning framework. Finally, the study constructs a simulation environment suitable for reinforcement learning based on Simulation of Urban Mobility (SUMO). Simulation results indicate that the task allocation system based on MARL can effectively improve the system’s overall efficiency by determining the order of task allocation and the matching relationships between tasks.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3170422875",
+   "doi": "https://doi.org/10.48550/arxiv.2105.14422",
+   "title": "Periodic-GP: Learning Periodic World with Gaussian Process Bandits",
+   "year": 2021,
+   "venue": "arXiv",
+   "cited_by": 9,
+   "authors": [
+    "Hengrui Cai",
+    "Zhihao Cen",
+    "Leng, Ling",
+    "Rui Song"
+   ],
+   "abstract": "We consider the sequential decision optimization on the periodic environment, that occurs in a wide variety of real-world applications when the data involves seasonality, such as the daily demand of drivers in ride-sharing and dynamic traffic patterns in transportation. In this work, we focus on learning the stochastic periodic world by leveraging this seasonal law. To deal with the general action space, we use the bandit based on Gaussian process (GP) as the base model due to its flexibility and generality, and propose the Periodic-GP method with a temporal periodic kernel based on the upper confidence bound. Theoretically, we provide a new regret bound of the proposed method, by explicitly characterizing the periodic kernel in the periodic stationary model. Empirically, the proposed algorithm significantly outperforms the existing methods in both synthetic data experiments and a real data application on Madrid traffic pollution.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4401634752",
+   "doi": "https://doi.org/10.1287/trsc.2023.0196",
+   "title": "The Online Shortest Path Problem: Learning Travel Times Using a Multiarmed Bandit Framework",
+   "year": 2024,
+   "venue": "Transportation Science",
+   "cited_by": 8,
+   "authors": [
+    "Tomás Lagos",
+    "Ramón Auad",
+    "Felipe Lagos"
+   ],
+   "abstract": "In the age of e-commerce, logistics companies often operate within extensive road networks without accurate knowledge of travel times for their specific fleet of vehicles. Moreover, millions of dollars are spent on routing services that fail to accurately capture the unique characteristics of the drivers and vehicles of the companies. In this work, we address the challenge faced by a logistic operator with limited travel time information, aiming to find the optimal expected shortest path between origin-destination pairs. We model this problem as an online shortest path problem, common to many last-mile routing settings; given a graph whose arcs’ travel times are stochastic and follow an unknown distribution, the objective is to find a vehicle route of minimum travel time from an origin to a destination. The planner progressively collects travel condition data as drivers complete their routes. Inspired by the combinatorial multiarmed bandit and kriging literature, we propose three methods with distinct features to effectively learn the optimal shortest path, highlighting the practical advantages of incorporating spatial correlation in the learning process. Our approach balances exploration (improving estimates for unexplored arcs) and exploitation (executing the minimum expected time path) using the Thompson sampling algorithm. In each iteration, our algorithm executes the path that minimizes the expected travel time based on data from a posterior distribution of the speeds of the arcs. We conduct a computational study comprising two settings: a set of four artificial instances and a real-life case study. The case study uses empirical data of taxis in the 17-km-radius area of the center of Beijing, encompassing Beijing’s “5th Ring Road.” In both settings, our algorithms demonstrate efficient and effective balancing of the exploration-exploitation trade-off.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4317932974",
+   "doi": "https://doi.org/10.3390/app13031491",
+   "title": "A Preliminary Feasibility Study of Electric Taxi Promotion in Hong Kong—Behavior Modelling of Driving Patterns and Preferences",
+   "year": 2023,
+   "venue": "Applied Sciences",
+   "cited_by": 7,
+   "authors": [
+    "Yang Wu",
+    "Yui‐yip Lau",
+    "Lok Man Wong",
+    "Juai Wu"
+   ],
+   "abstract": "In 2013, the first electric taxis were launched in Hong Kong. In 2021, the HKSAR government announced that no new registration of fuel-propelled private cars, including hybrid vehicles, will be granted by the year 2035. Local public policies have shown a breakthrough milestone in the passenger transport sector and fostered the development of a smart city in Hong Kong as an international metropolis. This paper aims to study the feasibility of gradually introducing electric vehicles (EVs) in the Hong Kong taxi industry in the next decade. In particular, taxi license owners’ intentions of purchasing electric vehicles for operational use and the driving behavior of taxi drivers in Hong Kong are investigated. Multiagent modelling with an integrated behavioral model is then adopted to analyze the survey data collected from 250 taxi drivers in Hong Kong, followed by interviews with industrial experts. The implications for future public policies are then discussed. To achieve emission reduction, the paper suggests a gradual, step-by-step promotion and transfer from conventional taxis to electric taxis in Hong Kong, with consideration of various factors and the interests of different stakeholders in the community.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W7124558565",
+   "doi": "https://doi.org/10.1038/s41598-026-35004-8",
+   "title": "A multi-agent reinforcement learning scheduling algorithm integrating state graph and task graph structural modeling for ride-sharing dispatching",
+   "year": 2026,
+   "venue": "Scientific Reports",
+   "cited_by": 6,
+   "authors": [
+    "Junlin Sha",
+    "Meixia Song",
+    "Guozhu Sui",
+    "Haiyun Sun",
+    "Dongyan Dong"
+   ],
+   "abstract": "Urban-scale ride-hailing dispatch faces critical challenges such as heterogeneous demand density, highly dynamic state transitions, and multi-agent coordination. Traditional rule-based or heuristic matching strategies struggle to maintain efficiency under large-scale spatiotemporal distributions. This paper proposes DualG-MARL, a graph-attentive multi-agent reinforcement learning framework that employs dual-path modeling of vehicle state graphs and task graphs. The framework extracts spatial structural features via multi-order diffusion kernels and introduces a feasibility mask combined with a Top-K filtering mechanism for cross-graph matching, thereby enhancing both decision-making efficiency and assignment quality. Empirical evaluations on real-world order datasets from Manhattan and Queens demonstrate that the proposed method outperforms the current state-of-the-art approach, CoopRide, by reducing the Average Waiting Time (AWT) by 0.27 and 0.35 minutes, increasing the Order Response Rate (ORR) by 2.3% and 2.7%, improving Vehicle Utilization Rate (VUR) by 3.5% and 3.9%, and lowering the Average Detour Ratio (ADR) by 0.05 and 0.06, respectively. These results establish new benchmarks in core dispatching metrics, and show that the proposed method maintains high responsiveness while effectively reducing matching redundancy and idle travel, offering a structure-aware paradigm for large-scale urban mobility systems.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4417288231",
+   "doi": "https://doi.org/10.1016/j.apenergy.2025.127220",
+   "title": "Graph-based multi-agent reinforcement learning with an enriched environment for joint ride-sharing and charging optimization",
+   "year": 2025,
+   "venue": "Applied Energy",
+   "cited_by": 6,
+   "authors": [
+    "Guixiang Yang",
+    "Hao Zhang",
+    "Lin Qiu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4405178997",
+   "doi": "https://doi.org/10.1109/tmc.2024.3514124",
+   "title": "R2Pricing: A MARL-Based Pricing Strategy to Maximize Revenue in MoD Systems With Ridesharing and Repositioning",
+   "year": 2024,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "cited_by": 6,
+   "authors": [
+    "Shuxin Ge",
+    "Xiaobo Zhou",
+    "Tie Qiu"
+   ],
+   "abstract": "Pricing strategy is crucial for improving the revenue of mobility on-demand (MoD) systems by achieving supply-demand equilibrium across different city zones. Modern MoD systems commonly utilize order ridesharing and vehicle repositioning to improve the order completion rate while supporting this equilibrium, thereby improving the revenue. However, most existing pricing strategies overlook the effects of ridesharing and repositioning, resulting in supply-demand mismatch and revenue decline. To fill this gap, we propose a multi-agent reinforcement learning (MARL) based pricing strategy via a mutual attention mechanism, named R2Pricing, where the impact of ridesharing and repositioning is considered. First, we formulate the pricing with ridesharing and repositioning as an optimization problem toward maximum overall revenue. Then, we transform it into a MARL model, where the agent makes coupled decisions about order fare with ridesharing and vehicle income with repositioning for each zone. Next, the agents are clustered based on supply-demand observation and reward to train more efficiently. The pricing messages between agents are generated based on mutual information theory, which is then aggregated with an attention mechanism to estimate the impact of price differences among zones. Finally, simulations based on real-world data are conducted to demonstrate the superiority of R2Pricing over the benchmarks.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4411603919",
+   "doi": "https://doi.org/10.3390/electronics14132562",
+   "title": "Dual-Layer Optimization for Supply–Demand Balance in Urban Taxi Systems: Multi-Agent Reinforcement Learning with Dual-Attention Mechanisms",
+   "year": 2025,
+   "venue": "Electronics",
+   "cited_by": 5,
+   "authors": [
+    "Liping Yan",
+    "Renjie Tang"
+   ],
+   "abstract": "With the rapid growth of urban transportation demand, traditional taxi systems face challenges such as supply–demand imbalances and low dispatch efficiency. These methods, which rely on static data and predefined strategies, struggle to adapt to dynamic traffic environments. To address these issues, this paper proposes a dual-layer Taxi Dispatch and Empty-Vehicle Repositioning (TDEVR) optimization framework based on Multi-Agent Reinforcement Learning (MARL). The framework separates the tasks of taxi matching and repositioning, enabling efficient coordination between the decision-making and execution layers. This design allows for the real-time integration of both global and local supply–demand information, ensuring adaptability to complex urban traffic conditions. A Multi-Agent Dual-Attention Reinforcement Learning (MADARL) algorithm is proposed to enhance decision-making and coordination, combining local and global attention mechanisms to improve local agents’ decision-making while optimizing global resource allocation. Experiments using a real-world New York City taxi dataset show that the TDEVR framework with MADARL leads to an average improvement of 20.63% in the Order Response Rate (ORR), a 15.29 increase in Platform Cumulative Revenue (PCR), and a 22.07 improvement in the Composite Index (CI). These results highlight the significant performance improvements achieved by the proposed framework in dynamic scenarios, demonstrating its ability to efficiently adapt to real-time fluctuations in supply and demand within urban traffic environments.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4412630852",
+   "doi": "https://doi.org/10.1016/j.cie.2025.111419",
+   "title": "Scalable ride-matching and dispatching model for shared autonomous electric vehicles with real-time demand prediction",
+   "year": 2025,
+   "venue": "Computers & Industrial Engineering",
+   "cited_by": 4,
+   "authors": [
+    "Ning Wang",
+    "Kai Shang",
+    "Hangqi Tian",
+    "Yuntao Guo"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W7135377633",
+   "doi": "https://doi.org/10.1016/j.actpsy.2026.106680",
+   "title": "Commuters' acceptance of autonomous taxis: A PLS-SEM case study on sustainable transportation in the Philippines",
+   "year": 2026,
+   "venue": "Acta Psychologica",
+   "cited_by": 3,
+   "authors": [
+    "Teddy I. Javines",
+    "Daniella Phoebe C. Alejandro",
+    "John Matthew S. Elamparo",
+    "Ardvin Kester S. Ong",
+    "Jason Timothy Q. Ragaza",
+    "Ivan Miguel C.Sta. Ana",
+    "John Xavier S Chavez"
+   ],
+   "abstract": "The study explored the factors that influence public acceptance of cyber taxis in the Philippines as a hailing service by focusing on environmental concerns and the need for sustainable urban transportation. The study's structure was based on the Sustainability Theory of Planned Behavior (STPB), examining perception through purposive sampling technique of 401 respondents from the Philippines regarding the implementation of cyber taxis in their daily lives. To examine the factors that affect the Filipino's response to their acceptance, the study analyzed key variables such as Subjective Norm, Perceived Environmental Concern, Attitude, Perceived Economic Concern, Perceived Behavioral Control, Perceived Authority Support, Behavioral Intention, and Acceptance - all of which were seen to be key aspects in understanding the behavioral nature of the Filipino's level of acceptance. The data gathered from respondents were analyzed through SmartPLS version 4 utilizing Partial Least Squares Structural Modeling (PLS-SEM) with Bootstrapping method to identify the connection of significance between the key latent variables. Results showed that behavioral intention strongly predicts cyber taxi acceptance (β: 0.868 ± 0.901 direct effect), while economic concern significantly influences subjective norms (β: 0.479 ± 0.663 total effect) and perceived control (β: 0.380 ± 0.513 total effect). Moreover, attitude (β: 0.474 ± 0.430 direct effect) was found to be the strongest driver of behavioral intention of accepting cyber taxis, as both environmental and economic perceptions were the key influential factors. The paper analyzes the factors that influence Filipinos' acceptance of cyber taxis as a potential public transportation option in the Philippines, utilizing the Sustainability Theory of Planned Behavior model and PLS-SEM to provide a comprehensive understanding of how behavioral constructs mediate and influence acceptance.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W7128068683",
+   "doi": "https://doi.org/10.1007/s13177-026-00629-6",
+   "title": "Ride-Hailing order Dispatching Based on Multi-Agent Reinforcement Learning",
+   "year": 2026,
+   "venue": "International Journal of Intelligent Transportation Systems Research",
+   "cited_by": 3,
+   "authors": [
+    "Li Yang",
+    "Wei Zhong Zhang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4403534224",
+   "doi": "https://doi.org/10.1109/tits.2024.3409744",
+   "title": "Finding a Taxi With Illegal Driver Substitution Activity via Behavior Modelings",
+   "year": 2024,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 3,
+   "authors": [
+    "Junbiao Pang",
+    "Muhammad Ayub Sabir",
+    "Zuyun Wang",
+    "Anjing Hu",
+    "Xue Song Yang",
+    "Haitao Yu",
+    "Qingming Huang"
+   ],
+   "abstract": "In our urban life, Illegal Driver Substitution (IDS) activity for a taxi is a grave unlawful activity in the taxi industry. Currently, the IDS activity is manually supervised by law enforcers, i.e., law enforcers empirically choose a taxi and inspect it. The pressing problem of this scheme is the dilemma between the limited number of law-enforcers and the large volume of taxis. In this paper, we propose a computational method that helps law enforcers efficiently find the taxis which tend to have the IDS activity. Firstly, our method converts the identification of the IDS activity to a supervised learning task. Secondly, two kinds of taxi driver behaviors, i.e., the Sleeping Time and Location (STL) behavior and the Pick-Up (PU) behavior are proposed. Thirdly, the multiple scale pooling on self-similarity is proposed to encode the individual behaviors into the universal features for all taxis. Finally, a Multiple Component-Multiple Instance Learning (MC-MIL) is proposed to handle the deficiency of the behavior features and to align the behavior features, simultaneously. Extensive experiments on a real-world data set shows that the proposed behavior features have a good generalization ability across different classifiers, and the proposed MC-MIL method suppresses the baseline methods.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W7168392202",
+   "doi": "https://doi.org/10.1186/s12544-026-00823-3",
+   "title": "FleetPy: an open source simulator for reproducible research on mobility-on-demand services",
+   "year": 2026,
+   "venue": "European Transport Research Review",
+   "cited_by": 2,
+   "authors": [
+    "Roman Engelhardt",
+    "Florian Dandl",
+    "Arslan Ali Syed",
+    "Chenhao Ding",
+    "Santiago Álvarez-Ossorio Martínez",
+    "Yunfei Zhang",
+    "Hoda Hamdy",
+    "Joel Brodersen"
+   ],
+   "abstract": "Mobility-on-demand (MoD) services have been extensively investigated across multiple research disciplines. For example, transport planners are interested in the impact on mode choice and traffic, while researchers in operations research focus on operational sub-problems such as assignment, pooling, and routing. These differing perspectives lead to varying setups for simulations and dynamic vehicle routing problems. Many developed approaches and algorithms are not open-source, and results are tied to specific problem settings, making fair comparisons difficult. To address this, we developed FleetPy, an agent-based simulator that provides a consistent and modular platform for studying and comparing MoD services. Its modular structure enables exploration of diverse aspects at varying levels of detail. These modules cover a wide range of fleet control tasks—including implementations of vehicle assignment, repositioning, pricing, and charging methods—alongside customer behavior models, network and routing components, and agent interactions. Well-designed interfaces facilitate coupling with established transport simulation frameworks and have been successfully tested in real-world experiments. FleetPy advances reproducible research in three ways: (1) enabling comparison of new algorithms with existing methods under consistent scenarios, (2) providing benchmark input data for Manhattan, Munich, and Chicago, and (3) supporting transport planners in developing MoD case studies with reduced technical effort.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W7134970793",
+   "doi": "https://doi.org/10.1016/j.energy.2026.140715",
+   "title": "Joint taxi dispatch and station pricing optimization: A game-theoretic multi-agent reinforcement learning approach via alternating training",
+   "year": 2026,
+   "venue": "Energy",
+   "cited_by": 2,
+   "authors": [
+    "Guixiang Yang",
+    "H. Zhang",
+    "Lin Qiu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4403159748",
+   "doi": "https://doi.org/10.48550/arxiv.2409.01735",
+   "title": "Multi-objective Bayesian optimization for Likelihood-Free inference in sequential sampling models of decision making",
+   "year": 2025,
+   "venue": "Transactions on machine learning research",
+   "cited_by": 2,
+   "authors": [
+    "David Chen",
+    "Li, Xinwei",
+    "Eui-Jin Kim",
+    "Prateek Bansal",
+    "David John Nott"
+   ],
+   "abstract": "Statistical models are often defined by a generative process for simulating synthetic data, but this can lead to intractable likelihoods. Likelihood free inference (LFI) methods enable Bayesian inference to be performed in this case. Extending a popular approach to simulation-efficient LFI for single-source data, we propose Multi-objective Bayesian Optimization for Likelihood Free Inference (MOBOLFI) to perform LFI using multi-source data. MOBOLFI models a multi-dimensional discrepancy between observed and simulated data, using a separate discrepancy for each data source. The use of a multivariate discrepancy allows for approximations to individual data source likelihoods in addition to the joint likelihood, enabling detection of conflicting information and deeper understanding of the importance of different data sources in estimating individual parameters. The adaptive choice of simulation parameters using multi-objective Bayesian optimization ensures simulation efficient approximation of likelihood components for all data sources. We illustrate our approach in sequential sampling models (SSMs), which are widely used in psychology and consumer-behavior modeling. SSMs are often fitted using multi-source data, such as choice and response time. The advantages of our approach are illustrated in comparison with a single discrepancy for an SSM fitted to data assessing preferences of ride-hailing drivers in Singapore to rent electric vehicles.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4404316905",
+   "doi": "https://doi.org/10.1109/mcs.2024.3467648",
+   "title": "64th IEEE Conference on Decision and Control: CDC 2025 [Conference Reports]",
+   "year": 2024,
+   "venue": "IEEE Control Systems",
+   "cited_by": 2,
+   "authors": [
+    "Anna M. Maddux",
+    "Marko Maljkovic",
+    "Nikolas Geroliminis",
+    "Maryam Kamgarpour"
+   ],
+   "abstract": "We consider the problem of efficiently learning to play single-leader multi-follower Stackelberg games when the leader lacks knowledge of the lower-level game. Such games arise in hierarchical decision-making problems involving self-interested agents. For example, in electric ride-hailing markets, a central authority aims to learn optimal charging prices to shape fleet distributions and charging patterns of ride-hailing companies. Existing works typically apply gradient-based methods to find the leader's optimal strategy. Such methods are impractical as they require that the followers share private utility information with the leader. Instead, we treat the lower-level game as a black box, assuming only that the followers' interactions approximate a Nash equilibrium while the leader observes the realized cost of the resulting approximation. Under kernel-based regularity assumptions on the leader's cost function, we develop a no-regret algorithm that converges to an $ε$-Stackelberg equilibrium in $O(\\sqrt{T})$ rounds. Finally, we validate our approach through a numerical case study on optimal pricing in electric ride-hailing markets.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3157861906",
+   "doi": "https://doi.org/10.7916/d8-qn07-w207",
+   "title": "Harnessing Big Data for the Sharing Economy in Smart Cities",
+   "year": 2021,
+   "venue": null,
+   "cited_by": 2,
+   "authors": [
+    "Shou, Zhenyu"
+   ],
+   "abstract": "Motivated by the imbalance between demand (i.e., passenger requests) and supply (i.e., available vehicles) in the ride-hailing market and severe traffic congestion faced by modern cities, this dissertation aims to improve the efficiency of the sharing economy by building an agent-based methodological framework for optimal decision-making of distributed agents (e.g., autonomous shared vehicles), including passenger-seeking and route choice. Furthermore, noticing that city planners can impact the behavior of agents via some operational measures such as congestion pricing and signal control, this dissertation investigates the overall bilevel problem that involves the decision-making process of both distributed agents (i.e., the lower level) and central city planners (i.e., the upper level). First of all, for the task of passenger-seeking, this dissertation proposes a model-based Markov decision process (MDP) approach to incorporate distinct features of e-hailing drivers. The modified MDP approach is found to outperform the baseline (i.e., the local hotspot strategy) in terms of both the rate of return and the utilization rate. Although the modified MDP approach is set up in the single-agent setting, we extend its applicability to multi-agent scenarios by a dynamic adjustment strategy of the order matching probability which is able to partially capture the competition among agents. Furthermore, noticing that the reward function is commonly assumed as some prior knowledge, this dissertation unveils the underlying reward function of the overall e-hailing driver population (i.e., 44,000 Didi drivers in Beijing) through an inverse reinforcement learning method, which paves the way for future research on discovering the underlying reward mechanism in a complex and dynamic ride-hailing market. To better incorporate the competition among agents, this dissertation develops a model-free mean-field multi-agent actor-critic algorithm for multi-driver passenger-seeking. A bilevel optimization model is then formulated with the upper level as a reward design mechanism and the lower level as a multi-agent system. We use the developed mean field multi-agent actor-critic algorithm to solve for the optimal passenger-seeking policies of distributed agents in the lower level and Bayesian optimization to solve for the optimal control of upper-level city planners. The bilevel optimization model is applied to a real-world large-scale multi-class taxi driver repositioning task with c",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W7154570275",
+   "doi": "https://doi.org/10.1007/s12650-026-01122-8",
+   "title": "Visual analytics for taxi dispatching based on multi-agent reinforcement learning",
+   "year": 2026,
+   "venue": "Journal of Visualization",
+   "cited_by": 1,
+   "authors": [
+    "Huijie Zhang",
+    "Xinru Wang",
+    "Qiushi Xia",
+    "Yiming Lin",
+    "Zhaohan Lv"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7118687859",
+   "doi": "https://doi.org/10.1016/j.ssaho.2025.102414",
+   "title": "Psychological factors in microtransit adoption: Evidence from a stated preference study",
+   "year": 2026,
+   "venue": "Social Sciences & Humanities Open",
+   "cited_by": 1,
+   "authors": [
+    "Mariana Lovato dos Santos",
+    "Ana Margarita Larrañaga",
+    "Giovana Bovo Facchini",
+    "Christine Tessele Nodari",
+    "Fernando Dutra Michel"
+   ],
+   "abstract": "This study investigates the psychological factors influencing the adoption of microtransit services in Porto Alegre, Brazil, using a sequential Integrated Choice and Latent Variable (ICLV) modeling approach grounded in the Theory of Planned Behavior. Based on data from a stated preference and attitudinal survey, the study examines how attitudes, subjective norms, perceived behavioral control, and intention affect mode choice decisions. The confirmatory factor analysis revealed that attitudes toward public transport strongly influence intention, while attitudes toward automobiles, subjective norms, and perceived control showed weaker effects. Results from the ICLV models indicate that intention positively affects the likelihood of choosing collective modes, including the hypothetical microtransit option. Cost, waiting time, in-vehicle time, and walking distance significantly influenced mode choice, with waiting time perceived as the most burdensome factor. Sensitivity analysis and willingness-to-pay estimates demonstrate that users value protection from adverse conditions, particularly rain, when choosing taxis or ride-hailing services but not microtransit, likely due to unfamiliarity with the service. The findings highlight the relevance of incorporating psychological constructs into travel behavior models to design effective policies. The study offers practical insights for developing pricing strategies and attitudinal campaigns to foster sustainable mobility and guide the implementation of microtransit services in Latin American cities.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4416159222",
+   "doi": "https://doi.org/10.48550/arxiv.2511.07225",
+   "title": "Towards Fair and Efficient allocation of Mobility-on-Demand resources through a Karma Economy",
+   "year": 2025,
+   "venue": "arXiv",
+   "cited_by": 1,
+   "authors": [
+    "Matteo Cederle",
+    "Saverio Bolognani",
+    "Gian Antonio Susto"
+   ],
+   "abstract": "Mobility-on-demand systems like ride-hailing have transformed urban transportation, but they have also exacerbated socio-economic inequalities in access to these services, also due to surge pricing strategies. Although several fairness-aware frameworks have been proposed in smart mobility, they often overlook the temporal and situational variability of user urgency that shapes real-world transportation demands. This paper introduces a non-monetary, Karma-based mechanism that models endogenous urgency, allowing user time-sensitivity to evolve in response to system conditions as well as external factors. We develop a theoretical framework maintaining the efficiency and fairness guarantees of classical Karma economies, while accommodating this realistic user behavior modeling. Applied to a simplified simulated mobility-on-demand scenario, we provide a proof-of-concept illustration of the proposed framework, showing that it exhibits promising behavior in terms of system efficiency and equitable resource allocation, while acknowledging that a full treatment of realistic MoD complexity remains an important direction for future work.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4415275348",
+   "doi": "https://doi.org/10.48550/arxiv.2510.13227",
+   "title": "Altruistic Ride Sharing: A Framework for Fair and Sustainable Urban Mobility via Peer-to-Peer Incentives",
+   "year": 2025,
+   "venue": "arXiv",
+   "cited_by": 1,
+   "authors": [
+    "Singh, Divyanshu",
+    "Ashman Mehra",
+    "Makwana, Kavya",
+    "Saha, Snehanshu",
+    "Santonu Sarkar"
+   ],
+   "abstract": "Urban mobility systems face persistent challenges of congestion, underutilized vehicles, and rising emissions driven by private point-to-point commuting. Although ride-sharing platforms exist, their profit-driven incentive structures often fail to align individual participation with broader community benefit. We introduce Altruistic Ride Sharing (ARS), a decentralized peer-to-peer mobility framework in which commuters alternate between driver and rider roles using altruism points, a non-monetary credit mechanism that rewards providing rides and discourages persistent free-riding. To enable scalable coordination among agents, ARS formulates ride-sharing as a multi-agent reinforcement learning problem and introduces ORACLE (One-Network Actor-Critic for Learning in Cooperative Environments), a shared-parameter learning architecture for decentralized rider selection. We evaluate ARS using real-world New York City Taxi and Limousine Commission (TLC) trajectory data under varying agent populations and behavioral dynamics. Across simulations, ARS reduces total travel distance and associated carbon emissions by approximately 20%, reduces urban traffic density by up to 30%, and doubles vehicle utilization relative to no-sharing baselines while maintaining balanced participation across agents. These results demonstrate that altruism-based incentives combined with decentralized learning can provide a scalable and equitable alternative to profit-driven ride-sharing systems.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7235113206",
+   "doi": "https://doi.org/10.20944/preprints202611.1606.v1",
+   "title": "ATLAS Go: Rehearse Before You Ride — A Digital Twin-Driven Multi-Agent Intelligence Framework for Ride-Hailing and Food Delivery",
+   "year": 2026,
+   "venue": "Preprints.org",
+   "cited_by": 0,
+   "authors": [
+    "Basker Palaniswamy",
+    "Paolo Palmieri"
+   ],
+   "abstract": "Every minute, a ride-hailing platform decides which driver to send, what to charge, where idle cars should wait and when a courier should leave for a kitchen—while the software platform underneath must itself reshape to the load. We present ATLAS Go, an open ride-hailing and food-delivery system in which each of these decisions is made by an explicit algorithm, rehearsed before it is executed and checked before anyone sees it. The system is organised in four layers on top of an adaptive platform. The platform chooses every five seconds which software modules run inside a monolith and which run as microservices, by solving a binary integer program (BIP) in three phases—perceive; optimise by exact enumeration (2a) or LP relaxation (2b); round, repair and transition—cutting p99 latency from 129.6 ms to 90.0 ms at 22% lower cost than tuned microservices. Layer 1 (learning) runs on the phone: an LSTM forecasts demand, a policy-gradient agent dispatches rides, two Q-learning agents time couriers and add drivers, and an LSTM+RL loop retrains both models every night but keeps a new model only if it beats the old one on held-out data. Layer 2 (agents) is a digital twin of the city in which a dispatch agent and a pricing agent rehearse their decisions 200 times before acting; trained as actor–critic learners with one shared critic (MAPPO), the dispatch agent's learning signal becomes about 40% less noisy. Layer 3 is the Guardian, a runtime shield that blocks any out-of-bounds decision; it caught 3000 of 3000 injected faults with no false alarm. Layer 4 is the phone itself: riders, drivers and kitchens see explained decisions, and whenever Layer 2 fails or is switched off, every screen falls back to Layer 1. We compare the design with Uber, Ola and FREENOW at feature level. All code, data, tests and 44 teaching experiments are public.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7225409442",
+   "doi": "https://doi.org/10.48550/arxiv.2611.07122",
+   "title": "Regulating Autonomous Mobility-on-Demand Operators with Fixed and Adaptive Penalties: A Multi-Agent Reinforcement Learning Approach",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "authors": [
+    "Korbinian Kügler",
+    "Carolin Schmidt",
+    "Florian Dandl",
+    "Filipe Rodrigues"
+   ],
+   "abstract": "Profit-maximizing Autonomous Mobility-on-Demand (AMoD) operators may exploit consumer surplus through excessive prices and underserve less profitable regions by relocating vehicles away from them. We study how penalty-based regulation of an AMoD operator in a multimodal mobility system can limit surge pricing and improve regional service availability. We model regulation as an outer control loop that acts on a learning-based operator. Static regulation with fixed penalties is formulated as a Markov Decision Process for an operator that jointly controls pricing and rebalancing, and dynamic regulation as a Partially Observable Stochastic Game in which a regulator periodically adjusts region-specific penalties in closed loop. Operator and regulator policies are learned with graph-based multi-agent reinforcement learning. In experiments with real-world Manhattan data, fixed surge pricing penalties reduce the share of travelers facing excessive prices from 22% to 1%. For regional service availability, dynamic regulation improves the regulator's reward by up to 15.6% over fixed penalties of equal mean intensity. The gains in service availability are strongest when spare fleet capacity exists, whereas service deficits persist in peak periods with highly utilized fleets. The learned regulator policy responds by reducing penalties where limited fleet capacity restricts compliance. The results identify trade-offs between regulatory targets, operator profitability, and traveler utility.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7212127705",
+   "doi": "https://doi.org/10.48550/arxiv.2609.09685",
+   "title": "ALIGN-HOLD: Experience Alignment for Real-Time Hold Control in Large-Scale Ride-Hailing Matching at DiDi",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "authors": [
+    "Zuhao Zhang",
+    "Xu Liu",
+    "Kai Wan",
+    "Zihao Lu",
+    "Li Ma",
+    "Shuai Li"
+   ],
+   "abstract": "Real-time hold control is a high-leverage mechanism in large-scale ride-hailing systems: by selectively deferring driver-order pairs, the platform can wait for better matching opportunities and improve end-to-end passenger-driver experience. Existing production systems such as EXHOLD learn bandit-based hold policies from handcrafted combinations of trip completion, cancellations, waiting time, and driver effort. However, designing such rewards becomes increasingly difficult as marketplace preferences are heterogeneous and observed passenger-driver behavior can be sparse, noisy, and affected by dynamic supply-demand conditions. We present ALIGN-HOLD, a production-scale experience alignment framework that learns hold policy from implicit marketplace preferences. ALIGN-HOLD constructs complementary preference pairs from order trajectories, driver trajectories, and contemporaneous local matching graphs, and trains an experience Reward Model (RM) using balanced multi-view sampling and model-adaptive hard preference sampling. During simulator-based policy learning, the frozen RM provides a dense, context-dependent reward and supports label-free filtering of low-identifiability interactions whose behavioral feedback is difficult to attribute to matching quality. We deploy ALIGN-HOLD on DiDi's ride-hailing platform and evaluate it in a 28-day randomized A/B experiment, covering approximately 100,000 passenger requests per day. Compared with the deployed production policy, ALIGN-HOLD achieves statistically significant improvements in trip completion rate and driver income, while significantly reducing passenger cancellations before and after driver acceptance. Complementary ablations, RM diagnostics, and behavioral analyses validate the contributions of the proposed components. ALIGN-HOLD has been fully ramped up and is currently serving DiDi's Brazil marketplace.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7207684218",
+   "doi": "https://doi.org/10.48550/arxiv.2609.02250",
+   "title": "RideSkill: A Hierarchical Algorithm for Generalized Ride Sharing with LLM-Driven Automatic Evolution",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "authors": [
+    "Zijian Zhao",
+    "Sen Li",
+    "Xialiang Tong",
+    "Mingxuan Yuan"
+   ],
+   "abstract": "Ride-sharing, which allows multiple passengers with different origin-destination (OD) pairs to share a single vehicle, is a challenging operational problem, as it requires orders with different OD pairs to be efficiently bundled and assigned to vehicles under uncertain and varying scenarios. Although multi-agent reinforcement learning (MARL) solutions have achieved promising performance, they suffer from limited generalization (adapting to different environmental scenarios), low transferability (adapting to different platform objectives), and training difficulties in large-scale systems, such as the curse of dimensionality. Recently, motivated by the scaling of large language models (LLMs), several works have incorporated LLMs into ride-hailing systems, either by employing LLMs directly as decision-making agents or using them for automatic algorithm design. However, none of these approaches support vehicle sharing, which complicates the problem by expanding both the state and action spaces exponentially. Moreover, most of them require frequent LLM calls at inference time, making them infeasible for real-time deployment. To address these issues, we propose RideSkill, a hierarchical method for ride-sharing that leverages LLM-assisted automatic algorithmic design. RideSkill consists of a combiner that assigns appropriate skills to each vehicle from a learned skill repository, enabling adaptive dispatch under varying scenarios and objectives, and a repositioner that sequentially relocates idle vehicles to emerging regions, avoiding conflicts among vehicles. Crucially, the skill repository, combiner, and repositioner are all trained by an LLM-based automatic evolutionary method, eliminating the need for LLM calls during deployment and thus ensuring high real-time performance.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7203496711",
+   "doi": "https://doi.org/10.70917/ijcisim-2026-4650",
+   "title": "Hybrid Deep Learning and Machine Learning Framework for Intelligent Travel Demand Forecasting",
+   "year": 2026,
+   "venue": "International Journal of Computer Information Systems and Industrial Management Applications",
+   "cited_by": 0,
+   "authors": [
+    "Santosh Kumar Sharma",
+    "Satish Chander",
+    "Piyush Gupta"
+   ],
+   "abstract": "Almost all operations of a smart transportation or tourism platform are based on reliable travel demand forecasts, including fleet allocation and dynamic pricing. The information that is now at hand to do the task, trip records, accommodation logs, demographic surveys, are large and heterogeneous, a combination of spatial structure and long-range temporal dependence with sequential behavior and tabular properties that cannot be handled by any single model family. In this paper, an intelligent framework is developed as a hybrid one, where four complementary learners are used to operate in parallel: a spatio-temporal graph neural network (ST-GNN) to represent dependencies between travel zones, a Transformer to represent long-horizon temporal patterns, an LSTM to represent sequential mobility dynamics, and an XGBoost to represent structured demographic and cost characteristics. A stacked meta-learner amalgamates the four branch predictions, and a Q-learning agent transforms predictions into adaptive transport and accommodation suggestions with a reward based on satisfaction-minus-cost. The fused model, tested on the New York City TLC taxi-trip corpus with demographic information, achieves lower RMSE than either ARIMA (0.214) or the best single learner (0.169) and higher R² (0.91), and the policy recommendation policy converges in about 300 episodes. In addition to accuracy, the framework provides a formal fusion architecture, a full algorithmic specification, and a statistical validation protocol, and provides a scalable and interpretable platform to intelligent mobility analytics.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7168633992",
+   "doi": "https://doi.org/10.1016/j.trc.2026.105866",
+   "title": "The paradox of fairness: Bandit-based dynamic pricing with endogenous fairness concerns in ride-hailing platforms",
+   "year": 2026,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 0,
+   "authors": [
+    "Jinshu Cai",
+    "Sisi Jian"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7164134731",
+   "doi": "https://doi.org/10.21203/rs.3.rs-9777633/v1",
+   "title": "CA2-MARL: A Multi-Agent Fairness-Aware Order Dispatching System with LLM-Guided Policy and Competitive Attention",
+   "year": 2026,
+   "venue": "Research Square",
+   "cited_by": 0,
+   "authors": [
+    "Jinhuan Dong",
+    "Xiaohui Huang",
+    "Nan Jiang",
+    "Xuebo Cheng"
+   ],
+   "abstract": "In recent years, the proliferation of ride-hailing platforms such as Uber and Didi Chuxing has profoundly transformed urban mobility. While efficiency remains a core operational metric for these platforms, an exclusive focus on this metric risks neglecting fairness in driver and passenger experiences, potentially undermining the long-term sustainability of the ride-hailing ecosystem. Achieving order dispatch that synergistically optimizes fairness and efficiency under dynamic supply-demand conditions continues to present significant challenges. To address these issues, this paper proposes Competitive Attention-Augmented Multi-Agent Reinforcement Learning (CA2-MARL), a human-centric ride-hailing dispatching system that integrates a large language model (LLM) with an attention-driven actor network and a dual-critic architecture. The framework leverages the high-level task-planning capability of the LLM to significantly enhance the policy-learning process of multi-agent systems. Furthermore, a competition-aware attention matching module is designed to operate in tandem with a dynamic actor network for real-time policy optimization, while the dual-critic network continuously evaluates system efficiency and preference-related costs. Experiments on two real-world ride-hailing datasets demonstrate that CA2-MARL outperforms existing baselines across key performance indicators, including system efficiency, passenger fairness, and driver preference satisfaction.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7161560478",
+   "doi": "https://doi.org/10.1016/j.trb.2026.103491",
+   "title": "Spatial Markov equilibrium models for taxi services: driver decision, search friction, and locational pricing",
+   "year": 2026,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 0,
+   "authors": [
+    "Yanchao Liu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7118507654",
+   "doi": "https://doi.org/10.48550/arxiv.2601.00607",
+   "title": "Traffic-Aware Optimal Taxi Placement Using Graph Neural Network-Based Reinforcement Learning",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "authors": [
+    "Sonia Khetarpaul",
+    "P Y Sharan"
+   ],
+   "abstract": "In the context of smart city transportation, efficient matching of taxi supply with passenger demand requires real-time integration of urban traffic network data and mobility patterns. Conventional taxi hotspot prediction models often rely solely on historical demand, overlooking dynamic influences such as traffic congestion, road incidents, and public events. This paper presents a traffic-aware, graph-based reinforcement learning (RL) framework for optimal taxi placement in metropolitan environments. The urban road network is modeled as a graph where intersections represent nodes, road segments serve as edges, and node attributes capture historical demand, event proximity, and real-time congestion scores obtained from live traffic APIs. Graph Neural Network (GNN) embeddings are employed to encode spatial-temporal dependencies within the traffic network, which are then used by a Q-learning agent to recommend optimal taxi hotspots. The reward mechanism jointly optimizes passenger waiting time, driver travel distance, and congestion avoidance. Experiments on a simulated Delhi taxi dataset, generated using real geospatial boundaries and historic ride-hailing request patterns, demonstrate that the proposed model reduced passenger waiting time by about 56% and reduced travel distance by 38% compared to baseline stochastic selection. The proposed approach is adaptable to multi-modal transport systems and can be integrated into smart city platforms for real-time urban mobility optimization.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7123337358",
+   "doi": "https://doi.org/10.1109/tase.2026.3651287",
+   "title": "Safe and Scalable Multi-Agent Optimization for Autonomous Electric Taxi Dispatching via a Two-Stage Reinforcement Learning Framework",
+   "year": 2026,
+   "venue": "IEEE Transactions on Automation Science and Engineering",
+   "cited_by": 0,
+   "authors": [
+    "Meng Zhao",
+    "Yanbin Zou",
+    "J. H. Wang",
+    "Donghe Li",
+    "Qingyu Yang"
+   ],
+   "abstract": "The widespread deployment of Autonomous Electric Taxis (AETs) in smart cities introduces critical challenges in large-scale dispatching and charging coordination under energy and operational constraints. Traditional Multi-Agent Reinforcement Learning (MARL) approaches often struggle to ensure both policy feasibility and system scalability in such complex, dynamic environments. In this paper, we propose a safe and scalable two-stage MARL framework for AET dispatching optimization. The proposed method, named Filter-to-Optimization Pipeline (FTOP), decouples constraint handling from reward maximization through a hierarchical architecture. In the first stage, an Action Classification-based Action Filter (ACAF) employs value decomposition to eliminate infeasible actions, enforcing energy and conflict constraints. In the second stage, a Utility-Prioritized Maximization Policy (UPMP) performs a model-based search within the filtered feasible space to optimize system-level utility. Extensive simulations demonstrate that FTOP achieves significant improvements in total fleet revenue, constraint satisfaction, and scalability across varying urban scenarios. These results highlight the potential of decomposed MARL strategies in solving large-scale, safety-critical optimization problems in autonomous transportation systems.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7213433736",
+   "doi": "https://doi.org/10.2139/ssrn.7472544",
+   "title": "Learning to Price and Pool: Reinforcement Learning for Joint Pricing and Solo-Pooled Driver Assignment in Ride-hailing Systems",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 0,
+   "authors": [
+    "Tao Peng",
+    "Jie Gao",
+    "Oded Cats"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7214951180",
+   "doi": "https://doi.org/10.2139/ssrn.7540818",
+   "title": "A Multi-Agent Reinforcement Learning Framework for Dynamic Ridesharing Matching",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 0,
+   "authors": [
+    "Elizabeth Crooner",
+    "Vikash Kumar"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4417288479",
+   "doi": "https://doi.org/10.48550/arxiv.2511.17915",
+   "title": "DISPATCH -- Decentralized Informed Spatial Planning and Assignment of Tasks for Cooperative Heterogeneous Agents",
+   "year": 2025,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "authors": [
+    "Yao Liu",
+    "Sampad Mohanty",
+    "Elizabeth Ondula",
+    "Bhaskar Krishnamachari"
+   ],
+   "abstract": "Spatial task allocation in systems such as multi-robot delivery or ride-sharing requires balancing efficiency with fair service across tasks. Greedy assignment policies that match each agent to its highest-preference or lowest-cost task can maximize efficiency but often create inequities: some tasks receive disproportionately favorable service (e.g., shorter delays or better matches), while others face long waits or poor allocations. We study fairness in heterogeneous multi-agent systems where tasks vary in preference alignment and urgency. Most existing approaches either assume centralized coordination or largely ignore fairness under partial observability. Distinct from this prior work, we establish a connection between the Eisenberg-Gale (EG) equilibrium convex program and decentralized, partially observable multi-agent learning. Building on this connection, we develop two equilibrium-informed algorithms that integrate fairness and efficiency: (i) a multi-agent reinforcement learning (MARL) framework, EG-MARL, whose training is guided by a centralized EG equilibrium assignment algorithm; and (ii) a stochastic online optimization mechanism that performs guided exploration and subset-based fair assignment as tasks are discovered. We evaluate on Multi-Agent Particle Environment (MPE) simulations across varying team sizes against centralized EG, Hungarian, and Min-Max distance baselines, and also present a Webots-based warehouse proof-of-concept with heterogeneous robots. Both methods preserve the fairness-efficiency balance of the EG solution under partial observability, with EG-MARL achieving near-centralized coordination and reduced travel distances, and the online mechanism enabling real-time allocation with competitive fairness.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7220038956",
+   "doi": null,
+   "title": "DYNAMIC PRICING OF RIDE-HAILING DURING RAMADAN: A REINFORCEMENT LEARNING AGENT",
+   "year": 2024,
+   "venue": "The Management Science letter",
+   "cited_by": 0,
+   "authors": [
+    "Basheer Durani",
+    "Asim Shah"
+   ],
+   "abstract": "The following document is a study for a way to change rate setting for a single system. The spread of ride-hailing apps is influenced by a few factors like the number of car owners in the city that lend their vehicle to ride-hailing drivers, and the number of people living in dense cities during peak hours. During the Islamic holiday, Ramadan, a time of give treatment, they tend to eat at night and restaurants start to quickly fill to capacity. Pricing in the real-world changes how much something costs depending on the located situations. To determine the most efficient way to operate a business, a simulated environment will be created for an agent to be trained according to how much revenue it can generate preceded by how minimize the customer's dissatisfaction is. Study participants found a way to generate the highest profit and a greater service rate thanks to multitasking. The investigation into transportation economics further clarifies what is clear about the effect of digital advances on traditional travel methods and could be helpful to all who use it or deal with it. Keywords: dynamic pricing, reinforcement learning, ride-hailing, Ramadan, demand management, transportation economics, AI in mobility",
+   "pull": "recent"
+  }
+ ]
+}
