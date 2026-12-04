@@ -27,12 +27,13 @@ Reading the five clusters side by side, most open problems trace back to three s
    observed data exist, they often disagree with the simulations.
 2. **Models assume fixed people.** Most algorithms and many policy analyses treat driver supply, rider
    demand and driver behaviour as given. Drivers choose when to work, where to wait and which trips to
-   accept; riders switch modes; markets re-equilibrate within weeks (Hall et al., 2023; W4322488088).
+   accept; riders switch modes. After a fare increase, driver hourly earnings returned to their earlier
+   level within about two months (Hall et al., 2023; W4322488088, NBER working paper).
    Gains computed without this adjustment are often overstated or reversed.
 3. **The data belong to the platforms.** Field evidence on algorithms comes almost entirely from studies
-   run by or with one platform (DiDi-related work such as Qin et al., 2020; W3087809036). The best welfare
-   estimates use variation that the platform controls (Castillo, 2025; W4414151078). Earnings, safety and
-   fairness claims cannot be checked independently.
+   run by or with one platform (DiDi-related work such as Qin et al., 2020; W3087809036). The strongest
+   welfare estimates use data supplied by, or co-authored with, platforms (e.g. Castillo, 2025;
+   W4414151078). Earnings, safety and fairness claims cannot be checked independently.
 
 The nine problems below are where these root causes do the most damage.
 
@@ -42,6 +43,10 @@ The nine problems below are where these root causes do the most damage.
 
 Ranking reflects (a) how many clusters the problem appears in, (b) the stakes for policy and practice now,
 and (c) whether progress would unlock other problems. The ranking is a judgement, not a measurement.
+Problems 6 and 7 rank above 8 and 9, which span more clusters, because large deployment and
+electrification decisions are being made now. Every one of the 37 cluster problems is mapped to at least
+one problem below. Several appear as targets inside a broader problem rather than on their own:
+operations P3, P4 and P5; fleets P5; urban P5.
 
 ### 1. Validating simulation against reality: an evaluation science for mobility systems
 
@@ -50,11 +55,15 @@ and (c) whether progress would unlock other problems. The ranking is a judgement
   baselines, so results are not comparable and cannot be falsified.
 - **Evidence.**
   - Simulator authors themselves say there is no fair public platform (Feng et al., 2024; W4403600382).
-  - Published shared-AV studies report 2.8 to 11 private cars replaced per shared vehicle and VMT changes
-    of +8% to +29% (e.g. Fagnant & Kockelman, 2014; W1555872275). These figures still inform licensing
-    debates.
-  - Simulated pooling promises large VMT savings, but observed Uber/Lyft operation with pooling still left
-    ride-hail VMT 97–157% above riders' previous modes (Schaller, 2021; W3120008363).
+  - Published shared-AV simulations report 2.8 to 11 vehicles replaced per shared AV. The baseline
+    differs between studies: carsharing vehicles at the low end (Dandl & Bogenberger, 2018; W2886813916),
+    conventional vehicles at the high end (Fagnant & Kockelman, 2014; W1555872275; abstract read from the
+    authors' preprint). VMT changes range from +8% to +29%, with the top figure from a zero-wait scenario
+    for Melbourne (Dia & Javanshour, 2017; W2616803378). Cities still quote such ratios when licensing
+    robotaxi fleets (fleets P1).
+  - Simulated pooling promises large VMT savings. In five US markets, ride-hail with pre-pandemic pooling
+    levels still produced 97–157% more VMT than riders' previous modes (Schaller, 2021; W3120008363).
+    Once users can choose, pooling needs large discounts to attract riders (operations P4).
   - Within the learning-for-dispatch literature, results conflict across papers because baselines and
     simulators differ (operations §4).
   - Interference-robust experiment designs exist (Bojinov et al., 2022; W4307794299) but are not
@@ -64,7 +73,8 @@ and (c) whether progress would unlock other problems. The ranking is a judgement
 - **Concrete targets.**
   - Calibration protocols that report behavioural fit (acceptance, cancellation, repositioning), not just
     aggregate KPIs.
-  - A score for simulators based on whether they rank policies the same way later field tests did.
+  - (Speculative) A score for simulators based on whether they rank policies the same way later field
+    tests did.
   - An open benchmark with fixed data, behavioural models, simple baselines and bounds.
 - **Size.** Grand challenge, but single components (calibration method, benchmark, retrospective
   validation of one SAV study against observed robotaxi data) are thesis-sized.
@@ -75,19 +85,29 @@ and (c) whether progress would unlock other problems. The ranking is a judgement
   when drivers and riders respond strategically and learn over time, with guarantees rather than only
   simulation results.
 - **Evidence.**
-  - Joint pricing and matching models exist (Feng, Niazadeh & Saberi, 2023; W4315780632; Lai & Li, 2023;
-    W4389987707), and wild-goose-chase equilibria are now well understood in theory (Castillo, Knoepfle &
-    Weyl, 2024; W4402456054). But dispatch algorithms mostly assume compliant drivers.
-  - Drivers have been documented coordinating log-offs to trigger surge pricing (economics P7). Fairness
-    algorithms are tested with fixed supply and demand (labor P3).
-  - Empirical matching functions and the dynamics in and out of wild-goose-chase states are almost
-    unmeasured (economics P4).
+  - Joint models exist:
+    - two-stage stochastic matching and pricing (Feng, Niazadeh & Saberi, 2023; W4315780632)
+    - spatiotemporal pricing with fleet rebalancing for autonomous fleets, which assumes compliant
+      vehicles (Lai & Li, 2023; W4389987707)
+    - wild-goose-chase equilibria, now well understood in theory (Castillo, Knoepfle & Weyl, 2024;
+      W4402456054)
+
+    But dispatch algorithms mostly assume compliant drivers.
+  - Theory shows drivers could coordinate log-offs to trigger surge pricing (Tripathy et al., 2022;
+    W4220935623). There is no field evidence on how often this happens (economics P7).
+  - Fairness algorithms are tested with fixed supply and demand (labor P3).
+  - Matching functions have been estimated for taxis (Fréchette, Lizzeri & Salz, 2019; W3122559771). For
+    ride-hailing, and for the dynamics in and out of wild-goose-chase states, they are rarely measured
+    (economics P4).
 - **Why it is big.** It links operations P2, P3, P7; economics P4, P6, P7; labor P3. It is the main
   reason gains measured offline do not transfer.
 - **Concrete targets.**
   - Mechanism-design or game-theoretic dispatch whose incentive compatibility can be checked.
   - Mean-field and learning-in-games models of driver repositioning.
-  - Robustness under non-stationarity: events, disruptions and new cities (operations P3).
+  - Robustness under non-stationarity: events, disruptions, new cities and changes in fleet composition
+    (operations P3).
+  - Pooling designs in which rider acceptance, price and detour guarantees are modelled explicitly and
+    validated against revealed choices (operations P4).
 - **Size.** Multi-group programme; individual components are PhD-sized.
 
 ### 3. Who gains? Welfare and incidence measured independently of platforms
@@ -103,6 +123,8 @@ and (c) whether progress would unlock other problems. The ranking is a judgement
     largely unmeasured (urban P7; economics P5).
 - **Why it is big.** It underlies every pay-floor, commission and pricing debate, and every regulator's
   attempt to audit platform claims.
+- **Boundary with problem 5.** Problem 3 is about measurement: building the data and methods to say who
+  gains. Problem 5 is about evaluating and designing specific policies, and it uses those measurements.
 - **Concrete targets.**
   - Driver-side data donation or worker-collected panels.
   - Public trip-level disclosures used with structural models.
@@ -115,16 +137,18 @@ and (c) whether progress would unlock other problems. The ranking is a judgement
   kilometres, congestion, transit ridership and road deaths, and explain why existing studies disagree on
   the sign.
 - **Evidence.**
-  - Congestion: in San Francisco, most of the 2010–2016 growth in vehicle hours of delay is attributed to
-    TNCs: +62% observed against +22% in a no-TNC counterfactual (Erhardt et al., 2019; W2944707720). Other work finds increases in compact areas and possible decreases in
-    sprawling ones (urban §4).
+  - Congestion, San Francisco: most of the 2010–2016 growth in vehicle hours of delay is attributed to
+    TNCs: +62% observed against +22% in a no-TNC counterfactual (Erhardt et al., 2019; W2944707720). The
+    scraped data behind this study can no longer be collected.
+  - Congestion, other settings: increases in compact areas and possible decreases in sprawling ones
+    (urban §4).
   - Transit:
     - average complementarity (Hall, Palsson & Price, 2018; W2747193592)
     - substitution (Erhardt et al., 2021; W3135286377)
     - falling bus use while commuter rail rises (Babar & Burtch, 2020; W3122906089)
     - no average effect (Ward et al., 2021; W3120425722)
   - Car ownership: a decrease at state level (Ward et al., 2019; W2979845081) and an increase at
-    urban-area level (Ward et al., 2021; W3120425722), from the same group.
+    urban-area level (Ward et al., 2021; W3120425722), from overlapping authors using similar methods.
   - Road safety: fatal-crash estimates after Uber entry range from negative to zero to positive (labor P4).
 - **Why it is big.** Cities are setting caps, charges and transit budgets on the basis of these numbers.
   It links urban P1–P3 and labor P4.
@@ -133,6 +157,9 @@ and (c) whether progress would unlock other problems. The ranking is a judgement
     service level, market maturity.
   - Models that include deadheading, induced trips and background-traffic response.
   - Long-run (5–15 year) land-use and car-ownership effects.
+  - Causal field evaluation of transit integration (microtransit, feeders, route replacement, MaaS
+    bundles): under which network, density and fare conditions it raises total transit use at an
+    acceptable subsidy per rider (urban P5).
 - **Size.** Multi-group programme.
 
 ### 5. Regulation in equilibrium: pay floors, classification, caps, charges and competition
@@ -147,7 +174,7 @@ and (c) whether progress would unlock other problems. The ranking is a judgement
   - Reclassification as employees in Berlin, Lisbon and Paris produced "bogus employment" (Niebler et
     al., 2023; W4367693939).
   - NYC's 2019 Manhattan surcharge cut trips by about 11% with little change in speed (Li & Vignon, 2024;
-    W4403082945; figures from an institutional summary).
+    W4403082945; figures from the authors' institutional press release, not checked against the paper).
   - Each extra operator in a city may add up to 67% more circulating vehicles (Kondor et al., 2022;
     W4220668137), while mergers raise prices (Rosaia, 2025; W7105856384).
   - The economics review found no peer-reviewed causal study of an actual minimum-pay standard (NYC or
@@ -169,9 +196,10 @@ and (c) whether progress would unlock other problems. The ranking is a judgement
   independently of operators.
 - **Evidence.**
   - Mixed-fleet control and regulation models are only now appearing (Ao et al., 2024; W4391018712;
-    W4401104013).
-  - The only peer-reviewed robotaxi safety studies are written by the operator (Kusano et al., 2024;
-    W4403978380; 2025; W4410430116).
+    W4401104013; both cited from titles and secondary summaries only).
+  - The best peer-reviewed crash-rate evidence is written by the operator and covers essentially one
+    operator, Waymo (Kusano et al., 2024; W4403978380; 2025; W4410430116). Single severe incidents can
+    halt an operator (Koopman, 2024; W4399882581).
   - Methods for rare, severe events and second-order effects (blocking emergency vehicles) are missing
     (fleets P2).
 - **Why it is big.** Robotaxis are scaling in several cities now. It links fleets P2, P3; labor P7;
@@ -191,9 +219,11 @@ and (c) whether progress would unlock other problems. The ranking is a judgement
   - Ride-hailing EVs draw on fast chargers at about three times the per-vehicle rate of private EVs. US
     national estimates range from 18,600 to 41,300 fast-charging ports depending on assumptions (Moniot,
     Ge & Wood, 2022; W4213196920).
-  - Infrastructure-planning results, such as the 11.7–17.5% profit gain from planning charging and
-    battery-swapping stations together in Manhattan (Lai & Li, 2024; W4393862100), assume an operator
-    that controls charging. Drivers who decide for themselves are rarely modelled (fleets P4, P6).
+  - Planning charging and battery-swapping stations together beats single-technology networks by
+    11.7–17.5% in profit for Manhattan (Lai & Li, 2024; W4393862100; abstract read from the arXiv
+    version).
+  - Much of the coordination literature assumes an operator that controls charging (fleets P4, P6);
+    drivers who decide for themselves are rarely modelled.
   - Greenhouse-gas savings depend on the energy mix (Zhang et al., 2024; W4403192793).
   - Electrification can add local pollutants and extra trips to chargers (urban §4).
 - **Why it is big.** Electrification mandates for ride-hailing fleets push capital and time costs onto
@@ -211,13 +241,15 @@ and (c) whether progress would unlock other problems. The ranking is a judgement
   is motorcycle-based, drivers work full-time with weak outside options, informal transit is the
   alternative mode, or transit and regulation are strong (Europe). Build theory for those settings.
 - **Evidence.**
-  - The main models of driver labour assume part-time drivers who value flexibility and have good
-    outside options (Hall & Krueger, 2017; W1912171728) (labor P5).
-  - Santiago studies give a non-US counterpoint (Tirachini & Gómez-Lobo, 2019; W2917342162; Fielbaum &
-    Tirachini, 2020; W3039508205), but motorcycle ride-hailing safety and two-wheeler electrification
-    have very little evidence (labor P4; fleets P7).
-- **Why it is big.** Most growth is in these markets, and policy is being copied from contexts that may
-  not transfer. It links urban P4, labor P5, fleets P7.
+  - The main models of ride-hailing labour are built on US and UK data. Estimates of the value drivers
+    place on flexibility come from US drivers who mostly keep other jobs (Hall & Krueger, 2017;
+    W1912171728) (labor P5).
+  - Chile offers non-US evidence on VKT (Tirachini & Gómez-Lobo, 2019; W2917342162) and on drivers
+    (Fielbaum & Tirachini, 2020; W3039508205). It is still a car-based market, and motorcycle
+    ride-hailing safety and two-wheeler electrification have very little evidence (labor P4; fleets P7).
+- **Why it is big.** Most ride-hailing workers and users are probably in Asia, Africa and Latin America
+  [inferred; not established by the cited works], and policy is being copied from contexts that may not
+  transfer. It links urban P4, labor P5, fleets P7.
 - **Concrete targets.**
   - Comparative studies of motorcycle ride-hailing (Southeast Asia, Africa, Latin America) covering
     earnings, safety and transit.
@@ -244,21 +276,34 @@ and (c) whether progress would unlock other problems. The ranking is a judgement
 
 ## Where to start: tractable entry points
 
-These are entry points that one researcher or a small group can tackle with public data and without
-platform cooperation. Each one feeds a big problem above.
+These are entry points that one researcher or a small group can tackle without platform cooperation.
+Each one feeds a big problem above.
 
-| Entry point | Feeds | Public data | Size |
-|---|---|---|---|
-| Re-test the cars-replaced and VMT predictions of shared-AV simulations against observed ride-hail trip data, and identify which assumptions drive the spread | 1, 6 | NYC TLC high-volume FHV trip records; Chicago TNP trip data | Thesis chapter |
-| Open benchmark: fixed demand from public trip data, required simple baselines (greedy, batch matching), bounds and multi-stakeholder metrics | 1, 2 | Same | Thesis / community project |
-| Synthetic-control evaluation of NYC's driver minimum-pay standard on trips, waits and driver utilisation | 3, 5 | NYC TLC aggregate reports and trip records | Paper / thesis chapter |
-| Estimate city-scale matching functions and wild-goose-chase episodes from pickup-time and trip-volume data during demand spikes | 2 | NYC / Chicago trip records | Paper |
-| Decision-focused demand forecasting: train forecasts on downstream dispatch cost, and report error parity across neighbourhoods | 2, 9 | Chicago TNP (has census-tract fields) | Paper |
-| Multi-city test of why transit substitution versus complementarity differs, with a pre-specified set of explanations | 4 | NTD ridership plus city TNC data | Thesis |
-| Equilibrium model of mixed AV and human supply with endogenous driver exit, calibrated to public data | 6 | Trip records plus published AV operating parameters | Thesis |
+**What public trip data can and cannot do.** Public trip records, such as NYC TLC high-volume for-hire
+trip records and Chicago's TNP trip data, give completed trips with times, zones or areas, and fares.
+They do **not** contain:
 
-Data availability should be confirmed before committing to a project. Dataset fields and coverage change
-over time.
+- deadheading (empty kilometres)
+- requests drivers rejected
+- idle driver supply or driver hours
+- surge multipliers
+- rider demographics
+
+(economics §3 and P2, P4; operations §3; labor §3.) Projects that need those variables must collect
+them (driver panels, surveys, data donation) or model them explicitly as assumptions.
+
+| Entry point | Feeds | What public data supports | What must be added | Size |
+|---|---|---|---|---|
+| Open benchmark: fixed demand from public trip records, required simple baselines (greedy, batch matching), bounds and multi-stakeholder metrics | 1, 2 | Realistic demand in space and time | Behavioural models of drivers and riders (acceptance, repositioning, suppressed demand), stated as assumptions and varied | Thesis / community project |
+| Audit of shared-AV simulation assumptions: re-run published fleet-sizing setups on observed demand and identify which assumptions (wait tolerance, baseline vehicle, demand level) drive the 2.8–11 spread | 1, 6 | Observed demand patterns | Vehicle-level and deadhead data for real validation, which are not public; this project explains the spread rather than validating it | Thesis chapter |
+| Evaluation of driver pay standards across cities with staggered adoption: effect on trips, waits and fares | 3, 5 | Trips, trip times, fares | Driver hours and idle time from driver-panel surveys; comparison cities with public data | Thesis chapter |
+| Proxy matching functions: relate pickup or wait times to trip volumes during demand spikes, with supply inferred from a model | 2 | Trip volumes and times | Idle supply is not observed, so the estimate is partial and depends on the model | Paper |
+| Decision-focused demand forecasting: train forecasts on downstream dispatch cost, and report error parity across areas | 2, 9 | Area-level demand | Parity is across areas, not riders, because rider demographics are not public | Paper |
+| Multi-city test of why transit substitution versus complementarity differs, with a pre-specified set of explanations | 4 | NTD transit ridership | TNC trip data exist only for a few cities, which limits the sample | Thesis |
+| Equilibrium model of mixed AV and human supply with endogenous driver exit | 6 | Demand calibration from trip records | AV operating data are not public; the model is theoretical, with parameter sweeps | Thesis |
+
+Confirm data availability and fields before committing to a project. Coverage and schemas change over
+time, and the dataset descriptions above are not exhaustive.
 
 ---
 
