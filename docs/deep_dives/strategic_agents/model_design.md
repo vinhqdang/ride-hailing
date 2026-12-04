@@ -66,12 +66,18 @@ pickup and dropoff are both in Manhattan zones. Products go in `data/nyc/`:
 A rider with origin o, destination d at time t sees the quoted fare f = p_{o,t} · F_{od}, where
 F_{od} = b₀ + b_m·miles_{od} + b_t·min_{od} is the base fare and p is the price multiplier.
 
-- **Willingness to pay.** v = F_{od} · exp(μ_v + s_v·ε), with ε ~ N(0,1). The rider requests if v ≥ f.
-  Request probability is Φ((μ_v − log p)/s_v), so the price elasticity at p = 1 is −φ(μ_v/s_v) / (s_v·Φ(μ_v/s_v)).
-- **Parameters.** (μ_v, s_v) are set to match a target elasticity ε_D, which is swept over
-  {−0.1, −0.2, −0.5, −1.0} [assumption]. The only published estimate in the corpus is −0.1 to −0.2,
-  from Uber Japan (evidence.md). The scale is set by requiring full latent demand θ_D·lam at p = 1 to be
-  the population who request at p = 1.
+- **Willingness to pay.** v/F_{od} is log-logistic, with tail index α > 1 and location m. The rider
+  requests if v ≥ f, so the request probability is q(p) = 1/(1 + (p/e^m)^α).
+- **Elasticity.** At multiplier p the elasticity is −α·(1 − q(p)). It grows in magnitude with price.
+  This means the revenue-maximising multiplier e^m·(α − 1)^{1/α} is finite, and so is expected surplus,
+  F·∫_p^∞ q(u) du.
+- **Parameters.** The elasticity at p = 1, ε_D, is swept over {−0.1, −0.2, −0.5, −1.0} [assumption]. The
+  only published estimate in the corpus is −0.1 to −0.2, from Uber Japan (evidence.md). With α fixed
+  (default 2.5), the share of potential riders who request at p = 1 is q₀ = 1 + ε_D/α. Observed requests
+  are θ_D·lam = q₀·(potential riders).
+- **Why not lognormal (v1 of this design).** A lognormal with an elasticity as small as −0.2 has a very
+  heavy upper tail. Implementing it gave a mean willingness to pay of about 20 times the base fare, and a
+  platform optimum at the price ceiling, both implausible. The log-logistic form avoids both.
 - **Patience.** A rider abandons after waiting θ_w minutes (default 10) [assumption].
 - **Rider surplus.** v − f for each served rider.
 
@@ -109,7 +115,12 @@ where:
 - c is driving cost per hour.
 
 The payoff of s = (h, r) is U_s(m) = Σ_{k ∈ h} u_{r,k}(m_{r,k}). The payoff of `off` is the outside
-option ω·|h| (ω per hour) [assumption; swept].
+option ω·8 (ω per hour over a reference 8-hour shift) [assumption].
+
+**Calibration of ω.** ω is set by bisection so that FSM equilibrium served trips at the observed policy
+(p = 1, κ = κ̂ = 0.327) match observed weekday Manhattan trips, about 178,000 a day. The total
+population M is set large enough that some drivers choose `off`, so active supply is endogenous. Driving
+cost c defaults to $8 per hour [assumption].
 
 - **[claim] Cell earnings fall as supply rises.** g(y) = 1 − e^{−y} gives g(y)/y strictly decreasing, so
   u_{r,k} is strictly decreasing in m_{r,k}.
