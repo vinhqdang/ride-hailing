@@ -33,12 +33,19 @@ EXP3_GAMMA = 0.05
 RULES = ["Hedge", "NoSwapHedge", "FictitiousPlay", "EXP3"]
 
 
-def build_base():
-    """City and the un-scaled FSM (no latent multiplier yet)."""
+def build_base(omega_classes=None):
+    """City and the un-scaled FSM (no latent multiplier yet).
+
+    ``omega_classes`` defaults to the round-1 set (12..28 $/h, five classes).
+    """
     city = load_city(str(DATA_DIR))
+    om = DEFAULT_OMEGA_CLASSES if omega_classes is None else omega_classes
     base = FluidModel(city, K=K, elasticity=ELASTICITY, alpha=ALPHA, cost_per_hour=COST,
-                      omega_classes=DEFAULT_OMEGA_CLASSES, match_sharpness=MATCH_N)
+                      omega_classes=om, match_sharpness=MATCH_N)
     return city, base
+
+
+R2_OMEGA_CLASSES = np.linspace(8.0, 40.0, 25)
 
 
 def calibrated_theta(city, base) -> dict:
@@ -47,9 +54,9 @@ def calibrated_theta(city, base) -> dict:
     return calibrate_latent(base, M, flat0, None, float(city.lam.sum()))
 
 
-def build_model(theta: float):
+def build_model(theta: float, omega_classes=None):
     """FSM with demand scaled by theta; returns (city, model)."""
-    city, base = build_base()
+    city, base = build_base(omega_classes)
     return city, model_with_theta(base, float(theta), None)
 
 

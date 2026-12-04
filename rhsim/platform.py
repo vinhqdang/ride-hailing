@@ -196,3 +196,63 @@ class RecordedSchedule:
         obs = getattr(self.schedule, "observe", None)
         if obs is not None:
             obs(day, x)
+
+
+class SinusoidalCommission:
+    """Ratchet family (round 2): commission kappa_d = clip(kappa_star + A sin(2 pi d / L), low, high).
+
+    Price is fixed at ``price`` and there is no bonus. The schedule is a pure function of the day.
+    """
+
+    def __init__(self, R: int, K: int, kappa_star: float, amplitude: float, period: float,
+                 price: float = 1.0, low: float = 0.1, high: float = 0.9):
+        if period <= 0:
+            raise ValueError("period must be positive")
+        self.R, self.K = int(R), int(K)
+        self.kappa_star = float(kappa_star)
+        self.amplitude = float(amplitude)
+        self.period = float(period)
+        self.price = float(price)
+        self.low, self.high = float(low), float(high)
+
+    def kappa(self, day: int) -> float:
+        k = self.kappa_star + self.amplitude * np.sin(2.0 * np.pi * day / self.period)
+        return float(min(max(k, self.low), self.high))
+
+    def __call__(self, day: int) -> Policy:
+        return Policy(price=np.full((self.R, self.K), self.price), commission=self.kappa(day),
+                      bonus=np.zeros((self.R, self.K)), label="ratchet")
+
+
+class RampLimited:
+    """Cap on the day-to-day change of commission: |kappa_d - kappa_{d-1}| <= max_step (spec E3).
+
+    Wraps a schedule. The commission actually played moves towards the wrapped target by at most
+    ``max_step`` per day, starting from the first day's target (no initial jump). ``max_step = inf`` is
+    a pass-through. ``observe`` is forwarded to the wrapped schedule.
+    """
+
+    def __init__(self, schedule, max_step: float):
+        if max_step < 0:
+            raise ValueError("max_step must be non-negative")
+        self.schedule = schedule
+        self.max_step = float(max_step)
+        self._last = None
+
+    def __call__(self, day: int) -> Policy:
+        pol = self.schedule(day)
+        target = float(pol.commission)
+        if self._last is None or not np.isfinite(self.max_step):
+            new = target
+        else:
+            new = min(max(target, self._last - self.max_step), self._last + self.max_step)
+        self._last = new
+        if new == target:
+            return pol
+        return Policy(price=pol.price.copy(), commission=new, bonus=pol.bonus.copy(),
+                      surge_gamma=pol.surge_gamma, surge_cap=pol.surge_cap, label=f"{pol.label}+ramp")
+
+    def observe(self, day: int, x) -> None:
+        obs = getattr(self.schedule, "observe", None)
+        if obs is not None:
+            obs(day, x)

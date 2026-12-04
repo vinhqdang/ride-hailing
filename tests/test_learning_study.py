@@ -148,3 +148,46 @@ def test_run_repeated_calls_observe_each_day_and_feedback_switches_policy():
     assert sched.kappa[0] == pytest.approx(0.1)           # day 0 attracts
     assert all(k == pytest.approx(0.6) for k in sched.kappa[1:])  # threshold below any share: harvest
     assert hist["day"].tolist() == list(range(6))
+
+
+def test_sinusoidal_commission_values_and_clipping():
+    from rhsim.platform import SinusoidalCommission
+    s = SinusoidalCommission(R=2, K=4, kappa_star=0.6, amplitude=0.3, period=4)
+    assert s(0).commission == pytest.approx(0.6)
+    assert s(1).commission == pytest.approx(0.9)          # sin(pi/2) = 1
+    assert s(3).commission == pytest.approx(0.3)          # sin(3 pi / 2) = -1
+    assert np.all(s(1).bonus == 0.0) and s(1).price.shape == (2, 4)
+    clipped = SinusoidalCommission(R=1, K=1, kappa_star=0.8, amplitude=0.3, period=4)
+    assert clipped(1).commission == pytest.approx(0.9)    # capped at the upper bound
+
+
+def test_ramp_limited_caps_daily_change_and_reaches_target():
+    from rhsim.platform import Policy, RampLimited
+    targets = [0.1, 0.9, 0.9, 0.1, 0.1, 0.1]
+
+    class Seq:
+        def __call__(self, day):
+            k = targets[day]
+            return Policy(price=np.ones((1, 2)), commission=k, bonus=np.zeros((1, 2)))
+
+    ramp = RampLimited(Seq(), max_step=0.2)
+    played = [ramp(d).commission for d in range(len(targets))]
+    assert played[0] == pytest.approx(0.1)                # no initial jump
+    steps = np.abs(np.diff(played))
+    assert np.all(steps <= 0.2 + 1e-12)
+    assert played[1] == pytest.approx(0.3)                # moves 0.2 towards 0.9
+    assert played[-1] == pytest.approx(0.1)
+    # unlimited cap is a pass-through
+    free = RampLimited(Seq(), max_step=np.inf)
+    assert [free(d).commission for d in range(len(targets))] == targets
+
+
+def test_ramp_limited_forwards_observe():
+    from rhsim.platform import Policy, RampLimited, StateFeedbackSchedule
+    att = Policy(price=np.ones((1, 2)), commission=0.1, bonus=np.zeros((1, 2)))
+    har = Policy(price=np.ones((1, 2)), commission=0.9, bonus=np.zeros((1, 2)))
+    inner = StateFeedbackSchedule(att, har, threshold=0.5)
+    ramp = RampLimited(inner, max_step=0.05)
+    ramp(0)
+    ramp.observe(0, np.array([[0.1, 0.1, 0.8]]))          # active share 0.2 < 0.5 -> attract next day
+    assert inner._harvest_next is False

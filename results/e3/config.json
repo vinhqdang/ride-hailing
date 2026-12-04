@@ -1,0 +1,27 @@
+{
+  "spec": "docs/deep_dives/strategic_agents/model_design.md section 9.2 (E3)",
+  "rule": "Hedge",
+  "tau_days": 3.0,
+  "eta": 10.000000000000002,
+  "pair": [
+    1,
+    2
+  ],
+  "theta_D": 1.086669921875,
+  "pi_star": {
+    "kappa": 0.6742582192252087,
+    "bonus": 2.515625,
+    "active": 0.11995332534246606
+  },
+  "deltas": [
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    Infinity
+  ],
+  "nm_evals": 20,
+  "screen": "8 level combinations at T = 1000; NM at T = 3000",
+  "runtime_s": 167.34629821777344
+}
