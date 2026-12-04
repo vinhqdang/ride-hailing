@@ -18,6 +18,12 @@ known, where the literature disagrees, and which open problems matter most.
   | [urban_impacts.md](docs/landscape/urban_impacts.md) | VMT, congestion, emissions, transit substitution, adoption, car ownership, MaaS |
   | [autonomous_electric_fleets.md](docs/landscape/autonomous_electric_fleets.md) | shared autonomous vehicles, robotaxi safety, mixed fleets, EV charging, grid, batteries |
 
+- **[docs/deep_dives/strategic_agents/](docs/deep_dives/strategic_agents/)** is a deep dive on problem 2,
+  algorithms for strategic and learning drivers. It contains:
+  - [methods.md](docs/deep_dives/strategic_agents/methods.md): modelling approaches and a gap matrix.
+  - [evidence.md](docs/deep_dives/strategic_agents/evidence.md): measured behaviour and its magnitudes.
+  - [research_questions.md](docs/deep_dives/strategic_agents/research_questions.md): candidate research
+    questions and a recommended programme.
 - **[docs/bibliography.md](docs/bibliography.md)** lists the full harvested corpus (868 works) by theme.
 - **[data/corpus_index.csv](data/corpus_index.csv)** is the same corpus as a flat table (OpenAlex id,
   year, citations, title, venue, DOI, themes).

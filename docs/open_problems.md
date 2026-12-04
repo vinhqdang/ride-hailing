@@ -109,6 +109,8 @@ operations P3, P4 and P5; fleets P5; urban P5.
   - Pooling designs in which rider acceptance, price and detour guarantees are modelled explicitly and
     validated against revealed choices (operations P4).
 - **Size.** Multi-group programme; individual components are PhD-sized.
+- **Deep dive.** `deep_dives/strategic_agents/`, which contains a methods review, an evidence review and
+  candidate research questions.
 
 ### 3. Who gains? Welfare and incidence measured independently of platforms
 
