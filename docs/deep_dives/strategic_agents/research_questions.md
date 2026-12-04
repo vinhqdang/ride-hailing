@@ -81,8 +81,12 @@ them:
 5. **Behavioural assumptions are rarely made robust.** Bilevel designs commit to one behavioural model
    (Besbes et al., 2020; W3123031201; Gao et al., 2025). An early bilevel surge-pricing study compares
    neoclassical and income-targeting labour supply, but separately, not robustly (Zha, Yin & Du, 2017;
-   W2625525922). A 2026 paper on robust pricing and wages under partial information (Zhou, Yin & Xu, 2026;
-   W7147095956) has no abstract available and must be read before any novelty claim for RQ-A.
+   W2625525922). The closest robust design (Zhou, Yin & Xu, 2026; W7147095956), read in full, sets one price
+   and one wage for a single, non-spatial market. Demand or supply is a deterministic curve times a
+   random factor whose distribution is known only by its bounds and mean. The platform maximises the
+   worst case (or best case) over that moment set. Its robust policy reaches at least about 83% of the
+   full-information profit in their model. Driver behaviour enters only through the fixed supply curve
+   s(w) = w: there is no uncertainty about behavioural type, no space or time, and no learning.
 
 **Synthesis.** Designers must commit to a model of driver behaviour. The evidence shows large
 heterogeneity across driver types and contexts, and drivers adapt over weeks. Existing robustness results
@@ -136,7 +140,11 @@ deferred because driver status streams are not public and prevalence is unmeasur
 - **Novelty, honestly stated.** It is new to quantify robustness to behavioural-type uncertainty in
   ride-hailing pricing and to compare it with the value of dynamic pricing, together with a
   value-of-information ranking and an open behaviour library. The robust optimisation method itself is
-  standard. Novelty depends on Zhou, Yin & Xu (2026; W7147095956) not already doing this.
+  standard. Zhou, Yin & Xu (2026; W7147095956) is the nearest prior work. Its ambiguity is about demand or
+  supply *volume* in one static market. RQ-A's ambiguity is about the *behavioural model*: what kind of
+  labour-supply response drivers have, judged by minimax regret, in a spatial-temporal market, with a
+  comparison against the value of dynamic pricing. RQ-A should cite it as the static, volume-uncertainty
+  baseline. Its ~83% worst-case ratio is a useful reference point for RQ-A's price of robustness.
 
 ### RQ-B. Learning recommendations that drivers want to follow when they compete for trips (from D3)
 
@@ -188,7 +196,7 @@ Scored 1 (weak) to 5 (strong) by judgement. This is not a measurement.
 
 | | Feasible | Interesting | Novel | Ethical | Relevant | Total | Main risk |
 |---|---|---|---|---|---|---|---|
-| **RQ-A** value of behavioural robustness | 4 (public data, but demand censoring and unestimated parameters) | 4 | 3 (method standard; framing and quantification new, pending W7147095956) | 5 | 5 | **21** | Result may be "simple pricing is robust" (publishable, but less algorithmic) |
+| **RQ-A** value of behavioural robustness | 4 (public data, but demand censoring and unestimated parameters) | 4 | 3 (method standard; framing and quantification new; nearest prior work W7147095956 is static, volume-uncertainty only) | 5 | 5 | **21** | Result may be "simple pricing is robust" (publishable, but less algorithmic) |
 | **RQ-B** learning obedient recommendations | 4 | 4 | 3 (extends Meigs et al. 2020 and Whinston & Zhai 2021) | 5 | 4 | **20** | Obedience infeasible without bonuses, reducing to pricing |
 | **RQ-C** drivers who learn | 3 (theory-heavy; hardness) | 5 | 5 (no prior work found on learning followers with congestion and non-exploitation) | 5 | 5 | **23** | Positive results only for small strategy sets |
 | **RQ-D** online ε-IC pricing and dispatch | 3 | 4 | 3 | 5 | 4 | **19** | Direct competition |
@@ -218,8 +226,8 @@ The scores now separate two kinds of first project:
 RQ-B is the alternative second project if early simulations show that information and recommendations,
 rather than adaptation dynamics, drive outcomes.
 
-**Before committing:** read Zhou, Yin & Xu (2026; W7147095956) in full. Its title is the closest match
-to RQ-A.
+**Checked:** Zhou, Yin & Xu (2026; W7147095956) has been read in full. It does not pre-empt RQ-A or
+RQ-C (see RQ-A, novelty).
 
 ---
 
@@ -260,7 +268,7 @@ to RQ-A.
 These works were confirmed in OpenAlex.
 
 - [W4387048362] Cashore, J. M., Frazier, P. I., Tardos, É. (2023). Dynamic Pricing Provides Robust Equilibria in Stochastic Ridesharing Networks. Mathematics of Operations Research.
-- [W7147095956] Zhou, J., Yin, X., Xu, X. (2026). Robust Pricing and Wage Optimization for On-Demand Service Platforms with Partial Information. Journal of Systems Science and Systems Engineering. (No abstract available; title only.)
+- [W7147095956] Zhou, J., Yin, X., Xu, X. (2026). Robust Pricing and Wage Optimization for On-Demand Service Platforms with Partial Information. Journal of Systems Science and Systems Engineering, 35(4), 467–494. https://doi.org/10.1007/s11518-026-5728-6 (read in full)
 - [W2625525922] Zha, L., Yin, Y., Du, Y. (2017). Surge Pricing and Labor Supply in the Ride-Sourcing Market. Transportation Research Procedia.
 - [W3000640417] Meigs, E., Parise, F., Ozdaglar, A., Acemoglu, D. (2020). Optimal dynamic information provision in traffic routing. arXiv.
 - [W3209265821] Whinston, A. B., Zhai, Y. (2021). Fleet Redeployment in Ride-Sharing Economy: An Information Design Approach. ICIS proceedings (AIS Electronic Library).
