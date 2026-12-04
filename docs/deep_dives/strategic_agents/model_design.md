@@ -81,8 +81,9 @@ F_{od} = b₀ + b_m·miles_{od} + b_t·min_{od} is the base fare and p is the pr
 - **Patience.** A rider abandons after waiting θ_w minutes (default 10) [assumption].
 - **Rider surplus.** v − f for each served rider.
 
-In the FSM, demand in region r and period k at multiplier p is D_{r,k}(p) = Λ_{r,k}·Φ((μ_v − log p)/s_v),
-and expected surplus per potential rider has a closed form under the lognormal.
+In the FSM, demand in region r and period k at multiplier p is D_{r,k}(p) = Λ_{r,k}·q(p), where
+Λ = θ_D·lam/q₀ is the number of potential riders. Expected surplus per potential rider is F·S(p), with
+S(p) = ∫_p^∞ q(u) du. S has a closed form via the hypergeometric function.
 
 ---
 
@@ -120,7 +121,17 @@ where:
 - c is driving cost per hour.
 
 The payoff of s = (h, r) is U_s(m) = Σ_{k ∈ h} u_{r,k}(m_{r,k}). The payoff of `off` is the outside
-option ω·8 (ω per hour over a reference 8-hour shift) [assumption].
+option ω_c·8 (ω_c per hour over a reference 8-hour shift) [assumption].
+
+**Driver classes.** Drivers belong to classes c with masses M_c and reservation wages ω_c. The default is
+5 equal-mass classes with ω_c ∈ {$12, $16, $20, $24, $28} per hour [assumption]. Working payoffs are
+shared across classes; only the `off` payoff differs. The game is still a nonatomic congestion game, with
+potential Σ_cells ∫u + Σ_c ω_c·8·x_{c,off}.
+
+This change was made after review. With a single ω, every used action earns ω·8 at equilibrium, so the
+driver benchmark W* does not depend on the policy and the exploitation metric degenerates. With
+heterogeneous ω_c, the supply curve slopes upward, inframarginal classes earn rents, and W* depends on
+the policy.
 
 **Calibration.** The trip records contain served trips. The matching function serves strictly less than
 demand, so observed trips can only be matched by scaling latent demand up.
