@@ -69,7 +69,7 @@ F_{od} = b₀ + b_m·miles_{od} + b_t·min_{od} is the base fare and p is the pr
 - **Willingness to pay.** v/F_{od} is log-logistic, with tail index α > 1 and location m. The rider
   requests if v ≥ f, so the request probability is q(p) = 1/(1 + (p/e^m)^α).
 - **Elasticity.** At multiplier p the elasticity is −α·(1 − q(p)). It grows in magnitude with price.
-  This means the revenue-maximising multiplier e^m·(α − 1)^{1/α} is finite, and so is expected surplus,
+  This means the revenue-maximising multiplier e^m·(α − 1)^{−1/α} is finite, and so is expected surplus,
   F·∫_p^∞ q(u) du.
 - **Parameters.** The elasticity at p = 1, ε_D, is swept over {−0.1, −0.2, −0.5, −1.0} [assumption]. The
   only published estimate in the corpus is −0.1 to −0.2, from Uber Japan (evidence.md). With α fixed
@@ -117,10 +117,19 @@ where:
 The payoff of s = (h, r) is U_s(m) = Σ_{k ∈ h} u_{r,k}(m_{r,k}). The payoff of `off` is the outside
 option ω·8 (ω per hour over a reference 8-hour shift) [assumption].
 
-**Calibration of ω.** ω is set by bisection so that FSM equilibrium served trips at the observed policy
-(p = 1, κ = κ̂ = 0.327) match observed weekday Manhattan trips, about 178,000 a day. The total
-population M is set large enough that some drivers choose `off`, so active supply is endogenous. Driving
-cost c defaults to $8 per hour [assumption].
+**Calibration.** The trip records contain served trips. The matching function serves strictly less than
+demand, so observed trips can only be matched by scaling latent demand up.
+
+- ω (reservation net hourly earnings) is an [assumption], swept over {$15, $20, $25} per hour.
+- Driving cost c defaults to $8 per hour [assumption].
+- Given ω, the latent-demand multiplier θ_D ≥ 1 is set by bisection so that FSM equilibrium served trips
+  at the observed policy (p = 1, κ = κ̂ = 0.327) match observed weekday Manhattan trips, about 178,000
+  a day.
+- The total population M is large enough that some drivers choose `off`, so active supply is
+  endogenous.
+
+An earlier attempt to calibrate ω against the trip count failed. The trip count cannot be reached with
+θ_D = 1 at any ω ≥ 0.
 
 - **[claim] Cell earnings fall as supply rises.** g(y) = 1 − e^{−y} gives g(y)/y strictly decreasing, so
   u_{r,k} is strictly decreasing in m_{r,k}.
