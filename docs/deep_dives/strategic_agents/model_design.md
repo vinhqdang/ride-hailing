@@ -387,3 +387,30 @@ All learners implement `probs() -> (A,)`, `sample(rng, n) -> actions`, and
 ### Reproducibility
 
 Every run takes an explicit seed and writes its config as JSON next to its results.
+
+---
+
+## 8. Calibration and validation status (E0)
+
+Results are in `results/e0/`.
+
+| Item | Value | Note |
+|---|---|---|
+| Observed weekday Manhattan trips | 178,266 per day | TLC high-volume records, March 2024 |
+| Implied commission κ̂ | 0.327 | 1 − median(driver_pay / base_passenger_fare) |
+| Fare model | 5.58 + 1.52·miles + 0.71·minutes (R² 0.56) | OLS on 2 million trips |
+| Latent demand multiplier θ_D | 1.10 with heterogeneous ω_c (12–28 $/h); 1.09 / 1.17 / 1.32 with single ω = 15 / 20 / 25 | Matching sharpness n = 4; n = 2 gives 1.31–1.94 and n = 8 gives 1.05–1.17 |
+| Unconstrained monopoly optimum | κ at the 0.6 bound in almost every case; p ≈ 1.6–3 | Far from observed practice; motivates the restricted policy class in §6.5 |
+| ABS vs FSM served trips (same driver population) | ABS +3.6% (heterogeneous ω), +6.2% (single ω) | Below 4% for the heterogeneous calibration used in the main analysis |
+| ABS vs FSM mean working payoff | ABS about 7% lower | ABS charges deadhead and repositioning costs that the FSM omits |
+| ABS wait times | Median about 7.5 minutes, against an observed 3.7 | See limitations |
+
+**Known limitations.**
+
+- **Detailed-simulator waits are about twice the observed median.** The likely cause is the 5% scale: at
+  that scale drivers are 20 times sparser in each zone, so pickup distances are longer. The 3-minute
+  same-zone pickup is an [assumption]. Wait times are not used as a calibration target.
+- **The FSM ignores destination flows.** The ABS includes them, and the size of the resulting gap is
+  reported above.
+- **FSM conclusions need confirmation.** They are reported as findings only if the ABS reproduces them
+  qualitatively (E4).
