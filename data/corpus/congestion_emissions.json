@@ -1,0 +1,1293 @@
+{
+ "theme": "congestion_emissions",
+ "query": "(\"ride-hailing\" OR \"ride-sourcing\" OR \"transportation network companies\" OR Uber) AND (congestion OR emissions OR \"vehicle miles traveled\" OR deadheading)",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W2561641272",
+   "doi": "https://doi.org/10.2148/benv.42.4.573",
+   "title": "Mobility and the Sharing Economy: Potential to Facilitate the First- and Last-Mile Public Transit Connections",
+   "year": 2016,
+   "venue": "Built Environment",
+   "cited_by": 684,
+   "authors": [
+    "Susan Shaheen",
+    "Nelson D. Chan"
+   ],
+   "abstract": "Shared mobility – the shared use of a motor vehicle, bicycle, or other mode – enables travellers to gain short-term access to transportation modes on an as-needed basis. The term 'shared mobility' includes the modes of carsharing, personal vehicle sharing (peer-to-peer carsharing and fractional ownership), bikesharing, scooter sharing, traditional ridesharing, transportation network companies (or ridesourcing), and e-Hail (taxis). It can also include flexible transit services, including microtransit, which supplement fixed-route bus and rail services. Shared mobility has proliferated in global cities not only as an innovative transportation mode enhancing urban mobility but also as a potential solution to address first- and last-mile connectivity with public transit. It can extend the catchment area of public transportation, potentially playing a pivotal role in bridging gaps in the existing transportation network and encouraging multimodality for first- and last-mile trips rather than driving alone. While public transit is often constrained by fixed routes, driver availability, and vehicle scheduling, shared mobility's 'on-demand' access provides the flexibility that travellers need to access or egress from a bus or rail 'trunk line'. Moreover, shared mobility provides an alternative to costly feeder bus services and land-intensive parking infrastructure. This paper discusses the history of shared mobility within the context of the urban transportation landscape, first in Europe and Asia, and more recently in the Americas, with a specific focus on first- and lastmile connections to public transit. The authors discuss the known impacts of shared mobility modes – carsharing, bikesharing, and ridesourcing – on reducing vehiclemiles/vehicle-kilometres travelled (VMT/VKT), greenhouse gas (GHG) emissions, and modal splits with public transit. The future of shared mobility in the urban transportation landscape is discussed, as mobile technology and public policy continue to evolve to integrate shared mobility with public transit and future automated vehicles.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2890500601",
+   "doi": "https://doi.org/10.1007/s11116-018-9923-2",
+   "title": "The impact of ride-hailing on vehicle miles traveled",
+   "year": 2018,
+   "venue": "Transportation",
+   "cited_by": 605,
+   "authors": [
+    "Alejandro Henao",
+    "Wesley E. Marshall"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2987370842",
+   "doi": "https://doi.org/10.1007/s11116-019-10070-2",
+   "title": "Ride-hailing, travel behaviour and sustainable mobility: an international review",
+   "year": 2019,
+   "venue": "Transportation",
+   "cited_by": 600,
+   "authors": [
+    "Alejandro Tirachini"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2944707720",
+   "doi": "https://doi.org/10.1126/sciadv.aau2670",
+   "title": "Do transportation network companies decrease or increase congestion?",
+   "year": 2019,
+   "venue": "Science Advances",
+   "cited_by": 593,
+   "authors": [
+    "Gregory D. Erhardt",
+    "Sneha Roy",
+    "Drew Cooper",
+    "Bhargava Sana",
+    "Mei Chen",
+    "Joe Castiglione"
+   ],
+   "abstract": "This research examines whether transportation network companies (TNCs), such as Uber and Lyft, live up to their stated vision of reducing congestion in major cities. Existing research has produced conflicting results and has been hampered by a lack of data. Using data scraped from the application programming interfaces of two TNCs, combined with observed travel time data, we find that contrary to their vision, TNCs are the biggest contributor to growing traffic congestion in San Francisco. Between 2010 and 2016, weekday vehicle hours of delay increased by 62% compared to 22% in a counterfactual 2016 scenario without TNCs. The findings provide insight into expected changes in major cities as TNCs continue to grow, informing decisions about how to integrate TNCs into the existing transportation system.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2872332010",
+   "doi": "https://doi.org/10.1080/01441647.2018.1497728",
+   "title": "Shared ride services in North America: definitions, impacts, and the future of pooling",
+   "year": 2018,
+   "venue": "Transport Reviews",
+   "cited_by": 488,
+   "authors": [
+    "Susan Shaheen",
+    "Adam P. Cohen"
+   ],
+   "abstract": "Shared ride services allow riders to share a ride to a common destination. They include ridesharing (carpooling and vanpooling); ridesplitting (a pooled version of ridesourcing/transportation network companies); taxi sharing; and microtransit. In recent years, growth of Internet-enabled wireless technologies, global satellite systems, and cloud computing - coupled with data sharing – are causing people to increase their use of mobile applications to share a ride. Some shared ride services, such as carpooling and vanpooling, can provide transportation, infrastructure, environmental, and social benefits. This paper reviews common shared ride service models, definitions, and summarises existing North American impact studies. Additionally, we explore the convergence of shared mobility; electrification; and automation, including the potential impacts of shared automated vehicle (SAV) systems. While SAV impacts remain uncertain, many practitioners and academic research predict higher efficiency, affordability, and lower greenhouse gas emissions. The impacts of SAVs will likely depend on the number of personally owned automated vehicles; types of sharing (concurrent or sequential); and the future modal split among public transit, shared fleets, and pooled rides. We conclude the paper with recommendations for local governments and public agencies to help in managing the transition to highly automated vehicles and encouraging higher occupancy modes.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3127314060",
+   "doi": "https://doi.org/10.1038/s41893-020-00678-z",
+   "title": "Impacts of transportation network companies on urban mobility",
+   "year": 2021,
+   "venue": "Nature Sustainability",
+   "cited_by": 379,
+   "authors": [
+    "Mi Diao",
+    "Hui Kong",
+    "Jinhua Zhao"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2917342162",
+   "doi": "https://doi.org/10.1080/15568318.2018.1539146",
+   "title": "Does ride-hailing increase or decrease vehicle kilometers traveled (VKT)? A simulation approach for Santiago de Chile",
+   "year": 2019,
+   "venue": "International Journal of Sustainable Transportation",
+   "cited_by": 274,
+   "authors": [
+    "Alejandro Tirachini",
+    "Andrés Gómez‐Lobo"
+   ],
+   "abstract": "Many authors have pointed out the importance of determining the impact of ride-hailing (ridesourcing) on vehicle kilometers traveled (VKT), and thus on transport externalities like congestion. However, to date there is scant evidence on this subject. In this paper we use survey results on Uber use by residents of Santiago, Chile, and information from other studies to parameterize a model to determine whether the advent of ride-hailing applications increases or decreases the number of VKT. Given the intrinsic uncertainty on the value of some model parameters, we use a Monte Carlo simulation for a range of possible parameter values. Our results indicate that unless ride-hailing applications substantially increase average occupancy rate of trips and become shared or pooled ride-hailing, the impact is an increase in VKT. We discuss these results in light of current empirical research in this area.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2951336360",
+   "doi": "https://doi.org/10.1016/j.trb.2020.07.001",
+   "title": "Pricing and equilibrium in on-demand ride-pooling markets",
+   "year": 2020,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 267,
+   "authors": [
+    "Jintao Ke",
+    "Hai Yang",
+    "Xinwei Li",
+    "Hai Wang",
+    "Jieping Ye"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3122607769",
+   "doi": "https://doi.org/10.1287/msom.2020.0866",
+   "title": "Competition Between Two-Sided Platforms Under Demand and Supply Congestion Effects",
+   "year": 2020,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 247,
+   "authors": [
+    "Fernando Bernstein",
+    "Gregory A. DeCroix",
+    "Nuri Bora Keskin"
+   ],
+   "abstract": "Problem definition : This paper explores the impact of competition between platforms in the sharing economy. Examples include the cases of Uber and Lyft in the context of ride-sharing platforms. In particular, we consider competition between two platforms that offer a common service (e.g., rides) through a set of independent service providers (e.g., drivers) to a market of customers. Each platform sets a price that is charged to customers for obtaining the service provided by a driver. A portion of that price is paid to the driver who delivers the service. Both customers’ and drivers’ utilities are sensitive to the payment terms set by the platform and are also sensitive to congestion in the system (given by the relative number of customers and drivers in the market). We consider two possible settings. The first one, termed “single-homing,” assumes that drivers work through a single platform. In the second setting, termed “multihoming” (or “multiapping,” as it is known in practice), drivers deliver their service through both platforms. Academic/practical relevance : This is one of the first papers to study competition and multihoming in the presence of congestion effects typically observed in the sharing economy. We leverage the model to study some practical questions that have received significant press attention (and stirred some controversies) in the ride-sharing industry. The first involves the issue of surge pricing. The second involves the increasingly common practice of drivers choosing to operate on multiple platforms (multihoming). Methodology : We formulate our problem as a pricing game between two platforms and employ the concept of a Nash equilibrium to analyze equilibrium outcomes in various settings. Results : In both the single-homing and multihoming settings, we study the equilibrium prices that emerge from the competitive interaction between the platforms and explore the supply and demand outcomes that can arise at equilibrium. We build on these equilibrium results to study the impact of surge pricing in response to a surge in demand and to examine the incentives at play when drivers engage in multihoming. Managerial implications : We find that raising prices in response to a surge in demand makes drivers and customers better off than if platforms were constrained to charge the same prices that would arise under normal demand levels. We also compare drivers’ and customers’ performance when all drivers either single-home or multihome. We fi",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2935739837",
+   "doi": "https://doi.org/10.1016/j.trd.2019.02.012",
+   "title": "The roles of users in electric, shared and automated mobility transitions",
+   "year": 2019,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 241,
+   "authors": [
+    "Jonn Axsen",
+    "Benjamin Kenneth Sovacool"
+   ],
+   "abstract": "This paper synthesizes insights from 19 peer-reviewed articles published in this Special Issue on the roles of users in electric, shared and automated mobility. While many researchers and stakeholders remain inspired by the potential low costs and societal benefits of these innovations, less is known about the real-world potential for uptake and usage. To better understand the likelihood and impacts of widespread uptake, we explore the perceptions of actual and potential users, including drivers, passengers, owners, and members, as well as other stakeholders such as pedestrians, planners, and policymakers. The Special Issue examines a range of cases, including plug-in electric vehicles, car-share and bike-share programs, ride-hailing and automated vehicles. For each innovation, we organize insights on user perceptions of benefits and drawbacks into four categories. Much of the research to date focuses on the first category, private-functional perceptions, mainly total cost of ownership (e.g., $/km), time use and comfort. Our synthesis however spans to the three other categories for each innovation: private-symbolic perceptions include the potential for social signaling and communicating identity; societal-functional perceptions include GHG emissions, public safety and noise; and societal-symbolic perceptions include inspiring pro-societal behavior in others, and the potential to combat or reinforce the status quo system of “automobility”. Further, our synthesis demonstrates how different theories and methods can be more or less equipped to “see” different perception categories. We also summarize findings regarding the characteristics of early users, as well as practical insights for strategies and policies seeking societally-beneficial outcomes from mass deployment of these innovations.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2982164246",
+   "doi": "https://doi.org/10.1287/mnsc.2019.3351",
+   "title": "A Balancing Act of Regulating On-Demand Ride Services",
+   "year": 2019,
+   "venue": "Management Science",
+   "cited_by": 239,
+   "authors": [
+    "Jiayi Joey Yu",
+    "Christopher S. Tang",
+    "Zuo‐Jun Max Shen",
+    "Xiqun Michael Chen"
+   ],
+   "abstract": "Regulating on-demand ride-hailing services (e.g., Uber and DiDi) requires a balance of multiple competing objectives: encouraging innovative business models (e.g., DiDi), sustaining traditional industries (e.g., taxi), creating new jobs, and reducing traffic congestion. This study is motivated by a regulatory policy implemented by the Chinese government in 2017 and a similar policy approved by the New York City Council in 2018 that regulate the “maximum” number of registered Uber/DiDi drivers. We examine the impact of these policies on the welfare of different stakeholders (i.e., consumers, taxi drivers, on-demand ride service company, and independent drivers). By analyzing a two-period dynamic game that involves these stakeholders, we find that, without government intervention, the on-demand ride service platform can drive the traditional taxi industry out of the market under certain conditions. Relative to no regulations and a complete ban policy, a carefully designed regulatory policy can strike a better balance of multiple competing objectives. Finally, if a government can reform the taxi industry by adjusting the taxi fare, then lowering the taxi fare instead of imposing a strict policy toward on-demand ride services can improve the total social welfare. This paper was accepted by Serguei Netessine, operations management.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3124581460",
+   "doi": "https://doi.org/10.1287/msom.2020.0880",
+   "title": "We Are on the Way: Analysis of On-Demand Ride-Hailing Systems",
+   "year": 2020,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 232,
+   "authors": [
+    "Guiyun Feng",
+    "Guangwen Kong",
+    "Zizhuo Wang"
+   ],
+   "abstract": "Problem definition : Recently, there has been a rapid rise of on-demand ride-hailing platforms, such as Uber and Didi, which allow passengers with smartphones to submit trip requests and match them to drivers based on their locations and drivers’ availability. This increased demand has raised questions about how such a new matching mechanism will affect the efficiency of the transportation system—in particular, whether it will help reduce passengers’ average waiting time compared with traditional street-hailing systems. Academic/practical relevance : The on-demand ride-hailing problem has gained much academic interest recently. The results we find in the ride-hailing system have a significant deviation from classic queueing theory where en route time does not play a role. Methodology : In this paper, we shed light on this question by building a stylized model of a circular road and comparing the average waiting times of passengers under various matching mechanisms. Results : We discover the inefficiency in the on-demand ride-hailing system when the en route time is long, which may result in nonmonotonicity of passengers’ average waiting time as the passenger arrival rate increases. After identifying key trade-offs between different mechanisms, we find that the on-demand matching mechanism could result in lower efficiency than the traditional street-hailing mechanism when the system utilization level is medium and the road length is long. Managerial implications : To overcome the disadvantage of both systems, we further propose adding response caps to the on-demand ride-hailing mechanism and develop a heuristic method to calculate a near-optimal cap. We also examine the impact of passenger abandonments, idle time strategies of taxis, and traffic congestion on the performance of the ride-hailing systems. The results of this research would be instrumental for understanding the trade-offs of the new service paradigm and thus enable policy makers to make more informed decisions when enacting regulations for this emerging service paradigm.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3120008363",
+   "doi": "https://doi.org/10.1016/j.tranpol.2020.12.015",
+   "title": "Can sharing a ride make for less traffic? Evidence from Uber and Lyft and implications for cities",
+   "year": 2021,
+   "venue": "Transport Policy",
+   "cited_by": 217,
+   "authors": [
+    "Bruce Schaller"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3123031201",
+   "doi": "https://doi.org/10.1287/mnsc.2020.3622",
+   "title": "Surge Pricing and Its Spatial Supply Response",
+   "year": 2020,
+   "venue": "Management Science",
+   "cited_by": 212,
+   "authors": [
+    "Omar Besbes",
+    "Francisco Castro",
+    "Ilan Lobel"
+   ],
+   "abstract": "We consider the pricing problem faced by a revenue-maximizing platform matching price-sensitive customers to flexible supply units within a geographic area. This can be interpreted as the problem faced in the short term by a ride-hailing platform. We propose a two-dimensional framework in which a platform selects prices for different locations and drivers respond by choosing where to relocate, in equilibrium, based on prices, travel costs, and driver congestion levels. The platform’s problem is an infinite-dimensional optimization problem with equilibrium constraints. We elucidate structural properties of supply equilibria and the corresponding utilities that emerge and establish a form of spatial decomposition, which allows us to localize the analysis to regions of movement. In turn, uncovering an appropriate knapsack structure to the platform’s problem, we establish a crisp local characterization of the optimal prices and the corresponding supply response. In the optimal solution, the platform applies different treatments to different locations. In some locations, prices are set so that supply and demand are perfectly matched; overcongestion is induced in other locations, and some less profitable locations are indirectly priced out. To obtain insights on the global structure of an optimal solution, we derive in quasi-closed form the optimal solution for a family of models characterized by a demand shock. The optimal solution, although better balancing supply and demand around the shock, quite interestingly also ends up inducing movement away from it. This paper was accepted by David Simchi-Levi, optimization.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2910433735",
+   "doi": "https://doi.org/10.1177/0361198118821903",
+   "title": "Substitution of Ride-Hailing Services for More Sustainable Travel Options in the Greater Boston Region",
+   "year": 2019,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 198,
+   "authors": [
+    "Steven R. Gehrke",
+    "Alison Felix",
+    "Timothy G. Reardon"
+   ],
+   "abstract": "The recent and dramatic growth in ride-hailing activity is a bellwether of a coming transportation revolution driven by on-demand services. The impacts of ride-hailing services on the transportation system have been immediate and major. Yet, public agencies are only beginning to understand their magnitude because the private ride-hailing industry has provided limited amounts of meaningful data. Consequently, public agencies responsible for managing congestion and providing transit services are unable to clearly determine who uses ride-hailing services and how their adoption influences established travel modes, or forecast the potential growth of this emergent mode in the future. To address these pressing questions, an intercept survey of ride-hailing passengers was conducted in the Greater Boston region in fall 2017. Ten ride-hailing drivers, recruited and trained by the authors, asked passengers to complete surveys during their ride-hailing trip. The tablet-based survey instrument recorded nearly 1,000 passenger responses with regard to socioeconomic background, mobility options, and trip context. These responses, which enabled a robust description of ride-hailing passengers for the region, were used to analyze how new on-demand mobility services such as Uber and Lyft may be substituting travel by other modes. The study substantiates previous findings and advances knowledge of who is utilizing this new mobility option and what factors influence its adoption over public and active transportation modes. The results are intended to inform public policies ensuring that shared mobility technologies will complement existing multimodal landscapes and not worsen existing environmental concerns or equity gaps related to individual mobility.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3039005520",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102890",
+   "title": "On the inefficiency of ride-sourcing services towards urban congestion",
+   "year": 2020,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 194,
+   "authors": [
+    "Caio Vitor Beojone",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "The advent of shared-economy and smartphones made on-demand transportation services possible, which created additional opportunities, but also more complexity to urban mobility. Companies that offer these services are called Transportation Network Companies (TNCs) due to their internet-based nature. Although ride-sourcing is the most notorious service TNCs provide, little is known about to what degree its operations can interfere in traffic conditions, while replacing other transportation modes, or when a large number of idle vehicles is cruising for passengers. We experimentally analyze the efficiency of TNCs using taxi trip data from a Chinese megacity and an agent-based simulation with a trip-based MFD model for determining the speed. We investigate the effect of expanding fleet sizes for TNCs, passengers’ inclination towards sharing rides, and strategies to alleviate urban congestion. We observe that, although a larger fleet size reduces waiting time, it also intensifies congestion, which, in turn, prolongs the total travel time. Such congestion effect is so significant that it is nearly insensitive to passengers’ willingness to share and flexible supply. Finally, parking management strategies can prevent idle vehicles from cruising without assigned passengers, mitigating the negative impacts of ride-sourcing over congestion, and improving the service quality.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2914866200",
+   "doi": "https://doi.org/10.1016/j.tra.2019.01.025",
+   "title": "Fleet performance and cost evaluation of a shared autonomous electric vehicle (SAEV) fleet: A case study for Austin, Texas",
+   "year": 2019,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 182,
+   "authors": [
+    "Benjamin Loeb",
+    "Kara Maria Kockelman"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2802038282",
+   "doi": "https://doi.org/10.1177/0361198118758630",
+   "title": "Automated Mobility-on-Demand vs. Mass Transit: A Multi-Modal Activity-Driven Agent-Based Simulation Approach",
+   "year": 2018,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 182,
+   "authors": [
+    "Rounaq Basu",
+    "Andrea Araldo",
+    "Aditya Prakash",
+    "Bat-hen Nahmias–Biran",
+    "Kalaki Basak",
+    "Ravi Seshadri",
+    "Neeraj Milind Deshmukh",
+    "Nishant Kumar"
+   ],
+   "abstract": "Among the new transportation services made possible by the introduction of automated vehicles, automated mobility-on-demand (AMoD) has attracted a lot of attention from both industry and researchers. AMoD provides a service similar to taxi or ride-sharing services, while being driverless. It is expected to attract a huge fraction of travelers currently using mass transit or private vehicles and will have a disruptive effect on urban transportation. While most studies have focused on the operational efficiency of the technology itself, our work aims to investigate its impact on urban mobility. Our contribution is two-fold. First, we present a flexible AMoD modeling and simulation framework developed within a multi-modal agent-based urban simulation platform (SimMobility). The framework allows the detailed simulation and assessment of different AMoD operations together with an activity-based framework that accounts for changes in demand, such as activity participation, trip making, mode, destination, or route choice decisions. Second, we focus our attention on the role of mass transit in a futuristic urban system where AMoD is widely available. Mass transit is already challenged by current ride-sharing services, for example, Uber and Lyft, which provide comparatively better and cheaper services. This trend will plausibly be exacerbated with the introduction of AMoD, which may indirectly act as a replacement to mass transit. Our simulation results show that mass transit is irreplaceable, despite the high efficiency of AMoD, in order to avoid congestion and maintain a sustainable urban transportation system with acceptable levels of service.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2982210950",
+   "doi": "https://doi.org/10.1109/tits.2019.2947408",
+   "title": "Operating Electric Vehicle Fleet for Ride-Hailing Services With Reinforcement Learning",
+   "year": 2019,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 180,
+   "authors": [
+    "Jie Shi",
+    "Yuanqi Gao",
+    "Wang Wei",
+    "Nanpeng Yu",
+    "Pétros Ioannou"
+   ],
+   "abstract": "Providing ride-hailing services with electric vehicles can help reduce greenhouse gas emissions and solve the last mile problem. This paper develops a reinforcement learning based algorithm to operate a community owned electric vehicle fleet, which provides ride-hailing services to local residents. The goals of operating the electric vehicle fleet are to minimize customer waiting time, electricity cost, and operational costs of the vehicles. A novel framework characterized by decentralized learning and centralized decision making is proposed to solve the electric vehicle fleet dispatch problem. The decentralized learning process allows the individual vehicles to share their operating experiences and deep neural network model for state-value function estimation, which mitigates the curse of dimensionality of state and action domains. The centralized decision making framework converts the vehicle fleet coordination problem into a linear assignment problem, which has polynomial time complexity. Numerical study results show that the proposed approach outperforms the benchmark algorithms in terms of societal cost reduction.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3037454451",
+   "doi": "https://doi.org/10.1038/s41560-020-0632-7",
+   "title": "Emissions benefits of electric vehicles in Uber and Lyft ride-hailing services",
+   "year": 2020,
+   "venue": "Nature Energy",
+   "cited_by": 172,
+   "authors": [
+    "Alan T. Jenn"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2943821791",
+   "doi": "https://doi.org/10.1016/j.ejor.2019.04.044",
+   "title": "Optimal pricing for ride-sourcing platforms",
+   "year": 2019,
+   "venue": "European Journal of Operational Research",
+   "cited_by": 171,
+   "authors": [
+    "Luoyi Sun",
+    "Ruud H. Teunter",
+    "M. Zied Babaï",
+    "Guowei Hua"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3039360488",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102665",
+   "title": "Urban ride-hailing demand prediction with multiple spatio-temporal information fusion network",
+   "year": 2020,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 162,
+   "authors": [
+    "Guangyin Jin",
+    "Yan Cui",
+    "Liang Zeng",
+    "Hanbo Tang",
+    "Yanghe Feng",
+    "Jincai Huang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2939265661",
+   "doi": "https://doi.org/10.1016/j.trd.2019.03.005",
+   "title": "Travel and energy implications of ridesourcing service in Austin, Texas",
+   "year": 2019,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 161,
+   "authors": [
+    "Tom Wenzel",
+    "Clement L. Rames",
+    "Eleftheria Kontou",
+    "Alejandro Henao"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2401468202",
+   "doi": "https://doi.org/10.1109/tits.2016.2543263",
+   "title": "Public Vehicles for Future Urban Transportation",
+   "year": 2016,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 160,
+   "authors": [
+    "Ming Zhu",
+    "Xiao-Yang Liu",
+    "Feilong Tang",
+    "Meikang Qiu",
+    "Ruimin Shen",
+    "Wennie Shu",
+    "Min‐You Wu"
+   ],
+   "abstract": "This paper advocates a new paradigm of transportation systems for future smart cities, namely, public vehicles (PVs), that provides dynamic ridesharing trips at requests. Passengers will enjoy more convenient and flexible transportation services with much less expense. In the PV system, both the number of vehicles and required parking spaces will be significantly reduced. There will be less traffic congestion, less energy consumption, and less pollution. In this paper, the concept, method, and algorithm for the PV system are described. The key issue of effectively implementing the PV system is to design efficient planning and scheduling algorithms. The PV-path problem is formulated, which is NP-complete. Then, a practical approach is proposed, which can serve people anywhere and anytime. The simulation results show that, to achieve the same performance (e.g., total time, waiting time, and travel time), the number of vehicles in the PV system can be reduced by around 90% and 57% compared with the conventional vehicle system and Uber Pool, respectively, and the total traveling distance can be reduced by 34% and 14%.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2911960731",
+   "doi": "https://doi.org/10.1016/j.trb.2019.09.008",
+   "title": "Regulating TNCs: Should Uber and Lyft set their own rules?",
+   "year": 2019,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 158,
+   "authors": [
+    "Sen Li",
+    "Hamidreza Tavafoghi",
+    "Kameshwar R. Poolla",
+    "Pravin P. Varaiya"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3038029784",
+   "doi": "https://doi.org/10.1016/j.tra.2020.06.004",
+   "title": "Assessing the impacts of automated mobility-on-demand through agent-based simulation: A study of Singapore",
+   "year": 2020,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 152,
+   "authors": [
+    "Simon Oh",
+    "Ravi Seshadri",
+    "Carlos Lima Azevedo",
+    "Nishant Kumar",
+    "Kakali Basak",
+    "Moshe E Ben-Akiva"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2557047754",
+   "doi": "https://doi.org/10.1111/poms.13530",
+   "title": "How Do On‐demand Ridesharing Services Affect Traffic Congestion? The Moderating Role of Urban Compactness",
+   "year": 2022,
+   "venue": "Production and Operations Management",
+   "cited_by": 150,
+   "authors": [
+    "Ziru Li",
+    "Chen Liang",
+    "Yili Hong",
+    "Zhongju Zhang"
+   ],
+   "abstract": "The role of information technology (IT) in managing operations that support environmentally sustainable growth has been emphasized a lot in operations management and information systems research. In this paper, we study the impact of the IT‐based on‐demand ridesharing platforms on an important aspect of sustainability—traffic congestion. Our theoretical prediction suggests two countervailing effects from the entry of ridesharing platforms to urban areas: the efficiency‐enhancing effect that reduces traffic congestion and the demand‐inducing effect that increases traffic congestion. We propose that the impacts of ridesharing services on traffic congestion should vary with urban spatial features. Given the theoretical tension, we investigate the impact of Uber entry on traffic congestion in urban areas of the United States with a focus on the moderating role of urban compactness. Based on a unique dataset that combines multiple archival sources, we empirically examine whether the entry of Uber's on‐demand ridesharing service affects traffic congestion by using a difference‐in‐differences framework. Our empirical evidence indicates that ridesharing services significantly increase traffic congestion in compact areas. Meanwhile, we find some marginal evidence that ridesharing services decrease traffic congestion in sprawling urban areas. The results are robust to a series of additional analyses, including the use of alternative measures, relative time model, entry exogeneity test, and placebo tests. We conclude that the efficiency‐enhancing and demand‐inducing effects shape traffic congestion and that the net effect varies according to different levels of urban compactness. We provide circumstantial evidence for the underlying mechanisms by analyzing public transit and commuting characteristic data.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3102889773",
+   "doi": "https://doi.org/10.1016/j.trb.2020.10.003",
+   "title": "On ride-pooling and traffic congestion",
+   "year": 2020,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 149,
+   "authors": [
+    "Jintao Ke",
+    "Hai Yang",
+    "Zhengfei Zheng"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2979845081",
+   "doi": "https://doi.org/10.1016/j.trc.2019.07.026",
+   "title": "Effects of on-demand ridesourcing on vehicle ownership, fuel consumption, vehicle miles traveled, and emissions per capita in U.S. States",
+   "year": 2019,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 142,
+   "authors": [
+    "Jacob W. Ward",
+    "Jeremy J. Michalek",
+    "Inês L. Azevedo",
+    "Constantine Samaras",
+    "Pedro Ferreira"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3140600546",
+   "doi": "https://doi.org/10.1016/j.ejor.2021.03.058",
+   "title": "Ride solo or pool: Designing price-service menus for a ride-sharing platform",
+   "year": 2021,
+   "venue": "European Journal of Operational Research",
+   "cited_by": 137,
+   "authors": [
+    "Jagan Jacob",
+    "Ricky Roet-Green"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3004683339",
+   "doi": "https://doi.org/10.1016/j.trc.2020.01.024",
+   "title": "Automated taxis’ dial-a-ride problem with ride-sharing considering congestion-based dynamic travel times",
+   "year": 2020,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 136,
+   "authors": [
+    "Liang Xiao",
+    "Gonçalo Homem de Almeida Correia",
+    "Kun An",
+    "Bart van Arem"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2939685422",
+   "doi": "https://doi.org/10.1016/j.jclepro.2019.04.159",
+   "title": "GPS data in urban online ride-hailing: A comparative analysis on fuel consumption and emissions",
+   "year": 2019,
+   "venue": "Journal of Cleaner Production",
+   "cited_by": 132,
+   "authors": [
+    "Yi Sui",
+    "Haoran Zhang",
+    "Xuan Song",
+    "Fengjing Shao",
+    "Xiang Yu",
+    "Ryosuke Shibasaki",
+    "Rechengcheng Sun",
+    "Meng Yuan"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3178811037",
+   "doi": "https://doi.org/10.1007/s13198-021-01130-x",
+   "title": "New York City taxi trip duration prediction using MLP and XGBoost",
+   "year": 2021,
+   "venue": "International Journal of Systems Assurance Engineering and Management",
+   "cited_by": 131,
+   "authors": [
+    "M. Poongodi",
+    "Mohit Malviya",
+    "Chahat Kumar",
+    "Mounir Hamdi",
+    "V Vijayakumar",
+    "Jamel Nebhen",
+    "Hasan J. Alyamani"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3202055602",
+   "doi": "https://doi.org/10.2139/ssrn.2838043",
+   "title": "Do Ride-Sharing Services A ffect Traffi c Congestion? An Empirical Study of Uber Entry",
+   "year": 2016,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 119,
+   "authors": [
+    "Ziru Li",
+    "Yili Hong",
+    "Zhongju Zhang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3185563625",
+   "doi": "https://doi.org/10.1016/j.scs.2021.103181",
+   "title": "Public charging station location determination for electric ride-hailing vehicles based on an improved genetic algorithm",
+   "year": 2021,
+   "venue": "Sustainable Cities and Society",
+   "cited_by": 113,
+   "authors": [
+    "Jiale Li",
+    "Zhenbo Liu",
+    "Xuefei Wang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3176172421",
+   "doi": "https://doi.org/10.1016/j.trb.2021.05.015",
+   "title": "Robust matching-integrated vehicle rebalancing in ride-hailing system with uncertain demand",
+   "year": 2021,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 111,
+   "authors": [
+    "Xiaotong Guo",
+    "Nicholas S. Caros",
+    "Jinhua Zhao"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4387834923",
+   "doi": "https://doi.org/10.1016/j.trip.2023.100943",
+   "title": "Systematic review on the evaluation of the effects of ride-hailing services on public road transportation",
+   "year": 2023,
+   "venue": "Transportation Research Interdisciplinary Perspectives",
+   "cited_by": 110,
+   "authors": [
+    "Isaac Oyeyemi Olayode",
+    "Alessandro Gaetano Severino",
+    "Frimpong Justice Alex",
+    "Elżbieta Macioszek",
+    "Lagouge Kwanda Tartibu"
+   ],
+   "abstract": "In the last few years, there has been a rise in interest in ride-hailing as a novel form of urban transportation and mobility service. This comprehensive literature analysis evaluates how ride-hailing services affect public road transportation in terms of traffic congestion, safety and security. The evaluation is grounded in the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) methodology, which includes a thorough search for pertinent studies, careful article screening and selection, data extraction, and quality assessment. This systematic literature review analyses and summarises data from 160 studies examining how ride-hailing services affected public road transportation. The literature review results indicated that ride-hailing services affect public road transportation positively and negatively, depending on various variables such as the regulatory environment, user behaviour, and service accessibility. The positives include greater environmental sustainability, lessening traffic congestion, and increased accessibility and comfort for riders. Nevertheless, the negatives comprise heightened competition among public transportation companies, decreased funding for public transit agencies, and perhaps even unfavourable consequences on ride-hailing drivers' working conditions. Based on the results of our literature review, we can conclude that there is a need for additional research to investigate the intricate relationships between ride-hailing services and public road transportation, as well as to develop suitable policy measures to minimise unfavourable effects and maximise the potential benefits of these ride-hailing services.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2998590388",
+   "doi": "https://doi.org/10.1016/j.trc.2019.12.005",
+   "title": "Optimal passenger-seeking policies on E-hailing platforms using Markov decision process and imitation learning",
+   "year": 2019,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 109,
+   "authors": [
+    "Zhenyu Shou",
+    "Xuan Sharon Di",
+    "Jieping Ye",
+    "Hongtu Zhu",
+    "Hua Zhang",
+    "Robert Cornelius Hampshire"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4317243206",
+   "doi": "https://doi.org/10.1287/msom.2022.1158",
+   "title": "The Impact of Ride-Hailing Services on Congestion: Evidence from Indian Cities",
+   "year": 2023,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 108,
+   "authors": [
+    "Saharsh Agarwal",
+    "Deepa Mani",
+    "Rahul Telang"
+   ],
+   "abstract": "Problem definition: Early research has documented significant growth in ride-hailing services worldwide and allied benefits. However, growing evidence of their negative externalities is leading to significant policy scrutiny. Despite demonstrated socioeconomic benefits and consumer surplus worth billions of dollars, cities are choosing to curb these services in a bid to mitigate first order urban mobility problems. Existing studies on the congestion effects of ride-hailing are limited, report mixed evidence, and exclusively focus on the United States, where the supply consists primarily of part-time drivers. Methodology/results: We study how the absence of ride-hailing services affects congestion levels in three major cities in India, a market where most ride-hailing drivers participate full time. Using rich real-time traffic and route trajectory data from Google Maps, we show that in, all three cities, periods of ride-hailing unavailability due to driver strikes see a discernible drop in travel time. The effects are largest for the most congested regions during the busiest hours, which see 10.1%–14.8% reduction in travel times. Additionally, we provide suggestive evidence for some of the mechanisms behind the observed effects, including deadheading elimination, substitution with public transit, and opening up of shorter alternative routes. Managerial implications: These results suggest that despite their paltry modal share, ride-hailing vehicles are substituting more sustainable means of transport and are contributing significantly to congestion in the cities studied. The reported effect sizes quantify the maximum travel time gains that can be expected on curbing them. Funding: This work was supported by the Srini Raju Center for Information Technology and the Networked Economy at Indian School of Business. Supplemental Material: The online appendix is available at https://doi.org/10.1287/msom.2022.1158 .",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4390501744",
+   "doi": "https://doi.org/10.1038/s41598-023-50745-6",
+   "title": "Impact of battery electric vehicle usage on air quality in three Chinese first-tier cities",
+   "year": 2024,
+   "venue": "Scientific Reports",
+   "cited_by": 97,
+   "authors": [
+    "Wenjing Lyu",
+    "Ying Hu",
+    "Liu Jin",
+    "Kaizhe Chen",
+    "Peng Liu",
+    "Junjun Deng",
+    "Shaojun Zhang"
+   ],
+   "abstract": "China, the world leader in automobile production and sales, confronts the challenge of transportation emissions, which account for roughly 10% of its total carbon emissions. This study, utilizing real-world vehicle data from three major Chinese cities, assesses the impact of Battery Electric Vehicles (BEVs) on air quality. Our analysis reveals that BEVs, when replacing gasoline vehicles in their operational phase, significantly reduce emissions, with reductions ranging from 8.72 to 85.71 kg of CO2 per vehicle monthly. The average monthly reduction rate is 9.47%, though this effect is less pronounced during winter. Advanced BEVs, characterized by higher efficiency and newer technology, exhibit greater emission reduction benefits. While private BEVs generally contribute positively to environmental outcomes, taxi BEVs, due to their intensive usage patterns, show less environmental advantage and may sometimes worsen air quality. Looking ahead, we project substantial emission reductions from the replacement of gasoline vehicles with electric alternatives over the next decade. Policymakers are urged to adopt proactive measures, focusing on promoting medium to large electric vehicles and fostering the use of private and ride-hailing electric vehicles.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4307101873",
+   "doi": "https://doi.org/10.1111/poms.13905",
+   "title": "Optimizing the economic and environmental benefits of ride‐hailing and pooling",
+   "year": 2023,
+   "venue": "Production and Operations Management",
+   "cited_by": 78,
+   "authors": [
+    "Sergey Naumov",
+    "David R. Keith"
+   ],
+   "abstract": "Ride‐hailing platforms such as Uber and Lyft promise to reduce the negative externalities of driving and improve access to transportation. However, recent empirical evidence has been mixed about the impact of ride‐hailing on US cities, often resulting in a net increase in traffic congestion and greenhouse gas (GHG) emissions, largely due to increased travel demand and competition with public transit. Pooled rides, in which multiple passengers share a single vehicle, are an effective solution to improve the sustainability of ride‐hailing, reducing GHG emissions and traffic congestion and appealing to price‐sensitive population segments by offering relatively cheaper rides. Yet, most ride‐hailing trips are unprofitable currently, resulting from ride‐hailing rides being subsidized (especially pooled) to compete with cheaper transportation alternatives such as public transit. In this paper, we consider whether price optimization can be used to improve ride‐hailing revenues while also reducing the environmental impacts of ride‐hailing, particularly as the cost of ride‐hailing is expected to fall into the future with the introduction of automated vehicles. Using a discrete choice experiment and multinomial logit choice model with a representative sample of the US population, we estimate consumer preferences for the attributes of ride‐hailing services and use them to explore how ride prices affect the revenue of ride‐hailing platforms and the total vehicle miles traveled (VMT) by the ride‐hailing fleet. We show that as the costs of driving fall, continuously increasing the difference between the prices of individual and pooled rides is financially optimal for ride‐hailing platforms. Importantly, this pricing strategy also significantly reduces total VMT, resulting in a win–win for ride‐hailing platforms and cities. We perform extensive sensitivity analyses and show that our results are qualitatively robust under a wide range of consumer preferences and market conditions but that the optimal trajectory of prices and realized gains vary, highlighting opportunities for ride‐hailing services to influence the future of urban transportation.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388419315",
+   "doi": "https://doi.org/10.1080/01441647.2023.2278446",
+   "title": "Driver fatigue in taxi, ride-hailing, and ridesharing services: a systematic review",
+   "year": 2023,
+   "venue": "Transport Reviews",
+   "cited_by": 69,
+   "authors": [
+    "Saeed Jaydarifard",
+    "Krishna N.S. Behara",
+    "Douglas Baker",
+    "Alexander Paz"
+   ],
+   "abstract": "Driver fatigue is a major cause of road crashes. However, there is limited knowledge regarding the potential consequences of driver fatigue in taxi (conventional and app-based), ride-hailing, and ridesharing services. Driver fatigue is likely to be significantly exacerbated in this population due to the multi-task characteristics of their jobs; thus, conducting a comprehensive study on driver fatigue in these transportation sectors is of utmost importance. This systematic review summarises the current state of knowledge about the causes and consequences of driver fatigue. We also suggested some potential control mechanisms for driver fatigue in taxi and ride-hailing services along a fatigue risk trajectory. We included studies published prior to September 2022 in three databases (Web of Science, Scopus, and PubMed) using a predefined search strategy. Eligible studies were critically appraised using the Joanna Briggs Institute (JBI) critical appraisal checklists. A total of 18 studies met our eligibility criteria as scoped from the 414 initially identified studies. Eight contributing factors to driver fatigue were revealed including long working hours, short rest breaks, limited driving experience, job demand, poor sleep, algorithmic management, traffic congestion, and additional workload. Furthermore, our review identified risk factors for driver fatigue in taxi and ride-hailing services, including road safety, work pressure and driver’s health, optimism bias, job precariousness, and lack of additional benefits. Findings to date suggest that driver fatigue in taxi and ride-hailing industries is as serious as, or more serious than, in other transportation sectors. Understanding the working conditions of these drivers is critical to establish effective policies and practices for reducing crash-related driver fatigue.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4410430116",
+   "doi": "https://doi.org/10.1080/15389588.2025.2499887",
+   "title": "Comparison of Waymo Rider-Only crash rates by crash type to human benchmarks at 56.7 million miles",
+   "year": 2025,
+   "venue": "Traffic Injury Prevention",
+   "cited_by": 68,
+   "authors": [
+    "Kristofer D. Kusano",
+    "John M. Scanlon",
+    "Yin-Hsiu Chen",
+    "Timothy L. McMurry",
+    "Tilia Gode",
+    "Trent Victor"
+   ],
+   "abstract": "OBJECTIVE: SAE Level 4 Automated Driving Systems (ADSs) are deployed on public roads, including Waymo's Rider-Only (RO) ride-hailing service (without a driver behind the steering wheel). The objective of this study was to perform a retrospective safety assessment of Waymo's RO crash rate compared to human benchmarks, including disaggregated by crash type. METHODS: Eleven crash type groups were identified from commonly relied upon crash typologies that are derived from human crash databases. Human benchmarks were developed from state vehicle miles traveled (VMT) and police-reported crash data. Benchmarks were aligned to the same vehicle types, road types, and locations as where the Waymo Driver operated. Waymo crashes were extracted from the NHTSA Standing General Order (SGO). RO mileage was provided by the company via a public website. Any-injury-reported, Airbag Deployment, and Suspected Serious Injury + crash outcomes were examined because they represented previously established, safety-relevant benchmarks where statistical testing could be performed at the current mileage. RESULTS: Data were examined over 56.7 million RO miles through the end of January 2025; resulting in a statistically significant lower crashed vehicle rate for all crashes compared to the benchmarks in Any-Injury-Reported and Airbag Deployment, and Suspected Serious Injury + crashes. Of the crash types, V2V Intersection crash events represented the largest total crash reduction, with a 96% reduction in Any-injury-reported (87-99% confidence interval) and a 91% reduction in Airbag Deployment (76-98% confidence interval) events. Cyclist, Motorcycle, Pedestrian, Secondary Crash, and Single Vehicle crashes were also statistically reduced for the Any-Injury-Reported outcome. There was no statistically significant disbenefit found in any of the 11 crash type groups. CONCLUSIONS: This study represents the first retrospective safety assessment of an RO ADS that made statistical conclusions about more serious crash outcomes (Airbag Deployment and Suspected Serious Injury+) and analyzed crash rates on a crash type basis. The crash type breakdown applied in the current analysis provides unique insight into the direction and magnitude of safety impact being achieved by a currently deployed ADS system. This work should be considered by stakeholders, regulators, and other ADS companies aiming to objectively evaluate the safety impact of ADS technology.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4393862100",
+   "doi": "https://doi.org/10.1016/j.trb.2024.102928",
+   "title": "Towards a multimodal charging network: Joint planning of charging stations and battery swapping stations for electrified ride-hailing fleets",
+   "year": 2024,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 68,
+   "authors": [
+    "Zhijie Lai",
+    "Sen Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4322618991",
+   "doi": "https://doi.org/10.1016/j.tre.2023.103080",
+   "title": "Optimization of ride-sharing with passenger transfer via deep reinforcement learning",
+   "year": 2023,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 57,
+   "authors": [
+    "Dujuan Wang",
+    "Qi Wang",
+    "Yunqiang Yin",
+    "T.C.E. Cheng"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4313681109",
+   "doi": "https://doi.org/10.1016/j.tbs.2022.12.006",
+   "title": "Leveraging explainable artificial intelligence and big trip data to understand factors influencing willingness to ridesharing",
+   "year": 2023,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 52,
+   "authors": [
+    "Ziqi Li"
+   ],
+   "abstract": "Carpool-style ridesharing, compared to traditional solo ride-hailing, can reduce traffic congestion, cut per-passenger carbon emissions, reduce parking infrastructure, and provide a more cost-effective way to travel. Despite these benefits, ridesharing only occupies a small percentage of the total ride-hailing trips in cities. This study integrates big trip data with machine learning and eXplainable AI (XAI) to understand the factors that influence willingness to take shared rides. We use the City of Chicago as a case study, and results show that users tend to adopt ridesharing for longer distance trips, and the cost of a trip remains the most important factor. We identify a strong diurnal pattern that people prefer to request shared trips during the morning and afternoon peak hours. We also find socio-economic disparities: users who requested trips from neighbourhoods with a high percentage of non-white, a low median household income, a low percentage of bachelor’s degrees, and high vehicle ownership are more likely to share a ride. The findings and the XAI-based analytical framework presented in this study can help transportation network companies and local governments understand ridesharing behaviour and suggest new strategies and policies to promote the proportion of ridesharing for more sustainable and efficient city transportation.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4323349853",
+   "doi": "https://doi.org/10.1016/j.tra.2023.103639",
+   "title": "Impacts of congestion pricing on ride-hailing ridership: Evidence from Chicago",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 49,
+   "authors": [
+    "Yunhan Zheng",
+    "Patrick Meredith-Karam",
+    "Anson Stewart",
+    "Hui Kong",
+    "Jinhua Zhao"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4400842153",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103650",
+   "title": "On-demand ride-hailing platforms under green mobility: Pricing strategies and government regulation",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 47,
+   "authors": [
+    "Yu Kun Xu",
+    "Liuyi Ling",
+    "Jie Wu",
+    "Shengshuo Xu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4381946427",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104158",
+   "title": "Dynamic ride-sourcing systems for city-scale networks - Part I: Matching design and model formulation and validation",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 41,
+   "authors": [
+    "Mohsen Ramezani",
+    "Amir Hosein Valadkhani"
+   ],
+   "abstract": "The ubiquity of smart devices enables the foundation for emerging fast-growing ride-sourcing companies that challenge traditional taxi services. Two design aspects of on-demand mobility systems are: (i) the matching mechanism between idle ride-sourcing vehicles and passenger travel requests (i.e., vehicle–passenger matching) and (ii) the repositioning mechanism of idle vehicles. In this paper, we propose a macroscopic non-equilibrium dynamic model of ride-sourcing systems with capabilities of investigating the efficiency of vehicle–passenger matching and idle vehicle repositioning methods. A spatio-temporal vehicle–passenger matching method is introduced to determine dynamically and jointly the matching time instances and maximum matching distances to minimize passengers’ waiting time (i.e., from the travel request until the pickup) while considering the network congestion levels. Designing a controller for repositioning idle vehicles to balance vehicle supply and passenger travel demand based on the proposed model is scrutinized in the companion paper (Part II). The accuracy of the proposed model and the performance of the matching method under noticeable variations of traffic congestion and passenger travel requests are investigated with microsimulation. The results demonstrate the accuracy of the model in predicting the evolution of the number of ride-sourcing vehicles in different states (idle, transferred, dispatched, and occupied) and passengers (waiting and assigned) in each region of the network. Furthermore, the effectiveness of the proposed matching method is demonstrated by the decrease in the waiting times of ride-sourcing vehicles and passengers.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4399858654",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104717",
+   "title": "A hierarchical control framework for vehicle repositioning in ride-hailing systems",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 40,
+   "authors": [
+    "Caio Vitor Beojone",
+    "Pengbo Zhu",
+    "Işık İlber Sırmatel",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "This paper introduces a multi-layer control strategy for efficiently repositioning empty ride-hailing vehicles, aiming to bridge the gap between proactive repositioning strategies and micro-management. The proposed framework consists of three layers: an upper-layer employing an aggregated model based on the Macroscopic Fundamental Diagram (MFD) and model predictive control (MPC) to determine optimal vehicle repositioning flows between each pair of regions, a middle-layer converting macroscopic decisions into dispatching commands for individual vehicles, and a lower-layer utilizing a coverage control algorithm for demand-aligned positioning guidance within regions. The upper-layer contributes to the proposed framework by providing a global (macroscopic) view and predictive capabilities including traffic and congestion features. The middle-layer contributes by ensuring and optimal assignment of repositioning vehicles, considering the decision from the upper- and lower- layers. Finally, the lower-layer contributes with operational details at the intersection or node level providing the precision required for microscopic vehicle guidance. Experimental validation using an agent-based simulator on a real network in Shenzhen confirms the effectiveness and efficiency of the framework in improving empty vehicle repositioning strategies for ride-hailing services in terms of average passenger waiting time and abandonment rates.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391968884",
+   "doi": "https://doi.org/10.1038/s41598-024-54495-x",
+   "title": "Economic and environmental benefits of automated electric vehicle ride-hailing services in New York City",
+   "year": 2024,
+   "venue": "Scientific Reports",
+   "cited_by": 39,
+   "authors": [
+    "Teng Zeng",
+    "Hongcai Zhang",
+    "Scott Jason Moura",
+    "Zuo‐Jun Max Shen"
+   ],
+   "abstract": "A precise, scalable, and computationally efficient mathematical framework is proposed for region-wide autonomous electric vehicle (AEV) fleet management, sizing and infrastructure planning for urban ride-hailing services. A comprehensive techno-economic analysis in New York City is conducted not only to calculate the societal costs but also to quantify the environmental and health benefits resulting from reduced emissions. The results reveal that strategic fleet management can reduce fleet size and unnecessary cruising mileage by up to 40% and 70%, respectively. This alleviates traffic congestion, saves travel time, and further reduces fleet sizes. Besides, neither large-battery-size AEVs nor high-power charging infrastructure is necessary to achieve efficient service. This effectively alleviates financial and operational burdens on fleet operators and power systems. Moreover, the reduced travel time and emissions resulting from efficient fleet autonomy create an economic value that exceeds the total capital investment and operational costs of fleet services.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403192793",
+   "doi": "https://doi.org/10.1016/j.apenergy.2024.124548",
+   "title": "Carbon emission reduction benefits of ride-hailing vehicle electrification considering energy structure",
+   "year": 2024,
+   "venue": "Applied Energy",
+   "cited_by": 37,
+   "authors": [
+    "Zhe Zhang",
+    "Qing Hua Yu",
+    "Kun Gao",
+    "Hong-di He",
+    "Liu Yang",
+    "Haichao Huang"
+   ],
+   "abstract": "Ride-hailing services provided by companies like Uber, Lyft, and Didi have rapidly grown, leading to increased traffic congestion and greenhouse gas emissions. The transition of ride-hailing fleets to Electric vehicles (EVs) presents a considerable opportunity to reduce emissions in the transportation sector. Despite this potential, the carbon emission benefits of electrifying ride-hailing vehicles remain inadequately quantified. This study introduces a framework designed to assess carbon emission reductions resulting from EVs, specifically accounting for emissions transferred from electricity during the operational phase of ride-hailing vehicles. The study employs field data from Chengdu and Xi’an, China for case studies using the proposed framework. Our findings indicate that emission reductions are markedly influenced by the grid electricity emission factors specific to each city. The daily reduction in emissions due to electrification of ride-hailing vehicles is equivalent to eliminating approximately 133,307 and 63,162 trips of gasoline vehicle in the ride-hailing services of Chengdu and Xi’an, respectively. More importantly, this study identifies equilibrium points that establish the necessary grid electricity emission factors for achieving emission reductions across all ride-hailing trips when transitioning from gasoline to EVs through sensitivity analysis. For Chengdu and Xi’an, the thresholds of grid electricity emission factors are 156.25 g/kWh and 131.09 g/kWh, respectively. This study offers an applicable analytical framework to evaluate emission reductions of ride-hailing electrification across various urban contexts, thereby aiding in the determination of conditions conducive to effective integration of EVs into ride-hailing services.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4319658833",
+   "doi": "https://doi.org/10.1016/j.tra.2022.103577",
+   "title": "Nonlinear effects of fare discounts and built environment on ridesplitting adoption rates",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 37,
+   "authors": [
+    "Hongtai Yang",
+    "Peng Luo",
+    "Chaojing Li",
+    "Guocong Zhai",
+    "Anthony G.O. Yeh"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386912169",
+   "doi": "https://doi.org/10.1016/j.trb.2023.102821",
+   "title": "A dynamic multi-region MFD model for ride-sourcing with ridesplitting",
+   "year": 2023,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 36,
+   "authors": [
+    "Caio Vitor Beojone",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403256654",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104873",
+   "title": "Large scale multi-GPU based parallel traffic simulation for accelerated traffic assignment and propagation",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 33,
+   "authors": [
+    "Xuan Jiang",
+    "Raja Sengupta",
+    "James Weldon Demmel",
+    "Samuel Williams"
+   ],
+   "abstract": "Traffic simulation is a critical tool for congestion analysis, travel time estimation, and route optimization in urban planning, benefiting navigation apps, transportation network companies, and state agencies. Traditionally, traffic micro-simulation frameworks are based on road segments and can only support a limited number of main roads. Efficient traffic simulation on a regional scale remains a significant challenge due to the complexity of urban mobility and the large scale of spatiotemporal data . This paper introduces a Large Scale Multi-GPU Parallel Computing based Regional Scale Traffic Simulation Framework (LPSim), which leverages graphical processing unit (GPU) parallel computing to address these challenges. LPSim utilizes a multi-GPU architecture to simulate extensive and dynamic traffic networks with high fidelity and reduced computation time . Using the parallel processing capabilities of GPUs , LPSim can perform tens of millions of individual vehicle dynamics simulations simultaneously, significantly outperforming traditional CPU-based approaches. The framework is designed to be scalable and can easily accommodate the increasing complexity of traffic simulations. We present the theory behind GPU-based traffic simulation, the architecture of single- and multi-GPU based simulations, and the graph partition strategies that enhance computation resource load balance . Our experimental results demonstrate the effectiveness of LPSim in simulating large-scale traffic scenarios. LPSim is capable of completing simulations of 2.82 million trips in just 6.28 min on a single GPU machine equipped with 5120 CUDA cores (Tesla V100-SXM2). Furthermore, utilizing a Google Cloud instance with two NVIDIA V100 GPUs, which collectively offer 10240 CUDA cores, LPSim successfully simulates 9.01 million trips within 21.16 min. We further tested our simulator with the same demand on dual NVIDIA A100-PCIE-40GB GPUs, which finished the simulation in 0.0398 h, approximately 113 times faster than the same simulation scenario running on an Intel(R) Xeon(R) Gold 6326 CPU @ 2.90 GHz, which takes 4.49 h to complete. This performance not only demonstrates its speed and scalability advantages over traditional simulation techniques but also highlights LPSim’s unique position as the first traffic simulation framework that is scalable for both single- and multiple-GPU configurations. Consequently, LPSim provides an invaluable tool for individuals and extensive research teams alike,",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392637608",
+   "doi": "https://doi.org/10.1088/1748-9326/ad3285",
+   "title": "Impacts of ride-hailing on energy and the environment: a systematic review",
+   "year": 2024,
+   "venue": "Environmental Research Letters",
+   "cited_by": 33,
+   "authors": [
+    "Tamara Lynn Sheldon",
+    "Rubal Dua"
+   ],
+   "abstract": "Ride-hailing has expanded substantially around the globe over the last decade and is likely to be an integral part of future transportation systems. We perform a systematic review of the literature on energy and environmental impacts of ride-hailing. In general, empirical papers find that ride-hailing has increased congestion, vehicle miles traveled, and emissions. However, theoretical papers overwhelmingly point to the potential for energy and emissions reductions in a future with increased electrification and pooling. Future research addressing the gap between observed and predicted impacts is warranted.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390065117",
+   "doi": "https://doi.org/10.1016/j.jclepro.2023.140251",
+   "title": "Consumer preferences for ride-hailing: Barriers to an autonomous, shared, and electric future",
+   "year": 2023,
+   "venue": "Journal of Cleaner Production",
+   "cited_by": 33,
+   "authors": [
+    "Tamara Lynn Sheldon",
+    "Rubal Dua"
+   ],
+   "abstract": "Research has shown that automation, carpooling, and electrification combined in a mobility on demand framework have the potential for theoretically large emissions reductions. However, less research has been done regarding consumer preferences and behavioral responses to this vision of transportation of the future. In this paper we use choice experiment data collected from an online ride-hailing survey to quantify consumer preferences for these technologies. Our results suggest there are major barriers to consumers’ willing to ride in such vehicles. We find that respondents require large discounts to ride in driverless vehicles or to carpool with other passengers, even holding ride time constant. Though they are open to riding in EVs and HEVs, they are not willing to pay more to do so. Safety concerns and an unwillingness to ride with strangers appear to be the primary drivers of these preferences.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390274272",
+   "doi": "https://doi.org/10.1287/trsc.2022.0195",
+   "title": "Estimating and Mitigating the Congestion Effect of Curbside Pick-ups and Drop-Offs: A Causal Inference Approach",
+   "year": 2023,
+   "venue": "Transportation Science",
+   "cited_by": 32,
+   "authors": [
+    "Xiaohui Liu",
+    "Sean Qian",
+    "Hock‐Hai Teo",
+    "Wei Ma"
+   ],
+   "abstract": "Curb space is one of the busiest areas in urban road networks. Especially in recent years, the rapid increase of ride-hailing trips and commercial deliveries has induced massive pick-ups/drop-offs (PUDOs), which occupy the limited curb space that was designed and built decades ago. These PUDOs could jam curbside utilization and disturb the mainline traffic flow, evidently leading to significant negative societal externalities. However, there is a lack of an analytical framework that rigorously quantifies and mitigates the congestion effect of PUDOs in the system view, particularly with little data support and involvement of confounding effects. To bridge this research gap, this paper develops a rigorous causal inference approach to estimate the congestion effect of PUDOs on general regional networks. A causal graph is set to represent the spatiotemporal relationship between PUDOs and traffic speed, and a double and separated machine learning (DSML) method is proposed to quantify how PUDOs affect traffic congestion. Additionally, a rerouting formulation is developed and solved to encourage passenger walking and traffic flow rerouting to achieve system optimization. Numerical experiments are conducted using real-world data in the Manhattan area. On average, 100 additional units of PUDOs in a region could reduce the traffic speed by 3.70 and 4.54 miles/hour (mph) on weekdays and weekends, respectively. Rerouting trips with PUDOs on curb space could respectively reduce the system-wide total travel time (TTT) by 2.44% and 2.12% in Midtown and Central Park on weekdays. A sensitivity analysis is also conducted to demonstrate the effectiveness and robustness of the proposed framework. Funding: The work described in this paper was supported by the National Natural Science Foundation of China [Grant 52102385], grants from the Research Grants Council of the Hong Kong Special Administrative Region, China [Grants PolyU/25209221 and PolyU/15206322], a grant from the Otto Poon Charitable Foundation Smart Cities Research Institute (SCRI) at the Hong Kong Polytechnic University [Grant P0043552], and a grant from Hong Kong Polytechnic University [Grant P0033933]. S. Qian was supported by a National Science Foundation Grant [Grant CMMI-1931827]. Supplemental Material: The e-companion is available at https://doi.org/10.1287/trsc.2022.0195 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388015550",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104375",
+   "title": "Relocation incentives for ride-sourcing drivers with path-oriented revenue forecasting based on a Markov Chain model",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 30,
+   "authors": [
+    "Caio Vitor Beojone",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "Proper positioning of ride-sourcing drivers may improve vacant travel times, waiting times, and matching opportunities. Herein, we evaluate the potential repositioning response of drivers when provided guidance based on estimates of their earnings in a system offering ride-hailing (solo) and ridesplitting (shared) rides. Therefore, we develop a strategy that enumerates the best regional repositioning destination based on the expected number of requests a driver will encounter during the forecast horizon. A mixed continuous-discrete time Markov Chain (MDCTMC) is developed to predict a driver’s activities and the associated revenues. In summary, the developed strategy provides a group of drivers with individualized near-future revenue estimates guiding drivers toward repositioning decisions that are more likely to maximize their earnings. Our main findings indicate that if the operator selects only a fraction of active drivers to provide guidance, these are likely to expect higher earnings than those without guidance. We also show that it manages to decrease the number of unserved requests compared to several state-of-art benchmarks while increasing vehicle occupancy and decreasing the deadheading.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4376956160",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104159",
+   "title": "Dynamic ride-sourcing systems for city-scale networks, Part II: Proactive vehicle repositioning",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 28,
+   "authors": [
+    "Amir Hosein Valadkhani",
+    "Mohsen Ramezani"
+   ],
+   "abstract": "The emergence of ride-sourcing systems has unprecedentedly changed the market for on-demand mobility services. The service quality of the ride-sourcing systems and their effects on transportation networks rely on effective matching and redistributing of idle vehicles. In Part I, we introduced a vehicle–passenger matching method that jointly determines the maximum matching distance and matching intervals to minimize passengers waiting time. Moreover, a non-equilibrium macroscopic model is developed to predict the evolution of the ride-sourcing system states. In this paper, we propose a control method to transfer idle vehicles to balance the passengers’ demand and supply of ride-sourcing vehicles by repositioning the idle vehicles in locations where there is a higher possibility of faster pickups of new passengers. This paper develops a Nonlinear Model Predictive Controller (NMPC) that proactively transfers idle vehicles based on the predicted future state of the ride-sourcing system using the non-equilibrium model developed in Part I paper. The proposed NMPC implements an optimum rolling horizon strategy that solves a constrained optimization problem at each transferring sample time. The proposed method considers the effect of network congestion and impatient passengers and drivers. We show that the proactiveness of the NMPC incentivizes the drivers to follow the transferring commands instead of random cruising during idle periods. In microsimulation experiments, the designed controller improves the performance of the ride-sourcing system by reducing passengers’ average unassigned time (-20.4%) and waiting times (-12.4%), vehicles’ average waiting times (-8.8%), the fleet size (-18.6%), and increasing the number of the served trip requests (9.7%).",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388995949",
+   "doi": "https://doi.org/10.1016/j.tra.2023.103885",
+   "title": "The role of travel satisfaction and attitudes toward travel modes in the prospect of adoption of urban air taxis: Evidence from a stated preference survey in Tehran",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 27,
+   "authors": [
+    "Sina Karimi",
+    "Hossein Karami",
+    "Mahdi Samadzad"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4323657152",
+   "doi": "https://doi.org/10.1177/01600176231160498",
+   "title": "Curb Allocation and Pick-Up Drop-Off Aggregation for a Shared Autonomous Vehicle Fleet",
+   "year": 2023,
+   "venue": "International Regional Science Review",
+   "cited_by": 27,
+   "authors": [
+    "Christian B. Hunter",
+    "Kara Maria Kockelman",
+    "Shadi Djavadian"
+   ],
+   "abstract": "Advances in information technologies and vehicle automation have birthed new transportation services, including shared autonomous vehicles (SAVs). Shared autonomous vehicles are on-demand self-driving taxis, with flexible routes and schedules, able to replace personal vehicles for many trips in the near future. The siting and density of pick-up and drop-off (PUDO) points for SAVs, much like bus stops, can be key in planning SAV fleet operations, since PUDOs impact SAV demand, route choices, passenger wait times, and network congestion. Unlike traditional human-driven taxis and ride-hailing vehicles like Lyft and Uber, SAVs are unlikely to engage in quasi-legal procedures, like double parking or fire hydrant pick-ups. In congested settings, like central business districts (CBD) or airport curbs, SAVs and others will not be allowed to pick up and drop off passengers wherever they like. This paper uses an agent-based simulation to model the impact of different PUDO locations and densities in the Austin, Texas CBD, where land values are highest and curb spaces are coveted. In this paper 18 scenarios were tested, varying PUDO density, fleet size and fare price. The results show that for a given fare price and fleet size, PUDO spacing (e.g., one block vs. three blocks) has significant impact on ridership, vehicle-miles travelled, vehicle occupancy, and revenue. A good fleet size to serve the region’s 80 core square miles is 4000 SAVs, charging a $1 fare per mile of travel distance, and with PUDOs spaced three blocks of distance apart from each other in the CBD.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4320896000",
+   "doi": "https://doi.org/10.4300/jgme-d-22-00229.1",
+   "title": "The Carbon Footprint and Cost of Virtual Residency Interviews",
+   "year": 2023,
+   "venue": "Journal of Graduate Medical Education",
+   "cited_by": 26,
+   "authors": [
+    "Alexander Domingo",
+    "Justin Singer",
+    "Adrian Cois",
+    "Joanna Hatfield",
+    "Rebecca E. Rdesinski",
+    "Anthony Cheng",
+    "Megan E. Aylor",
+    "John Sullenbarger"
+   ],
+   "abstract": "Background: The shift from in-person to virtual residency interviews may impact greenhouse gas emissions (GHGE) and costs but the direction and amount of this change is not yet clear. Objective: To estimate GHGE and financial impacts of virtual interviews among applicants and programs. Methods: In 2020-2021 we sent a postinterview survey to 1429 applicants from 7 residency programs and 1 clinical psychology program at 1 institution. The survey collected origin of travel and transit type if in-person interviews had been held and excluded responses if the applicant would not have participated in an in-person interview, or if travel type or original city was missing. We used the International Civil Aviation Organization calculator to estimate flight-related GHGE in metric tons of carbon dioxide equivalent (MTCO2e) and Google Maps to estimate ground travel, with a standard CO2e per mile. Flight, hotel, and airport taxi costs were estimated using Expedia.com, Hotels.com, Uber, and Lyft. We aggregated these data and calculated median and interquartile ranges (IQRs) for applicant GHGE and cost savings, and assumed no cost or GHGE from virtual interviews. We used Wilcoxon signed rank sum tests to compare in-person 2019-2020 and virtual 2020-2021 GME program interview budgets. Results: The survey response rate was 565, or 40% of applicants; 543 remained after the exclusion criteria were applied. Reduction in applicant travel due to virtual interviews led to median estimated GHGE savings of 0.47 (IQR 0.30-0.61) MTCO2e and $490 (IQR $392-$544) per applicant, per interview. Programs savings ranged from $7,615 to $33,670 for the interview season. Conclusions: Virtual interviews in 8 GME programs were associated with lower estimated GHGE and costs, for applicants and programs, compared with in-person interviews.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4414713242",
+   "doi": "https://doi.org/10.3389/frsc.2025.1645488",
+   "title": "Assessing the impact of Mobility-as-a-Service (MaaS) on sustainable urban travel behaviors: a systematic literature review",
+   "year": 2025,
+   "venue": "Frontiers in Sustainable Cities",
+   "cited_by": 25,
+   "authors": [
+    "Chengyuan An",
+    "Jiawei Shen"
+   ],
+   "abstract": "Mobility-as-a-Service (MaaS) is widely promoted as a way to reduce car dependency and encourage sustainable urban mobility, yet its actual environmental contribution remains unclear. This article presents a systematic literature review of 85 studies conducted in line with PRISMA guidelines to identify and analyze the elements within the MaaS ecosystem that influence sustainable travel behaviors. The evidence base spans multiple disciplines including psychology and behavioral sciences, sustainable development, urban planning, and transportation engineering, with most studies adopting cross-sectional survey approaches rather than examining longitudinal behavioral change or multimodal system integration. Findings show that adoption is consistently driven by convenience, affordability, technological appeal, and service reliability, while explicit sustainability motivations play a secondary role. Public transport integration, pricing structures that favor low-emission modes, and targeted subsidies for disadvantaged groups are linked with positive sustainability outcomes, whereas shared mobility services such as bike-sharing, e-scooters, and ride-hailing often substitute for existing low-emission modes rather than replacing private cars. Moreover, MaaS bundles that include car-based services can unintentionally stimulate car use, showing that measures designed to encourage adoption may work against sustainability goals. To address these challenges, the paper develops a conceptual framework that illustrates how governance arrangements, economic incentives, service design choices, and user engagement strategies interact to shape both platform uptake and environmental impacts. This framework emphasizes that adoption and sustainability are driven by different mechanisms and often work against each other, which highlighting the need for coordination to ensure that MaaS strengthens, rather than undermines, transitions toward sustainable urban mobility.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403975404",
+   "doi": "https://doi.org/10.1016/j.tra.2024.104289",
+   "title": "Improving public transportation via line-based integration of on-demand ridepooling",
+   "year": 2024,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 25,
+   "authors": [
+    "Andrés Fielbaum",
+    "Alejandro Tirachini",
+    "Javier Alonso–Mora"
+   ],
+   "abstract": "Ride-sourcing companies have worsened congestion in numerous cities worldwide, as many users are attracted from more sustainable modes. To reverse this trend, it is crucial to leverage the technology of connecting users and vehicles online and use it to strengthen public transport , which can be achieved by integrating on-demand pooled services with existing fixed-line services. We propose an efficient and practical integration idea: namely, to complement fixed bus lines with a fleet of smaller vehicles that follow flexible (on-demand) routes side-by-side with the fixed routes, so that part of the demand that would have used the fixed line can ride the flexible service instead. With this scheme, a smaller bus fleet is required, partially compensating for the increase in operators’ costs stemming from the flexible vehicles. This integration strategy favors mostly two types of users: those traveling in low-demand periods, through lower waiting times, and those located far from the bus stops, because the on-demand vehicles can reduce their access time . We develop simulations in real-world scenarios from Santiago, Chile, and Berlin, Germany , for the cases of human-driven and automated vehicles . Results show that when vehicles are automated: (i) A small number of on-demand vehicles can reduce average walking times from approximately 12 to 2 min while reducing operators’ costs, leading to a Pareto improvement, (ii) A larger number of on-demand vehicles can diminish total costs by 13%–39%, through a reduction in users’ costs, although increasing operators’ costs. If vehicles are not automated, total costs are reduced by more than 10% in all of the scenarios analyzed, but a Pareto improvement is not always possible. In general, this mixed fixed/on-demand system outperforms the use of on-demand ridepooling only. Results are more promising in Berlin, because large buses are cheaper in Santiago and run more crowded, so it is more costly to partially replace them by smaller vehicles.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4366979832",
+   "doi": "https://doi.org/10.1016/j.apenergy.2023.121102",
+   "title": "Feasibility, economic and carbon reduction benefits of ride-hailing vehicle electrification by coupling travel trajectory and charging infrastructure data",
+   "year": 2023,
+   "venue": "Applied Energy",
+   "cited_by": 25,
+   "authors": [
+    "Yinan Zhao",
+    "Yifan Wen",
+    "Fang Wang",
+    "Wei Tu",
+    "Shaojun Zhang",
+    "Ye Wu",
+    "Jiming Hao"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4405120358",
+   "doi": "https://doi.org/10.1038/s44333-024-00015-3",
+   "title": "Estimating emissions reductions with carpooling and vehicle dispatching in ridesourcing mobility",
+   "year": 2024,
+   "venue": "npj Sustainable Mobility and Transport",
+   "cited_by": 24,
+   "authors": [
+    "Ximing Chang",
+    "Jianjun Wu",
+    "Zifan Kang",
+    "Jianju Pan",
+    "Huijun Sun",
+    "Der‐Horng Lee"
+   ],
+   "abstract": "Ride-hailing services provide on-demand transportation solutions by connecting passengers with nearby drivers through mobile applications. However, carpooling often fails to attract passengers as expected due to inefficient order-matching strategies. This study estimates emissions reductions with order matching and vehicle dispatching in ridesourcing mobility. An explainable machine learning with a hierarchical framework is constructed for arrival time prediction. Considering pick-up and drop-off locations within the expected departure time, on-demand order matching and vehicle dispatching optimization models are built to determine the minimum fleet size and efficient route planning. Real-world experiments are conducted with large-scale ridesharing orders in Beijing, China. In comparison to the current operations, a reduction of 25.25% in fleet size and a simultaneous decrease of 21.65% in pollutant emissions are achieved. Results demonstrate that carpooling and vehicle dispatching processes lead to a slight increase in passenger waiting time while enhancing the operational efficiency of ride-hailing services and reducing pollutant emissions.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4404120436",
+   "doi": "https://doi.org/10.1080/21680566.2024.2423235",
+   "title": "Quantifying traffic emission reductions and traffic congestion alleviation from high-capacity ride-sharing",
+   "year": 2024,
+   "venue": "Transportmetrica B Transport Dynamics",
+   "cited_by": 24,
+   "authors": [
+    "Wang Chen",
+    "Jintao Ke",
+    "Xiqun Michael Chen"
+   ],
+   "abstract": "Despite the promising benefits that ride-sharing offers, there has been a lack of research on the benefits of high-capacity ride-sharing services. Prior research has also overlooked the relationship between traffic volume and the degree of traffic congestion and emissions. To address these gaps, this study develops an open-source agent-based simulation platform and a heuristic algorithm to quantify the benefits of high-capacity ride-sharing with significantly lower computational costs. The simulation platform integrates a traffic emission model and a speed-density traffic flow model to characterise the interactions between traffic congestion levels and emissions. The experiment results demonstrate that ride-sharing with vehicle capacities of 2, 4, and 6 passengers can alleviate total traffic congestion by approximately 3%, 4%, and 5%, and reduce traffic emissions of a ride-sourcing system by approximately 30%, 45%, and 50%, respectively. This study can guide transportation network companies in designing and managing more efficient and environment-friendly mobility systems.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4406311139",
+   "doi": "https://doi.org/10.1016/j.trd.2025.104594",
+   "title": "Unraveling spatiotemporal dynamics of ridesharing potential: Nonlinear effects of the built environment",
+   "year": 2025,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 23,
+   "authors": [
+    "Xuanyu Liu",
+    "Qing Yu",
+    "Weihao Bian",
+    "Hao Yu",
+    "Chonghao Zhang",
+    "Xiang Liu",
+    "Haoran Jiang",
+    "Xiao Luo"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388463921",
+   "doi": "https://doi.org/10.1007/s12469-023-00342-7",
+   "title": "Merging transport network companies and taxis in Curitiba’s BRT system",
+   "year": 2023,
+   "venue": "Public Transport",
+   "cited_by": 23,
+   "authors": [
+    "Rafael Milani Medeiros",
+    "Fábio Duarte",
+    "Iva Bojić",
+    "Yang Xu",
+    "Paolo Santi",
+    "Carlo Ratti"
+   ],
+   "abstract": "The Brazilian city of Curitiba became known around the world for pioneering bus rapid transit (BRT) in the 1970s. Five decades later, public transport ridership is declining on the city’s bus-based system. One-person car trips and car ownership are soaring, and services provided by transport network companies rapidly proliferate and then disappear as congestion worsens and expands across the road network. This was the macro-scale scenario for mobility and modal trends in Curitiba until COVID-19 brought things to a screeching halt in 2020. The widespread use of information and communication technologies has allowed taxi and car ride-hailing transport network schemes to emerge while blurring the lines between public and private and individual and collective transport, locally as well as globally. In 2016, transport network company systems, apps, private cars, services, drivers and passengers disrupted Curitiba’s longstanding and well-regulated taxi system and market for licenses. In 2023, hailing a cab or a shared ride feels and costs the same for passengers (now customers). This study investigates whether these actors and technologies compete with or complement each other in this city, locating and quantifying the benefits for passengers of merging taxi and car ridesharing with the BRT system as first- and last-mile transport to and from BRT corridors. We developed mobile information and communication technologies and acquired, processed, and analyzed millions of data points for passenger location on BRT, ordinary bus, and taxi trips at the city scale. The shareability index for Curitiba’s taxi or car rides was calculated, demonstrating that 60% of all taxi trips have the potential to serve as first- and last-mile transport solution to and from the BRT terminals, stations, and corridors and that nearly 40% of taxi trips both originate and end near (< 500 m) this BRT system infrastructure. By envisioning how transport network companies could merge into the built environment thanks to urban transport digitization, we have developed a model for integrating public transport with the analytic framework of transport network companies that could be deployed in other cities with similar challenges related to public transport, sociotechnical arrangements, system complexity, policymaking, and planning.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4319163704",
+   "doi": "https://doi.org/10.1177/03611981221144279",
+   "title": "Will the Order Be Canceled? Order Cancellation Probability Prediction Based on Deep Residual Model",
+   "year": 2023,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 23,
+   "authors": [
+    "Haokai Sun",
+    "Zhiqiang Lv",
+    "Jianbo Li",
+    "Zhihao Xu",
+    "Zhaoyu Sheng"
+   ],
+   "abstract": "Online ride-hailing is gradually becoming one of the indispensable travel modes for people. Online ride-hailing platforms receive tens of thousands of taxi travel orders every day. However, some orders are canceled by the user after the driver answers. User cancellation of orders will disrupt the regular operation of the taxi platform, reduce the efficiency and income of drivers on the online ride-hailing platform, and affect the ride experience of other users. To capture the relationship between the cancellation probability of online taxi orders and users, we first analyze the factors that affect users’ cancellation of online taxi orders. We find that the cancellation probability of online ride-hailing orders is highly correlated with the travel time of the online taxi, the distance between vehicle and passengers, road congestion conditions, and alternative transportation resources around the passengers. Second, a deep residual network-based ride-hailing order cancellation probability prediction model (DeepOCP) is designed to predict the probability of a user canceling an answered online-hailing order. Finally, the Didi Chengdu Express public data set is used to test the model’s effectiveness. This paper is the first study to use a deep-learning model to predict the cancellation probability of online ride-hailing orders.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389386758",
+   "doi": "https://doi.org/10.1287/msom.2022.0569",
+   "title": "Private vs. Pooled Transportation: Customer Preference and Design of Green Transport Policy",
+   "year": 2023,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 22,
+   "authors": [
+    "Kashish Arora",
+    "Fanyin Zheng",
+    "Karan Girotra"
+   ],
+   "abstract": "Problem definition: Large cities around the globe are facing an alarming growth in traffic congestion and greenhouse gas emissions, to which a significant contributor in recent years are on-demand cabs operated by ride-hailing platforms. Newly emerged pooled transportation options like shuttle services are cheaper and greener alternatives. However, those alternatives are still new to many customers and policy makers. The design of their promotion policies demands careful investigation. This paper studies how we can reduce the number of on-demand cabs on the road and, therefore, their GHG emissions by promoting pooled transportation such as shuttle services. Methodology/Results: In this work, we use detailed usage data and build a structural model to study customer preferences of price and service features when choosing between private cabs and a scheduled shuttle service. Using the estimated model, we identify and evaluate the efficacy of improving service features like reducing the walking distance to shuttle stops on customers’ choices of transport and, therefore, the number of ride-hailing vehicles on the road. We find that a 20% decrease in walking distance can achieve 40% of the benefits of commonly adopted congestion surcharge policies. It can also reduce up to 4.8 thousand tonnes of GHG emissions, which is worth over a million dollars per year. In addition, we demonstrate the implementability of walking distance reduction policies by adding stops on existing shuttle routes. Managerial implications: Reducing the number of ride-hailing vehicles on the road has become an important goal in many cities’ green transport policy design. For example, cities like New York have implemented congestion surcharge policies targeting ride-hailing vehicles in recent years. Our findings suggest that, by changing operations levers such as service features of pooled transport, cities can achieve a substantial amount of benefits from reducing congestion compared with congestion surcharge policies with essentially zero cost, leading to much more efficient green transport policies. Supplemental Material: The online appendix is available at https://doi.org/10.1287/msom.2022.0569 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4367841100",
+   "doi": "https://doi.org/10.1016/j.tra.2023.103690",
+   "title": "Scale effects in ridesplitting: A case study of the City of Chicago",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 22,
+   "authors": [
+    "Hao Liu",
+    "Saipraneeth Devunuri",
+    "Lewis Lehe",
+    "Vikash V. Gayah"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391074360",
+   "doi": "https://doi.org/10.1016/j.trd.2024.104064",
+   "title": "Incorporating walking into ride-hailing: The potential benefits of flexible pick-up and drop-off",
+   "year": 2024,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 21,
+   "authors": [
+    "Fangyi Ding",
+    "Shuting Chen",
+    "Zhan Zhao"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388168539",
+   "doi": "https://doi.org/10.1016/j.tra.2023.103875",
+   "title": "Book-ahead ride-hailing trip and its determinants: Findings from large-scale trip records in China",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 21,
+   "authors": [
+    "Wu Li",
+    "Shengchuan Zhao",
+    "Jingwen Ma",
+    "Otto Anker Nielsen",
+    "Yu Jiang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392936249",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104524",
+   "title": "Dynamic joint decision of matching parameters and relocation strategies in ride-sourcing systems interacting with traffic congestion",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 20,
+   "authors": [
+    "Jun Zhang",
+    "Lu Hu",
+    "Yan Li",
+    "Weiyao Xu",
+    "Yangsheng Jiang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391849532",
+   "doi": "https://doi.org/10.1016/j.energy.2024.130665",
+   "title": "Urban-scale estimation model of carbon emissions for ride-hailing electric vehicles during operational phase",
+   "year": 2024,
+   "venue": "Energy",
+   "cited_by": 20,
+   "authors": [
+    "Haichao Huang",
+    "Hong-di He",
+    "Zhong‐Ren Peng"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4378953721",
+   "doi": "https://doi.org/10.1021/acs.est.2c07030",
+   "title": "Life Cycle Air Pollution, Greenhouse Gas, and Traffic Externality Benefits and Costs of Electrifying Uber and Lyft",
+   "year": 2023,
+   "venue": "Environmental Science & Technology",
+   "cited_by": 20,
+   "authors": [
+    "Aniruddh Mohan",
+    "Matthew Bruchon",
+    "Jeremy J. Michalek",
+    "Parth Vaishnav"
+   ],
+   "abstract": "Transportation network companies (TNCs), such as Uber and Lyft, have pledged to fully electrify their ridesourcing vehicle fleets by 2030 in the United States. In this paper, we introduce AgentX, a novel agent-based model built in Julia for simulating ridesourcing services with high geospatial and temporal resolution. We then instantiate this model to estimate the life cycle air pollution, greenhouse gas, and traffic externality benefits and costs of serving rides based on Chicago TNC trip data from 2019 to 2022 with fully electric vehicles. We estimate that electrification reduces life cycle greenhouse gas emissions by 40-45% (9-10¢ per trip) but increases life cycle externalities from criteria air pollutants by 6-11% (1-2¢ per trip) on average across our simulations, which represent demand patterns on weekdays and weekends across seasons during prepandemic, pandemic, and post-vaccination periods. A novel finding of our work, enabled by our high resolution simulation, is that electrification may increase deadheading for TNCs due to additional travel to and from charging stations. This extra vehicle travel increases estimated congestion, crash risk, and noise externalities by 2-3% (2-3¢ per trip). Overall, electrification reduces net external costs to society by 3-11% (5-24¢ per trip), depending on the assumed social cost of carbon.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4382935573",
+   "doi": "https://doi.org/10.1016/j.jtrangeo.2023.103644",
+   "title": "Exploring the influences of ride-hailing services on VMT and transit usage – Evidence from California",
+   "year": 2023,
+   "venue": "Journal of Transport Geography",
+   "cited_by": 20,
+   "authors": [
+    "Guang Tian",
+    "Reid Ewing",
+    "Han Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4411867253",
+   "doi": "https://doi.org/10.1038/s41598-025-05953-7",
+   "title": "A deep neural network approach for optimizing charging behavior for electric vehicle ride-hailing fleet",
+   "year": 2025,
+   "venue": "Scientific Reports",
+   "cited_by": 19,
+   "authors": [
+    "Kaizhe Chen",
+    "Jin Liu",
+    "Wenjing Lyu",
+    "Wang Tianyuan",
+    "Jinxi Wen"
+   ],
+   "abstract": "The rapid advancement of Artificial Intelligence (AI) has led to a profound transformation in the transportation industry, particularly in driving the shift toward carbon neutrality and electrification. AI has proven to be a key enabler in formulating innovative strategies for optimizing electric vehicle (EV) fleets, thus advancing transportation services. While extensive research has been conducted on AI's role in transportation innovation, there remains a significant gap in empirical studies focusing on optimizing the charging behavior of operational EV fleets, particularly within ride-hailing services. The rise of ride-hailing services has revolutionized the transportation landscape, and their transition to EV fleets presents a major opportunity. The integration of AI to optimize the operations of these EV ride-hailing fleets could substantially help achieve the dual objectives of reducing charging costs and simultaneously lowering carbon emissions. Therefore, this research develops a Neural Network (NN) trained with the Adaptive Moment Estimation (Adam) algorithm, based on 2.14 million charging events. The goal is to analyze current charging behaviors and evaluate the impact of key variables on costs and emissions, providing data-driven insights for potential improvements, thus addressing a critical research gap. The novelty of this study lies in its novel combination of deep learning algorithms with large-scale real-world charging data, proposing a new method for optimizing EV ride-hailing charging behavior, and providing practical solutions for promoting electric vehicle adoption and achieving low-carbon transportation.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4394862909",
+   "doi": "https://doi.org/10.1109/tte.2024.3389712",
+   "title": "Congestion-Aware Rebalancing and Vehicle-to-Grid Coordination of Shared Electric Vehicles: An Aggregative Game Approach",
+   "year": 2024,
+   "venue": "IEEE Transactions on Transportation Electrification",
+   "cited_by": 19,
+   "authors": [
+    "Zhe Zhou",
+    "Xue Li",
+    "Huaichang Ge",
+    "Jiahui Zhang",
+    "Yixun Xue"
+   ],
+   "abstract": "Due to the increasing popularity of shared mobility and the ongoing transition towards transportation electrification, the coordination of ride-sourcing markets and electric mobility allows for the provision of various services to achieve societal optimum. This study presents a game-theoretic model for heterogeneous electric vehicles (EVs) to participate in vehicle rebalancing and vehicle-to-grid (V2G) services. The game-theoretic model takes into account the competition among EV drivers, the resource limitations of public infrastructure, and the coordination of power system operators. Specifically, the routing and discharging decisions of independent EV users are constrained by the capacity limitations of road segments and charging stations. The individual decision-making process is affected by the overall population behavior and captured by an aggregative game framework. By leveraging variational inequality and monotone operator theory, the existence of a variational equilibrium for the proposed game is analyzed. To protect the personal information of EV drivers, a semi-decentralized equilibrium seeking algorithm with convergence guarantee is employed. Numerical analysis is conducted on the Nguyen-Dupuis traffic network and IEEE 33-bus power distribution network. The results demonstrate that the coordination of rebalancing and V2G services can enhance the efficiency of both transportation and power systems.",
+   "pull": "recent"
+  }
+ ]
+}

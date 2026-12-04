@@ -1,0 +1,643 @@
+{
+ "theme": "driver_labor",
+ "query": "(\"ride-hailing\" OR Uber OR Lyft OR \"gig economy\") AND (drivers OR earnings OR labor OR \"labour\" OR \"algorithmic management\" OR wages)",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W3123711316",
+   "doi": null,
+   "title": "Algorithmic Labor and Information Asymmetries: A Case Study of Uber’s Drivers",
+   "year": 2016,
+   "venue": "International journal of communication",
+   "cited_by": 2266,
+   "authors": [
+    "Alex Rosenblat",
+    "Luke Stark"
+   ],
+   "abstract": "Uber manages a large, disaggregated workforce through its ridehail platform, one that delivers a relatively standardized experience to passengers while simultaneously promoting its drivers as entrepreneurs whose work is characterized by freedom, flexibility, and independence. Through a nine-month empirical study of Uber driver experiences, we found that Uber does leverage significant indirect control over how drivers do their jobs. Our conclusions are twofold: First, the information and power asymmetries produced by the Uber application are fundamental to its ability to structure control over its workers; second, the rhetorical invocations of digital technology and algorithms are used to structure asymmetric corporate relationships to labor, which favor the former. Our study of the Uber driver experience points to the need for greater attention to the role of platform disintermediation in shaping power relations and communications between employers and workers.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2293969526",
+   "doi": "https://doi.org/10.1257/aer.p20161002",
+   "title": "Disruptive Change in the Taxi Business: The Case of Uber",
+   "year": 2016,
+   "venue": "American Economic Review",
+   "cited_by": 1067,
+   "authors": [
+    "Judd Cramer",
+    "Alan B. Krueger"
+   ],
+   "abstract": "In most cities, the taxi industry is highly regulated and has restricted entry. Ride sharing services, such as Uber and Lyft, which use mobile internet technology to connect passengers and drivers, have begun to compete with traditional taxis. This paper examines the efficiency of ride sharing services vis-a-vis taxis. In most cities with data available, UberX drivers spend a significantly higher fraction of their time, and drive a substantially higher share of miles, with a passenger in their car than do taxi drivers. Reasons for this efficiency advantage are explored.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1912171728",
+   "doi": "https://doi.org/10.1177/0019793917717222",
+   "title": "An Analysis of the Labor Market for Uber’s Driver-Partners in the United States",
+   "year": 2017,
+   "venue": "Industrial and Labor Relations Review",
+   "cited_by": 882,
+   "authors": [
+    "Jonathan V. Hall",
+    "Alan B. Krueger"
+   ],
+   "abstract": "Uber, the ride-sharing company launched in 2010, has grown at an exponential rate. Using both survey and administrative data, the authors provide the first comprehensive analysis of the labor market for Uber’s driver-partners. Drivers appear to be attracted to the Uber platform largely because of the flexibility it offers, the level of compensation, and the fact that earnings per hour do not vary much based on the number of hours worked. Uber’s driver-partners are more similar in terms of their age and education to the general workforce than to taxi drivers and chauffeurs. Most of Uber’s driver-partners had full- or part-time employment before joining Uber, and many continue in those positions after starting to drive with the Uber platform, which makes the flexibility to set their own hours especially valuable. Drivers often cite the desire to smooth fluctuations in their income as one of their reasons for partnering with Uber.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3124950351",
+   "doi": "https://doi.org/10.1287/msom.2017.0618",
+   "title": "The Role of Surge Pricing on a Service Platform with Self-Scheduling Capacity",
+   "year": 2017,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 852,
+   "authors": [
+    "Gérard P. Cachon",
+    "Kaitlin M. Daniels",
+    "Ruben Lobel"
+   ],
+   "abstract": "Recent platforms, like Uber and Lyft, offer service to consumers via “self-scheduling” providers who decide for themselves how often to work. These platforms may charge consumers prices and pay providers wages that both adjust based on prevailing demand conditions. For example, Uber uses a “surge pricing” policy, which pays providers a fixed commission of its dynamic price. With a stylized model that yields analytical and numerical results, we study several pricing schemes that could be implemented on a service platform, including surge pricing. We find that the optimal contract substantially increases the platform’s profit relative to contracts that have a fixed price or fixed wage (or both), and although surge pricing is not optimal, it generally achieves nearly the optimal profit. Despite its merits for the platform, surge pricing has been criticized because of concerns for the welfare of providers and consumers. In our model, as labor becomes more expensive, providers and consumers are better off with surge pricing because providers are better utilized and consumers benefit both from lower prices during normal demand and expanded access to service during peak demand. We conclude, in contrast to popular criticism, that all stakeholders can benefit from the use of surge pricing on a platform with self-scheduling capacity. The e-companion is available at https://doi.org/10.1287/msom.2017.0618 .",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2744940739",
+   "doi": "https://doi.org/10.1177/1035304617722461",
+   "title": "Regulating work in the gig economy: What are the options?",
+   "year": 2017,
+   "venue": "The Economic and Labour Relations Review",
+   "cited_by": 835,
+   "authors": [
+    "Andrew Stewart",
+    "Jim Stanford"
+   ],
+   "abstract": "Paid work associated with digital platform businesses (in taxi, delivery, maintenance and other functions) embodies features which complicate the application of traditional labour regulations and employment standards. This article reviews the extent of this type of work in Australia, and its main characteristics. It then considers the applicability of existing employment regulations to these ‘gig’ jobs, citing both Australian and international legislation and case law. There is considerable uncertainty regarding the scope of traditional regulations, minimum standards and remedies in the realm of irregular digitally mediated work. Regulators and policymakers should consider how to strengthen and expand the regulatory framework governing gig work. The article notes five major options in this regard: enforcement of existing laws; clarifying or expanding definitions of ‘employment’; creating a new category of ‘independent worker’; creating rights for ‘workers’, not employees; and reconsidering the concept of an ‘employer’. We review the pros and cons of these approaches and urge regulators to be creative and ambitious in better protecting the minimum standards and conditions of workers in these situations.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3182101616",
+   "doi": "https://doi.org/10.25300/misq/2021/15333",
+   "title": "Algorithmic Management of Work on Online Labor Platforms: When Matching Meets Control",
+   "year": 2021,
+   "venue": "MIS Quarterly",
+   "cited_by": 810,
+   "authors": [
+    "Mareike Möhlmann",
+    "Lior Zalmanson",
+    "Ola Henfridsson",
+    "Robert Wayne Gregory"
+   ],
+   "abstract": "Online labor platforms (OLPs) can use algorithms along two dimensions: matching and control. While previous research has paid considerable attention to how OLPs optimize matching and accommodate market needs, OLPs can also employ algorithms to monitor and tightly control platform work. In this paper, we examine the nature of platform work on OLPs, and the role of algorithmic management in organizing how such work is conducted. Using a qualitative study of Uber drivers’ perceptions, supplemented by interviews with Uber executives and engineers, we present a grounded theory that captures the algorithmic management of work on OLPs. In the context of both algorithmic matching and algorithmic control, platform workers experience tensions relating to work execution, compensation, and belonging. We show that these tensions trigger market-like and organization-like response behaviors by platform workers. Our research contributes to the emerging literature on OLPs.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2613341922",
+   "doi": "https://doi.org/10.1016/j.jbusres.2017.05.004",
+   "title": "A triadic framework for collaborative consumption (CC): Motives, activities and resources & capabilities of actors",
+   "year": 2017,
+   "venue": "Journal of Business Research",
+   "cited_by": 749,
+   "authors": [
+    "Sabine Benoit",
+    "Thomas L. Baker",
+    "Ruth N. Bolton",
+    "Thorsten Gruber",
+    "Jay A. Kandampully"
+   ],
+   "abstract": "Collaborative consumption (CC) is an increasingly prevalent form of exchange. CC occurs within a triangle of actors: a platform provider (e.g., Uber), a peer service provider (e.g., an Uber driver) and a customer. The platform provider's main role is matchmaking, so that a customer can access assets of a peer service provider. This paper has three objectives. First, this article identifies three criteria to delineate CC from related constructs such as access-based consumption, sharing or renting. Second, it introduces a literature-based framework explicating the roles of the actors in the CC triangle along three dimensions: motives, activities and resources and capabilities. Third, it highlights areas for further research, such as the dynamics of CC, context-dependent motives and the emergence of professional (peer) service providers.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2890500601",
+   "doi": "https://doi.org/10.1007/s11116-018-9923-2",
+   "title": "The impact of ride-hailing on vehicle miles traveled",
+   "year": 2018,
+   "venue": "Transportation",
+   "cited_by": 605,
+   "authors": [
+    "Alejandro Henao",
+    "Wesley E. Marshall"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2987370842",
+   "doi": "https://doi.org/10.1007/s11116-019-10070-2",
+   "title": "Ride-hailing, travel behaviour and sustainable mobility: an international review",
+   "year": 2019,
+   "venue": "Transportation",
+   "cited_by": 600,
+   "authors": [
+    "Alejandro Tirachini"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2986226477",
+   "doi": "https://doi.org/10.1086/702171",
+   "title": "The Value of Flexible Work: Evidence from Uber Drivers",
+   "year": 2018,
+   "venue": "Journal of Political Economy",
+   "cited_by": 522,
+   "authors": [
+    "M. Keith Chen",
+    "Judith A. Chevalier",
+    "Peter E. Rossi",
+    "Emily Oehlsen"
+   ],
+   "abstract": "Technology has facilitated new, nontraditional work arrangements, including the ride-sharing company Uber. Uber drivers provide rides anytime they choose. Using data on hourly earnings and driving, we document driver utilization of this real-time flexibility. We propose that the value of flexibility can be measured as deriving from time variation in the drivers’ reservation wage. Measuring time variation in drivers’ reservation wages allows us to estimate the surplus and labor supply implications of Uber relative to alternative, less-flexible work arrangements. Despite other drawbacks to the Uber arrangement, we estimate that Uber drivers earn more than twice the surplus they would in less-flexible arrangements.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2803753421",
+   "doi": "https://doi.org/10.1177/1461444818773727",
+   "title": "Trusted strangers: Carework platforms’ cultural entrepreneurship in the on-demand economy",
+   "year": 2018,
+   "venue": "New Media & Society",
+   "cited_by": 456,
+   "authors": [
+    "Julia Ticona",
+    "Alexandra Mateescu"
+   ],
+   "abstract": "On-demand labor platforms offer many in-person services, from ride-hailing to childcare. However, scholars have focused on ride-hailing, leading to a model of “Uberization” that entails the informalization of work. We argue that online carework platforms that match nannies and babysitters to families show the limits of this narrative. Based on a discourse analysis of carework platforms and interviews with workers using them, we illustrate that these platforms seek to formalize employment relationships through technologies that increase visibility. We argue that carework platforms are “cultural entrepreneurs” that create and maintain cultural distinctions between populations of workers, and institutionalize those distinctions into platform features. Ultimately, the visibility created by platforms does not realize the formalization of employment relationships, but does serve the interests of platform companies and clients and exacerbate existing inequalities for workers. As one of the first analyses of carework platforms, this study also points to gendered bias in the scholarly literature about the on-demand economy.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2100001093",
+   "doi": "https://doi.org/10.2139/ssrn.2686227",
+   "title": "Uber's Drivers: Information Asymmetries and Control in Dynamic Work",
+   "year": 2015,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 436,
+   "authors": [
+    "Alex Rosenblat",
+    "Luke Stark"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3122871745",
+   "doi": "https://doi.org/10.1093/restud/rdaa081",
+   "title": "The Gender Earnings Gap in the Gig Economy: Evidence from over a Million Rideshare Drivers",
+   "year": 2020,
+   "venue": "The Review of Economic Studies",
+   "cited_by": 410,
+   "authors": [
+    "Cody Cook",
+    "Rebecca Diamond",
+    "Jonathan V Hall",
+    "John A. List",
+    "Paul Oyer"
+   ],
+   "abstract": "The growth of the “gig” economy generates worker flexibility that, some have speculated, will favour women. We explore this by examining labour supply choices and earnings among more than a million rideshare drivers on Uber in the U.S. We document a roughly 7% gender earnings gap amongst drivers. We show that this gap can be entirely attributed to three factors: experience on the platform (learning-by-doing), preferences and constraints over where to work (driven largely by where drivers live and, to a lesser extent, safety), and preferences for driving speed. We do not find that men and women are differentially affected by a taste for specific hours, a return to within-week work intensity, or customer discrimination. Our results suggest that, in a “gig” economy setting with no gender discrimination and highly flexible labour markets, women’s relatively high opportunity cost of non-paid-work time and gender-based differences in preferences and constraints can sustain a gender pay gap.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2909452395",
+   "doi": "https://doi.org/10.1002/nav.21872",
+   "title": "Dynamic pricing and matching in ride‐hailing platforms",
+   "year": 2019,
+   "venue": "Naval Research Logistics (NRL)",
+   "cited_by": 400,
+   "authors": [
+    "Chiwei Yan",
+    "Helin Zhu",
+    "Nikita Korolko",
+    "Dawn B. Woodard"
+   ],
+   "abstract": "Ride‐hailing platforms such as Uber, Lyft, and DiDi have achieved explosive growth and reshaped urban transportation. The theory and technologies behind these platforms have become one of the most active research topics in the fields of economics, operations research, computer science, and transportation engineering. In particular, advanced matching and dynamic pricing (DP) algorithms—the two key levers in ride‐hailing—have received tremendous attention from the research community and are continuously being designed and implemented at industrial scales by ride‐hailing platforms. We provide a review of matching and DP techniques in ride‐hailing, and show that they are critical for providing an experience with low waiting time for both riders and drivers. Then we link the two levers together by studying a pool‐matching mechanism called dynamic waiting (DW) that varies rider waiting and walking before dispatch, which is inspired by a recent carpooling product Express Pool from Uber. We show using data from Uber that by jointly optimizing DP and DW, price variability can be mitigated, while increasing capacity utilization, trip throughput, and welfare. We also highlight several key practical challenges and directions of future research from a practitioner's perspective.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3200093307",
+   "doi": "https://doi.org/10.1080/0960085x.2021.1977729",
+   "title": "Algorithmic control and gig workers: a legitimacy perspective of Uber drivers",
+   "year": 2021,
+   "venue": "European Journal of Information Systems",
+   "cited_by": 383,
+   "authors": [
+    "Martin J. Wiener",
+    "W. Alec Cram",
+    "Alexander Benlian"
+   ],
+   "abstract": "Organisations increasingly rely on algorithms to exert automated managerial control over workers, referred to as algorithmic control (AC). The use of AC is already commonplace with platform-based work in the gig economy, where independent workers are paid for completing a given task (or “gig”). The combination of independent work alongside intensive managerial monitoring and guidance via AC raises questions about how gig workers perceive AC practices and judge their legitimacy, which could help explain critical worker behaviours such as turnover and non-compliance. Based on a three-dimensional conceptualisation of micro-level legitimacy tailored to the gig work context (autonomy, fairness, and privacy), we develop a research model that links workers’ perceptions of two predominant forms of AC (gatekeeping and guiding) to their legitimacy judgements and behavioural reactions. Using survey data from 621 Uber drivers, we find empirical support for the central role of micro-level legitimacy judgements in mediating the relationships between gig workers’ perceptions of different AC forms and their continuance intention and workaround use. Contrasting prior work, our study results show that workers do not perceive AC as a universally “bad thing” and that guiding AC is in fact positively related to micro-level legitimacy judgements. Theoretical and practical implications are discussed.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2729398129",
+   "doi": "https://doi.org/10.1002/poi3.153",
+   "title": "Discriminating Tastes: Uber's Customer Ratings as Vehicles for Workplace Discrimination",
+   "year": 2017,
+   "venue": "Policy & Internet",
+   "cited_by": 368,
+   "authors": [
+    "Alex Rosenblat",
+    "Karen E. C. Levy",
+    "Solon Barocas",
+    "Tim Hwang"
+   ],
+   "abstract": "Consumer‐sourced rating systems are a dominant method of worker evaluation in platform‐based work. These systems facilitate the semi‐automated management of large, disaggregated workforces, and the rapid growth of service platforms—but may also represent a potential avenue for employment discrimination that negatively impacts members of legally protected groups. We analyze the Uber platform as a case study to explore how bias may creep into evaluations of drivers through consumer‐sourced rating systems, and draw on social science research to demonstrate how such bias emerges in other types of rating and evaluation systems. While companies are legally prohibited from making employment decisions based on protected characteristics of workers, their reliance on potentially biased consumer ratings to make material determinations may nonetheless lead to a disparate impact in employment outcomes. We analyze the limitations of current civil rights law to address this issue, and outline a number of operational, legal, and design‐based interventions that might assist in so doing.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2273947172",
+   "doi": null,
+   "title": "Beyond Misclassification: The Digital Transformation of Work",
+   "year": 2016,
+   "venue": "bepress Legal Repository",
+   "cited_by": 348,
+   "authors": [
+    "Miriam A. Cherry"
+   ],
+   "abstract": "The first part of this article provides a brief litigation update on various worker lawsuits within the gig economy. While the O’Connor v. Uber case has received the lion’s share of attention and analysis, similar lawsuits on labor standards have been filed against other on-demand platforms. Analysis of the ongoing litigation reveals several important themes, including an emphasis on the labor law of California. The second part of the article shifts from the doctrinal issues around misclassification to look at broader trends, arguing that we are currently experiencing a far-reaching digital transformation of work. The changes include thegrowth of automatic management and a move toward ever more precarious work. To the extent that technology can help us realize an increase in skilled knowledge work that is a positive goal. It is questionable, however, if present forms of crowdwork extend that framework. In fact, some forms of the new crowdwork seem to be a throwback to a Taylorist deskilling of the industrial process, but without the loyalty and job security. These results are not inevitable, but we need to pay attention to them if we hope to arrest the race to bottom in labor standards online.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2903427932",
+   "doi": "https://doi.org/10.1093/epolic/eiz007",
+   "title": "Uber happy? Work and well-being in the ‘Gig Economy’",
+   "year": 2019,
+   "venue": "Economic Policy",
+   "cited_by": 346,
+   "authors": [
+    "Thor Berger",
+    "Carl Benedikt Frey",
+    "Guy Levin",
+    "Santosh Rao Danda"
+   ],
+   "abstract": "SUMMARY We study the rise of the so-called ‘gig economy’ through the lens of Uber and its drivers in the United Kingdom. Using administrative data from Uber and a new representative survey of London drivers, we explore their backgrounds, earnings, and subjective well-being. We find that the vast majority of Uber drivers are male immigrants, primarily drawn from the bottom half of the London income distribution. Most transitioned out of permanent part- or full-time jobs and about half of drivers’ report that their incomes increased after partnering with Uber. After covering vehicle operation costs and Uber’s service fee, we estimate that the median London driver earns about £11 per hour spent logged into the app. But while Uber drivers remain at the lower end of the London income distribution, they report higher levels of life satisfaction than other workers. Consistent with a trade-off between evaluative and emotional well-being observed among the self-employed, they also report higher anxiety levels. We hypothesize that the higher life satisfaction among Uber drivers partly reflects their preferences for flexibility and the autonomy that the platform offers. We provide suggestive evidence showing that drivers who emphasize flexibility as an important motivation to join Uber also report higher levels of subjective well-being. However, a minority of drivers who report that they would prefer work as an employee report lower levels of life satisfaction and higher levels of anxiety. Overall, our findings highlight the importance of non-monetary factors in shaping the welfare of workers in the gig economy.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4392855331",
+   "doi": "https://doi.org/10.1177/00018392241236163",
+   "title": "The Making of the “Good Bad” Job: How Algorithmic Management Manufactures Consent Through Constant and Confined Choices",
+   "year": 2024,
+   "venue": "Administrative Science Quarterly",
+   "cited_by": 217,
+   "authors": [
+    "Lindsey D. Cameron"
+   ],
+   "abstract": "This research explores how a new relation of production—the shift from human managers to algorithmic managers on digital platforms—manufactures workplace consent. While most research has argued that the task standardization and surveillance that accompany algorithmic management will give rise to the quintessential “bad job” (Kalleberg, Reskin, and Hudson, 2000; Kalleberg, 2011), I find that, surprisingly, many workers report liking and finding choice while working under algorithmic management. Drawing on a seven-year qualitative study of the largest sector in the gig economy, the ride-hailing industry, I describe how workers navigate being managed by an algorithm. I begin by showing how algorithms segment the work at multiple sites of human–algorithm interactions and how this configuration of the work process allows for more-frequent and narrow choice. I find that workers use two sets of tactics. In engagement tactics, individuals generally follow the algorithmic nudges and do not try to get around the system; in deviance tactics, individuals manipulate their input into the algorithmic management system. While the behaviors associated with these tactics are practical opposites, they both elicit consent, or active, enthusiastic participation by workers to align their efforts with managerial interests, and both contribute to workers seeing themselves as skillful agents. However, this choice-based consent can mask the more-structurally problematic elements of the work, contributing to the growing popularity of what I call the “good bad” job.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4382985772",
+   "doi": "https://doi.org/10.1287/msom.2023.1221",
+   "title": "Ride-Hailing Networks with Strategic Drivers: The Impact of Platform Control Capabilities on Performance",
+   "year": 2023,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 200,
+   "authors": [
+    "Philipp Afèche",
+    "Zhe Liu",
+    "Costis Maglaras"
+   ],
+   "abstract": "Problem definition: Motivated by ride-hailing platforms such as Uber, Lyft and Didi, we study the problem of matching riders with self-interested drivers over a spatial network. We focus on the performance impact of two operational platform controls—demand-side admission control and supply-side repositioning control—considering the interplay with two practically important challenges: (i) spatial demand imbalances prevail for extended periods of time; and (ii) self-interested drivers strategically decide whether to join the network, and, if so, whether to reposition when not serving riders. Methodology/results: We develop and analyze the steady-state behavior of a novel game-theoretic fluid model of a two-location, four-route loss network. First, we fully characterize and compare the steady-state system equilibria under three control regimes, from minimal control to centralized control. Second, we provide insights on how and why platform control impacts equilibrium performance, notably with new findings on the role of admission control: the platform may find it optimal to strategically reject demand at the low-demand location even if drivers are in excess supply, to induce repositioning to the high-demand location. We provide necessary and sufficient conditions for this policy. Third, we derive upper bounds on the platform’s and drivers’ benefits caused by increased platform control; these are more significant under moderate capacity and significant cross-location demand imbalance. Managerial implications: Our results contribute important guidelines on the optimal operations of ride-hailing networks. Our model can also inform the design of driver compensation structures that support more centralized network control. Supplemental Material: The e-companion and Supplemental Material are available at https://doi.org/10.1287/msom.2023.1221 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4313589447",
+   "doi": "https://doi.org/10.17705/1jais.00774",
+   "title": "Algorithm Sensemaking: How Platform Workers Make Sense of Algorithmic Management",
+   "year": 2023,
+   "venue": "Journal of the Association for Information Systems",
+   "cited_by": 196,
+   "authors": [
+    "Mareike Möhlmann",
+    "Carolina Alves de Lima Salge",
+    "Marco Marabelli"
+   ],
+   "abstract": "Algorithmic management can create work environment tensions that are detrimental to workplace well-being and productivity. One specific type of tension originates from the fact that algorithms often exhibit limited transparency and are perceived as highly opaque, which impedes workers’ understanding of their inner workings. While algorithmic transparency can facilitate sensemaking, the algorithm’s opaqueness may aggravate sensemaking. By conducting an empirical case study in the context of the Uber platform, we explore how platform workers make sense of the algorithms managing them. Drawing on Weick’s enactment theory, we theorize a new form of sensemaking— algorithm sensemaking—and unpack its three sub-elements: (1) focused enactment, (2) selection modes, and (3) retention sources. The sophisticated, multistep process of algorithm sensemaking allows platform workers to keep up with algorithmic instructions systematically. We add to previous literature by theorizing algorithm sensemaking as a mediator linking workers’ perceptions about tensions in their work environment and their behavioral responses.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4322775743",
+   "doi": "https://doi.org/10.1287/msom.2023.1191",
+   "title": "The Impact of Behavioral and Economic Drivers on Gig Economy Workers",
+   "year": 2023,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 190,
+   "authors": [
+    "Gad Allon",
+    "Maxime C. Cohen",
+    "Wichinpong Park Sinchaisri"
+   ],
+   "abstract": "Problem definition: Gig economy companies benefit from labor flexibility by hiring independent workers in response to real-time demand. However, workers’ flexibility in their work schedule poses a great challenge in terms of planning and committing to a service capacity. Understanding what motivates gig economy workers is thus of great importance. In collaboration with a ride-hailing platform, we study how on-demand workers make labor decisions; specifically, whether to work and work duration. Our model revisits competing theories of labor supply regarding the impact of financial incentives and behavioral motives on labor decisions. We are interested in both improving how to predict the behavior of flexible workers and understanding how to design better incentives. Methodology/results: Using a large comprehensive data set, we develop an econometric model to analyze workers’ labor decisions and responses to incentives while accounting for sample selection and endogeneity. We find that financial incentives have a significant positive influence on the decision to work and on the work duration—confirming the positive income elasticity posited by the standard income effect. We also find support for a behavioral theory as workers exhibit income-targeting behavior (working less when reaching an income goal) and inertia (working more after working for a longer period). Managerial implications: We demonstrate via numerical experiments that incentive optimization based on our insights can increase service capacity by 22% without incurring additional cost, or maintain the same capacity at a 30% lower cost. Ignoring behavioral factors could lead to understaffing by 10%–17% below the optimal capacity level. Lastly, our insights inform the design of platform strategy to manage flexible workers amidst an intensified competition among gig platforms. Funding: This study was supported by The Jay H. Baker Retailing Center, The William and Phyllis Mack Institute for Innovation Management, The Wharton Risk Management and Decision Processes Center, and The Fishman-Davidson Center for Service and Operations Management. Supplemental Material: The online appendices are available at https://doi.org/10.1287/msom.2023.1191 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4402456054",
+   "doi": "https://doi.org/10.1287/mnsc.2022.00096",
+   "title": "Matching and Pricing in Ride Hailing: Wild Goose Chases and How to Solve Them",
+   "year": 2024,
+   "venue": "Management Science",
+   "cited_by": 141,
+   "authors": [
+    "Juan Camilo Castillo",
+    "Dan Knoepfle",
+    "Eric Glen Weyl"
+   ],
+   "abstract": "We show that ride-hailing markets are prone to a matching failure (“wild goose chases”) in which high demand sets off a harmful feedback cycle of few idle drivers, high pickup times, and low earnings, drastically reducing welfare. After characterizing these failures theoretically and showing empirical evidence of their relevance, we analyze how platforms can avoid them. Raising prices brings demand back under control. Platforms can thus set a uniform high price, or they can use high “surge” pricing during high demand times while keeping prices low at other times. Some adjustments to the matching algorithm can also avoid the problem, but surge pricing performs better than them. This paper was accepted by Itai Ashlagi, revenue management and market analytics. Funding: This research was supported by the Kapnick Foundation Fellowship through a grant to the Stanford Institute for Economic Policy Research and by the John S. and James L. Knight Foundation through a grant to the University of Pennsylvania Center for Technology, Innovation, & Competition and to the Warren Center for Network and Data Sciences’s Economics of Digital Services initiative. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2022.00096 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4387184419",
+   "doi": "https://doi.org/10.1177/09500170231199404",
+   "title": "Consent and Contestation: How Platform Workers Reckon with the Risks of Gig Labor",
+   "year": 2023,
+   "venue": "Work Employment and Society",
+   "cited_by": 113,
+   "authors": [
+    "Juliet B. Schor",
+    "Christopher Tirrell",
+    "Steven P. Vallas"
+   ],
+   "abstract": "How do gig workers respond to the various financial, physical, and legal risks their work entails? Answers to this question have remained unclear, largely because previous studies have overlooked structurally induced variations in the experience of platform work. In this article, we develop a theory of differential embeddedness to explain why workers’ orientations toward the risks of gig work vary. We argue further that because platforms define themselves merely as mediators of exchanges between workers and customers, they systematically expose workers to various forms of customer malfeasance, ranging from fraud and tip baiting to harassment and assault. We develop this perspective using interviews with 70 workers in the ride-hail, grocery shopping, and food delivery sectors. The structure of labor platforms indirectly invites workers to exhibit distinct normative orientations toward the risks that gig work entails while also multiplying the sources of these risks.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4387834923",
+   "doi": "https://doi.org/10.1016/j.trip.2023.100943",
+   "title": "Systematic review on the evaluation of the effects of ride-hailing services on public road transportation",
+   "year": 2023,
+   "venue": "Transportation Research Interdisciplinary Perspectives",
+   "cited_by": 110,
+   "authors": [
+    "Isaac Oyeyemi Olayode",
+    "Alessandro Gaetano Severino",
+    "Frimpong Justice Alex",
+    "Elżbieta Macioszek",
+    "Lagouge Kwanda Tartibu"
+   ],
+   "abstract": "In the last few years, there has been a rise in interest in ride-hailing as a novel form of urban transportation and mobility service. This comprehensive literature analysis evaluates how ride-hailing services affect public road transportation in terms of traffic congestion, safety and security. The evaluation is grounded in the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) methodology, which includes a thorough search for pertinent studies, careful article screening and selection, data extraction, and quality assessment. This systematic literature review analyses and summarises data from 160 studies examining how ride-hailing services affected public road transportation. The literature review results indicated that ride-hailing services affect public road transportation positively and negatively, depending on various variables such as the regulatory environment, user behaviour, and service accessibility. The positives include greater environmental sustainability, lessening traffic congestion, and increased accessibility and comfort for riders. Nevertheless, the negatives comprise heightened competition among public transportation companies, decreased funding for public transit agencies, and perhaps even unfavourable consequences on ride-hailing drivers' working conditions. Based on the results of our literature review, we can conclude that there is a need for additional research to investigate the intricate relationships between ride-hailing services and public road transportation, as well as to develop suitable policy measures to minimise unfavourable effects and maximise the potential benefits of these ride-hailing services.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403978380",
+   "doi": "https://doi.org/10.1080/15389588.2024.2380786",
+   "title": "Comparison of Waymo rider-only crash data to human benchmarks at 7.1 million miles",
+   "year": 2024,
+   "venue": "Traffic Injury Prevention",
+   "cited_by": 109,
+   "authors": [
+    "Kristofer D. Kusano",
+    "John M. Scanlon",
+    "Yin-Hsiu Chen",
+    "Timothy L. McMurry",
+    "Ruoshu Chen",
+    "Tilia Gode",
+    "Trent Victor"
+   ],
+   "abstract": "OBJECTIVES: This article examines the safety performance of the Waymo Driver, an SAE level 4 automated driving system (ADS) used in a rider-only (RO) ride-hailing application without a human driver, either in the vehicle or remotely. METHODS: ADS crash data were derived from NHTSA's Standing General Order (SGO) reporting over 7.14 million RO miles through the end of October 2023 in Phoenix, Arizona, San Francisco, California, and Los Angeles, California, and compared to human benchmarks from the literature. RESULTS: When considering all locations together, the any injury reported crashed vehicle rate was 0.6 incidents per million miles (IPMM) for the ADS vs. 2.80 IPMM for the human benchmark, an 80% reduction or a human crash rate that is 5 times higher than the ADS rate. Police-reported crashed vehicle rates for all locations together were 2.1 IPMM for the ADS vs. 4.68 IPMM for the human benchmark, a 55% reduction or a human crash rate that was 2.2 times higher than the ADS rate. Police-reported crashed vehicle rate reductions for the ADS were statistically significant when compared in San Francisco and Phoenix, as well as combined across all locations and the any-injury-reported reductions were statistically significant in San Francisco and in all locations. The any property damage or injury comparison had statistically significant decreases in 3 comparisons but also nonsignificant results in 3 other benchmarks. When excluding ADS crashes with a delta-V less than 1 mph (a measure of sensitivity to lower reporting threshold), about half of the ADS collisions were excluded, resulting in comparisons that showed a large statistically significant reduction in all comparisons except for one comparison from San Francisco. CONCLUSIONS: The statistically significant reductions in police-reported and any injury reported crash rates indicate a promising positive safety impact of ADS. The direction and significance of comparisons in the any property damage or injury outcome group are inconclusive due to difficulties in estimating a matching human benchmark. More research is needed on defining any property damage or injury benchmarks with clear lower reporting thresholds to reduce the systematic uncertainty in the benchmark rates. Together, these crash rate results contribute to the continuous growth in confidence, together with other methodologies, in a safety case approach.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4317243206",
+   "doi": "https://doi.org/10.1287/msom.2022.1158",
+   "title": "The Impact of Ride-Hailing Services on Congestion: Evidence from Indian Cities",
+   "year": 2023,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 108,
+   "authors": [
+    "Saharsh Agarwal",
+    "Deepa Mani",
+    "Rahul Telang"
+   ],
+   "abstract": "Problem definition: Early research has documented significant growth in ride-hailing services worldwide and allied benefits. However, growing evidence of their negative externalities is leading to significant policy scrutiny. Despite demonstrated socioeconomic benefits and consumer surplus worth billions of dollars, cities are choosing to curb these services in a bid to mitigate first order urban mobility problems. Existing studies on the congestion effects of ride-hailing are limited, report mixed evidence, and exclusively focus on the United States, where the supply consists primarily of part-time drivers. Methodology/results: We study how the absence of ride-hailing services affects congestion levels in three major cities in India, a market where most ride-hailing drivers participate full time. Using rich real-time traffic and route trajectory data from Google Maps, we show that in, all three cities, periods of ride-hailing unavailability due to driver strikes see a discernible drop in travel time. The effects are largest for the most congested regions during the busiest hours, which see 10.1%–14.8% reduction in travel times. Additionally, we provide suggestive evidence for some of the mechanisms behind the observed effects, including deadheading elimination, substitution with public transit, and opening up of shorter alternative routes. Managerial implications: These results suggest that despite their paltry modal share, ride-hailing vehicles are substituting more sustainable means of transport and are contributing significantly to congestion in the cities studied. The reported effect sizes quantify the maximum travel time gains that can be expected on curbing them. Funding: This work was supported by the Srini Raju Center for Information Technology and the Networked Economy at Indian School of Business. Supplemental Material: The online appendix is available at https://doi.org/10.1287/msom.2022.1158 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4376127184",
+   "doi": "https://doi.org/10.1016/j.aos.2023.101465",
+   "title": "Algorithmic management and the politics of demand: Control and resistance at Uber",
+   "year": 2023,
+   "venue": "Accounting Organizations and Society",
+   "cited_by": 107,
+   "authors": [
+    "Emma McDaid",
+    "Paul Andon",
+    "Clinton Wallace Free"
+   ],
+   "abstract": "Arguably the world's most iconic platform organization, Uber relies on a disaggregated labour force and a technology application accessible to users on mobile devices. The company contracts with over three million drivers worldwide and has curated an infrastructure of platform-based control characterized by algorithmic processes. The effects of this new wave of control on the driver-led workforce are unclear. Drawing on interviews with 36 Uber drivers, mainly from Australia and France, this research investigates how the ‘gig economy’ workforce engages with platform-based control. We find that the platform organization's control algorithms operate with strong disciplinary effects. Drawing on Foucault's concept of self-formation, we examine worker responses to the new order of work. We highlight the way workers engage in practices to ‘take care of oneself’, by enduring, subverting or exiting the conditions of algorithmic management. We find that these practices are related to the distance embedded in the field between management and the workforce. In this way, we argue that the gig economy operates differently upon the ‘governable self’ and urge caution in relation to the use of algorithms to control at a distance.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4405889407",
+   "doi": "https://doi.org/10.1080/09585192.2024.2441448",
+   "title": "Do algorithms play fair? Analysing the perceived fairness of HR-decisions made by algorithms and their impacts on gig-workers",
+   "year": 2024,
+   "venue": "The International Journal of Human Resource Management",
+   "cited_by": 98,
+   "authors": [
+    "Nura Jabagi",
+    "Anne‐Marie Croteau",
+    "Luc K. Audebrand",
+    "Josianne Marsan"
+   ],
+   "abstract": "On digital labour platforms, algorithms execute a wide range of human resource (HR) decisions including work allocation and performance evaluation. Despite their growing use, our understanding of how people perceive such algorithms, particularly in terms of fairness, is less developed. Using Organisational Justice Theory, we explore how workers perceive the fairness of HR-decisions made by algorithms and how those perceptions impact job satisfaction and perceived organisational support (POS). Results from a survey of 435 Uber drivers indicate that perceptions of algorithmic fairness – and their formation – differ based on the type of HR-decision enacted by an algorithm and whether those decisions are considered to require mechanical or human skills. Results also demonstrate positive significant relationships between perceived algorithmic fairness, POS, and job satisfaction. This study answers calls to investigate perceptions of algorithmic fairness across different HR-decisions and their impacts in real-world settings. Our results suggest that algorithms play an important role in shaping platform-workers’ experiences and attitudes as both technological artefacts and social agents of the organisation. Recommendations for improving the perceived fairness of algorithms for HR-decisions by focusing on transparency and high impact/value fairness indicators are offered.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4402432718",
+   "doi": "https://doi.org/10.25300/misq/2024/17911",
+   "title": "When Algorithms Delegate to Humans: Exploring Human-Algorithm Interaction at Uber",
+   "year": 2025,
+   "venue": "MIS Quarterly",
+   "cited_by": 93,
+   "authors": [
+    "Marta Stelmaszak",
+    "Mareike Möhlmann",
+    "Carsten Sørensen"
+   ],
+   "abstract": "Algorithms are increasingly seen as capable of autonomously initiating and managing interactions with humans—for example, through delegating the rights and responsibilities for successful outcomes of shared tasks without human intervention. While research into such interactions primarily focuses on dyadic configurations, complex settings where multiple agents work together have become a nexus of more nuanced interactions that go beyond the dyad. This paper explores such interactions through the lens of delegation by investigating how many algorithms delegate to many humans in a multi-agent setting. Analyzing patent data and interviews with drivers and passengers, we unpack delegation in the context of the ride-hailing application Uber. We theorize distributed delegation as a construct capturing collective hybrid appraisal, collective hybrid distribution, and collective hybrid coordination, in which a collective of algorithms delegates by drawing on inputs from multiple human agents. Our findings highlight that distributed delegation is collective, hybrid, and relational by nature, and demonstrate the extent to which human inputs are necessary for collectives of algorithms to exercise the capacity to delegate. Distributed delegation as a continuum of algorithmic and human involvement poses a challenge for recent theories suggesting the unprecedented autonomy of algorithms from humans.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391385923",
+   "doi": "https://doi.org/10.1177/0308518x231220296",
+   "title": "Coping with crisis and precarity in the gig economy: ‘Digitally organised informality’, migration and socio-spatial networks among platform drivers in India",
+   "year": 2024,
+   "venue": "Environment and Planning A Economy and Space",
+   "cited_by": 85,
+   "authors": [
+    "Aditya Ray"
+   ],
+   "abstract": "The most recent phase of services digitalisation in the global South, reflected in the widespread adoption of Internet and smart-phone technologies, has given rise to an emergent gig economy that employs tens of millions of workers across its diverse urban centres. Pre-eminent frames of analysing the global gig economy have thus far focussed significantly on issues related to platform regulation, employment relations and labour organisation. While important, these frames tend to overlook the wider informal, unwaged and self-organised foundations of gig work and labour in the global South. This article addresses the limitations of existing analytical frames by drawing upon the analysis of 55 telephonic interviews with migrant and non-migrant gig workers associated with well-known ride-hailing and home-delivery apps across two Indian cities about their experiences of the COVID-19 crisis. The article offers novel insights into the various uncertainties and challenges that gig workers in India faced during the COVID-19 national lockdown, as well as their attempts to cope with the new post-pandemic realities. Contextualising these experiences through the lens of ‘digitally organised informality’, the article reveals that in the absence of formal and institutionalised systems, India’s gig workers rely significantly on informal socio-spatial networks of care and support that also link internal urban-rural geographies, lives and livelihoods. Conceptualising these informal networks as fundamentally contextual in understanding the development of gig labour and its social reproduction in the global South, the article however also provides a critical evaluation of their partial and contradictory nature.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4414151078",
+   "doi": "https://doi.org/10.3982/ecta19106",
+   "title": "Who Benefits From Surge Pricing?",
+   "year": 2025,
+   "venue": "Econometrica",
+   "cited_by": 77,
+   "authors": [
+    "Juan Camilo Castillo"
+   ],
+   "abstract": "New technologies have recently led to a boom in real‐time pricing. I study the most salient example, surge pricing in ride hailing. Using data from Uber, I develop an empirical model of spatial equilibrium to measure the welfare effects of surge pricing. The model is composed of demand, supply, and a matching technology. It allows for temporal and spatial heterogeneity as well as randomness in supply and demand. I find that, relative to a uniform pricing counterfactual in which Uber sets the overall price level, surge pricing increases total welfare by 2.15% of gross revenue. Welfare effects differ substantially across sides of the market: rider surplus increases by 3.57% of gross revenue, whereas driver surplus and the platform's current profits decrease by 0.98% and 0.50% of gross revenue, respectively. Riders at all income levels benefit. Among drivers, those who work long hours are hurt the most, especially women.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4376874055",
+   "doi": "https://doi.org/10.1108/itp-02-2022-0122",
+   "title": "Work engagement of online car-hailing drivers: the effects of platforms' algorithmic management",
+   "year": 2023,
+   "venue": "Information Technology and People",
+   "cited_by": 77,
+   "authors": [
+    "Weimo Li",
+    "Yaobin Lu",
+    "Peng Hu",
+    "Sumeet Gupta"
+   ],
+   "abstract": "Purpose Algorithms are widely used to manage various activities in the gig economy. Online car-hailing platforms, such as Uber and Lyft, are exemplary embodiments of such algorithmic management, where drivers are managed by algorithms for task allocation, work monitoring and performance evaluation. Despite employing substantially, the platforms face the challenge of maintaining and fostering drivers' work engagement. Thus, this study aims to examine how the algorithmic management of online car-hailing platforms affects drivers' work engagement. Design/methodology/approach Drawing on the transactional theory of stress, the authors examined the effects of algorithmic monitoring and fairness on online car-hailing drivers' work engagement and revealed the mediation effects of challenge-hindrance appraisals. Based on survey data collected from 364 drivers, the authors' hypotheses were examined using partial least squares structural equation modeling (PLS-SEM). The authors also applied path comparison analyses to further compare the effects of algorithmic monitoring and fairness on the two types of appraisals. Findings This study finds that online car-hailing drivers' challenge-hindrance appraisals mediate the relationship between algorithmic management characteristics and work engagement. Algorithmic monitoring positively affects both challenge and hindrance appraisals in online car-hailing drivers. However, algorithmic fairness promotes challenge appraisal and reduces hindrance appraisal. Consequently, challenge and hindrance appraisals lead to higher and lower work engagement, respectively. Further, the additional path comparison analysis showed that the hindering effect of algorithmic monitoring exceeds its challenging effect, and the challenge-promoting effect of algorithmic fairness is greater than the algorithm's hindrance-reducing effect. Originality/value This paper reveals the underlying mechanisms concerning how algorithmic monitoring and fairness affect online car-hailing drivers' work engagement and fills the gap in the research on algorithmic management in the context of online car-hailing platforms. The authors' findings also provide practical guidance for online car-hailing platforms on how to improve the platforms' algorithmic management systems.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388955256",
+   "doi": "https://doi.org/10.1108/itp-01-2023-0064",
+   "title": "Implications of algorithmic management on careers and employment relationships in the gig economy – a developing country perspective",
+   "year": 2023,
+   "venue": "Information Technology and People",
+   "cited_by": 76,
+   "authors": [
+    "Olatunji David Adekoya",
+    "Chima Mordi",
+    "Hakeem Adeniyi Ajonbadi",
+    "Weifeng Chen"
+   ],
+   "abstract": "Purpose This paper aims to explore the implications of algorithmic management on careers and employment relationships in the Nigerian gig economy. Specifically, drawing on labour process theory (LPT), this study provides an understanding of the production relations beyond the “traditional standard” to “nonstandard” forms of employment in a gig economy mediated by digital platforms or digital forms of work, especially on ride-hailing platforms (Uber and Bolt). Design/methodology/approach This study adopted the interpretive qualitative approach and a semi-structured interview of 49 participants, including 46 platform drivers and 3 platform managers from Uber and Bolt. Findings This study addresses the theoretical underpinnings of the LPT as it relates to algorithmic management and control in the digital platform economy. The study revealed that, despite the ultra-precarious working conditions and persistent uncertainty in employment relations under algorithmic management, the underlying key factors that motivate workers to engage in digital platform work include higher job flexibility and autonomy, as well as having a source of income. This study captured the human-digital interface and labour processes related to digital platform work in Nigeria. Findings of this study also revealed that algorithmic management enables a transactional exchange between platform providers and drivers, while relational exchanges occur between drivers and customers/passengers. Finally, this study highlighted the perceived impact of algorithmic management on the attitude and performance of workers. Originality/value The research presents an interesting case study to investigate the influence of algorithmic management and labour processes on employment relationships in the largest emerging economy in Africa.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388419315",
+   "doi": "https://doi.org/10.1080/01441647.2023.2278446",
+   "title": "Driver fatigue in taxi, ride-hailing, and ridesharing services: a systematic review",
+   "year": 2023,
+   "venue": "Transport Reviews",
+   "cited_by": 69,
+   "authors": [
+    "Saeed Jaydarifard",
+    "Krishna N.S. Behara",
+    "Douglas Baker",
+    "Alexander Paz"
+   ],
+   "abstract": "Driver fatigue is a major cause of road crashes. However, there is limited knowledge regarding the potential consequences of driver fatigue in taxi (conventional and app-based), ride-hailing, and ridesharing services. Driver fatigue is likely to be significantly exacerbated in this population due to the multi-task characteristics of their jobs; thus, conducting a comprehensive study on driver fatigue in these transportation sectors is of utmost importance. This systematic review summarises the current state of knowledge about the causes and consequences of driver fatigue. We also suggested some potential control mechanisms for driver fatigue in taxi and ride-hailing services along a fatigue risk trajectory. We included studies published prior to September 2022 in three databases (Web of Science, Scopus, and PubMed) using a predefined search strategy. Eligible studies were critically appraised using the Joanna Briggs Institute (JBI) critical appraisal checklists. A total of 18 studies met our eligibility criteria as scoped from the 414 initially identified studies. Eight contributing factors to driver fatigue were revealed including long working hours, short rest breaks, limited driving experience, job demand, poor sleep, algorithmic management, traffic congestion, and additional workload. Furthermore, our review identified risk factors for driver fatigue in taxi and ride-hailing services, including road safety, work pressure and driver’s health, optimism bias, job precariousness, and lack of additional benefits. Findings to date suggest that driver fatigue in taxi and ride-hailing industries is as serious as, or more serious than, in other transportation sectors. Understanding the working conditions of these drivers is critical to establish effective policies and practices for reducing crash-related driver fatigue.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4410430116",
+   "doi": "https://doi.org/10.1080/15389588.2025.2499887",
+   "title": "Comparison of Waymo Rider-Only crash rates by crash type to human benchmarks at 56.7 million miles",
+   "year": 2025,
+   "venue": "Traffic Injury Prevention",
+   "cited_by": 68,
+   "authors": [
+    "Kristofer D. Kusano",
+    "John M. Scanlon",
+    "Yin-Hsiu Chen",
+    "Timothy L. McMurry",
+    "Tilia Gode",
+    "Trent Victor"
+   ],
+   "abstract": "OBJECTIVE: SAE Level 4 Automated Driving Systems (ADSs) are deployed on public roads, including Waymo's Rider-Only (RO) ride-hailing service (without a driver behind the steering wheel). The objective of this study was to perform a retrospective safety assessment of Waymo's RO crash rate compared to human benchmarks, including disaggregated by crash type. METHODS: Eleven crash type groups were identified from commonly relied upon crash typologies that are derived from human crash databases. Human benchmarks were developed from state vehicle miles traveled (VMT) and police-reported crash data. Benchmarks were aligned to the same vehicle types, road types, and locations as where the Waymo Driver operated. Waymo crashes were extracted from the NHTSA Standing General Order (SGO). RO mileage was provided by the company via a public website. Any-injury-reported, Airbag Deployment, and Suspected Serious Injury + crash outcomes were examined because they represented previously established, safety-relevant benchmarks where statistical testing could be performed at the current mileage. RESULTS: Data were examined over 56.7 million RO miles through the end of January 2025; resulting in a statistically significant lower crashed vehicle rate for all crashes compared to the benchmarks in Any-Injury-Reported and Airbag Deployment, and Suspected Serious Injury + crashes. Of the crash types, V2V Intersection crash events represented the largest total crash reduction, with a 96% reduction in Any-injury-reported (87-99% confidence interval) and a 91% reduction in Airbag Deployment (76-98% confidence interval) events. Cyclist, Motorcycle, Pedestrian, Secondary Crash, and Single Vehicle crashes were also statistically reduced for the Any-Injury-Reported outcome. There was no statistically significant disbenefit found in any of the 11 crash type groups. CONCLUSIONS: This study represents the first retrospective safety assessment of an RO ADS that made statistical conclusions about more serious crash outcomes (Airbag Deployment and Suspected Serious Injury+) and analyzed crash rates on a crash type basis. The crash type breakdown applied in the current analysis provides unique insight into the direction and magnitude of safety impact being achieved by a currently deployed ADS system. This work should be considered by stakeholders, regulators, and other ADS companies aiming to objectively evaluate the safety impact of ADS technology.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4318993837",
+   "doi": "https://doi.org/10.1287/mnsc.2022.4624",
+   "title": "Putting Teams into the Gig Economy: A Field Experiment at a Ride-Sharing Platform",
+   "year": 2023,
+   "venue": "Management Science",
+   "cited_by": 68,
+   "authors": [
+    "Wei Ai",
+    "Yan Chen",
+    "Qiaozhu Mei",
+    "Jieping Ye",
+    "Lingyu Zhang"
+   ],
+   "abstract": "The gig economy provides workers with the benefits of autonomy and flexibility but at the expense of work identity and coworker bonds. Among the many reasons why gig workers leave their platforms, one unexplored aspect is the lack of an organization identity. In this study, we develop a team formation and interteam contest field experiment at a ride-sharing platform. We assign drivers to teams either randomly or based on similarity in age, hometown location, or productivity. Having these teams compete for cash prizes, we find that (1) compared with those in the control condition, treated drivers work longer hours and earn 12% higher revenue during the contest; (2) the treatment effect persists two weeks postcontest, albeit with half of the effect size; and (3) drivers in hometown-similar teams are more likely to communicate with each other, whereas those in age-similar teams continue to work longer hours and earn higher revenue during the two weeks after the contest ends. Together, our results show that platform designers can leverage team identity and team contests to increase revenue and worker engagement in a gig economy. This paper was accepted by David Simchi-Levi, behavioral economics and decision analysis. Funding: Financial support from the platform through the Michigan Institute for Data Science is gratefully acknowledged. Supplemental Material: The e-companion are data are available at https://doi.org/10.1287/mnsc.2022.4624 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386626221",
+   "doi": "https://doi.org/10.1287/mnsc.2021.02076",
+   "title": "Decentralized Platforms: Governance, Tokenomics, and ICO Design",
+   "year": 2023,
+   "venue": "Management Science",
+   "cited_by": 67,
+   "authors": [
+    "Jingxing Gan",
+    "Gerry Tsoukalas",
+    "Serguei Netessine"
+   ],
+   "abstract": "Traditional two-sided platforms (e.g., Amazon, Uber) rely primarily on commission contracts to generate revenues and fuel growth, whereas their decentralized counterparts (e.g., Uniswap, Filecoin) often forego these in favor of token retention. What economics underpin this choice? We show that with properly designed initial coin offerings (ICOs), both mechanisms can independently alleviate market failures at the initial fundraising stage and incentivize long-term platform building. However, they achieve this in different ways. Although commission contracts often lead to higher profits for founders, token retention leads to higher service levels, benefiting the users and service providers. In essence, token retention surrenders a fraction of earnings to better align with the tenets of decentralized governance. Combining both mechanisms can add value, but only in relatively limited cases. These findings offer guidance and a possible rationale for why platforms may want to favor one mechanism over the other or use both. This paper was accepted by Will Cong, Special Section of Management Science: Blockchains and Crypto Economics. Funding: This work is funded by the Mack Institute at the Wharton School, University of Pennsylvania. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2021.02076 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4321615388",
+   "doi": "https://doi.org/10.1287/mnsc.2023.4706",
+   "title": "Platform Governance in the Presence of Within-Complementor Interdependencies: Evidence from the Rideshare Industry",
+   "year": 2023,
+   "venue": "Management Science",
+   "cited_by": 66,
+   "authors": [
+    "Hyuck David Chung",
+    "Yue Maggie Zhou",
+    "Sendil K. Ethiraj"
+   ],
+   "abstract": "Existing studies suggest that platform access restriction may cause restricted complementors to switch to competing platforms, which will increase complement quantity on competing platforms. We re-examine this prediction by accounting for the impact of economies of scope on complementor responses to platform access restriction. We argue that restricting a complementor’s access on a platform may prevent it from achieving economies of scope from multi-homing, thereby incentivizing it to abandon both the restricted and (unrestricted) competing platforms. Using rideshare data in New York City, we compare the numbers of trips made by Lyft and Uber drivers, respectively, before and after Lyft restricted drivers’ access on its platform. We find that Lyft’s access restriction reduced trip numbers not only on Lyft but also on Uber. In addition, both Lyft’s and Uber’s trip numbers decreased not only during the restricted low-demand periods (e.g., non-rush hours) but also during the unrestricted high-demand periods (e.g., rush hours). In contrast, after a substantial number of multi-homing drivers left both platforms following Lyft’s access restriction, a subsequent access restriction by Uber led to an increase in trip numbers on Lyft. These results highlight the importance of accounting for interdependencies across complementor activities when designing platform governance policies. This paper was accepted by Alfonso Gambardella, business strategy. Funding: H. D. Chung acknowledges support from the Strategic Research Foundation’s Dissertation Research [Grant SRF-2021-DRG-8363]. Supplemental Material: The data files and online appendix are available at https://doi.org/10.1287/mnsc.2023.4706 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392374696",
+   "doi": "https://doi.org/10.1016/j.tranpol.2024.03.001",
+   "title": "Mobility-as-a-Service and unsustainable travel behaviour: Exploring the car ownership and public transport trip replacement side-effects of the MaaS paradigm",
+   "year": 2024,
+   "venue": "Transport Policy",
+   "cited_by": 58,
+   "authors": [
+    "Elena Alyavina",
+    "Alexandros Nikitas",
+    "Eric Tchouamou Njoya"
+   ],
+   "abstract": "Car-centred development adds significantly to the climate change threat our planet faces. Mobility-as-a-Service (MaaS) is a concept looking to generate modal shift via the digital and physical integration of alternative on-demand transport services. Recent research raises concerns, however, that contrary to the hype, MaaS may result in unsustainable travel behaviour. On the one hand, future MaaS users that are now primarily drivers may not be ready to shift away from their cars, while on the other hand people regularly using public transport may substitute some of these journeys with MaaS-enabled car-sharing, ride-sharing and ride-hailing services. Herein, we study the effects of MaaS on intentions to own a car and to substitute public transport trips with car-centric services via a UK- based quantitative survey. We use Principal Component Analysis and Ordinal Regression Modelling to see how MaaS-related perceptions referring to Added Value, Car Use Convenience and Enjoyment, Human Element Externalities, Trust in Functionality, Cost Incentives, Car Use Morality, Trust in Enabling Technology and Car Ownership Necessity affect usage intentions. Our results highlight some, typically less discussed, grey areas of MaaS and inform the design of policies, including car service disincentivitisation, responsible user benefits, MaaS rebranding and public transport investment prioritisation.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W3127605661",
+   "doi": "https://doi.org/10.1287/opre.2022.0005",
+   "title": "Matching Impatient and Heterogeneous Demand and Supply",
+   "year": 2024,
+   "venue": "Operations Research",
+   "cited_by": 56,
+   "authors": [
+    "Angelos Aveklouris",
+    "Levi DeValve",
+    "Maximiliano Stock",
+    "Amy R. Ward"
+   ],
+   "abstract": "Balancing Speed and Value in On-Demand Matching Platforms In “Matching Impatient and Heterogeneous Demand and Supply,” Aveklouris, DeValve, Stock, and Ward consider a fundamental trade-off faced by many platforms (e.g., Uber/Lyft) that match supply (e.g., drivers) and demand (e.g., riders) dynamically over time: making matches quickly capitalizes on the value of current supply and demand in the system, whereas waiting may enable better matches at the risk of losing impatient customers. They show that this trade-off can be balanced by waiting a short amount of time before making matches: long enough to gather enough agents to make valuable matches but not so long that impatient agents are likely to leave. Intuitively, this balance depends on how long agents are willing to wait, on average, but the authors show that it also depends on the full distribution of the willingness to wait (i.e., not only mean, but also variance and higher moments play a role). Thus, approaches that only take into account the mean willingness to wait may perform quite poorly. Further, the authors develop an algorithm to rank matching priorities in order to achieve an optimized trade-off between speed and value of matches.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4318498981",
+   "doi": "https://doi.org/10.1016/j.tre.2023.103019",
+   "title": "An economic analysis of on-demand food delivery platforms: Impacts of regulations and integration with ride-sourcing platforms",
+   "year": 2023,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 52,
+   "authors": [
+    "Yang Liu",
+    "Sen Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  }
+ ]
+}

@@ -1,0 +1,1439 @@
+{
+ "theme": "demand_forecasting",
+ "query": "(\"ride-hailing\" OR taxi OR \"ride-sourcing\" OR \"online car-hailing\") AND (\"demand forecasting\" OR \"demand prediction\" OR \"supply-demand\" OR \"spatiotemporal prediction\")",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W2946160394",
+   "doi": "https://doi.org/10.1109/tits.2019.2915525",
+   "title": "Contextualized Spatial–Temporal Network for Taxi Origin-Destination Demand Prediction",
+   "year": 2019,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 313,
+   "authors": [
+    "Lingbo Liu",
+    "Zhilin Qiu",
+    "Guanbin Li",
+    "Qing Wang",
+    "Wanli Ouyang",
+    "Liang Lin"
+   ],
+   "abstract": "Taxi demand prediction has recently attracted increasing research interest due to its huge potential application in large-scale intelligent transportation systems. However, most of the previous methods only considered the taxi demand prediction in origin regions, but neglected the modeling of the specific situation of the destination passengers. We believe it is suboptimal to preallocate the taxi into each region-based solely on the taxi origin demand. In this paper, we present a challenging and worth-exploring task, called taxi origin-destination demand prediction, which aims at predicting the taxi demand between all-region pairs in a future time interval. Its main challenges come from how to effectively capture the diverse contextual information to learn the demand patterns. We address this problem with a novel contextualized spatial-temporal network (CSTN), which consists of three components for the modeling of local spatial context (LSC), temporal evolution context (TEC), and global correlation context (GCC), respectively. First, an LSC module utilizes two convolution neural networks to learn the local spatial dependencies of taxi, demand respectively, from the origin view and the destination view. Second, a TEC module incorporates the local spatial features of taxi demand and the meteorological information to a Convolutional Long Short-term Memory Network (ConvLSTM) for the analysis of taxi demand evolution. Finally, a GCC module is applied to model the correlation between all regions by computing a global correlation feature as a weighted sum of all regional features, with the weights being calculated as the similarity between the corresponding region pairs. The extensive experiments and evaluations on a large-scale dataset well demonstrate the superiority of our CSTN over other compared methods for the taxi origin-destination demand prediction.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3091903741",
+   "doi": "https://doi.org/10.1016/j.tre.2020.102090",
+   "title": "Air taxi service for urban mobility: A critical review of recent developments, future challenges, and opportunities",
+   "year": 2020,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 299,
+   "authors": [
+    "Suchithra Rajendran",
+    "Sharan Srinivas"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2981176894",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102858",
+   "title": "Predicting origin-destination ride-sourcing demand with a spatio-temporal encoder-decoder residual multi-graph convolutional network",
+   "year": 2020,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 262,
+   "authors": [
+    "Jintao Ke",
+    "Xiaoran Qin",
+    "Hai Yang",
+    "Zhengfei Zheng",
+    "Zheng Zhu",
+    "Jieping Ye"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1994912512",
+   "doi": "https://doi.org/10.1504/ijbidm.2010.030296",
+   "title": "Context-aware taxi demand hotspots prediction",
+   "year": 2009,
+   "venue": "International Journal of Business Intelligence and Data Mining",
+   "cited_by": 240,
+   "authors": [
+    "Han wen Chang",
+    "Yu chin Tai",
+    "Jane Yung Jen Hsu"
+   ],
+   "abstract": "In an urban area, the demand for taxis is not always matched up with the supply. This paper proposes mining historical data to predict demand distributions with respect to contexts of time, weather, and taxi location. The four-step process consists of data filtering, clustering, semantic annotation, and hotness calculation. The results of three clustering algorithms are compared and demonstrated in a web mash-up application to show that context-aware demand prediction can help improve the management of taxi fleets.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2885354784",
+   "doi": "https://doi.org/10.1016/j.inffus.2018.07.007",
+   "title": "Combining time-series and textual data for taxi demand prediction in event areas: A deep learning approach",
+   "year": 2018,
+   "venue": "Information Fusion",
+   "cited_by": 224,
+   "authors": [
+    "Filipe Rodrigues",
+    "Ioulia Markou",
+    "Francisco C. Pereira"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2767802829",
+   "doi": "https://doi.org/10.1016/j.trc.2017.10.022",
+   "title": "An empirical study on travel patterns of internet based ride-sharing",
+   "year": 2017,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 200,
+   "authors": [
+    "Yongqi Dong",
+    "Shuofeng Wang",
+    "Li Li",
+    "Zhang Zuo"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2332425246",
+   "doi": "https://doi.org/10.1109/tase.2016.2529580",
+   "title": "Taxi Dispatch With Real-Time Sensing Data in Metropolitan Areas: A Receding Horizon Control Approach",
+   "year": 2016,
+   "venue": "IEEE Transactions on Automation Science and Engineering",
+   "cited_by": 199,
+   "authors": [
+    "Fei Miao",
+    "Shuo Han",
+    "Shan Lin",
+    "John A. Stankovic",
+    "Desheng Zhang",
+    "Sirajum Munir",
+    "Hua Huang",
+    "Tian He"
+   ],
+   "abstract": "Traditional taxi systems in metropolitan areas often suffer from inefficiencies due to uncoordinated actions as system capacity and customer demand change. With the pervasive deployment of networked sensors in modern vehicles, large amounts of information regarding customer demand and system status can be collected in real time. This information provides opportunities to perform various types of control and coordination for large-scale intelligent transportation systems. In this paper, we present a receding horizon control (RHC) framework to dispatch taxis, which incorporates highly spatiotemporally correlated demand/supply models and real-time Global Positioning System (GPS) location and occupancy information. The objectives include matching spatiotemporal ratio between demand and supply for service quality with minimum current and anticipated future taxi idle driving distance. Extensive trace-driven analysis with a data set containing taxi operational records in San Francisco, CA, USA, shows that our solution reduces the average total idle distance by 52%, and reduces the supply demand ratio error across the city during one experimental time slot by 45%. Moreover, our RHC framework is compatible with a wide variety of predictive models and optimization problem formulations. This compatibility property allows us to solve robust optimization problems with corresponding demand uncertainty models that provide disruptive event information.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2904430055",
+   "doi": "https://doi.org/10.1109/tits.2018.2882861",
+   "title": "Hexagon-Based Convolutional Neural Network for Supply-Demand Forecasting of Ride-Sourcing Services",
+   "year": 2018,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 190,
+   "authors": [
+    "Jintao Ke",
+    "Hai Yang",
+    "Hongyu Zheng",
+    "Xiqun Michael Chen",
+    "Yitian Jia",
+    "Pinghua Gong",
+    "Jieping Ye"
+   ],
+   "abstract": "Ride-sourcing services are becoming an increasingly popular transportation mode in cities all over the world. With real-time information from both drivers and passengers, the ride-sourcing platform can reduce matching frictions and improve efficiencies by surge pricing, optimal vehicle-trip assignment, and proactive ridesplitting strategies. An important foundation of these strategies is the short-term supply-demand forecasting. In this paper, we tackle the problem of predicting the short-term supply-demand gap of ride-sourcing services. In contrast to the previous studies that partitioned a city area into numerous square lattices, we partition the city area into various regular hexagon lattices, which is motivated by the fact that hexagonal segmentation has an unambiguous neighborhood definition, smaller edge-to-area ratio, and isotropy. To capture the spatio-temporal characteristics in a hexagonal manner, we propose three hexagon-based convolutional neural networks (H-CNN), both the input and output of which are numerous local hexagon maps. Moreover, a hexagon-based ensemble mechanism is developed to enhance the prediction performance. Validated by a 3-week real-world ride-sourcing dataset in Guangzhou, China, the H-CNN models are found to significantly outperform the benchmark algorithms in terms of accuracy and robustness. Our approaches can be further extended to a broad range of spatio-temporal forecasting problems in the domain of shared mobility and urban computing.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4247188141",
+   "doi": "https://doi.org/10.1016/j.trb.2019.05.019",
+   "title": "Ride-Sourcing modeling and pricing in non-equilibrium two-sided markets",
+   "year": 2019,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 183,
+   "authors": [
+    "Mehdi Nourinejad",
+    "Mohsen Ramezani"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2805024659",
+   "doi": "https://doi.org/10.1016/j.trc.2018.09.022",
+   "title": "A framework to integrate mode choice in the design of mobility-on-demand systems",
+   "year": 2018,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 183,
+   "authors": [
+    "Yang Liu",
+    "Prateek Bansal",
+    "Ricardo A. Daziano",
+    "Samitha Samaranayake"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2946782700",
+   "doi": "https://doi.org/10.1109/tits.2019.2909571",
+   "title": "Short-Term Prediction of Passenger Demand in Multi-Zone Level: Temporal Convolutional Neural Network With Multi-Task Learning",
+   "year": 2019,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 172,
+   "authors": [
+    "Kunpeng Zhang",
+    "Zijian Liu",
+    "Liang Zheng"
+   ],
+   "abstract": "Accurate short-term passenger demand prediction contributes to the coordination of traffic supply and demand. This paper proposes an end-to-end multi-task learning temporal convolutional neural network (MTL-TCNN) to predict the short-term passenger demand in a multi-zone level. Along with a feature selector named spatiotemporal dynamic time warping (ST-DTW) algorithm, this proposed MTL-TCNN is quite qualified for the multi-task prediction problem with the consideration of spatiotemporal correlations. Then, based on the car-calling demand data from Didi Chuxing, Chengdu, China, and taxi demand data from the New York City, the numerical results show that the MTL-TCNN outperforms both classic methods (i.e., historical average (HA),v-support vector machine (v-SVM), and XGBoost) and the state-of-the-art deep learning approaches [e.g., long short-term memory (LSTM) and convolutional LSTM (ConvLSTM)] in both the single task learning (STL) and multi-task learning (MTL) scenarios. In summary, the proposed MTL-TCNN with the ST-DTW algorithm is a promising method for short-term passenger demand prediction in a multi-zone level.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3039360488",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102665",
+   "title": "Urban ride-hailing demand prediction with multiple spatio-temporal information fusion network",
+   "year": 2020,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 162,
+   "authors": [
+    "Guangyin Jin",
+    "Yan Cui",
+    "Liang Zeng",
+    "Hanbo Tang",
+    "Yanghe Feng",
+    "Jincai Huang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2972837086",
+   "doi": "https://doi.org/10.1109/access.2019.2940597",
+   "title": "Charging Demand Forecasting Model for Electric Vehicles Based on Online Ride-Hailing Trip Data",
+   "year": 2019,
+   "venue": "IEEE Access",
+   "cited_by": 154,
+   "authors": [
+    "Qiang Xing",
+    "Zhong Chen",
+    "Ziqi Zhang",
+    "Xueliang Huang",
+    "Zhaoying Leng",
+    "Kehui Sun",
+    "Yanxi Chen",
+    "Haiwei Wang"
+   ],
+   "abstract": "Electric vehicle (EV) has been popularized and promoted on a large scale because of its clean and efficient features. Charging this increasing number of EVs is expected to have an impact on the electricity grid and traffic network. Therefore, it is necessary to model and forecast the EV charging demand. Most of the existing researches have not utilized real-world traffic data to analyze the EV charging demand. Few researches have considered and analyzed the characteristics of space-time transfer of charging load in urban functional areas. As an emerging mode of transportation, however, online ride-hailing trip data provide an ideal source for analyzing traffic planning and operation. On the basis of this, a charging demand forecasting model of EVs based on a data-driven approach was presented in this paper. In this methodology, it is firstly assumed that residents’ transportation trip demand is not restricted by vehicle categories(electric or fuel vehicles). The original trip trajectory data of Didi online ride-hailing were conducted to model via data mining and fusion. And the process of data analysis included region-scope selection, spatial grid modeling, trajectory data mapping, retrieval data identification and urban functional area clustering as well as traffic network modeling. Through modeling and processing, the following regenerative feature data were obtained: functional regional division (i.e., residential areas, industrial areas, commercial areas, and public service areas), trip rule distribution (i.e., temporal distribution and spatial distribution on weekdays, weekends and holidays) and actual driving path (i.e., driving path with the shortest distance or with the minimum time-consuming). And then, considering the movable load feature of EVs, vehicles were subdivided into three kinds such as private vehicles, taxis and other public vehicles, and the single EV model with driving and charging characteristic parameters was established. Furthermore, the regeneration data obtained from modeling and analysis along with the determined single EV model were supported as data sources and model for the charging demand forecast architecture. At last, the actual urban traffic network in Nanjing, China was selected as an example to design the path planning experiments and charging demand load experiments in different scenarios. The results demonstrate that this proposed model is able to realistically simulate the actual dynamic driving process of EVs, and ",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3207996996",
+   "doi": "https://doi.org/10.1109/tits.2021.3122114",
+   "title": "BERT-Based Deep Spatial-Temporal Network for Taxi Demand Prediction",
+   "year": 2021,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 134,
+   "authors": [
+    "Dun Cao",
+    "Kai Zeng",
+    "Jin Wang",
+    "Pradip Kumar Sharma",
+    "Xiaomin Ma",
+    "Yonghe Liu",
+    "Siyuan Zhou"
+   ],
+   "abstract": "Taxi demand prediction plays a significant role in assisting the pre-allocation of taxi resources to avoid mismatches between demand and service, particularly in the era of the sharing economy and autonomous driving. However, most studies have only tried to figure out the complex spatial-temporal pattern of taxi demand from historical taxi demand series, neglecting the intrinsic influences of regional functions, and failing to effectively capture the dynamic long-term periodicity. In this paper, we make two important observations: (1) taxi demand pattern varies significantly between different functional regions; and (2) taxi demand follows a dynamic daily and weekly pattern. To address these two issues, we adopt Points of Interest (POIs) to identify regional functions, and propose a novel BERT-based Deep Spatial-Temporal Network (BDSTN) to model the complex spatial-temporal relations from heterogeneous local and global features. In BDSTN, a Spatiotemporal Pattern Matching module is introduced to capture the complex spatiotemporal pattern of taxi demand while considering its dynamic temporal periodicity, and a Functional Similarity Embedding module is adopted to learn the functional similarity among all regions via POIs. To the best of our knowledge, this is the first work to use BERT-based architecture to learn taxi demand patterns, and is also the first to take functional similarity represented by POIs into consideration. Our experimental results on real-world traffic datasets in New York City demonstrate that the effectiveness of the proposed method outperforms the state-of-the-art methods, and that the efficiency of our proposed model is higher than other deep learning methods.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3103059099",
+   "doi": "https://doi.org/10.1016/j.trc.2021.103063",
+   "title": "Joint predictions of multi-modal ride-hailing demands: A deep multi-task multi-graph learning-based approach",
+   "year": 2021,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 119,
+   "authors": [
+    "Jintao Ke",
+    "Siyuan Feng",
+    "Zheng Zhu",
+    "Hai Yang",
+    "Jieping Ye"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3094541069",
+   "doi": "https://doi.org/10.1109/tits.2021.3096537",
+   "title": "A Distributed Model-Free Ride-Sharing Approach for Joint Matching, Pricing, and Dispatching Using Deep Reinforcement Learning",
+   "year": 2021,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 116,
+   "authors": [
+    "Marina Haliem",
+    "Ganapathy Mani",
+    "Vaneet Aggarwal",
+    "Bharat Bhargava"
+   ],
+   "abstract": "Significant development of ride-sharing services presents a plethora of opportunities to transform urban mobility by providing personalized and convenient transportation while ensuring the efficiency of large-scale ride pooling. However, a core problem for such services is route planning for each driver to fulfill the dynamically arriving requests while satisfying given constraints. Current models are mostly limited to static routes with only two rides per vehicle (optimally) or three (with heuristics) (Alonso-Moraet al., 2017), at least in the initial allocation while not ascertaining that opposite-direction rides are not grouped together. In this paper, we present a dynamic, demand aware, and pricing-based vehicle-passenger matching and route planning framework that (1) dynamically generates optimal routes for each vehicle based on online demand, pricing associated with each ride, vehicle capacities and locations. This matching algorithm starts greedily and optimizes over time using an insertion operation, (2) involves drivers in the decision-making process by allowing them to propose a different price based on the expected reward for a particular ride as well as the destination locations for future rides, which is influenced by supply-and-demand computed by the Deep Q-network. (3) allows customers to accept or reject rides based on their set of preferences with respect to pricing and delay windows, vehicle type and carpooling preferences. These (1-3) in tandem with each other enforce grouping rides with the most route-intersections together. (4) Based on demand prediction, our approach re-balances idle vehicles by dispatching them to the areas of anticipated high demand using deep Reinforcement Learning (RL). Our framework is validated using millions of trips extracted from the New York City Taxi public dataset; however, we consider different vehicle types and designed customer utility functions to validate the setup and study different settings. Experimental results show the effectiveness of our approach in real-time and large scale settings.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3096362978",
+   "doi": "https://doi.org/10.1109/tits.2020.3030252",
+   "title": "Context-Aware Taxi Dispatching at City-Scale Using Deep Reinforcement Learning",
+   "year": 2020,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 115,
+   "authors": [
+    "Zhidan Liu",
+    "Jiangzhou Li",
+    "Kaishun Wu"
+   ],
+   "abstract": "Proactive taxi dispatching is of great importance to balance taxi demand-supply gaps among different locations in a city. Recent advances primarily rely on deep reinforcement learning (DRL) to directly learn the optimal dispatching policy. These works, however, are still not sufficiently efficient because they overlook several pieces of valuable context information. As a result, they may generate quite a few improper actions and introduce unnecessary coordination costs. To improve existing works, we presentCOX– a context-aware taxi dispatching approach that incorporates rich contexts into DRL modeling for more efficient taxi reallocations. Specifically, rather than simply dividing the service area into grids,COXproposes a road connectivity aware clustering algorithm to divide the road network graph into zones for practical taxi dispatching. In addition,COXcomprehensively analyzes zone-level taxi demands and supplies through accurate taxi demand prediction and timely updates of taxi statuses.COXimproves the DRL modeling by integrating these derived contexts,e.g., state representation with complete demand/supply data and sequential action generation with full coordination among idle taxis. In particular, we implement an environment simulator to train and evaluateCOXusing a large real-world taxi dataset. Extensive experiments show thatCOXoutperforms state-of-the-art approaches on various performance metrics,e.g., on average improving the total order values by 6.74%, while reducing the number of unserved taxi orders and passengers’ waiting time by 4.92% and 44.84%, respectively.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3176172421",
+   "doi": "https://doi.org/10.1016/j.trb.2021.05.015",
+   "title": "Robust matching-integrated vehicle rebalancing in ride-hailing system with uncertain demand",
+   "year": 2021,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 111,
+   "authors": [
+    "Xiaotong Guo",
+    "Nicholas S. Caros",
+    "Jinhua Zhao"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2998590388",
+   "doi": "https://doi.org/10.1016/j.trc.2019.12.005",
+   "title": "Optimal passenger-seeking policies on E-hailing platforms using Markov decision process and imitation learning",
+   "year": 2019,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 109,
+   "authors": [
+    "Zhenyu Shou",
+    "Xuan Sharon Di",
+    "Jieping Ye",
+    "Hongtu Zhu",
+    "Hua Zhang",
+    "Robert Cornelius Hampshire"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3001314220",
+   "doi": "https://doi.org/10.1109/tits.2020.2966498",
+   "title": "Traffic Demand Prediction Based on Dynamic Transition Convolutional Neural Network",
+   "year": 2020,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 104,
+   "authors": [
+    "Bowen Du",
+    "Xiao Hu",
+    "Leilei Sun",
+    "Junming Liu",
+    "Yanan Qiao",
+    "Weifeng Lv"
+   ],
+   "abstract": "Precise traffic demand prediction could help government and enterprises make better management and operation decisions by providing them with data-driven insights. However, it is a nontrivial effort to design an effective traffic demand prediction method due to the spatial and temporal characteristics of traffic demand distributions, dynamics of human mobility, and impacts of multiple environmental factors. To handle these problems, a Dynamic Transition Convolutional Neural Network (DTCNN) is proposed for the purpose of precise traffic demand prediction. Particularly, a transition network is first constructed according to the citiwide historical departure and arrival records, where the nodes are virtual stations discovered by a density-peak based clustering algorithm and the edges of two nodes correspond to transition flows of two stations. Then, a dynamic transition convolution unit is designed to model the spatial distributions of the traffic demands, and to capture the evolution of the demand dynamics. Last, a unifying learning framework is provided to incorporate the spatiotemporal states of the traffic demands with environmental factors. Experiments have been conducted on NYC taxi and bike-sharing data, and the results validate the effectiveness of the proposed method.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3185918416",
+   "doi": "https://doi.org/10.1016/j.trb.2021.06.014",
+   "title": "A mean-field Markov decision process model for spatial-temporal subsidies in ride-sourcing markets",
+   "year": 2021,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 101,
+   "authors": [
+    "Zheng Zhu",
+    "Jintao Ke",
+    "Hai Wang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2944821795",
+   "doi": "https://doi.org/10.1016/j.ijpe.2019.05.007",
+   "title": "Spatial differentiation and network externality in pricing mechanism of online car hailing platform",
+   "year": 2019,
+   "venue": "International Journal of Production Economics",
+   "cited_by": 100,
+   "authors": [
+    "Tian Bao Wu",
+    "Mengbo Zhang",
+    "Xin Tian",
+    "Shouyang Wang",
+    "Guowei Hua"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3085866332",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102786",
+   "title": "A stepwise interpretable machine learning framework using linear regression (LR) and long short-term memory (LSTM): City-wide demand-side prediction of yellow taxi and for-hire vehicle (FHV) service",
+   "year": 2020,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 98,
+   "authors": [
+    "Taehooie Kim",
+    "Shivam Sharda",
+    "Xuesong Zhou",
+    "Ram M. Pendyala"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2969963183",
+   "doi": "https://doi.org/10.1109/tits.2019.2934423",
+   "title": "An Integrated Decomposition and Approximate Dynamic Programming Approach for On-Demand Ride Pooling",
+   "year": 2019,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 96,
+   "authors": [
+    "Xian Yu",
+    "Siqian Shen"
+   ],
+   "abstract": "Through smartphone apps, drivers and passengers can dynamically enter and leave ride-hailing platforms. As a result, ride-pooling is challenging due to complex system dynamics and different objectives of multiple stakeholders. In this paper, we study ride-pooling with no more than two passenger groups who can share rides in the same vehicle. We dynamically match available drivers to randomly arriving passengers and also decide pick-up and drop-off routes. The goal is to minimize a weighted sum of passengers' waiting time and trip delay time. A spatial-and-temporal decomposition heuristic is applied and each subproblem is solved using Approximate Dynamic Programming (ADP), for which we show properties of the approximated value function at each stage. Our model is benchmarked with the one that optimizes vehicle dispatch without ride-pooling and the one that matches current drivers and passengers without demand forecasting. Using test instances generated based on the New York City taxi data during one peak hour, we conduct computational studies and sensitivity analysis to show (i) empirical convergence of ADP, (ii) benefit of ride-pooling, and (iii) value of future supply-demand information.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3138337643",
+   "doi": "https://doi.org/10.1109/tits.2021.3056415",
+   "title": "A Multi-Task Matrix Factorized Graph Neural Network for Co-Prediction of Zone-Based and OD-Based Ride-Hailing Demand",
+   "year": 2021,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 94,
+   "authors": [
+    "Siyuan Feng",
+    "Jintao Ke",
+    "Hai Yang",
+    "Jieping Ye"
+   ],
+   "abstract": "Ride-hailing service has witnessed a dramatic growth over the past decade but meanwhile raised various challenging issues, one of which is how to provide a timely and accurate short-term prediction of supply and demand. While the predictions for zone-based demand have been extensively studied, much less efforts have been paid to the predictions for origin-destination (OD) based demand (namely, demand originating from one zone to another). However, OD-based demand prediction is even more important and worth further explorations, since it provides more elaborate trip information in the near future as reference for fine-grained operations, such as the routing and matching of shared ride-hailing services that pick up and drop off two or more passengers in each ride. Simultaneous prediction of both zone-based and OD-based demand can be an interesting and practical problem for the ride-hailing platforms. To address the issue, we propose a multi-task matrix factorized graph neural network (MT-MF-GCN), which consists of two major components: (1) a GCN (graph convolutional network) basic module that captures the spatial correlations among zones via mixture-model graph convolutional (MGC) network, and (2) a matrix factorization module for multi-task predictions of zone-based and OD-based demand. By evaluations on the real-world on-demand data in Manhattan and Haikou, we show that the proposed model outperforms the state-of-the-art baseline methods in both zone- and OD-based predictions.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3176349493",
+   "doi": "https://doi.org/10.1016/j.trc.2021.103272",
+   "title": "Spatial-temporal pricing for ride-sourcing platform with reinforcement learning",
+   "year": 2021,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 92,
+   "authors": [
+    "Chuqiao Chen",
+    "Fugen Yao",
+    "Dong Mo",
+    "Jiangtao Zhu",
+    "Xiqun Michael Chen"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2944404766",
+   "doi": "https://doi.org/10.1007/s11116-019-10007-9",
+   "title": "Evaluating the impact of spatio-temporal demand forecast aggregation on the operational performance of shared autonomous mobility fleets",
+   "year": 2019,
+   "venue": "Transportation",
+   "cited_by": 89,
+   "authors": [
+    "Florian Dandl",
+    "Michael F. Hyland",
+    "Klaus Bogenberger",
+    "Hani S. Mahmassani"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3080190685",
+   "doi": "https://doi.org/10.1109/tits.2020.3015542",
+   "title": "Taxi Demand Prediction Using Parallel Multi-Task Learning Model",
+   "year": 2020,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 87,
+   "authors": [
+    "Chizhan Zhang",
+    "Fenghua Zhu",
+    "Xiao Wang",
+    "Leilei Sun",
+    "Haina Tang",
+    "Yisheng Lv"
+   ],
+   "abstract": "Accurate and real-time taxi demand prediction can help managers pre-allocate taxi resources in cities, which assists drivers quickly finding passengers and reduce passengers’ waiting time. Most of the existing studies focus on mining spatial-temporal characteristics of taxi demand distributions, while lacking in modeling the correlations between taxi pick-up demand and the drop-off demand from the perspective of multi-task learning. In this article, we propose a multi-task learning model containing three parallel LSTM layers to co-predict taxi pick-up and drop-off demands, and compare the performance of single demand prediction methodology and that of two demands’ co-prediction methodology. Experimental results on real-world datasets demonstrate that the pick-up demand and the drop-off demand do depend on each other, and the effectiveness of the proposed co-prediction methods.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3165806999",
+   "doi": "https://doi.org/10.1109/tits.2021.3080511",
+   "title": "MLRNN: Taxi Demand Prediction Based on Multi-Level Deep Learning and Regional Heterogeneity Analysis",
+   "year": 2021,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 76,
+   "authors": [
+    "Chizhan Zhang",
+    "Fenghua Zhu",
+    "Yisheng Lv",
+    "Peijun Ye",
+    "Fei–Yue Wang"
+   ],
+   "abstract": "Taxi demand prediction is valuable for the decision-making of online taxi-hailing platforms. Data-driven deep learning approaches have been widely utilized in this area, and many complex spatiotemporal characteristics of taxi demand have been studied. However, the heterogeneity of demand patterns among different taxi zones has not been taken into account. To this end, this paper explores zone clustering and how to utilize the inter-zone heterogeneity to improve the prediction. First, based on the pairwise clustering theory, a taxi zone clustering algorithm is designed by considering the correlations among different taxi zones. Then, both the cluster-level and the global-level prediction modules are developed to extract intra- and inter-cluster characteristics, respectively. Finally, a Multi-Level Recurrent Neural Networks (MLRNN) model is proposed by combining the two modules. Experiments on two taxi trip records datasets from New York City demonstrate that our model improves the prediction accuracy compared with other state-of-the-art methods.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3127934718",
+   "doi": "https://doi.org/10.1016/j.tre.2021.102236",
+   "title": "Equilibrium analyses and operational designs of a coupled market with substitutive and complementary ride-sourcing services to public transits",
+   "year": 2021,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 68,
+   "authors": [
+    "Jintao Ke",
+    "Zheng Zhu",
+    "Hai Yang",
+    "Qiao‐Chu He"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3040628978",
+   "doi": "https://doi.org/10.3390/s20133776",
+   "title": "Multitask Learning and GCN-Based Taxi Demand Prediction for a Traffic Road Network",
+   "year": 2020,
+   "venue": "Sensors",
+   "cited_by": 67,
+   "authors": [
+    "Zhe Chen",
+    "Bin Zhao",
+    "Yuehan Wang",
+    "Zongtao Duan",
+    "Xin Tong Zhao"
+   ],
+   "abstract": "The accurate forecasting of urban taxi demands, which is a hot topic in intelligent transportation research, is challenging due to the complicated spatial-temporal dependencies, the dynamic nature, and the uncertainty of traffic. To make full use of the global and local correlations between traffic flows on road sections, this paper presents a deep learning model based on a graph convolutional network, long short-term memory (LSTM), and multitask learning. First, an undirected graph model was formed by considering the spatial pattern distribution of taxi trips on road networks. Then, LSTMs were used to extract the temporal features of traffic flows. Finally, the model was trained using a multitask learning strategy to improve the model's generalizability. In the experiments, the efficiency and accuracy were verified with real-world taxi trajectory data. The experimental results showed that the model could effectively forecast the short-term taxi demands on the traffic network level and outperform state-of-the-art traffic prediction methods.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3011148748",
+   "doi": "https://doi.org/10.3390/en13061412",
+   "title": "Urban Electric Vehicle Fast-Charging Demand Forecasting Model Based on Data-Driven Approach and Human Decision-Making Behavior",
+   "year": 2020,
+   "venue": "Energies",
+   "cited_by": 66,
+   "authors": [
+    "Qiang Xing",
+    "Zhong Chen",
+    "Ziqi Zhang",
+    "Xiao Shuang Xu",
+    "Tian Zhang",
+    "Xueliang Huang",
+    "Haiwei Wang"
+   ],
+   "abstract": "Electric vehicles (EVs) have attracted growing attention in recent years. However, most existing research has not utilized actual traffic data and has not considered real psychological decision-making of owners in analyzing the charging demand. On this basis, an urban EV fast-charging demand forecasting model based on a data-driven approach and human decision-making behavior is presented in this paper. In this methodology, Didi ride-hailing order trajectory data are firstly taken as the original dataset. Through data mining and fusion technology, the regenerated data and rules of traffic operation are obtained. Then, the single EV model with driving and charging behavior parameters is established. Furthermore, a human behavior decision-making model based on Regret Theory is introduced, which comprises the utility of time consumption and charging cost to plan driving paths and recommend fast-charging stations for vehicles. The rules obtained from data mining together with established models are combined to construct the ‘Electric Vehicles–Power Grid–Traffic Network’ fusion architecture. At last, the actual urban traffic network in Nanjing is selected as an example to design the fast-charging demand load experiments in different scenarios. The results demonstrate that this proposed model is able to effectively predict the spatio-temporal distribution characteristics of urban fast-charging demands, and it more realistically simulates the decision-making psychology of owners’ charging behavior.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4295699310",
+   "doi": "https://doi.org/10.1016/j.neucom.2022.09.010",
+   "title": "Deep multi-view graph-based network for citywide ride-hailing demand prediction",
+   "year": 2022,
+   "venue": "Neurocomputing",
+   "cited_by": 65,
+   "authors": [
+    "Guangyin Jin",
+    "Zhexu Xi",
+    "Hengyu Sha",
+    "Yanghe Feng",
+    "Jincai Huang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4223526813",
+   "doi": "https://doi.org/10.1016/j.ins.2022.04.024",
+   "title": "A GAN framework-based dynamic multi-graph convolutional network for origin–destination-based ride-hailing demand prediction",
+   "year": 2022,
+   "venue": "Information Sciences",
+   "cited_by": 65,
+   "authors": [
+    "Ziheng Huang",
+    "Weihan Zhang",
+    "Dujuan Wang",
+    "Yunqiang Yin"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3156186891",
+   "doi": "https://doi.org/10.1007/s42421-021-00041-4",
+   "title": "Short-Term Prediction of Demand for Ride-Hailing Services: A Deep Learning Approach",
+   "year": 2021,
+   "venue": "Journal of Big Data Analytics in Transportation",
+   "cited_by": 60,
+   "authors": [
+    "Long Fei Chen",
+    "Piyushimita Vonu Thakuriah",
+    "Konstantinos Ampountolas"
+   ],
+   "abstract": "As ride-hailing services become increasingly popular, being able to accurately predict demand for such services can help operators efficiently allocate drivers to customers, and reduce idle time, improve traffic congestion, and enhance the passenger experience. This paper proposes UberNet, a deep learning convolutional neural network for short-time prediction of demand for ride-hailing services. Exploiting traditional time series approaches for this problem is challenging due to strong surges and declines in pickups, as well as spatial concentrations of demand. This leads to pickup patterns that are unevenly distributed over time and space. UberNet employs a multivariate framework that utilises a number of temporal and spatial features that have been found in the literature to explain demand for ride-hailing services. Specifically, the proposed model includes two sub-networks that aim to encode the source series of various features and decode the predicting series, respectively. To assess the performance and effectiveness of UberNet, we use 9 months of Uber pickup data in 2014 and 28 spatial and temporal features from New York City. We use a number of features suggested by the transport operations and travel behaviour research areas as being relevant to passenger demand prediction, e.g., weather, temporal factors, socioeconomic and demographics characteristics, as well as travel-to-work, built environment and social factors such as crime level, within a multivariate framework, that leads to operational and policy insights for multiple communities: the ride-hailing operator, passengers, third-part location-based service providers and revenue opportunities to drivers, and transport operators such as road traffic authorities, and public transport agencies. By comparing the performance of UberNet with several other approaches, we show that the prediction quality of the model is highly competitive. Further, Ubernet ’s prediction performance is better when using economic, social and built environment features. This suggests that Ubernet is more naturally suited to including complex motivators of travel behavior in making real-time demand predictions for ride-hailing services.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3124613960",
+   "doi": "https://doi.org/10.1016/j.apenergy.2021.116515",
+   "title": "Taxi trajectory data based fast-charging facility planning for urban electric taxi systems",
+   "year": 2021,
+   "venue": "Applied Energy",
+   "cited_by": 58,
+   "authors": [
+    "Wang Hua",
+    "De Zhao",
+    "Yutong Cai",
+    "Qiang Meng",
+    "Ghim Ping Ong"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2904765547",
+   "doi": "https://doi.org/10.1109/tkde.2018.2883616",
+   "title": "BRIGHT—Drift-Aware Demand Predictions for Taxi Networks",
+   "year": 2018,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "cited_by": 54,
+   "authors": [
+    "Amal Saadallah",
+    "Luís Moreira-Matias",
+    "Ricardo Teixeira Sousa",
+    "Jihed Khiari",
+    "Erik Jenelius",
+    "João Manuel Portela da Gama"
+   ],
+   "abstract": "Massive data broadcast by GPS-equipped vehicles provide unprecedented opportunities. One of the main tasks in order to optimize our transportation networks is to build data-driven real-time decision support systems. However, the dynamic environments where the networks operate disallow the traditional assumptions required to put in practice many off-the-shelf supervised learning algorithms, such as finite training sets or stationary distributions. In this paper, we propose BRIGHT: a drift-aware supervised learning framework to predict demand quantities. BRIGHT aims to provide accurate predictions for short-term horizons through a creative ensemble of time series analysis methods that handles distinct types of concept drift. By selecting neighborhoods dynamically, BRIGHT reduces the likelihood of overfitting. By ensuring diversity among the base learners, BRIGHT ensures a high reduction of variance while keeping bias stable. Experiments were conducted using three large-scale heterogeneous real-world transportation networks in Porto (Portugal), Shanghai (China), and Stockholm (Sweden), as well as with controlled experiments using synthetic data where multiple distinct drifts were artificially induced. The obtained results illustrate the advantages of BRIGHT in relation to state-of-the-art methods for this task.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2806812693",
+   "doi": "https://doi.org/10.1371/journal.pone.0198605",
+   "title": "An empirical investigation of taxi driver response behavior to ride-hailing requests: A spatio-temporal perspective",
+   "year": 2018,
+   "venue": "PLoS ONE",
+   "cited_by": 54,
+   "authors": [
+    "Ke Xu",
+    "Luping Sun",
+    "Jingchen Liu",
+    "Hansheng Wang"
+   ],
+   "abstract": "Using data provided by a ride-hailing platform, this paper examines the factors that affect taxi driver response behavior to ride-hailing requests. The empirical investigation from a driver's perspective is of great importance for ride-hailing service providers, given that approximately 40% of the hailing requests receive no response from any driver. To comprehensively understand taxi driver response behavior, we use a rich dataset to generate variables related to the spatio-temporal supply-demand intensities, the economic incentives, the requests' and the drivers' characteristics. The results show that drivers are more likely to respond to requests with economic incentives (especially a firm subsidy), and those with a lower spatio-temporal demand intensity or a higher spatio-temporal supply intensity. In addition, drivers are more likely to respond to requests involving rides covering a greater geographical distance and to those with a smaller number of repeated submissions. The drivers' characteristics, namely, the number of requests received and the number of requests responded, however, have relatively little impacts on their response probability to the current request. Our findings contribute to the related literature and provide managerial implications for ride-hailing service providers.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4312407716",
+   "doi": "https://doi.org/10.2139/ssrn.4229042",
+   "title": "Exploring the Taxi and Uber Demands in New York City: An Empirical Analysis and Spatial Modeling",
+   "year": 2017,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 54,
+   "authors": [
+    "Diego Correa"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3119265076",
+   "doi": "https://doi.org/10.1080/00207543.2021.1871675",
+   "title": "Multi-dimensional spatiotemporal demand forecasting and service vehicle dispatching for online car-hailing platforms",
+   "year": 2021,
+   "venue": "International Journal of Production Research",
+   "cited_by": 53,
+   "authors": [
+    "Yuhan Guo",
+    "Yu Zhang",
+    "Youssef Boulaksil",
+    "Ning Tian"
+   ],
+   "abstract": "Forecasting transportation demands can aid online car-hailing platforms to dispatch their service vehicles in advance to areas with more potential orders. This results in a reduction in passengers’ waiting time and better utilisation of transportation resources. However, the complexity and dynamics of multi-dimensional influential factors make the forecasting and dispatching procedures challenging. This paper addresses these issues by using machine learning techniques and an effective probabilistic dispatching strategy. Multiple influential factors were identified in spatial, temporal, and meteorological dimensions, and effective machine learning algorithms were applied to predict the number of passenger orders. The fusion of the multi-dimensional features enables the proposed algorithms to better reveal the spatiotemporal characteristics and their correlations. A sensing-area-based strategy was introduced to dispatch available service vehicles to high demand-intensity regions efficiently with respect to the global demand-supply-balance and the individual probability of receiving orders. Finally, extensive experiments with large-scale real-world datasets were conducted to evaluate the performance of the machine learning algorithms and the effectiveness of the dispatching strategy. Overall, this paper extensively studies the forecasting of the spatiotemporal demand in multiple cities using point-of-interest data and the dispatching of available service vehicles based on such information for online car-hailing platforms.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3014581222",
+   "doi": "https://doi.org/10.1016/j.jtte.2019.07.002",
+   "title": "A multi-task deep learning model for short-term taxi demand forecasting considering spatiotemporal dependences",
+   "year": 2020,
+   "venue": "Journal of Traffic and Transportation Engineering (English Edition)",
+   "cited_by": 52,
+   "authors": [
+    "Huimin Luo",
+    "Jianming Cai",
+    "Kunpeng Zhang",
+    "Ruihang Xie",
+    "Liang Zheng"
+   ],
+   "abstract": "Short-term taxi demand forecasting is of great importance to incentivize vacant cars moving from over-supply regions to over-demand regions, which can minimize the wait time for passengers and drivers. With the consideration of spatiotemporal dependences, this study proposes a multi-task deep learning (MTDL) model to predict short-term taxi demand in multi-zone level. The nonlinear Granger causality test is applied to explore the causality relationships among various traffic zones, and long short-term memory (LSTM) is used as the core neural unit to construct the framework of the multi-task deep learning model. In addition, several hyperparameter optimization methods (e.g., grid search, random search, Bayesian optimization, hyperopt) are used to tune the model. Using the taxi trip data in New York City for validation, the multi-task deep learning model considering spatiotemporal dependences (MTDL∗) is compared with the single-task deep learning model (STDL), the full-connected multi-task deep learning model (MTDL#) and other benchmark algorithms (such as LSTM, support vector machine (SVM) and k-nearest neighbors (k-NN)). The experiment results show that the proposed MTDL model is promising to predict short-term taxi demand in multi-zone level, the nonlinear Granger causality analysis is able to capture the spatiotemporal correlations among various traffic zones, and the Bayesian optimization is superior to the other three methods, which verified the feasibility and adaptability of the proposed method.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4387717615",
+   "doi": "https://doi.org/10.1109/tits.2023.3322717",
+   "title": "Cross-Mode Knowledge Adaptation for Bike Sharing Demand Prediction Using Domain-Adversarial Graph Neural Networks",
+   "year": 2023,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 49,
+   "authors": [
+    "Yuebing Liang",
+    "Guan Huang",
+    "Zhan Zhao"
+   ],
+   "abstract": "For bike sharing systems, demand prediction is crucial to ensure the timely re-balancing of available bikes according to predicted demand. Existing methods for bike sharing demand prediction are mostly based on its own historical demand variation, essentially regarding it as a closed system and neglecting the interaction between different transportation modes. This is particularly important for bike sharing because it is often used to complement travel through other modes (e.g., public transit). Despite some recent progress, no existing method is capable of leveraging spatiotemporal information from multiple modes and explicitly considers the distribution discrepancy between them, which can easily lead to negative transfer. To address these challenges, this study proposes a domain-adversarial multi-relational graph neural network (DA-MRGNN) for bike sharing demand prediction with multimodal historical data as input. A spatiotemporal adversarial adaptation network is introduced to extract shareable features from demand patterns of different modes. To capture correlations between spatial units across modes, we adapt a multi-relational graph neural network (MRGNN) considering both geographical proximity and mobility pattern similarity. Extensive experiments are conducted using real-world bike sharing, subway and ride-hailing data from New York City. The results demonstrate the superior performance of our proposed approach compared to existing methods and the effectiveness of different model components.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4406337465",
+   "doi": "https://doi.org/10.1186/s12544-024-00700-x",
+   "title": "Urban Air Mobility demand forecasting: modeling evidence from the case study of Milan (Italy)",
+   "year": 2025,
+   "venue": "European Transport Research Review",
+   "cited_by": 43,
+   "authors": [
+    "Pierluigi Coppola",
+    "Francesco De Fabiis",
+    "Fulvio Silvestri"
+   ],
+   "abstract": "This paper presents the results of a demand forecasting study about the introduction of Urban Air Mobility (UAM) services in the metropolitan area of Milan (Italy). Demand forecasting is based on random utility mode choice models, which include factors related to the individuals’ perception of vertical take-off/landing and low altitude flying over urbanized areas. The use cases of UAM services include airport shuttles, intercity air connections, and “air-taxis”, i.e., UAM services for short-trips within the metropolitan area. Several scenarios have been considered based on the number of access points (“vertiports”) and UAM fare levels. The results indicate that airport shuttles have a modal share of trips to/from airports (for both business and leisure) in a range of 2-5%. They resulted to be more attractive than air-taxis, which have a modal share in a range of 1-3%. Furthermore, the probability of choosing UAM services for intercity travels decreases with the distance and the time required for access/egress to/from the vertiports, whose catchment areas are dependent on the level of service provided by competing modes (notably the presence of good railway and highway connections).",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386634520",
+   "doi": "https://doi.org/10.1109/mits.2023.3309653",
+   "title": "Deep Demand Prediction: An Enhanced Conformer Model With Cold-Start Adaptation for Origin–Destination Ride-Hailing Demand Prediction",
+   "year": 2023,
+   "venue": "IEEE Intelligent Transportation Systems Magazine",
+   "cited_by": 42,
+   "authors": [
+    "Hongyi Lin",
+    "Yixu He",
+    "Yang Liu",
+    "Kun Gao",
+    "Xiaobo Qu"
+   ],
+   "abstract": "In intelligent transportation systems, one key challenge for managing ride-hailing services is the balancing of traffic supply and demand while meeting passenger needs within vehicle availability constraints. Accurate origin–destination (OD) demand predictions can empower platforms to execute timely reallocation of cruising vehicles and improve ride-sharing services. Nonetheless, the complexity of OD-based demand prediction arises from intricate spatiotemporal dependencies and a higher need for precision compared to zone-based predictions, which leads to many unprecedented OD pairs. To tackle this issue, we design a comprehensive set of 102 features, including travel demand, passenger count, travel volume, liveliness, weather, and cross features. We also introduce an enhanced conformer model, which is composed of a single conformer block that integrates feedforward layers, multihead self-attention mechanisms, and depth-wise separable convolution layers. To address the cold-start problem and manage large values, we design a specific algorithm for OD pairs lacking training data and apply a technique to handle larger values. Our approach demonstrates a marked improvement in prediction performance, with an 18% decrease in the total travel demand error and up to a 47% reduction for certain larger values in some cases. Through extensive experiments on a dataset collected from a city, provided by a ride-hailing platform, our proposed methods significantly outperform the most advanced models.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390939135",
+   "doi": "https://doi.org/10.1109/access.2024.3355034",
+   "title": "Survey on Multi-Task Learning in Smart Transportation",
+   "year": 2024,
+   "venue": "IEEE Access",
+   "cited_by": 41,
+   "authors": [
+    "Mohammed Yahya Alzahrani",
+    "Qianlong Wang",
+    "Weixian Liao",
+    "Xuhui Chen",
+    "Wei Yu"
+   ],
+   "abstract": "Artificial Intelligence (AI) has been widely adopted in numerous fields and enabled various smart systems because of its strong ability to perform tasks, including prediction, event detection, and status estimation, among others. As one of the typical smart systems empowered by AI and Internet of Things (IoT) technologies, the smart transportation system has made dramatic progress for traditional transportation in numerous aspects, including autonomous driving, smart traffic lights, navigation, and traffic forecasting, among others. Deep learning is an essential component to enable such smart systems. Typically, specific deep learning models, e.g., Recurrent Neural Networks (RNN) and Convolutional Neural Networks (CNN), can be trained on collected transportation data for a particular task. However, traditional deep learning techniques rely on data sufficiency to build an effective model. Additionally, each trained model can only work on one single task. This has limited the efficacy of deep learning techniques in numerous application scenarios. To this end, multi-task learning (MTL) has been studied to train a single model that can work for multiple tasks. This technique effectively allows the learning model to expand to specific tasks with only a limited amount of data affiliated. In the meantime, MTL significantly reduces the training time of each task. The success of MTL requires that there are potential relationships among different tasks. Many tasks in the smart transportation system are related. For instance, traffic speed and vehicle volume estimations for each road are highly correlated. Based on this, research on applying MTL in smart transportation systems has been studied recently. This paper reviews the recent efforts to use MTL in smart transportation systems and conducts an extensive survey to provide insights. In particular, we categorize the MTL applications in smart transportation systems into traffic forecasting, traffic sign recognition, vehicle recognition, travel time estimation, road safety estimation, taxi demand prediction, and autonomous driving. Ultimately, we discuss challenges and future research directions in applying MTL in smart transportation systems.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4385154203",
+   "doi": "https://doi.org/10.1109/ojits.2023.3297517",
+   "title": "Fairness-Enhancing Deep Learning for Ride-Hailing Demand Prediction",
+   "year": 2023,
+   "venue": "IEEE Open Journal of Intelligent Transportation Systems",
+   "cited_by": 40,
+   "authors": [
+    "Yunhan Zheng",
+    "Qingyi Wang",
+    "Dingyi Zhuang",
+    "Shenhao Wang",
+    "Jinhua Zhao"
+   ],
+   "abstract": "Short-term demand forecasting for on-demand ride-hailing services is a fundamental issue in intelligent transportation systems. However, previous research predominantly focused on improving prediction accuracy, ignoring fairness issues such as systematic underestimations of travel demand in disadvantaged neighborhoods. This study investigates how to measure, evaluate, and enhance prediction fairness between disadvantaged and privileged communities in spatial-temporal demand forecasting of ride-hailing services. We developed a socially-aware neural network (SA-Net) that integrates socio-demographics and ridership information for fair demand prediction, and introduced a bias-mitigation regularization to reduce the prediction error gap between black and non-black, and low-income and high-income communities. The experimental results, using Chicago Transportation Network Company (TNC) data, demonstrate that our de-biasing SA-Net model outperforms other models in both prediction accuracy and fairness. Notably, the SA-Net exhibits a significant improvement in prediction accuracy, reducing 2.3% in Mean Absolute Error (MAE) compared to state-of-the-art models. When coupled with the bias-mitigation regularization, the de-biasing SA-Net effectively bridges the mean percentage prediction error (MPE) gap between the disadvantaged and privileged groups, and protects the disadvantaged regions against systematic underestimation of TNC demand. Specifically, our approach reduces the MPE gap between black and non-black communities by 67% without compromising overall prediction accuracy.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389265823",
+   "doi": "https://doi.org/10.1016/j.inffus.2023.102178",
+   "title": "Optimization of spatial-temporal graph: A taxi demand forecasting model based on spatial-temporal tree",
+   "year": 2023,
+   "venue": "Information Fusion",
+   "cited_by": 38,
+   "authors": [
+    "Jianbo Li",
+    "Zhiqiang Lv",
+    "Zhaobin Ma",
+    "Xiaotong Wang",
+    "Zhihao Xu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391020684",
+   "doi": "https://doi.org/10.1109/tvt.2024.3355971",
+   "title": "Semi-Decentralized Inference in Heterogeneous Graph Neural Networks for Traffic Demand Forecasting: An Edge-Computing Approach",
+   "year": 2024,
+   "venue": "IEEE Transactions on Vehicular Technology",
+   "cited_by": 36,
+   "authors": [
+    "Mahmoud Nazzal",
+    "Abdallah A. Khreishah",
+    "Joyoung Lee",
+    "Shaahin Angizi",
+    "Ala Al‐Fuqaha",
+    "Mohsen Guizani"
+   ],
+   "abstract": "Prediction of taxi service demand and supply is essential for improving customer experience and provider's profit. Recently, graph neural networks (GNNs), modeling city areas as nodes in a transportation graph, have been shown efficient for this application as they utilize both local node features and the graph structure in the prediction. Still, further improvement can be achieved by either simultaneously exploiting different types of nodes/edges in the graphs or enlarging the scale of the transportation graph. However, both alternatives are challenged by the scalability of GNNs. An immediate remedy to the scalability challenge is to decentralize the GNN operation. In return, as shown by our theoretical analysis and experimentation, this creates prohibitively excessive node-to-node communication. In this paper, we first propose a heterogeneous GNN-LSTM algorithm for improved taxi-level demand and supply forecasting utilizing several edge types in the graph. Then, to enable the large-scale application of this approach, we propose a semi-decentralized GNN inference approach that achieves scalability at minimized communication and computation overheads. This is achieved by utilizing multiple cloudlets; data centers with moderate computation and communication capabilities that can fit at cellular base stations. Extensive experiments over real data show the advantage of the proposed GNN-LSTM algorithm in improving prediction accuracy, and the ability of the proposed semi-decentralized GNN approach in reducing the overall inference time by about an order of magnitude compared to centralized and decentralized inference schemes.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388994754",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104427",
+   "title": "Demand forecasting and predictability identification of ride-sourcing via bidirectional spatial-temporal transformer neural processes",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 29,
+   "authors": [
+    "Chuanjia Li",
+    "Maosi Geng",
+    "Yong Chen",
+    "Zeen Cai",
+    "Zheng Zhu",
+    "Xiqun Michael Chen"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4367051028",
+   "doi": "https://doi.org/10.1080/13658816.2023.2203218",
+   "title": "Developing a multiview spatiotemporal model based on deep graph neural networks to predict the travel demand by bus",
+   "year": 2023,
+   "venue": "International Journal of Geographical Information Science",
+   "cited_by": 28,
+   "authors": [
+    "Tianhong Zhao",
+    "Zhengdong Huang",
+    "Wei Tu",
+    "Filip Biljecki",
+    "Long Fei Chen"
+   ],
+   "abstract": "The accurate prediction of travel demand by bus is crucial for effective urban mobility demand management. However, most models of travel demand prediction by bus tend to focus on the bus’s spatiotemporal dependencies, while ignoring the interactions between buses and other transportation modes, such as metros and taxis. We propose a Multiview Spatiotemporal Graph Neural Network (MSTGNN) model to predict short-term travel demand by bus. It emphasizes the ability to capture the interaction dependencies among the travel demand of buses, metros, and taxis. Firstly, a multiview graph consisting of bus, metro, and taxi views is constructed, with each view containing both a local and global graph. Secondly, a multiview attention-based temporal graph convolution module is developed to capture spatiotemporal and cross-view interaction dependencies among different transport modes. Especially, to address the uneven spatial distributions of features in multiview learning, the cross-view spatial feature consistency loss is introduced as an auxiliary loss. Finally, we conduct intensive experiments using a real-world dataset from Shenzhen, China. The results demonstrate that our proposed MSTGNN model performs better than the existing models. Ablation experiments validate the contributions of various modes of transportation to the improvement of the model’s performance.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391173328",
+   "doi": "https://doi.org/10.1038/s41598-024-52181-6",
+   "title": "A collaborative privacy-preserving approach for passenger demand forecasting of autonomous taxis empowered by federated learning in smart cities",
+   "year": 2024,
+   "venue": "Scientific Reports",
+   "cited_by": 27,
+   "authors": [
+    "Adeel Munawar",
+    "Mongkut Piantanakulchai"
+   ],
+   "abstract": "The concept of Autonomous Taxis (ATs) has witnessed a remarkable surge in popularity in recent years, paving the way toward future smart cities. However, accurately forecasting passenger demand for ATs remains a significant challenge. Traditional approaches for passenger demand forecasting often rely on centralized data collection and analysis, which can raise privacy concerns and incur high communication costs. To address these challenges, We propose a collaborative model using Federated Learning (FL) for passenger demand forecasting in smart city transportation systems. Our proposed approach enables ATs in different regions of the smart city to collaboratively learn and improve their demand forecasting models through FL while preserving the privacy of passenger data. We use several backpropagation neural networks as local models for collaborating to train the global model without directly sharing their data. The local model shares only the model updates with a global model that aggregates them, which is then sent back to local models to improve them. Our collaborative approach reduces privacy concerns and communication costs by facilitating learning from each other's data without direct data sharing. We evaluate our approach using a real-world dataset of over 4500 taxis in Bangkok, Thailand. By utilizing MATLAB2022b, the proposed approach is compared with popular baseline methods and existing research on taxi demand forecasting systems. Results demonstrate that our proposed approach outperforms in passenger demand forecasting, surpassing existing methods in terms of model accuracy, privacy preservation, and performance metrics such as Root Mean Square Error (RMSE), Mean Absolute Error (MAE) and R-squared ([Formula: see text]). Furthermore, our approach exhibits improved performance over time through the collaborative learning process as more data becomes available.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4387303853",
+   "doi": "https://doi.org/10.1371/journal.pone.0292363",
+   "title": "Influence of the built environment on taxi travel demand based on the optimal spatial analysis unit",
+   "year": 2023,
+   "venue": "PLoS ONE",
+   "cited_by": 27,
+   "authors": [
+    "Yaxin Duan",
+    "Changwei Yuan",
+    "Xinhua Mao",
+    "Jiannan Zhao",
+    "Ningyuan Ma"
+   ],
+   "abstract": "When discussing the influence of the built environment on taxi travel demand, few studies have considered the effect of the modifiable areal unit problem (MAUP) or the influence of the \"5D\" dimensions of the built environment (It refers to the consideration of the built environment from five dimensions of density, diversity, design, destination accessibility and distance to transit.) on taxi travel demand. Moreover, discussion of the nonlinear and linear relationships between taxi demand and environment variables is also lacking. To address these gaps, we constructed a \"5D\" dimension index system of built environment variables. The influence of the MAUP on the model results was discussed using the optimal parameter-based geographical detector (OPGD) model, and the optimal spatial analysis unit was selected. The OPGD and multiscale geographically weighted regression (MGWR) models were used to reveal the influence of different dimensions of the built environment on taxi travel demand from global and local perspectives, respectively. Finally, the central urban area of Xi'an was analyzed as an example. The results show the following: (1) Most built environment variables are sensitive to the influence of MAUP. (2) It is better to divide the space into regular hexagons than squares, and the optimal spatial analysis unit in this study is a regular hexagon grid with sides of 900m. (3) From a global perspective, the distance to the city center, commercial residence POI density, transportation facility POI density, and population density have the greatest influence on the demand for taxi travel. (4) From a local perspective, the MGWR model considering spatial heterogeneity and scale differences is superior to the GWR model, and the influence of built environment variables exhibited spatial heterogeneity. The proposed optimal spatial analysis unit can provide a basis for taxi demand forecasting and scheduling. This study provides a reference for urban planners and traffic managers to offer optimization strategies related to the built environment, promote healthy development of the taxi industry, and solve the problems of the urban transportation system.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403377124",
+   "doi": "https://doi.org/10.1007/s12665-024-11900-y",
+   "title": "Forecasting urban travel demand with geo-AI: a combination of GIS and machine learning techniques utilizing uber data in New York City",
+   "year": 2024,
+   "venue": "Environmental Earth Sciences",
+   "cited_by": 26,
+   "authors": [
+    "sana Haery",
+    "Alireza Mahpour",
+    "Alireza Vafaeinejad"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7149945803",
+   "doi": "https://doi.org/10.51903/jtie.v4i2.501",
+   "title": "Digital-Twin Dispatching for Urban Mobility via Spatio-Temporal Transformers and Offline Reinforcement Learning",
+   "year": 2025,
+   "venue": "Journal of Technology Informatics and Engineering",
+   "cited_by": 24,
+   "authors": [
+    "Long Zhang",
+    "Ruiyan Ma",
+    "Peter Greg"
+   ],
+   "abstract": "This study addresses the challenge of optimizing ride-hailing dispatch and repositioning under data limitations by proposing an end-to-end digital-twin dispatching framework that integrates spatio-temporal demand forecasting with offline reinforcement learning. Using publicly available NYC FOIL ride-hailing data aggregated at the dispatching-base level, the research aims to evaluate whether coarse-grained data can still support reliable, reproducible decision-making pipelines. The methodology consists of two main components: (i) multivariate time-series forecasting using baseline models, a temporal convolutional network (TCN), and a spatio-temporal transformer to predict next-day demand; and (ii) a digital-twin simulation combined with an action-constrained offline reinforcement learning approach, including behavior cloning (BC) and Conservative Q-Learning (CQL), to optimize fleet repositioning decisions. Experimental results show that the TCN achieves the best forecasting accuracy on the test period, although dominant demand regions largely drive performance gains. In the control phase, conservative policies such as CQL demonstrate stable performance with reduced repositioning costs, but do not significantly outperform behavior cloning due to limited training data. The findings indicate that, in coarse aggregate settings, operational improvements are more influenced by controlling policy sensitivity than by marginal forecasting gains. This study contributes a reproducible benchmark pipeline and highlights the importance of conservative control strategies, transparent assumptions, and sensitivity analysis when deploying AI-driven mobility systems based on limited or aggregated data.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392343396",
+   "doi": "https://doi.org/10.1016/j.future.2024.02.026",
+   "title": "Predicting ride-hailing passenger demand: A POI-based adaptive clustering federated learning approach",
+   "year": 2024,
+   "venue": "Future Generation Computer Systems",
+   "cited_by": 24,
+   "authors": [
+    "Zhuhua Liao",
+    "Shoubin Li",
+    "Yijiang Zhao",
+    "Yizhi Liu",
+    "Wei Liang",
+    "Shaohua Wan"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391883863",
+   "doi": "https://doi.org/10.3390/electronics13040775",
+   "title": "Fairness-Aware Dynamic Ride-Hailing Matching Based on Reinforcement Learning",
+   "year": 2024,
+   "venue": "Electronics",
+   "cited_by": 24,
+   "authors": [
+    "Yuan Liang"
+   ],
+   "abstract": "The core issue in ridesharing is designing reasonable algorithms to match drivers and passengers. The ridesharing matching problem, influenced by various constraints such as weather, traffic, and supply–demand dynamics in real-world scenarios, requires optimization of multiple objectives like total platform revenue and passenger waiting time. Due to its complexity in terms of constraints and optimization goals, the ridesharing matching problem becomes a central issue in the field of mobile transportation. However, the existing research lacks exploration into the fairness of driver income, and some algorithms are not practically applicable in the industrial context. To address these shortcomings, we have developed a fairness-oriented dynamic matching algorithm for ridesharing, effectively optimizing overall platform efficiency (expected total driver income) and income fairness among drivers (entropy of weighted amortization fairness information between drivers). Firstly, we introduced a temporal dependency of matching outcomes on subsequent matches in the scenario setup and used reinforcement learning to predict these temporal dependencies, overcoming the limitation of traditional matching algorithms that rely solely on historical data and current circumstances for order allocation. Then, we implemented a series of optimization solutions, including the introduction of a time window matching model, pruning operations, and metric representation adjustments, to enhance the algorithm’s adaptability and scalability for large datasets. These solutions also ensure the algorithm’s efficiency. Finally, experiments conducted on real datasets demonstrate that our fairness-oriented algorithm based on reinforcement learning achieves improvements of 81.4%, 28.5%, and 79.7% over traditional algorithms in terms of fairness, platform utility, and matching efficiency, respectively.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403974003",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103822",
+   "title": "Dynamic matching radius decision model for on-demand ride services: A deep multi-task learning approach",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 23,
+   "authors": [
+    "Taijie Chen",
+    "Zijian Shen",
+    "Siyuan Feng",
+    "Linchuan Yang",
+    "Jintao Ke"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4381199021",
+   "doi": "https://doi.org/10.1109/tvt.2023.3287221",
+   "title": "A Federated Learning-Based Framework for Ride-sourcing Traffic Demand Prediction",
+   "year": 2023,
+   "venue": "IEEE Transactions on Vehicular Technology",
+   "cited_by": 23,
+   "authors": [
+    "Simon Hu",
+    "Yin Ye",
+    "Qinru Hu",
+    "Xin Liu",
+    "Shaosheng Cao",
+    "Howard Hua Yang",
+    "Yongdong Shen",
+    "Panagiotis Angeloudis"
+   ],
+   "abstract": "Accurate short-term ride-sourcing demand prediction is vital for transportation operations, planning, and policy-making. With the models developed from data based on individual ride-sourcing companies to the joint models with data from multiple ride-sourcing companies, the prediction performance of the proposed models is enhanced significantly. However, the privacy issues of these models become a problem. Raw data collected from individual companies could cause business concerns and data privacy issues. In this paper, we propose a Federated Learning (FL) based framework for traffic demand prediction (FedTDP), to solve this problem without sacrificing the prediction performance. In our framework, the model can encapsulate the spatial and temporal correlation of traffic demand data via LSTM and GCN respectively. Moreover, by associating FL with the spatio-temporal model, no raw data is uploaded to the centralized server, and only model parameters are required. Furthermore, a Shapley value-based reward mechanism is proposed to evaluate the contribution of ride-sourcing companies and can be used as a means to distribute rewards accordingly. Finally, a real-world case study of Hangzhou City, China, is conducted. More than 16 million real-world ride-sourcing requests collected from 8 ride-sourcing companies are used, covering most of the ride-sourcing travel demand across the city. The case study shows that the FL-based spatio-temporal model outperforms several well-established prediction models while preserving data privacy. It demonstrates the effectiveness and potential of our proposed framework. Some discussions related to the real-world implementations of the Shapley value-based reward mechanism are also given in the paper.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389987707",
+   "doi": "https://doi.org/10.1109/tits.2023.3340253",
+   "title": "Spatiotemporal Pricing and Fleet Management of Autonomous Mobility-on-Demand Networks: A Decomposition and Dynamic Programming Approach With Bounded Optimality Gap",
+   "year": 2023,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 22,
+   "authors": [
+    "Zhijie Lai",
+    "Sen Li"
+   ],
+   "abstract": "This paper studies spatiotemporal pricing and fleet management for autonomous mobility-on-demand (AMoD) systems while taking elastic demand into account. We consider a platform that offers ride-hailing services using a fleet of autonomous vehicles and makes pricing, rebalancing, and fleet sizing decisions in response to demand fluctuations. A network flow model is developed to characterize the evolution of system states over space and time, which captures the vehicle-passenger matching process and demand elasticity with respect to price and waiting time. The platform’s objective of maximizing profit is formulated as a constrained optimal control problem, which is highly nonconvex due to the nonlinear demand model and complex supply-demand interdependence. To address this challenge, an integrated decomposition and dynamic programming approach is proposed, where we first relax the problem through a change of variable, then separate the relaxed problem into a few small-scale subproblems via dual decomposition, and finally solve each subproblem using dynamic programming. Despite the nonconvexity, our approach establishes a theoretical upper bound to evaluate the solution optimality. The proposed model and methodology are validated in numerical studies for Manhattan. We find that compared to the benchmark case, the proposed upper bound is significantly tighter. We also find that compared to pricing alone, joint pricing and fleet rebalancing can only offer a minor profit improvement when demand can be accurately predicted. However, during unanticipated demand surges, joint pricing and rebalancing can lead to substantially improved profits, and the impacts of demand shocks, despite being more widespread, can dissipate faster.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390529003",
+   "doi": "https://doi.org/10.48550/arxiv.2401.00093",
+   "title": "Fairness-Enhancing Vehicle Rebalancing in the Ride-hailing System",
+   "year": 2024,
+   "venue": "arXiv",
+   "cited_by": 21,
+   "authors": [
+    "Xiaotong Guo",
+    "Hanyong Xu",
+    "Dingyi Zhuang",
+    "Yunhan Zheng",
+    "Jinhua Zhao"
+   ],
+   "abstract": "The rapid growth of the ride-hailing industry has revolutionized urban transportation worldwide. Despite its benefits, equity concerns arise as underserved communities face limited accessibility to affordable ride-hailing services. A key issue in this context is the vehicle rebalancing problem, where idle vehicles are moved to areas with anticipated demand. Without equitable approaches in demand forecasting and rebalancing strategies, these practices can further deepen existing inequities. In the realm of ride-hailing, three main facets of fairness are recognized: algorithmic fairness, fairness to drivers, and fairness to riders. This paper focuses on enhancing both algorithmic and rider fairness through a novel vehicle rebalancing method. We introduce an approach that combines a Socio-Aware Spatial-Temporal Graph Convolutional Network (SA-STGCN) for refined demand prediction and a fairness-integrated Matching-Integrated Vehicle Rebalancing (MIVR) model for subsequent vehicle rebalancing. Our methodology is designed to reduce prediction discrepancies and ensure equitable service provision across diverse regions. The effectiveness of our system is evaluated using simulations based on real-world ride-hailing data. The results suggest that our proposed method enhances both accuracy and fairness in forecasting ride-hailing demand, ultimately resulting in more equitable vehicle rebalancing in subsequent operations. Specifically, the algorithm developed in this study effectively reduces the standard deviation and average customer wait times by 6.48% and 0.49%, respectively. This achievement signifies a beneficial outcome for ride-hailing platforms, striking a balance between operational efficiency and fairness.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4377139690",
+   "doi": "https://doi.org/10.1093/tse/tdad026",
+   "title": "Ride-hailing origin-destination demand prediction with spatiotemporal information fusion",
+   "year": 2023,
+   "venue": "Transportation Safety and Environment",
+   "cited_by": 20,
+   "authors": [
+    "Ning Wang",
+    "Liang Zheng",
+    "Huitao Shen",
+    "Shukai Li"
+   ],
+   "abstract": "Accurate demand forecasting for online ride-hailing contributes to balancing traffic supply and demand, and improving the service level of ride-hailing platforms. In contrast to previous studies, which have primarily focused on the inflow or outflow demands of each zone, this study proposes a conditional generative adversarial network with a Wasserstein divergence objective (CWGAN-div) to predict ride-hailing origin-destination (OD) demand matrices. Residual blocks and refined loss functions help to enhance the stability of model training. Interpretable conditional information is employed to capture external spatiotemporal dependencies and guide the model towards generating more precise results. Empirical analysis using ride-hailing data from Manhattan, New York City, demonstrates that our proposed CWGAN-div model can effectively predict the network-wide OD matrix and exhibits strong convergence performance. Comparative experiments also show that the CWGAN-div outperforms other benchmarking methods. Consequently, the proposed model displays potential for network-wide ride-hailing OD demand prediction.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386335875",
+   "doi": "https://doi.org/10.48130/dts-2023-0014",
+   "title": "Taxi origin and destination demand prediction based on deep learning: a review",
+   "year": 2023,
+   "venue": "Digital Transportation and Safety",
+   "cited_by": 20,
+   "authors": [
+    "Dan Peng",
+    "Mingxia Huang",
+    "Zhibo Xing"
+   ],
+   "abstract": "Taxi demand prediction is a crucial component of intelligent transportation system research. Compared to region-based demand prediction, origin-destination (OD) demand prediction has a wide range of potential applications, including real-time matching, idle vehicle allocation, shared ride-sharing services, and dynamic pricing, among others. However, because OD demand involves complex spatiotemporal dependence, research in this area has been limited thus far. In this paper, we first review existing research from four perspectives: topology construction, temporal and spatial feature processing, and other relevant factors. We then elaborate on the advantages and limitations of OD prediction methods based on deep learning architecture theory. Next, we discuss ongoing challenges in OD prediction, such as dynamics, spatiotemporal dependence, semantic differentiation, time window selection, and data sparsity problems, and summarize and compare potential solutions to each challenge. These findings offer valuable insights for model selection in OD demand prediction. Finally, we provide public datasets and open-source code, along with suggestions for future research directions.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4407425290",
+   "doi": "https://doi.org/10.1016/j.tra.2025.104413",
+   "title": "Spatial Transferability of Machine Learning Based Models for Ride-Hailing Demand Prediction",
+   "year": 2024,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 19,
+   "authors": [
+    "Sudipta Singha Roy",
+    "Bat-hen Nahmias–Biran",
+    "Samiul Hasan"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389616124",
+   "doi": "https://doi.org/10.1080/19427867.2023.2283949",
+   "title": "GNN-based passenger request prediction",
+   "year": 2023,
+   "venue": "Transportation Letters",
+   "cited_by": 19,
+   "authors": [
+    "Aqsa Ashraf Makhdomi",
+    "Iqra Altaf Gillani"
+   ],
+   "abstract": "Passenger request prediction is essential for operations planning, control, and management in ride-hailing platforms. While the demand prediction problem has been studied extensively, the Origin-Destination (OD) flow prediction of passengers has received less attention from the research community. This paper develops a Graph Neural Network (GNN) framework along with the Attention Mechanism to predict the OD flow of passengers. The proposed framework exploits various linear and non-linear dependencies that arise among requests originating from different locations and captures the repetition pattern and the contextual data of that place. Moreover, the optimal size of the grid cell that covers the road network and preserves the complexity and accuracy of the model is determined. Extensive simulations are conducted to examine the characteristics of our proposed approach and its various components. The results show the superior performance of our proposed model compared to the existing baselines.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4381548956",
+   "doi": "https://doi.org/10.1016/j.jag.2023.103368",
+   "title": "Agent-based modelling with geographically weighted calibration for intra-urban activities simulation using taxi GPS trajectories",
+   "year": 2023,
+   "venue": "International Journal of Applied Earth Observation and Geoinformation",
+   "cited_by": 19,
+   "authors": [
+    "Shuhui Gong",
+    "Xiangrui Dong",
+    "K.W. Wang",
+    "Bingli Lei",
+    "Zizhao Jia",
+    "Jiaxin Qin",
+    "Chris Roadknight",
+    "Yu Liu"
+   ],
+   "abstract": "Human motivations are an important factor in influencing human movement. However, most existing studies on passenger travel demand prediction focus on external characteristics of movement, but neglect the influence of activities and the motivations behind them, on the citizen’s trip decisions. In this study, we proposed an agent-based model, to predict passengers’ travel behaviour over a period of time, particularly when the urban structure changes. The model includes passenger characteristics, transitions in travel demands between activities over time, and their movement in space and time. In addition, we innovatively calibrated the agent-based model locally using Geographically Weighted Regression (GWR) to account for geographical variations in the parameters of destination attractiveness and travel cost in the agent-based model. We conducted a case study in Ningbo, China, using trip diaries, census data, and over 1.5 million taxi trip records. Our agent-based model showed superior performance in predicting citizens’ movements and activities after a new shopping area in Ningbo was built, compared with a model without local calibration. The results also revealed the geographic sensitivity to destinations and the effects of a passenger’s motivations that underpin human movement.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4387092491",
+   "doi": "https://doi.org/10.1109/tits.2023.3312224",
+   "title": "Coupling Makes Better: An Intertwined Neural Network for Taxi and Ridesourcing Demand Co-Prediction",
+   "year": 2023,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 17,
+   "authors": [
+    "Jie Min Zhao",
+    "Chao Chen",
+    "Wanyi Zhang",
+    "Ruiyuan Li",
+    "Fuqiang Gu",
+    "Songtao Guo",
+    "Jun Luo",
+    "Yu Zheng"
+   ],
+   "abstract": "While a variety of innovative travel modes, such as taxi service and ridesourcing service, have been launched to improve the transportation efficiency, people still encounter travel problems in real life. The major cause is the imbalance between transportation supply and demand. To strike a balance, it is well-recognized that an accurate and timely passenger demand prediction model is the foundation to enable high-level human intelligence (i.e., taxi drivers) or machine intelligence (i.e., ride-hailing platforms) to allocate resources in advance. Although quite a lot of deep models have been designed to model the complicated spatial and temporal dependencies in a data-driven way, they focus on the demand prediction of a single mode and ignore the fact that passengers may shift between different modes, especially between taxis and ridesourcing cars. In this paper, we target a co-prediction problem that considers the prediction of taxi and ridesourcing as two coupled and associated tasks, and propose a novel Temporal and Spatial Intertwined Network (TSIN) that consists of two twin components and an intertwined component. Each twin in the TSIN model is able to extract spatial and temporal dependencies from its corresponding travel mode separately (i.e., intra-mode features), and the in-between intertwined component is designed to bridge the twins and allow them to exchange information (i.e., inter-mode features), thus enabling better prediction. We first evaluate our model on four real-world datasets. Results demonstrate the outstanding performance of our model and the necessity to take into account the influence between modes. Based on an additional demand data from bike in NYC, we then discuss the generalizability in coupling more transportation modes. Further results demonstrate that our proposed intertwined neural network is highly flexible and extendable, and can yield better prediction performance.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4385539523",
+   "doi": "https://doi.org/10.1016/j.commtr.2023.100097",
+   "title": "A predictive chance constraint rebalancing approach to mobility-on-demand services",
+   "year": 2023,
+   "venue": "Communications in Transportation Research",
+   "cited_by": 17,
+   "authors": [
+    "Sten Elling Tingstad Jacobsen",
+    "Anders Lindman",
+    "Balaźs Kulcsár"
+   ],
+   "abstract": "This paper considers the problem of supply-demand imbalances in Mobility-on-Demand (MoD) services. These imbalances occur due to uneven stochastic travel demand and can be mitigated by proactively rebalancing empty vehicles to areas where the demand is high. To achieve this, we propose a method that takes into account uncertainties of predicted travel demand while minimizing pick-up time and rebalance mileage for autonomous MoD ride-hailing. More precisely, first travel demand is predicted using Gaussian Process Regression (GPR) which provides uncertainty bounds on the prediction. We then formulate a stochastic model predictive control (MPC) for the autonomous ride-hailing service and integrate the demand predictions with uncertainty bounds. In order to guarantee constraint satisfaction in the optimization under estimated stochastic demand prediction, we employ a probabilistic constraining method with user-defined confidence interval, using Chance Constrained MPC (CCMPC). The benefits of the proposed method are twofold. First, travel demand uncertainty prediction from data can naturally be embedded into the MoD optimization framework, allowing us to keep the imbalance at each station below a certain threshold with a user-defined probability. Second, CCMPC can be relaxed into a Mixed-Integer-Linear-Program (MILP) and the MILP can be solved as a corresponding Linear-Program, which always admits an integral solution. Our transportation simulations show that by tuning the confidence bound on the chance constraint, close to optimal oracle performance can be achieved, with a median customer wait time reduction of 4% compared to using only the mean prediction of the GPR.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4226136335",
+   "doi": "https://doi.org/10.1080/15472450.2024.2371913",
+   "title": "Transfer learning for cross-modal demand prediction of bike-share and public transit",
+   "year": 2024,
+   "venue": "Journal of Intelligent Transportation Systems",
+   "cited_by": 16,
+   "authors": [
+    "Mingzhuang Hua",
+    "Francisco C. Pereira",
+    "Yu Jiang",
+    "Xuewu Chen",
+    "Junyi Chen"
+   ],
+   "abstract": "The urban transportation system is a combination of multiple transport modes, and the interdependencies across those modes exist. This means that the travel demand across different travel modes could be correlated as one mode may receive/create demand from/for another mode, not to mention natural correlations between different demand time series due to general demand flow patterns across the network. It is expected that cross-modal ripple effects will become more prevalent with Mobility as a Service. Therefore, by propagating demand data across modes, a better demand prediction could be obtained. To this end, this study explores various transfer learning strategies and machine learning models for cross-modal demand prediction. The trip data of bike-share, metro, and taxi are processed as the station-level passenger flows, and then the proposed prediction method is tested in the large-scale case studies of Nanjing and Chicago. The results suggest that prediction models with transfer learning perform better than unimodal prediction models. Fine-tuning without freezing strategy performs the best among all transfer learning strategies, and the split-brain strategy can handle the data missing problem. Furthermore, the 3-layer stacked Long Short-Term Memory model performs particularly well in cross-modal demand prediction. These results verify our deep transfer learning method’s forecasting improvement over existing benchmarks and demonstrate the good transferability for cross-modal demand prediction in multiple cities.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388933884",
+   "doi": "https://doi.org/10.1049/itr2.12449",
+   "title": "GSTGAT: Gated spatiotemporal graph attention network for traffic demand forecasting",
+   "year": 2023,
+   "venue": "IET Intelligent Transport Systems",
+   "cited_by": 16,
+   "authors": [
+    "Shuilin Yao",
+    "Huizhen Zhang",
+    "Chenxi Wang",
+    "Dan Zeng",
+    "Ming Ye"
+   ],
+   "abstract": "Urban traffic demand forecasting is an important component in the implementation of intelligent transport systems (ITS). Urban traffic demand data is a spatiotemporal data, describing the amount of traffic demand generated by different areas or stations within a city along the time dimension. Although there has been considerable research work, researchers still face several challenges in predicting accurately, including the capture of hidden features in the temporal dimension of such spatiotemporal data, and the capture of dynamic dependent changes in the spatial dimension. These are even more difficult for long‐time series prediction tasks. This paper designs a multivariate temporal forecasting model specifically adapted to traffic demand to address these challenges, called the Gated Spatiotemporal Graph Attention Network (GSTGAT). GSTGAT is based on the Transformer framework and the whole model is used in an end‐to‐end manner. First of all, it uses the gated self‐attention to extract temporal features in the sequence. Secondly, graph attention is used to capture the spatial dependencies among different variables in the unstructured space. Finally, the use of gated recurrent units in combination with hidden spatial states is proposed to capture multiple levels of spatial dependencies. Experimental results on the taxi dataset in New York and the bicycle dataset in San Francisco Bay Area show that the authors’ proposed model outperforms other state‐of‐the‐art models and improves the prediction accuracy.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4378907433",
+   "doi": "https://doi.org/10.1049/itr2.12387",
+   "title": "Demand forecasting of online car‐hailing by exhaustively capturing the temporal dependency with TCN and Attention approaches",
+   "year": 2023,
+   "venue": "IET Intelligent Transport Systems",
+   "cited_by": 16,
+   "authors": [
+    "Xiaofei Ye",
+    "Yu Hao",
+    "Qiming Ye",
+    "Tao Wang",
+    "Xinchen Yan",
+    "Jun Chen"
+   ],
+   "abstract": "With the development of the car‐hailing industry, it has become an indispensable way of travel in our lives. Accurate prediction of online car‐hailing demand can provide the basis for real‐time vehicle dispatch and dynamic pricing for online car‐hailing companies. Most previous studies on online car‐hailing demand forecasting have only considered the temporal and spatial factors separately, while the effects of time series and spatial series on online car‐hailing demand have not been considered. In this paper, the temporal, spatial, and weather features of online car‐hailing are analyzed and they are used as input features of the model. In addition, an attention mechanism is added to the model in order to select a small amount of key feature data from a large amount of feature data and give more weight to the key data, and an attention mechanism‐based TCN (Temporal Convolutional Network) prediction model (TCN+Attention) was developed to better highlight the key features that affect the prediction of online car demand and improve the prediction accuracy of online car demand. Finally, taking the data of Ningbo City as an example, the data is divided into 10 min, 15 min, and 30 min time intervals for prediction, and it is combined with other models and with other prediction models (SVR, LightGBM, Random Forest, Stacking Integrated Learning, LSTM, LSTM+ Attention, and TCN) results in comparative analysis. Experiments show that the TCN+Attention model of online car‐hailing demand prediction has higher accuracy compared with other models.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4414709783",
+   "doi": "https://doi.org/10.1016/j.jtte.2024.09.010",
+   "title": "Ride-hailing vehicle dispatching and matching strategies to prioritize and complement public transport use",
+   "year": 2025,
+   "venue": "Journal of Traffic and Transportation Engineering (English Edition)",
+   "cited_by": 15,
+   "authors": [
+    "Sapan Tiwari",
+    "Neema Nassir",
+    "Patrícia Sauri Lavieri"
+   ],
+   "abstract": "Operational strategies and matching algorithms are used to ensure the availability and efficient assignment of ride-hailing services. Such operational strategies may result in services that, rather than complement traditional public transport (PT) systems, compete with them in both market (demand) and road-space use (congestion). This paper introduces and evaluates real-time vehicle dispatching strategies that focus on the prioritization of PT use and the complementarity between PT and ride-hailing in multimodal trips. Utilizing a novel two-step ride-matching algorithm, these strategies aim at decreasing travelers' wait times and motivating the use of PT. The agent-based travel demand forecasting model MATSim is used to implement and test the proposed matching strategies in the study area of Metropolitan Melbourne, Australia. The proposed strategies outperform the original MATSim strategies (which follow a first-come, first-serve approach) regarding average vehicle kilometers traveled (VKT) per ride, number of multimodal trips that use ride-hailing and PT, and the overall PT mode share. The results indicate substantial improvements across all proposed strategies, with PT mode shares increasing by 3.3% to 19.8%. A fleet size of 200 was identified as the optimal fleet size. Multimodal trips increased by 7%-13% for all proposed strategies at this fleet size, illustrating a substantial shift towards integrated transport modes. Additionally, VKT per ride decreased by approximately 30%-33% with the proposed strategies at this fleet size. We conclude that serving all ride-hailing requests on a first-come/first-serve basis creates system-level inefficiencies that can be overcome by prioritizing requests that cannot be served by PT and/or have an emergency nature.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390707525",
+   "doi": "https://doi.org/10.1016/j.eswa.2024.123207",
+   "title": "Ridesplitting demand prediction via spatiotemporal multi-graph convolutional network",
+   "year": 2024,
+   "venue": "Expert Systems with Applications",
+   "cited_by": 14,
+   "authors": [
+    "Yafei Li",
+    "Huijun Sun",
+    "Ying Lv",
+    "Ximing Chang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4323022510",
+   "doi": "https://doi.org/10.1109/mis.2023.3250600",
+   "title": "MFGCN: A Multimodal Fusion Graph Convolutional Network for Online Car-Hailing Demand Prediction",
+   "year": 2023,
+   "venue": "IEEE Intelligent Systems",
+   "cited_by": 14,
+   "authors": [
+    "Lyuchao Liao",
+    "Ben Li",
+    "Fumin Zou",
+    "Dejuan Huang"
+   ],
+   "abstract": "The rapid growth of online car hailing provides an excellent opportunity to provide convenient travel services. However, with the tremendous increase of users and online taxis, online car-hailing prediction systems face several challenges: 1) the difficulty of modeling nonlinear spatiotemporal interactions between users and vehicles, 2) the difficulty of incorporating context information and multimodal attribute enhancement data, and 3) the problems of data sparsity. To cope with these challenges, we propose a novel multimodal fusion graph convolutional network (MFGCN) for online car-hailing prediction. The model consists of a multimodal origin destination graph convolutional network module that contains three graph convolutional networks to extract spatial patterns from geography, semantics, and functional correlation; a multimodal attribute enhancement module that incorporates weather and temporal activity patterns; and a temporal attention skip-long short-term memory module that captures the periodic variations. Extensive experiments conducted on real-world taxi demand datasets show that MFGCN outperforms the state-of-the-art methods.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4413418598",
+   "doi": "https://doi.org/10.1016/j.trc.2025.105300",
+   "title": "Assessing how ride-hailing rebalancing strategies improve the resilience of multi-modal transportation systems",
+   "year": 2025,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 13,
+   "authors": [
+    "Euntak Lee",
+    "Rim Slama",
+    "Ludovic Leclercq"
+   ],
+   "abstract": "The global ride-hailing (RH) industry plays an essential role in multi-modal transportation systems by improving user mobility, particularly as first- and last-mile solutions. However, the flexibility of on-demand mobility services can lead to local supply–demand imbalances. While many RH rebalancing studies focus on nominal scenarios with regular demand patterns, it is crucial to consider disruptions – such as train line interruptions – that negatively impact operational efficiency, resulting in longer travel times, higher costs, increased transfers, and service delays. This study examines how RH rebalancing strategies can strengthen the resilience of multi-modal transportation systems against such disruptions. We incorporate RH services into systems where users choose and transfer transportation modes based on their preferences, accounting for uncertainties in demand predictions that reflect discrepancies between forecasts and actual conditions. To address the stochastic supply–demand dynamics in large-scale networks, we propose a multi-agent reinforcement learning (MARL) strategy, specifically utilizing a multi-agent deep deterministic policy gradient (MADDPG) approach. The proposed framework is particularly well-suited for this problem due to its ability to handle continuous action spaces, which are prevalent in real-world transportation systems, and its capacity to enable effective coordination among multiple agents operating in dynamic and decentralized environments. Through a 900 km 2 multi-modal traffic simulation, we evaluate the proposed model’s performance against four existing RH rebalancing strategies, focusing on its ability to enhance system resilience. The results demonstrate significant improvements in key performance indicators, including user waiting time, resilience metrics, total travel time, and travel distance.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4400689922",
+   "doi": "https://doi.org/10.1016/j.cie.2024.110385",
+   "title": "Enhancing efficiency and interpretability: A multi-objective dispatching strategy for autonomous service vehicles in ride-hailing",
+   "year": 2024,
+   "venue": "Computers & Industrial Engineering",
+   "cited_by": 13,
+   "authors": [
+    "Yuhan Guo",
+    "Wenhua Li",
+    "Linfan Xiao",
+    "Alok Kumar Choudhary",
+    "Hamid Allaoui"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4376278921",
+   "doi": "https://doi.org/10.3390/su15107903",
+   "title": "Convolutional Long Short-Term Memory Two-Dimensional Bidirectional Graph Convolutional Network for Taxi Demand Prediction",
+   "year": 2023,
+   "venue": "Sustainability",
+   "cited_by": 13,
+   "authors": [
+    "Yibo Cao",
+    "Lu Liu",
+    "Yuhan Dong"
+   ],
+   "abstract": "With the rise of the online ride-hailing market, taxi demand prediction has received more and more research interest in intelligent transportation. However, most traditional research methods mainly focused on the demand based on the original point and ignored the intention of the passenger’s destination. At the same time, many forecasting methods need sufficient investigation and data processing, which undoubtedly increases the complexity and operability of forecasting problems. Therefore, we regard the current taxi demand prediction as an origin–destination problem in order to provide more accurate predictions for the taxi demand problem. By combining a spatial network based on graph convolutional network (GCN) and a temporal network of convolutional long short-term memory (Conv-LSTM), we propose a new spatial-temporal model of Conv-LSTM two-dimensional bidirectional GCN (CTBGCN) to uncover the potential correlation between origin and destination. We utilize the temporal network for effective temporal information and the spatial network of multi-layers to get the implicit origin–destination correlation. Numerical results suggest that the proposed method outperforms the state-of-the-art baseline and other traditional methods.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4323361774",
+   "doi": "https://doi.org/10.3390/sym15030670",
+   "title": "RF-BiLSTM Neural Network Incorporating Attention Mechanism for Online Ride-Hailing Demand Forecasting",
+   "year": 2023,
+   "venue": "Symmetry",
+   "cited_by": 13,
+   "authors": [
+    "Xiangmo Zhao",
+    "Kang Sun",
+    "Siyuan Gong",
+    "Xia Wu"
+   ],
+   "abstract": "Accurately predicting online ride-hailing demand can help operators allocate vehicle resources on demand, avoid idle time, and improve traffic conditions. However, due to the randomness and complexity of online ride-hailing demand data, which are affected by many factors and mostly time-series in nature, it is difficult to forecast accurately and effectively based on traditional forecasting models. Therefore, this study proposes an online ride-hailing demand forecasting model based on the attention mechanism of a random forest (RF) combined with a symmetric bidirectional long short-term memory (BiLSTM) neural network (Att-RF-BiLSTM). The model optimizes the inputs and can use past and future data to forecast, improving the forecasting precision of online ride-hailing demand. The model utilizes a random forest to filter and optimize the input variables to reduce the neural network complexity, and then an attention mechanism was incorporated into the BiLSTM neural network to construct a demand forecasting model and validate it using actual Uber pickup data from New York City. Compared with other forecasting models (Att-XGBoost-BiLSTM, Att-BiLSTM, and pure LSTM), the results show that the proposed symmetrical Att-RF-BiLSTM online ride-hailing demand forecasting model has a higher forecasting precision and fitting degree, which indicates that the proposed model can be satisfactorily applied to the area of online ride-hailing demand.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4409683216",
+   "doi": "https://doi.org/10.1109/tits.2025.3558274",
+   "title": "Ride-Hailing Service Pattern Recognition and Demand Prediction: A Reinforcement Ensemble Learning With Fuzzy C-Means Clustering Approach",
+   "year": 2025,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 12,
+   "authors": [
+    "Kun Jin",
+    "Ziyan Feng",
+    "Xiang Li",
+    "Fengting Zhang"
+   ],
+   "abstract": "Demand prediction is essential for enhancing the service quality of ride-hailing platforms. However, the imbalanced and highly skewed nature of ride-hailing demand poses challenges in achieving accurate predictions, especially at major transport hubs. Existing studies have predominantly focused on enhancing prediction models or algorithms, while the lack of attention given to understanding the underlying data characteristics inevitably leads to a mediocre prediction performance. To address this issue, this paper presents a practical approach-referred to Pattern Recognition and Prediction-that makes the trade-off between data intricacy and model flexibility. Firstly, the feature-weighted fuzzy c-means clustering algorithm is employed to assign appropriate pattern labels to daily demand order sequences. Subsequently, reinforcement learning assists ensemble learning to recognize the service pattern for new instance and predict the recognized patterns based on the multi-layer stacking model. In particular, the reinforcement learning dynamically identifies the most suitable combination of predictors, which are then efficiently stacked using a multi-layer stacking model. To quantify the uncertainty in predictions, an improved kernel density estimation is additionally developed for interval predictions. Extensive experiments on a real-world ride-hailing dataset from Beijing West Railway Station, China, demonstrate improvements in both point and interval prediction accuracy, with the former exhibiting a minimum increase of 3.37% compared to benchmark models without pattern recognition, and the latter achieving a more balanced interval width and coverage compared to traditional parametric methods.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4401818710",
+   "doi": "https://doi.org/10.1016/j.multra.2024.100166",
+   "title": "Gated ensemble of spatio-temporal mixture of experts for multi-task learning in ride-hailing system",
+   "year": 2024,
+   "venue": "Multimodal Transportation",
+   "cited_by": 12,
+   "authors": [
+    "Md Hishamur Rahman",
+    "Shakil Mohammad Rifaat",
+    "Soumik Nafis Sadeek",
+    "Masnun Abrar",
+    "Dongjie Wang"
+   ],
+   "abstract": "Ride-hailing system requires efficient management of dynamic demand and supply to ensure optimal service delivery, pricing strategies, and operational efficiency. Designing spatio-temporal forecasting models separately in a task-wise and city-wise manner to forecast demand and supply-demand gap in a ride-hailing system poses a burden for the expanding transportation network companies. Therefore, a multi-task learning architecture is proposed in this study by developing gated ensemble of spatio-temporal mixture of experts network (GESME-Net) with convolutional recurrent neural network (CRNN), convolutional neural network (CNN), and recurrent neural network (RNN) for simultaneously forecasting these spatio-temporal tasks in a city as well as across different cities. Furthermore, a task adaptation layer is integrated with the architecture for learning joint representation in multi-task learning and revealing the contribution of the input features utilized in prediction. The proposed architecture is tested with data from Didi Chuxing for: (i) simultaneously forecasting demand and supply-demand gap in Beijing, and (ii) simultaneously forecasting demand across Chengdu and Xian. In both scenarios, models from our proposed architecture outperformed the single-task and multi-task deep learning benchmarks and ensemble-based machine learning algorithms .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4396669819",
+   "doi": "https://doi.org/10.1016/j.scs.2024.105485",
+   "title": "BM-RCWTSG: An integrated matching framework for electric vehicle ride-hailing services under stochastic guidance",
+   "year": 2024,
+   "venue": "Sustainable Cities and Society",
+   "cited_by": 12,
+   "authors": [
+    "Xiaoming Li",
+    "Hubert Normandin-Taillon",
+    "Wang Chun",
+    "Xiao Huang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390906182",
+   "doi": "https://doi.org/10.1109/tits.2023.3348764",
+   "title": "Promoting Collaborative Dispatching in the Ride-Sourcing Market With a Third-Party Integrator",
+   "year": 2024,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 12,
+   "authors": [
+    "Yinquan Wang",
+    "Jianjun Wu",
+    "Huijun Sun",
+    "Ying Lv",
+    "Junyi Zhang"
+   ],
+   "abstract": "The integrated ride-sourcing mode, developed by third-party integrators, is a feasible solution to market fragmentation because it integrates travel demand and vehicle supply. However, intense competition between platforms reduces the efficiency of the dispatching process. To tackle this issue, a two-stage dispatching framework is proposed, utilizing a partially observable Markov decision process (POMDP) to model the dispatching problem as a mixed cooperative-competitive reinforcement learning task. Within this framework, the Multi-Graph Hierarchical Multi-Head Attention-Deep Deterministic Policy Gradient (MGHMHA-DDPG) algorithm is proposed to determine the generalized values of driver-passenger pairs. A combinatorial optimization model is then formulated to identify the dispatching scheme that maximizes these values. Furthermore, the MGHMHA-DDPG algorithm incorporates a multi-graph convolutional module, a hierarchical multi-head attention module, and a gated recurrent module to model the global supply-demand distribution, the cooperation potential of vehicles, and the hidden features of the temporal dimension, respectively. Experiments using Beijing-based data demonstrate that the MGHMHA-DDPG algorithm outperforms benchmark methods in terms of market revenues and order response rates. This indicates that the MGHMHA-DDPG algorithm effectively mitigates dispatching conflicts between platforms and enhances overall market efficiency.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388105704",
+   "doi": "https://doi.org/10.1109/tvt.2023.3328266",
+   "title": "Imbalance Cost-Aware Energy Scheduling for Prosumers Towards UAM Charging: A Matching and Multi-Agent DRL Approach",
+   "year": 2023,
+   "venue": "IEEE Transactions on Vehicular Technology",
+   "cited_by": 12,
+   "authors": [
+    "Luyao Zou",
+    "Md. Shirajum Munir",
+    "Sheikh Salman Hassan",
+    "Yan Kyaw Tun",
+    "Loc X. Nguyen",
+    "Choong Seon Hong"
+   ],
+   "abstract": "In this paper, an energy scheduling problem is formulated for the prosumer-based urban area, where prosumers are regarded as the drone charging stations for urban air mobility (UAM). Particularly, since electric vertical take-off and landing aircraft (eVTOL) is regarded as the anticipated technique for future UAM, we consider eVTOL drone taxis for transporting passengers. The objective is to minimize the overall energy supply-demand imbalance cost. This problem covers two aspects: 1) association between passengers and eVTOLs, and 2) energy balance strategy determination through power grid energy scheduling for each prosumer. For the first aspect, a destination collision-aware Gale-Shapely matching game (DC-MG) approach is proposed, where the distance concern of passengers, the remaining energy of eVTOLs, and the destination collision are comprehensively considered. Subsequently, hierarchical agglomerative clustering (HAGC)-based multi-agent dueling double deep Q network (MA3DQN) with a multi-step bootstrapping (MSB) approach (CMA3DQN) is proposed, where the input (i.e., energy demand) depends on the output of the first aspect. Particularly, the HAGC approach is adopted to group all prosumers into several agents to reduce the input feature size of each agent. Then the MA3DQN with MSB approach is applied to achieve the best grid energy balance strategy per prosumer. Finally, the experimental results demonstrate the effectiveness of the proposed method. Particularly, the imbalance cost achieved by the proposed joint method is separately$128.71\\times$,$12.57\\times$, and$11.72\\times$less than the random energy scheduling approach, the independent multi-agent dueling DQN approach, and the approach of employing the double deep Q network per cluster.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4321373902",
+   "doi": "https://doi.org/10.1080/19427867.2023.2175420",
+   "title": "Hybrid deep learning models for short-term demand forecasting of online car-hailing considering multiple factors",
+   "year": 2023,
+   "venue": "Transportation Letters",
+   "cited_by": 12,
+   "authors": [
+    "Siteng Li",
+    "Hang Yang",
+    "Rongjun Cheng",
+    "Hongxia Ge"
+   ],
+   "abstract": "As an emerging force in the travel industry, online car-hailing (OCH) has been relying on digital and intelligent technologies for business innovation since its birth. Three hybrid deep learning models combining multi-factor external and internal features are proposed to predict the OCH demand. Convolutional neural network (CNN), long short-term memory (LSTM), bidirectional LSTM (BiLSTM), gated recurrent unit (GRU), and convolutional LSTM (ConvLSTM) are selected to extract features. Attention mechanisms are used to combine the global parts so that the importance of feature sequences at different times can be distinguished. The effectiveness of the proposed models considering all factors is proved by comparative experiments. Then, ablation experiments are performed to analyze the effects of attention module, external and internal factors. The results showed that the hybrid models performed better than the existing models under different factors. Various factors had different impacts on the departure and arrival flows and the hybrid models.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4413023108",
+   "doi": "https://doi.org/10.1016/j.aej.2025.07.023",
+   "title": "A spatiotemporal model for urban taxi Origin–Destination prediction based on Multi-hop GCN and Hierarchical LSTM",
+   "year": 2025,
+   "venue": "Alexandria Engineering Journal",
+   "cited_by": 11,
+   "authors": [
+    "Jiang Rong",
+    "Wangtu Ato Xu",
+    "Yanjie Wen"
+   ],
+   "abstract": "Origin–Destination (OD) prediction offers comprehensive insights into urban mobility patterns but remains challenging due to high dimensionality, data sparsity, and complex spatiotemporal dependencies. To this end, we propose a Dual-Branch Spatial–Temporal Network (DBSTNet) for forecasting urban taxi OD demand. Specially, DBSTNet models pick-up and drop-off patterns via transposed OD matrices and employs 2 independent branches to separately capture spatial–temporal features. We develop a Multi-hop Spatial-Hierarchical Temporal (MS-HT) block that leverages Chebyshev polynomial-based k-hop Graph Convolutions Networks(GCNs) to extract long-range spatial dependencies, which alleviates over-smoothing resulting from stacked GCNs. Furthermore, MS-HT also integrates Hierarchical Long Short-Term Memory (HLSTM) to learn temporal hierarchical relationships. HLSTM extends the hierarchical structure of LSTM through a nested, rather than stacked design. HLSTM unit incorporates a standard LSTM gate to manage cell state updates, enabling selective access to the internal memory. So that longer-term information which is only situationally relevant can be accessed selectively. On the NYC-Taxi, DBSTNet achieves up to a 6.05% improvement in SMAPE. On the PEMS08, the single-path version of DBSTNet outperforms state-of-the-art demand prediction models with an 8.29% increase in SMAPE, underscoring the scalability of the proposed MS-HT for spatial–temporal computation. Moreover, visualizations demonstrate that the model achieves over 85% accuracy of OD matrix, origin–destination demand prediction in most cases. Our model and dataset are open sourced at https://github.com/YanJieWen/OD-STGCN .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392359803",
+   "doi": "https://doi.org/10.3390/su16052065",
+   "title": "Enhancing Demand Prediction: A Multi-Task Learning Approach for Taxis and TNCs",
+   "year": 2024,
+   "venue": "Sustainability",
+   "cited_by": 11,
+   "authors": [
+    "Yujie Guo",
+    "Ying Chen",
+    "Yu Zhang"
+   ],
+   "abstract": "Taxis and Transportation Network Companies (TNCs) are important components of the urban transportation system. An accurate short-term forecast of passenger demand can help operators better allocate taxi or TNC services to achieve supply–demand balance in real time. As a result, drivers can improve the efficiency of passenger pick-ups, thereby reducing traffic congestion and contributing to the overall sustainability of the program. Previous research has proposed sophisticated machine learning and neural-network-based models to predict the short-term demand for taxi or TNC services. However, few of them jointly consider both modes, even though the short-term demand for taxis and TNCs is closely related. By enabling information sharing between the two modes, it is possible to reduce the prediction errors for both. To improve the prediction accuracy for both modes, this study proposes a multi-task learning (MTL) model that jointly predicts the short-term demand for taxis and TNCs. The model adopts a gating mechanism that selectively shares information between the two modes to avoid negative transfer. Additionally, the model captures the second-order spatial dependency of demand by applying a graph convolutional network. To test the effectiveness of the technique, this study uses taxi and TNC demand data from Manhattan, New York, as a case study. The prediction accuracy of single-task learning and multi-task learning models are compared, and the results show that the multi-task learning approach outperforms single-task learning and benchmark models.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4387842353",
+   "doi": "https://doi.org/10.1016/j.asoc.2023.110965",
+   "title": "An three-in-one on-demand ride-hailing prediction model based on multi-agent reinforcement learning",
+   "year": 2023,
+   "venue": "Applied Soft Computing",
+   "cited_by": 11,
+   "authors": [
+    "Shaojie Qiao",
+    "Nan Han",
+    "Jiangtao Huang",
+    "Yuzhong Peng",
+    "Hongguo Cai",
+    "Xiao Qin",
+    "Zhengyi Lei"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7141021476",
+   "doi": "https://doi.org/10.1016/j.trc.2026.105644",
+   "title": "A timely match for ride-hailing and ride-pooling services using a deep reinforcement learning approach",
+   "year": 2026,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 10,
+   "authors": [
+    "Yiman Bao",
+    "Jie Gao",
+    "Jinke He",
+    "Frans Adriaan Oliehoek",
+    "Oded Cats"
+   ],
+   "abstract": "Efficient matching in ride-hailing and ride-pooling services depends not only on how matches are constructed, but also on when the platform triggers a matching operation. Many systems use batched matching with a fixed time interval to accumulate requests before matching, which increases the candidate set but cannot adapt to real time supply-demand fluctuations and may induce unnecessary waiting. This paper proposes a reinforcement learning approach that learns when to trigger matching based on current system conditions. We formulate the timing problem as a finite-horizon Markov decision process and train the policy using the Proximal Policy Optimization algorithm. To address sparse and delayed feedback, we introduce a finite-horizon, potential-based reward shaping scheme that preserves the optimal policy while densifying the learning signal; the same framework applies to both ride-hailing and ride-pooling, where detour delay is incorporated into the reward for pooling. Using a data-driven simulator calibrated on NYC trip records, the learned policy adapts matching timing decisions to the current state of waiting requests and available drivers and outperforms fixed-interval, rule-based dynamic, and first-dispatch baselines. It reduces total waiting time by 3.1% in ride-hailing and 20.1% in ride-pooling, and detour delay by 36.1% in pooling, while maintaining short matching times.",
+   "pull": "recent"
+  }
+ ]
+}

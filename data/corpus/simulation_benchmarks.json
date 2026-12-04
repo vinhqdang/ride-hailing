@@ -1,0 +1,1216 @@
+{
+ "theme": "simulation_benchmarks",
+ "query": "(\"ride-hailing\" OR \"ride-sourcing\" OR \"mobility on demand\" OR taxi) AND (simulator OR simulation OR benchmark OR dataset OR \"digital twin\")",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W2088801880",
+   "doi": "https://doi.org/10.1287/mksc.17.1.4",
+   "title": "The Red and the Black: Mental Accounting of Savings and Debt",
+   "year": 1998,
+   "venue": "Marketing Science",
+   "cited_by": 1897,
+   "authors": [
+    "Dražen Prelec",
+    "George F. Loewenstein"
+   ],
+   "abstract": "In the standard economic account of consumer behavior the cost of a purchase takes the form of a reduction in future utility when expenditures that otherwise could have been made are forgone. The reality of consumer hedonics is different. When people make purchases, they often experience an immediate pain of paying, which can undermine the pleasure derived from consumption. The ticking of the taxi meter, for example, reduces one's pleasure from the ride. We propose a “double-entry” mental accounting theory that describes the nature of these reciprocal interactions between the pleasure of consumption and the pain of paying and draws out their implications for consumer behavior and hedonics. A central assumption of the model, which we call prospective accounting, is that consumption that has already been paid for can be enjoyed as if it were free and that the pain associated with payments made prior to consumption (but not after) is buffered by thoughts of the benefits that the payments will finance. Another important concept is coupling, which refers to the degree to which consumption calls to mind thoughts of payment, and vice versa. Some financing methods, such as credit cards, tend to weaken coupling, whereas others, such as cash payment, produce tight coupling. Our model makes a variety of predictions that are at variance with economic formulations. Contrary to the standard prediction that people will finance purchases to minimize the present value of payments, our model predicts strong debt aversion—that they should prefer to prepay for consumption or to get paid for work after it is performed. Such pay-before sequences confer hedonic benefits because consumption can be enjoyed without thinking about the need to pay for it in the future. Likewise, when paying beforehand, the pain of paying is mitigated by thoughts of future consumption benefits. Contrary to the economic prediction that consumers should prefer to pay, at the margin, for what they consume, our model predicts that consumers will find it less painful to pay for, and hence will prefer, flat-rate pricing schemes such as unlimited Internet access at a fixed monthly price, even if it involves paying more for the same usage. Other predictions concern spending patterns with cash, charge, or credit cards, and preferences for the earmarking of purchases. We test these predictions in a series of surveys and in a conjoint-like analysis that pitted our double-entry mental accounting model against a s",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2565919573",
+   "doi": "https://doi.org/10.1073/pnas.1611675114",
+   "title": "On-demand high-capacity ride-sharing via dynamic trip-vehicle assignment",
+   "year": 2017,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "cited_by": 1544,
+   "authors": [
+    "Javier Alonso–Mora",
+    "Samitha Samaranayake",
+    "Alex Wallar",
+    "Emilio Frazzoli",
+    "Daniela L. Rus"
+   ],
+   "abstract": "Ride-sharing services are transforming urban mobility by providing timely and convenient transportation to anybody, anywhere, and anytime. These services present enormous potential for positive societal impacts with respect to pollution, energy consumption, congestion, etc. Current mathematical models, however, do not fully address the potential of ride-sharing. Recently, a large-scale study highlighted some of the benefits of car pooling but was limited to static routes with two riders per vehicle (optimally) or three (with heuristics). We present a more general mathematical model for real-time high-capacity ride-sharing that (i) scales to large numbers of passengers and trips and (ii) dynamically generates optimal routes with respect to online demand and vehicle locations. The algorithm starts from a greedy assignment and improves it through a constrained optimization, quickly returning solutions of good quality and converging to the optimal assignment over time. We quantify experimentally the tradeoff between fleet size, capacity, waiting time, travel delay, and operational costs for low- to medium-capacity vehicles, such as taxis and van shuttles. The algorithm is validated with ∼3 million rides extracted from the New York City taxicab public dataset. Our experimental study considers ride-sharing with rider capacity of up to 10 simultaneous passengers per vehicle. The algorithm applies to fleets of autonomous vehicles and also incorporates rebalancing of idling vehicles to areas of high demand. This framework is general and can be used for many real-time multivehicle, multitask assignment problems.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4283077289",
+   "doi": "https://doi.org/10.1016/j.compenvurbsys.2022.101845",
+   "title": "Extracting spatial effects from machine learning model using local interpretation method: An example of SHAP and XGBoost",
+   "year": 2022,
+   "venue": "Computers Environment and Urban Systems",
+   "cited_by": 1439,
+   "authors": [
+    "Ziqi Li"
+   ],
+   "abstract": "Machine learning and artificial intelligence (ML/AI), previously considered black box approaches, are becoming more interpretable, as a result of the recent advances in eXplainable AI (XAI). In particular, local interpretation methods such as SHAP (SHapley Additive exPlanations) offer the opportunity to flexibly model, interpret and visualise complex geographical phenomena and processes. In this paper, we use SHAP to interpret XGBoost (eXtreme Gradient Boosting) as an example to demonstrate how to extract spatial effects from machine learning models. We conduct simulation experiments that compare SHAP-explained XGBoost to Spatial Lag Model (SLM) and Multi-scale Geographically Weighted Regression (MGWR) at the parameter level. Results show that XGBoost estimates similar spatial effects as those in SLM and MGWR models. An empirical example of Chicago ride-hailing modelling is presented to demonstrate the utility of SHAP with real datasets. Examples and evidence in this paper suggest that locally interpreted machine learning models are good alternatives to spatial statistical models and perform better when complex spatial and non-spatial effects (e.g. non-linearities, interactions) co-exist and are unknown.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2156767060",
+   "doi": "https://doi.org/10.1073/pnas.1403657111",
+   "title": "Quantifying the benefits of vehicle pooling with shareability networks",
+   "year": 2014,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "cited_by": 949,
+   "authors": [
+    "Paolo Santi",
+    "Giovanni V. Resta",
+    "Michael Szell",
+    "Stanislav L. Sobolevsky",
+    "Steven H. Strogatz",
+    "Carlo Ratti"
+   ],
+   "abstract": "Taxi services are a vital part of urban transportation, and a considerable contributor to traffic congestion and air pollution causing substantial adverse effects on human health. Sharing taxi trips is a possible way of reducing the negative impact of taxi services on cities, but this comes at the expense of passenger discomfort quantifiable in terms of a longer travel time. Due to computational challenges, taxi sharing has traditionally been approached on small scales, such as within airport perimeters, or with dynamical ad hoc heuristics. However, a mathematical framework for the systematic understanding of the tradeoff between collective benefits of sharing and individual passenger discomfort is lacking. Here we introduce the notion of shareability network, which allows us to model the collective benefits of sharing as a function of passenger inconvenience, and to efficiently compute optimal sharing strategies on massive datasets. We apply this framework to a dataset of millions of taxi trips taken in New York City, showing that with increasing but still relatively low passenger discomfort, cumulative trip length can be cut by 40% or more. This benefit comes with reductions in service cost, emissions, and with split fares, hinting toward a wide passenger acceptance of such a shared service. Simulation of a realistic online system demonstrates the feasibility of a shareable taxi service in New York City. Shareability as a function of trip density saturates fast, suggesting effectiveness of the taxi sharing system also in cities with much sparser taxi fleets or when willingness to share is low.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2515943586",
+   "doi": "https://doi.org/10.1007/s11116-016-9729-z",
+   "title": "Dynamic ride-sharing and fleet sizing for a system of shared autonomous vehicles in Austin, Texas",
+   "year": 2016,
+   "venue": "Transportation",
+   "cited_by": 791,
+   "authors": [
+    "Daniel J. Fagnant",
+    "Kara Maria Kockelman"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2883201703",
+   "doi": "https://doi.org/10.1016/j.tbs.2018.06.002",
+   "title": "What influences travelers to use Uber? Exploring the factors affecting the adoption of on-demand ride services in California",
+   "year": 2018,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 644,
+   "authors": [
+    "Farzad Alemi",
+    "Giovanni Circella",
+    "Susan Handy",
+    "Patricia Lyon Mokhtarian"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2890500601",
+   "doi": "https://doi.org/10.1007/s11116-018-9923-2",
+   "title": "The impact of ride-hailing on vehicle miles traveled",
+   "year": 2018,
+   "venue": "Transportation",
+   "cited_by": 605,
+   "authors": [
+    "Alejandro Henao",
+    "Wesley E. Marshall"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2062017159",
+   "doi": "https://doi.org/10.1371/journal.pone.0119044",
+   "title": "Large-Scale Transportation Network Congestion Evolution Prediction Using Deep Learning Theory",
+   "year": 2015,
+   "venue": "PLoS ONE",
+   "cited_by": 576,
+   "authors": [
+    "Xiaolei Ma",
+    "Haiyang Yu",
+    "Yunpeng Wang",
+    "Yinhai Wang"
+   ],
+   "abstract": "Understanding how congestion at one location can cause ripples throughout large-scale transportation network is vital for transportation researchers and practitioners to pinpoint traffic bottlenecks for congestion mitigation. Traditional studies rely on either mathematical equations or simulation techniques to model traffic congestion dynamics. However, most of the approaches have limitations, largely due to unrealistic assumptions and cumbersome parameter calibration process. With the development of Intelligent Transportation Systems (ITS) and Internet of Things (IoT), transportation data become more and more ubiquitous. This triggers a series of data-driven research to investigate transportation phenomena. Among them, deep learning theory is considered one of the most promising techniques to tackle tremendous high-dimensional data. This study attempts to extend deep learning theory into large-scale transportation network analysis. A deep Restricted Boltzmann Machine and Recurrent Neural Network architecture is utilized to model and predict traffic congestion evolution based on Global Positioning System (GPS) data from taxi. A numerical study in Ningbo, China is conducted to validate the effectiveness and efficiency of the proposed method. Results show that the prediction accuracy can achieve as high as 88% within less than 6 minutes when the model is implemented in a Graphic Processing Unit (GPU)-based parallel computing environment. The predicted congestion evolution patterns can be visualized temporally and spatially through a map-based platform to identify the vulnerable links for proactive congestion mitigation.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1890688605",
+   "doi": "https://doi.org/10.15783/c7j010",
+   "title": "CRAWDAD dataset epfl/mobility (v. 2009-02-24)",
+   "year": 2009,
+   "venue": "CRAWDAD wireless network data archive",
+   "cited_by": 562,
+   "authors": [
+    "Michał Piórkowski",
+    "Natasa Sarafijanovic-Djukic",
+    "Matthias Grossglauser"
+   ],
+   "abstract": "This dataset contains mobility traces of taxi cabs in San Francisco, USA. It contains GPS coordinates of approximately 500 taxis collected over 30 days in the San Francisco Bay Area.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2994053796",
+   "doi": "https://doi.org/10.1109/tmc.2019.2957804",
+   "title": "Delay-Aware Microservice Coordination in Mobile Edge Computing: A Reinforcement Learning Approach",
+   "year": 2019,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "cited_by": 523,
+   "authors": [
+    "Shangguang Wang",
+    "Yan Guo",
+    "Ning Zhang",
+    "Peng Yang",
+    "Ao Zhou",
+    "Xuemin Shen"
+   ],
+   "abstract": "As an emerging service architecture, microservice enables decomposition of a monolithic web service into a set of independent lightweight services which can be executed independently. With mobile edge computing, microservices can be further deployed in edge clouds dynamically, launched quickly, and migrated across edge clouds easily, providing better services for users in proximity. However, the user mobility can result in frequent switch of nearby edge clouds, which increases the service delay when users move away from their serving edge clouds. To address this issue, this article investigates microservice coordination among edge clouds to enable seamless and real-time responses to service requests from mobile users. The objective of this work is to devise the optimal microservice coordination scheme which can reduce the overall service delay with low costs. To this end, we first propose a dynamic programming-based offline microservice coordination algorithm, that can achieve the globally optimal performance. However, the offline algorithm heavily relies on the availability of the prior information such as computation request arrivals, time-varying channel conditions and edge cloud's computation capabilities required, which is hard to be obtained. Therefore, we reformulate the microservice coordination problem using Markov decision process framework and then propose a reinforcement learning-based online microservice coordination algorithm to learn the optimal strategy. Theoretical analysis proves that the offline algorithm can find the optimal solution while the online algorithm can achieve near-optimal performance. Furthermore, based on two real-world datasets, i.e., the Telecom's base station dataset and Taxi Track dataset from Shanghai, experiments are conducted. The experimental results demonstrate that the proposed online algorithm outperforms existing algorithms in terms of service delay and migration costs, and the achieved performance is close to the optimal performance obtained by the offline algorithm.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3179429918",
+   "doi": "https://doi.org/10.3390/ijgi10070485",
+   "title": "A3T-GCN: Attention Temporal Graph Convolutional Network for Traffic Forecasting",
+   "year": 2021,
+   "venue": "ISPRS International Journal of Geo-Information",
+   "cited_by": 463,
+   "authors": [
+    "Jiandong Bai",
+    "Jiawei Zhu",
+    "Yujiao Song",
+    "Ling Di Zhao",
+    "Zhixiang Hou",
+    "Ronghua Du",
+    "Haifeng Li"
+   ],
+   "abstract": "Accurate real-time traffic forecasting is a core technological problem against the implementation of the intelligent transportation system. However, it remains challenging considering the complex spatial and temporal dependencies among traffic flows. In the spatial dimension, due to the connectivity of the road network, the traffic flows between linked roads are closely related. In the temporal dimension, although there exists a tendency among adjacent time points, the importance of distant time points is not necessarily less than that of recent ones, since traffic flows are also affected by external factors. In this study, an attention temporal graph convolutional network (A3T-GCN) was proposed to simultaneously capture global temporal dynamics and spatial correlations in traffic flows. The A3T-GCN model learns the short-term trend by using the gated recurrent units and learns the spatial dependence based on the topology of the road network through the graph convolutional network. Moreover, the attention mechanism was introduced to adjust the importance of different time points and assemble global temporal information to improve prediction accuracy. Experimental results in real-world datasets demonstrate the effectiveness and robustness of the proposed A3T-GCN. We observe the improvements in RMSE of 2.51–46.15% and 2.45–49.32% over baselines for the SZ-taxi and Los-loop, respectively. Meanwhile, the Accuracies are 0.95–89.91% and 0.26–10.37% higher than the baselines for the SZ-taxi and Los-loop, respectively.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2160865385",
+   "doi": "https://doi.org/10.3141/2536-12",
+   "title": "Operations of Shared Autonomous Vehicle Fleet for Austin, Texas, Market",
+   "year": 2016,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 434,
+   "authors": [
+    "Daniel J. Fagnant",
+    "Kara Maria Kockelman",
+    "Prateek Bansal"
+   ],
+   "abstract": "The emergence of automated vehicles holds great promise for the future of transportation. Although commercial sales of fully self-driving vehicles will not commence for several more years, once these sales are possible a new transportation mode for personal travel promises to arrive. This new mode is the shared autonomous (or fully automated) vehicle (SAV), combining features of short-term, on-demand rentals with self-driving capabilities: in essence, a driverless taxi. This investigation examined the potential implications of the SAV at a low level of market penetration (1.3% of regional trips) by simulating a feet of SAVs serving travelers in the 12-mi by 24-mi regional core of Austin, Texas. The simulation used a sample of trips from the region's planning model to generate demand across traffic analysis zones and a 32,272-link network. Trips called on the vehicles in 5-min departure time windows, with link-level travel times varying by hour of day based on MATSIM's dynamic traffic assignment simulation software. Results showed that each SAV could replace about nine conventional vehicles within the 24-mi by 12-mi area while still maintaining a reasonable level of service (as proxied by user wait times, which averaged just 1 min). Additionally, approximately 8% more vehicle miles traveled (VMT) may be generated because of SAV's ability to journey unoccupied to the next traveler or relocate to a more favorable position in anticipation of its next period demand.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2116524658",
+   "doi": "https://doi.org/10.1093/brain/awl286",
+   "title": "Navigation around London by a taxi driver with bilateral hippocampal lesions",
+   "year": 2006,
+   "venue": "Brain",
+   "cited_by": 420,
+   "authors": [
+    "Eleanor A. Maguire",
+    "Rory Nannery",
+    "Hugo J. Spiers"
+   ],
+   "abstract": "The time-scale of hippocampal involvement in supporting episodic memory remains a keenly debated topic, with disagreement over whether its role is temporary or permanent. Recently, there has been interest in how navigation by hippocampally-compromised patients in environments learned long ago speaks to this issue. However, identifying patients with damage that is primarily hippocampal, control subjects matched for navigation experience, and testing their in situ navigation, present substantial problems. We met these challenges by using a highly accurate and interactive virtual reality simulation of central London (UK) to assess the navigation ability of a licensed London taxi driver who had sustained bilateral hippocampal damage. In this test, patient TT and matched control taxi drivers drove a virtual London taxi along the streets they had first learned 40 years before. We found that the hippocampus is not required for general orientation in the city either in first person or survey perspectives, detailed topographical knowledge of landmarks and their spatial relationships, or even for active navigation along some routes. However, in his navigation TT was very reliant on main artery or 'A' roads, and became lost when navigation depended instead on non-A roads. We conclude that the hippocampus in humans is necessary for facilitating navigation in places learned long ago, particularly where complex large-scale spaces are concerned, and successful navigation requires access to detailed spatial representations.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2789986657",
+   "doi": "https://doi.org/10.1109/tii.2018.2816590",
+   "title": "Offloading in Internet of Vehicles: A Fog-Enabled Real-Time Traffic Management System",
+   "year": 2018,
+   "venue": "IEEE Transactions on Industrial Informatics",
+   "cited_by": 414,
+   "authors": [
+    "Xiaojie Wang",
+    "Zhaolong Ning",
+    "Lei Wang"
+   ],
+   "abstract": "Fog computing has been merged with Internet of Vehicle (IoV) systems to provide computational resources for end users, by which low latency can be guaranteed. In this paper, we put forward a feasible solution that enables offloading for real-time traffic management in fog-based IoV systems, aiming to minimize the average response time for events reported by vehicles. First, we construct a distributed city-wide traffic management system, in which vehicles close to road side units can be utilized as fog nodes. Then, we model parked and moving vehicle-based fog nodes according to a queueing theory, and draw the conclusion that moving vehicle-based fog nodes can be modeled as an $M/M/1$ queue. An approximate approach is developed to solve the offloading optimization problem by decomposing it into two subproblems and scheduling traffic flows among different fog nodes. Performance analyses based on a real-world taxi-trajectory datasets are conducted to illustrate the superiority of our method.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2113298739",
+   "doi": "https://doi.org/10.1007/s11704-011-1192-6",
+   "title": "Prediction of urban human mobility using large-scale taxi traces and its applications",
+   "year": 2012,
+   "venue": "Frontiers of Computer Science",
+   "cited_by": 408,
+   "authors": [
+    "Xiaolong Li",
+    "Gang Pan",
+    "Zhaohui Wu",
+    "Guande Qi",
+    "Shijian Li",
+    "Daqing Zhang",
+    "Wangsheng Zhang",
+    "Zonghui Wang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1985160654",
+   "doi": "https://doi.org/10.1007/s10109-012-0166-z",
+   "title": "Understanding intra-urban trip patterns from taxi trajectory data",
+   "year": 2012,
+   "venue": "Journal of Geographical Systems",
+   "cited_by": 355,
+   "authors": [
+    "Yu Liu",
+    "Chaogui Kang",
+    "Song Gao",
+    "Yu Xiao",
+    "Yuan Tian"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1933856690",
+   "doi": "https://doi.org/10.15783/c7qc7m",
+   "title": "CRAWDAD dataset roma/taxi (v. 2014-07-17)",
+   "year": 2014,
+   "venue": "CRAWDAD wireless network data archive",
+   "cited_by": 334,
+   "authors": [
+    "Lorenzo Bracciale",
+    "Marco Bonola",
+    "Pierpaolo Loreti",
+    "Giuseppe Bianchi",
+    "Raul Amici",
+    "Antonello Rabuffi"
+   ],
+   "abstract": "This dataset contains mobility traces of taxi cabs in Rome, Italy. It contains GPS coordinates of approximately 320 taxis collected over 30 days.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2922146383",
+   "doi": "https://doi.org/10.1109/tits.2019.2900481",
+   "title": "Deep Irregular Convolutional Residual LSTM for Urban Traffic Passenger Flows Prediction",
+   "year": 2019,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 326,
+   "authors": [
+    "Bowen Du",
+    "Hao Ming Peng",
+    "Senzhang Wang",
+    "Md Zakirul Alam Bhuiyan",
+    "Lihong Wang",
+    "Qiran Gong",
+    "Lin Liu",
+    "Jing Li"
+   ],
+   "abstract": "Urban traffic passenger flows prediction is practically important to facilitate many real applications including transportation management and public safety. Recently, deep learning based approaches are proposed to learn the spatio-temporal characteristics of the traffic passenger flows. However, it is still very challenging to handle some complex factors such as hybrid transportation lines, mixed traffic, transfer stations, and some extreme weathers. Considering the multi-channel and irregularity properties of urban traffic passenger flows in different transportation lines, a more efficient and fine-grained deep spatio-temporal feature learning model is necessary. In this paper, we propose a deep irregular convolutional residual LSTM network model called DST-ICRL for urban traffic passenger flows prediction. We first model the passenger flows among different traffic lines in a transportation network into multi-channel matrices analogous to the RGB pixel matrices of an image. Then, we propose a deep learning framework that integrates irregular convolutional residential network and LSTM units to learn the spatial-temporal feature representations. To fully utilize the historical passenger flows, we sample both the short-term and long-term historical traffic data, which can capture the periodicity and trend of the traffic passenger flows. In addition, we also fuse other external factors further to facilitate a real-time prediction. We conduct extensive experiments on different types of traffic passenger flows datasets including subway, taxi and bus flows in Beijing as well as bike flows in New York. The results show that the proposed DST-ICRL significantly outperforms both traditional and deep learning based urban traffic passenger flows prediction methods.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2990884906",
+   "doi": "https://doi.org/10.1016/j.jclepro.2019.119403",
+   "title": "Seasonal effects on electric vehicle energy consumption and driving range: A case study on personal, taxi, and ridesharing vehicles",
+   "year": 2019,
+   "venue": "Journal of Cleaner Production",
+   "cited_by": 315,
+   "authors": [
+    "Hao Xu",
+    "Hewu Wang",
+    "Zhenhong Lin",
+    "Minggao Ouyang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2946160394",
+   "doi": "https://doi.org/10.1109/tits.2019.2915525",
+   "title": "Contextualized Spatial–Temporal Network for Taxi Origin-Destination Demand Prediction",
+   "year": 2019,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 313,
+   "authors": [
+    "Lingbo Liu",
+    "Zhilin Qiu",
+    "Guanbin Li",
+    "Qing Wang",
+    "Wanli Ouyang",
+    "Liang Lin"
+   ],
+   "abstract": "Taxi demand prediction has recently attracted increasing research interest due to its huge potential application in large-scale intelligent transportation systems. However, most of the previous methods only considered the taxi demand prediction in origin regions, but neglected the modeling of the specific situation of the destination passengers. We believe it is suboptimal to preallocate the taxi into each region-based solely on the taxi origin demand. In this paper, we present a challenging and worth-exploring task, called taxi origin-destination demand prediction, which aims at predicting the taxi demand between all-region pairs in a future time interval. Its main challenges come from how to effectively capture the diverse contextual information to learn the demand patterns. We address this problem with a novel contextualized spatial-temporal network (CSTN), which consists of three components for the modeling of local spatial context (LSC), temporal evolution context (TEC), and global correlation context (GCC), respectively. First, an LSC module utilizes two convolution neural networks to learn the local spatial dependencies of taxi, demand respectively, from the origin view and the destination view. Second, a TEC module incorporates the local spatial features of taxi demand and the meteorological information to a Convolutional Long Short-term Memory Network (ConvLSTM) for the analysis of taxi demand evolution. Finally, a GCC module is applied to model the correlation between all regions by computing a global correlation feature as a weighted sum of all regional features, with the weights being calculated as the similarity between the corresponding region pairs. The extensive experiments and evaluations on a large-scale dataset well demonstrate the superiority of our CSTN over other compared methods for the taxi origin-destination demand prediction.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2570113925",
+   "doi": "https://doi.org/10.1016/j.trc.2016.12.018",
+   "title": "Understanding ridesplitting behavior of on-demand ride services: An ensemble learning approach",
+   "year": 2017,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 289,
+   "authors": [
+    "Xiqun Michael Chen",
+    "Majid Zahiri",
+    "Shuaichao Zhang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2612758347",
+   "doi": "https://doi.org/10.1109/tmc.2017.2702613",
+   "title": "An Efficient Prediction-Based User Recruitment for Mobile Crowdsensing",
+   "year": 2017,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "cited_by": 288,
+   "authors": [
+    "En Wang",
+    "Yongjian Yang",
+    "Jie Wu",
+    "Wenbin Liu",
+    "Xingbo Wang"
+   ],
+   "abstract": "Mobile crowdsensing is a new paradigm in which a group of mobile users exploit their smart devices to cooperatively perform a large-scale sensing job. One of the users' main concerns is the cost of data uploading, which affects their willingness to participate in a crowdsensing task. In this paper, we propose an efficient Prediction-based User Recruitment for mobile crowdsEnsing (PURE), which separates the users into two groups corresponding to different price plans: Pay as you go (PAYG) and Pay monthly (PAYM). By regarding the PAYM users as destinations, the minimizing cost problem goes to recruiting the users that have the largest contact probability with a destination. We first propose a semi-Markov model to determine the probability distribution of user arrival time at points of interest (PoIs) and then get the inter-user contact probability. Next, an efficient prediction-based user-recruitment strategy for mobile crowdsensing is proposed to minimize the data uploading cost. We then propose PURE-DF by extending PURE to a case in which we address the tradeoff between the delivery ratio of sensing data and the recruiter number according to Delegation Forwarding. We conduct extensive simulations based on three widely-used real-world traces: roma/taxi, epfl, and geolife. The results show that, compared with other recruitment strategies, PURE achieves a lower recruitment payment and PURE-DF achieves the highest delivery efficiency.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1962496800",
+   "doi": "https://doi.org/10.1109/tpds.2016.2604814",
+   "title": "Dynamic Service Placement for Mobile Micro-Clouds with Predicted Future Costs",
+   "year": 2016,
+   "venue": "IEEE Transactions on Parallel and Distributed Systems",
+   "cited_by": 283,
+   "authors": [
+    "Shiqiang Wang",
+    "Rahul Urgaonkar",
+    "Ting He",
+    "Kevin Chan",
+    "Murtaza Abbasali Zafer",
+    "Kin K. Leung"
+   ],
+   "abstract": "Mobile micro-clouds are promising for enabling performance-critical cloud applications. However, one challenge therein is the dynamics at the network edge. In this paper, we study how to place service instances to cope with these dynamics, where multiple users and service instances coexist in the system. Our goal is to find the optimal placement (configuration) of instances to minimize the average cost overtime, leveraging the ability of predicting future cost parameters with known accuracy. We first propose an offline algorithm that solves for the optimal configuration in a specific look-ahead time-window. Then, we propose an online approximation algorithm with polynomial time-complexity to find the placement in real-time whenever an instance arrives. We analytically show that the online algorithm is 0(1)-competitive for a broad family of cost functions. Afterwards, the impact of prediction errors is considered and a method for finding the optimal look-ahead window size is proposed, which minimizes an upper bound of the average actual cost. The effectiveness of the proposed approach is evaluated by simulations with both synthetic and real-world (San Francisco taxi) usermobility traces. The theoretical methodology used in this paper can potentially be applied to a larger class of dynamic resource allocation problems.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2009076082",
+   "doi": "https://doi.org/10.1080/15230406.2015.1014424",
+   "title": "Inferring trip purposes and uncovering travel patterns from taxi trajectory data",
+   "year": 2015,
+   "venue": "Cartography and Geographic Information Science",
+   "cited_by": 276,
+   "authors": [
+    "Gong Li",
+    "Xi Liu",
+    "Lun Wu",
+    "Yu Liu"
+   ],
+   "abstract": "Global positioning system-enabled vehicles provide an efficient way to obtain large quantities of movement data for individuals. However, the raw data usually lack activity information, which is highly valuable for a range of applications and services. This study provides a novel and practical framework for inferring the trip purposes of taxi passengers such that the semantics of taxi trajectory data can be enriched. The probability of points of interest to be visited is modeled by Bayes’ rules, which take both spatial and temporal constraints into consideration. Combining this approach with Monte Carlo simulations, we conduct a study on Shanghai taxi trajectory data. Our results closely approximate the residents’ travel survey data in Shanghai. Furthermore, we reveal the spatiotemporal characteristics of nine daily activity types based on inference results, including their temporal regularities, spatial dynamics, and distributions of trip lengths and directions. In the era of big data, we encounter the dilemma of “trajectory data rich but activity information poor” when investigating human movements from various data sources. This study presents a promising step toward mining abundant activity information from individuals’ trajectories.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2034509843",
+   "doi": "https://doi.org/10.1016/j.jenvp.2008.02.006",
+   "title": "The dynamic nature of cognition during wayfinding",
+   "year": 2008,
+   "venue": "Journal of Environmental Psychology",
+   "cited_by": 275,
+   "authors": [
+    "Hugo J. Spiers",
+    "Eleanor A. Maguire"
+   ],
+   "abstract": "Much of our day-to-day wayfinding behaviour takes place in familiar large-scale urban environments, yet there is a dearth of studies examining how wayfinding unfolds on a second-by-second basis in this context. Here we used a retrospective verbal report protocol, eye tracking and a highly accurate virtual reality simulation of a real city (London, UK) to examine this issue. Subjects, who were taxi drivers, were able to produce extremely detailed accounts of what they had been thinking during wayfinding, which were validated by independent eye-tracking data. There was a high degree of consistency in the types of thoughts across subjects, permitting classification into a number of distinct categories. Moreover, it was possible to quantify the number of thoughts in each category, their durations and temporal order. Detailed analysis of the verbal reports provided new insights into the processes and strategies involved, and highlighted a greater range of thoughts than has previously been reported in studies of wayfinding. By analysing the temporal order of thoughts it was possible to identify specific relationships between categories. Some of these relationships were predicted by current cognitive models of wayfinding, others were novel, thus shedding new light on how navigation unfolds in a busy city.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2917342162",
+   "doi": "https://doi.org/10.1080/15568318.2018.1539146",
+   "title": "Does ride-hailing increase or decrease vehicle kilometers traveled (VKT)? A simulation approach for Santiago de Chile",
+   "year": 2019,
+   "venue": "International Journal of Sustainable Transportation",
+   "cited_by": 274,
+   "authors": [
+    "Alejandro Tirachini",
+    "Andrés Gómez‐Lobo"
+   ],
+   "abstract": "Many authors have pointed out the importance of determining the impact of ride-hailing (ridesourcing) on vehicle kilometers traveled (VKT), and thus on transport externalities like congestion. However, to date there is scant evidence on this subject. In this paper we use survey results on Uber use by residents of Santiago, Chile, and information from other studies to parameterize a model to determine whether the advent of ride-hailing applications increases or decreases the number of VKT. Given the intrinsic uncertainty on the value of some model parameters, we use a Monte Carlo simulation for a range of possible parameter values. Our results indicate that unless ride-hailing applications substantially increase average occupancy rate of trips and become shared or pooled ride-hailing, the impact is an increase in VKT. We discuss these results in light of current empirical research in this area.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3215724944",
+   "doi": "https://doi.org/10.3390/app112311202",
+   "title": "A Novel K-Means Clustering Algorithm with a Noise Algorithm for Capturing Urban Hotspots",
+   "year": 2021,
+   "venue": "Applied Sciences",
+   "cited_by": 270,
+   "authors": [
+    "Xiaojuan Ran",
+    "Xiangbing Zhou",
+    "Lei Mu",
+    "Worawit Tepsan",
+    "Wu Deng"
+   ],
+   "abstract": "With the development of cities, urban congestion is nearly an unavoidable problem for almost every large-scale city. Road planning is an effective means to alleviate urban congestion, which is a classical non-deterministic polynomial time (NP) hard problem, and has become an important research hotspot in recent years. A K-means clustering algorithm is an iterative clustering analysis algorithm that has been regarded as an effective means to solve urban road planning problems by scholars for the past several decades; however, it is very difficult to determine the number of clusters and sensitively initialize the center cluster. In order to solve these problems, a novel K-means clustering algorithm based on a noise algorithm is developed to capture urban hotspots in this paper. The noise algorithm is employed to randomly enhance the attribution of data points and output results of clustering by adding noise judgment in order to automatically obtain the number of clusters for the given data and initialize the center cluster. Four unsupervised evaluation indexes, namely, DB, PBM, SC, and SSE, are directly used to evaluate and analyze the clustering results, and a nonparametric Wilcoxon statistical analysis method is employed to verify the distribution states and differences between clustering results. Finally, five taxi GPS datasets from Aracaju (Brazil), San Francisco (USA), Rome (Italy), Chongqing (China), and Beijing (China) are selected to test and verify the effectiveness of the proposed noise K-means clustering algorithm by comparing the algorithm with fuzzy C-means, K-means, and K-means plus approaches. The compared experiment results show that the noise algorithm can reasonably obtain the number of clusters and initialize the center cluster, and the proposed noise K-means clustering algorithm demonstrates better clustering performance and accurately obtains clustering results, as well as effectively capturing urban hotspots.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2909640002",
+   "doi": "https://doi.org/10.1287/opre.2018.1763",
+   "title": "Online Vehicle Routing: The Edge of Optimization in Large-Scale Applications",
+   "year": 2019,
+   "venue": "Operations Research",
+   "cited_by": 268,
+   "authors": [
+    "Dimitris Bertsimas",
+    "Patrick Jaillet",
+    "Sébastien Martin"
+   ],
+   "abstract": "With the emergence of ride-sharing companies that offer transportation on demand at a large scale and the increasing availability of corresponding demand data sets, new challenges arise to develop routing optimization algorithms that can solve massive problems in real time. In “Online Vehicle Routing: The Edge of Optimization in Large-Scale Applications,” D. Bertsimas, P. Jaillet, and S. Martin present a novel and generalizable backbone algorithm that uses integer optimization to find high-quality solutions to large routing optimization problems. The algorithm, together with the real-time routing optimization software framework developed and shared by the authors, can dispatch thousands of taxis serving more than 25,000 customers per hour. An extensive study with historical simulations of Yellow Cabs in New York City is used to both show that the algorithm improves on the performance of existing heuristics and to provide insights on the optimization opportunities of a large ride-sharing fleet.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2981176894",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102858",
+   "title": "Predicting origin-destination ride-sourcing demand with a spatio-temporal encoder-decoder residual multi-graph convolutional network",
+   "year": 2020,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 262,
+   "authors": [
+    "Jintao Ke",
+    "Xiaoran Qin",
+    "Hai Yang",
+    "Zhengfei Zheng",
+    "Zheng Zhu",
+    "Jieping Ye"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1524863253",
+   "doi": "https://doi.org/10.1016/j.trc.2014.01.008",
+   "title": "Stochastic dynamic itinerary interception refueling location problem with queue delay for electric taxi charging stations",
+   "year": 2014,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 261,
+   "authors": [
+    "Jaeyoung Jung",
+    "Joseph Y.J. Chow",
+    "R. Jayakrishnan",
+    "Ji Young Park"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2916868346",
+   "doi": "https://doi.org/10.1016/j.trc.2019.01.019",
+   "title": "Real-time city-scale ridesharing via linear assignment problems",
+   "year": 2019,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 256,
+   "authors": [
+    "Andrea Simonetto",
+    "Julien Monteil",
+    "Claudio Gambella"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2021333958",
+   "doi": "https://doi.org/10.1016/j.physa.2011.11.035",
+   "title": "The scaling of human mobility by taxis is exponential",
+   "year": 2011,
+   "venue": "Physica A Statistical Mechanics and its Applications",
+   "cited_by": 252,
+   "authors": [
+    "Liang Xiao",
+    "Xudong Zheng",
+    "Weifeng Lv",
+    "Tongyu Zhu",
+    "Ke Xu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2784667239",
+   "doi": "https://doi.org/10.1109/tii.2018.2796498",
+   "title": "A Monte Carlo Simulation Approach to Evaluate Service Capacities of EV Charging and Battery Swapping Stations",
+   "year": 2018,
+   "venue": "IEEE Transactions on Industrial Informatics",
+   "cited_by": 244,
+   "authors": [
+    "Tianyang Zhang",
+    "Xi Chen",
+    "Zhe Yu",
+    "Xiaoyan Zhu",
+    "Di Shi"
+   ],
+   "abstract": "With the rapid growth of electric vehicle (EV) ownership, attentions have been paid to the foundation of EVs, the electric vehicle supply equipment (EVSE). Different approaches of effort, among which battery swapping and fast charging are the two most well studied, have been made to solve the tradeoff problem between the battery charging speed and battery lifetime. There has been considerable debate over development strategy between charging and battery swapping. In passenger vehicles, the EV charging mode seems to dominate. But, does it mean that the battery swap mode is a dead-end? The answer should be “No”. There are use cases showing that battery swap can have great potentials for some particular uses, such as taxis and buses. This paper uses Monte Carlo simulations of vehicle behaviors to compare the service capacities and earnings of EV charging and battery swapping for both taxi and bus fleets. Stochastic models of taxis, buses, charging stations (CSs) and battery swapping systems are set up. Subsequently, service capacities of the EVSE are compared. The impact of factors on the service capacity, such as the size of the vehicle's battery, vehicle's moving speed, the power of the CS, and the price of the swapping service is investigated. Finally, possible reasons of today's less prevalence of battery swapping stations are discussed. The results of the analysis, which can be helpful to policymakers and industry investors, show that with same service capacity, an EV battery swapping station could provide significantly more financial and social benefits for the vehicle operators and EVSE service providers than that of an EV CS.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2968301466",
+   "doi": "https://doi.org/10.1109/tits.2019.2931830",
+   "title": "DeepPool: Distributed Model-Free Algorithm for Ride-Sharing Using Deep Reinforcement Learning",
+   "year": 2019,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 235,
+   "authors": [
+    "Abubakr O. Al-Abbasi",
+    "Arnob Ghosh",
+    "Vaneet Aggarwal"
+   ],
+   "abstract": "The success of modern ride-sharing platforms crucially depends on the profit of the ride-sharing fleet operating companies, and how efficiently the resources are managed. Further, ride-sharing allows sharing costs and, hence, reduces the congestion and emission by making better use of vehicle capacities. In this paper, we develop a distributed model-free, DeepPool, that uses deep Q-network (DQN) techniques to learn optimal dispatch policies by interacting with the environment. Further, DeepPool efficiently incorporates travel demand statistics and deep learning models to manage dispatching vehicles for improved ride sharing services. Using real-world dataset of taxi trip records in New York, DeepPool performs better than other strategies, proposed in the literature, that do not consider ride sharing or do not dispatch the vehicles to regions where the future demand is anticipated. Finally, DeepPool can adapt rapidly to dynamic environments since it is implemented in a distributed manner in which each vehicle solves its own DQN individually without coordination.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2103253102",
+   "doi": "https://doi.org/10.1109/tase.2009.2028577",
+   "title": "A Collaborative Multiagent Taxi-Dispatch System",
+   "year": 2009,
+   "venue": "IEEE Transactions on Automation Science and Engineering",
+   "cited_by": 234,
+   "authors": [
+    "Kiam Tian Seow",
+    "Nam Hai Dang",
+    "Der‐Horng Lee"
+   ],
+   "abstract": "This paper presents a novel multiagent approach to automating taxi dispatch that services current bookings in a distributed fashion. The existing system in use by a taxi operator in Singapore and elsewhere, attempts to increase customer satisfaction locally, by sequentially dispatching nearby taxis to service customers. The proposed dispatch system attempts to increase customer satisfaction more globally, by concurrently dispatching multiple taxis to the same number of customers in the same geographical region, andvis-à-vishuman driver satisfaction. To realize the system, a multiagent architecture is proposed, populated with software collaborative agents that can actively negotiate on behalf of taxi drivers in groups of size N for available customer bookings. Theoretically, an analysis of the boundary and optimal multiagent taxi-dispatch situations is presented along with a discussion of their implications. Experimentally, the operational efficiency of the existing and proposed dispatch systems was evaluated through computer simulations. The empirical results, obtained for a 1000-strong taxi fleet over a discrete range of N , show that the proposed system can dispatch taxis with reduction in customer waiting and empty taxi cruising times of up to 33.1% and 26.3%, respectively; and up to 41.8% and 41.2% reduction when a simple negotiation speedup heuristic was applied.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2940853025",
+   "doi": "https://doi.org/10.1109/tii.2019.2913535",
+   "title": "Infrastructure Monitoring and Operation for Smart Cities Based on IoT System",
+   "year": 2019,
+   "venue": "IEEE Transactions on Industrial Informatics",
+   "cited_by": 233,
+   "authors": [
+    "Zhihan Lv",
+    "Bin Hu",
+    "Haibin Lv"
+   ],
+   "abstract": "This paper designs a smart urban environment monitoring system based on the wireless network of ZigBee to complete the real-time collection of urban environment information. The system consists of the basic monitoring network and the remote receiving terminal. The basic monitoring network connects the streetlights as routes and the taxis as nodes. After dynamically organizing the network, each node is assigned with an address as the only identity in the network. Then, the system designed conducts the simulation experiment to prove that it could meet the needs and send the collected information to the designated terminal in the form of message according to the setting. The sensor organized through the wireless network of ZigBee could inspire the infrastructure construction of the smart city. With the network, a smarter and more comfortable society could be well offered to people.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2198072198",
+   "doi": "https://doi.org/10.1016/j.eswa.2015.04.060",
+   "title": "Taxi and Ride Sharing: A Dynamic Dial-a-Ride Problem with Money as an Incentive",
+   "year": 2015,
+   "venue": "Expert Systems with Applications",
+   "cited_by": 231,
+   "authors": [
+    "Douglas Oliveira dos Santos",
+    "Eduardo C. Xavier"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1923372423",
+   "doi": "https://doi.org/10.14778/2733085.2733106",
+   "title": "Large scale real-time ridesharing with service guarantee on road networks",
+   "year": 2014,
+   "venue": "Proceedings of the VLDB Endowment",
+   "cited_by": 228,
+   "authors": [
+    "Yan Huang",
+    "Favyen Bastani",
+    "Ruoming Jin",
+    "Xiaoyang Sean Wang"
+   ],
+   "abstract": "Urban traffic gridlock is a familiar scene. At the same time, the mean occupancy rate of personal vehicle trips in the United States is only 1.6 persons per vehicle mile. Ridesharing has the potential to solve many environmental, congestion, pollution, and energy problems. In this paper, we introduce the problem of large scale real-time ridesharing with service guarantee on road networks. Trip requests are dynamically matched to vehicles while trip waiting and service time constraints are satisfied. We first propose two scheduling algorithms: a branch-and-bound algorithm and an integer programing algorithm. However, these algorithms do not adapt well to the dynamic nature of the ridesharing problem. Thus, we propose kinetic tree algorithms which are better suited to efficient scheduling of dynamic requests and adjust routes on-the-fly. We perform experiments on a large Shanghai taxi dataset. Results show that the kinetic tree algorithms outperform other algorithms significantly.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4403978380",
+   "doi": "https://doi.org/10.1080/15389588.2024.2380786",
+   "title": "Comparison of Waymo rider-only crash data to human benchmarks at 7.1 million miles",
+   "year": 2024,
+   "venue": "Traffic Injury Prevention",
+   "cited_by": 109,
+   "authors": [
+    "Kristofer D. Kusano",
+    "John M. Scanlon",
+    "Yin-Hsiu Chen",
+    "Timothy L. McMurry",
+    "Ruoshu Chen",
+    "Tilia Gode",
+    "Trent Victor"
+   ],
+   "abstract": "OBJECTIVES: This article examines the safety performance of the Waymo Driver, an SAE level 4 automated driving system (ADS) used in a rider-only (RO) ride-hailing application without a human driver, either in the vehicle or remotely. METHODS: ADS crash data were derived from NHTSA's Standing General Order (SGO) reporting over 7.14 million RO miles through the end of October 2023 in Phoenix, Arizona, San Francisco, California, and Los Angeles, California, and compared to human benchmarks from the literature. RESULTS: When considering all locations together, the any injury reported crashed vehicle rate was 0.6 incidents per million miles (IPMM) for the ADS vs. 2.80 IPMM for the human benchmark, an 80% reduction or a human crash rate that is 5 times higher than the ADS rate. Police-reported crashed vehicle rates for all locations together were 2.1 IPMM for the ADS vs. 4.68 IPMM for the human benchmark, a 55% reduction or a human crash rate that was 2.2 times higher than the ADS rate. Police-reported crashed vehicle rate reductions for the ADS were statistically significant when compared in San Francisco and Phoenix, as well as combined across all locations and the any-injury-reported reductions were statistically significant in San Francisco and in all locations. The any property damage or injury comparison had statistically significant decreases in 3 comparisons but also nonsignificant results in 3 other benchmarks. When excluding ADS crashes with a delta-V less than 1 mph (a measure of sensitivity to lower reporting threshold), about half of the ADS collisions were excluded, resulting in comparisons that showed a large statistically significant reduction in all comparisons except for one comparison from San Francisco. CONCLUSIONS: The statistically significant reductions in police-reported and any injury reported crash rates indicate a promising positive safety impact of ADS. The direction and significance of comparisons in the any property damage or injury outcome group are inconclusive due to difficulties in estimating a matching human benchmark. More research is needed on defining any property damage or injury benchmarks with clear lower reporting thresholds to reduce the systematic uncertainty in the benchmark rates. Together, these crash rate results contribute to the continuous growth in confidence, together with other methodologies, in a safety case approach.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388544049",
+   "doi": "https://doi.org/10.1109/tpami.2023.3331389",
+   "title": "Messages are Never Propagated Alone: Collaborative Hypergraph Neural Network for Time-Series Forecasting",
+   "year": 2023,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "cited_by": 77,
+   "authors": [
+    "Nan Yin",
+    "Li Shen",
+    "Huan Xiong",
+    "Bin Gu",
+    "Chong Chen",
+    "Xian‐Sheng Hua",
+    "Siwei Liu",
+    "Xiao Luo"
+   ],
+   "abstract": "This paper delves into the problem of correlated time-series forecasting in practical applications, an area of growing interest in a multitude of fields such as stock price prediction and traffic demand analysis. Current methodologies primarily represent data using conventional graph structures, yet these fail to capture intricate structures with non-pairwise relationships. To address this challenge, we adopt dynamic hypergraphs in this study to better illustrate complex interactions, and introduce a novel hypergraph neural network model named CHNN for correlated time series forecasting. In more detail, CHNN leverages both semantic and topological similarities via an interaction model and hypergraph diffusion process, thereby constructing comprehensive collaborative correlation scores that effectively guide spatial message propagation. In addition, it incorporates short-term temporal information to generate efficient spatio-temporal feature maps. Lastly, a long-term temporal module is proposed to generate future predictions utilizing both temporal attention and a gated recurrent network. Comprehensive experiments conducted on four real-world datasets, i.e., Tiingo, Stocktwits, NYC-Taxi, and Social Network demonstrate that the proposed CHNN markedly outperforms a range of benchmark methods.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4316814277",
+   "doi": "https://doi.org/10.1287/trsc.2022.1188",
+   "title": "Two-Sided Deep Reinforcement Learning for Dynamic Mobility-on-Demand Management with Mixed Autonomy",
+   "year": 2023,
+   "venue": "Transportation Science",
+   "cited_by": 74,
+   "authors": [
+    "Jiaohong Xie",
+    "Yang Liu",
+    "Nan Chen"
+   ],
+   "abstract": "Autonomous vehicles (AVs) are expected to operate on mobility-on-demand (MoD) platforms because AV technology enables flexible self-relocation and system-optimal coordination. Unlike the existing studies, which focus on MoD with pure AV fleet or conventional vehicles (CVs) fleet, we aim to optimize the real-time fleet management of an MoD system with a mixed autonomy of CVs and AVs. We consider a realistic case that heterogeneous boundedly rational drivers may determine and learn their relocation strategies to improve their own compensation. In contrast, AVs are fully compliant with the platform’s operational decisions. To achieve a high level of service provided by a mixed fleet, we propose that the platform prioritizes human drivers in the matching decisions when on-demand requests arrive and dynamically determines the AV relocation tasks and the optimal commission fee to influence drivers’ behavior. However, it is challenging to make efficient real-time fleet management decisions when spatiotemporal uncertainty in demand and complex interactions among human drivers and operators are anticipated and considered in the operator’s decision making. To tackle the challenges, we develop a two-sided multiagent deep reinforcement learning (DRL) approach in which the operator acts as a supervisor agent on one side and makes centralized decisions on the mixed fleet, and each CV driver acts as an individual agent on the other side and learns to make decentralized decisions noncooperatively. We establish a two-sided multiagent advantage actor-critic algorithm to simultaneously train different agents on the two sides. For the first time, a scalable algorithm is developed here for mixed fleet management. Furthermore, we formulate a two-head policy network to enable the supervisor agent to efficiently make multitask decisions based on one policy network, which greatly reduces the computational time. The two-sided multiagent DRL approach is demonstrated using a case study in New York City using real taxi trip data. Results show that our algorithm can make high-quality decisions quickly and outperform benchmark policies. The efficiency of the two-head policy network is demonstrated by comparing it with the case using two separate policy networks. Our fleet management strategy makes both the platform and the drivers better off, especially in scenarios with high demand volume. History: This paper has been accepted for the Transportation Science Special Issue on Emerging To",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4410430116",
+   "doi": "https://doi.org/10.1080/15389588.2025.2499887",
+   "title": "Comparison of Waymo Rider-Only crash rates by crash type to human benchmarks at 56.7 million miles",
+   "year": 2025,
+   "venue": "Traffic Injury Prevention",
+   "cited_by": 68,
+   "authors": [
+    "Kristofer D. Kusano",
+    "John M. Scanlon",
+    "Yin-Hsiu Chen",
+    "Timothy L. McMurry",
+    "Tilia Gode",
+    "Trent Victor"
+   ],
+   "abstract": "OBJECTIVE: SAE Level 4 Automated Driving Systems (ADSs) are deployed on public roads, including Waymo's Rider-Only (RO) ride-hailing service (without a driver behind the steering wheel). The objective of this study was to perform a retrospective safety assessment of Waymo's RO crash rate compared to human benchmarks, including disaggregated by crash type. METHODS: Eleven crash type groups were identified from commonly relied upon crash typologies that are derived from human crash databases. Human benchmarks were developed from state vehicle miles traveled (VMT) and police-reported crash data. Benchmarks were aligned to the same vehicle types, road types, and locations as where the Waymo Driver operated. Waymo crashes were extracted from the NHTSA Standing General Order (SGO). RO mileage was provided by the company via a public website. Any-injury-reported, Airbag Deployment, and Suspected Serious Injury + crash outcomes were examined because they represented previously established, safety-relevant benchmarks where statistical testing could be performed at the current mileage. RESULTS: Data were examined over 56.7 million RO miles through the end of January 2025; resulting in a statistically significant lower crashed vehicle rate for all crashes compared to the benchmarks in Any-Injury-Reported and Airbag Deployment, and Suspected Serious Injury + crashes. Of the crash types, V2V Intersection crash events represented the largest total crash reduction, with a 96% reduction in Any-injury-reported (87-99% confidence interval) and a 91% reduction in Airbag Deployment (76-98% confidence interval) events. Cyclist, Motorcycle, Pedestrian, Secondary Crash, and Single Vehicle crashes were also statistically reduced for the Any-Injury-Reported outcome. There was no statistically significant disbenefit found in any of the 11 crash type groups. CONCLUSIONS: This study represents the first retrospective safety assessment of an RO ADS that made statistical conclusions about more serious crash outcomes (Airbag Deployment and Suspected Serious Injury+) and analyzed crash rates on a crash type basis. The crash type breakdown applied in the current analysis provides unique insight into the direction and magnitude of safety impact being achieved by a currently deployed ADS system. This work should be considered by stakeholders, regulators, and other ADS companies aiming to objectively evaluate the safety impact of ADS technology.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4316926779",
+   "doi": "https://doi.org/10.1016/j.tra.2022.103580",
+   "title": "Integrating parcel deliveries into a ride-pooling service—An agent-based simulation study",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 68,
+   "authors": [
+    "Fabian Fehn",
+    "Roman Engelhardt",
+    "Florian Dandl",
+    "Klaus Bogenberger",
+    "Fritz Busch"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386276135",
+   "doi": "https://doi.org/10.1109/tse.2023.3309610",
+   "title": "scenoRITA: Generating Diverse, Fully Mutable, Test Scenarios for Autonomous Vehicle Planning",
+   "year": 2023,
+   "venue": "IEEE Transactions on Software Engineering",
+   "cited_by": 64,
+   "authors": [
+    "Yuqi Huai",
+    "Sumaya Almanee",
+    "Yuntianyi Chen",
+    "Xiafa Wu",
+    "Qi Alfred Chen",
+    "Joshua Garcia"
+   ],
+   "abstract": "Autonomous Vehicles (AVs) leverage advanced sensing and networking technologies (e.g., camera, LiDAR, RADAR, GPS, DSRC, 5G, etc.) to enable safe and efficient driving without human drivers. Although still in its infancy, AV technology is becoming increasingly common and could radically transform our transportation system and by extension, our economy and society. As a result, there is tremendous global enthusiasm for research, development, and deployment of AVs, e.g., self-driving taxis and trucks from Waymo and Baidu. The current practice for testing AVs uses virtual tests—where AVs are tested in software simulations—since they offer a more efficient and safer alternative compared to field operational tests. Specifically, search-based approaches are used to find particularly critical situations. These approaches provide an opportunity to automatically generate tests; however, systematically creatingvalidandeffectivetests for AV software remains a major challenge. To address this challenge, we introducescenoRITA, a test generation approach for AVs that uses an evolutionary algorithm with (1) a novel gene representation that allows obstacles to befully mutable, hence, resulting in more reported violations and more diverse scenarios, (2) 5 test oracles to determine both safety and motion sickness-inducing violations and (3) a novel technique to identify and eliminate duplicate tests. Our extensive evaluation shows thatscenoRITAcan produce test scenarios that are more effective in revealing ADS bugs and more diverse in covering different parts of the map compared to other state-of-the-art test generation approaches.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4313591036",
+   "doi": "https://doi.org/10.1109/access.2023.3233983",
+   "title": "GeFL: Gradient Encryption-Aided Privacy Preserved Federated Learning for Autonomous Vehicles",
+   "year": 2023,
+   "venue": "IEEE Access",
+   "cited_by": 64,
+   "authors": [
+    "Raj Parekh",
+    "Nisarg Patel",
+    "Rajesh Gupta",
+    "Nilesh Kumar Jadav",
+    "Sudeep Tanwar",
+    "Abdullah Alharbi",
+    "Amr Kamal Rabea Tolba",
+    "Bogdan-Constantin Neagu"
+   ],
+   "abstract": "Autonomous vehicles (AVs) are getting popular because of their usage in a wide range of applications like delivery systems, self-driving taxis, and ambulances. AVs utilize the power of machine learning (ML) and deep learning (DL) algorithms to improve their self-driving learning experiences. The sudden surge in the number of AVs raises the need for distributed learning ecosystem to optimize their self-driving experiences at a rapid pace. Toward this goal, federated learning (FL) benefits, which can create a distributed learning environment for AVs. But, the traditional FL transfers the raw input data directly to a server, which leads to privacy concerns among the end-users. The concept of blockchain helps us to protect privacy, but it requires additional computational infrastructure. The extra infrastructure increases the operational cost for the company handling and maintaining the AVs. Motivated by this, in this paper, the authors introduced the concept of gradient encryption in FL, which preserves the users’ privacy without the additional computation requirements. The computational power present in the edge devices helps to fine-tune the local model and encrypt the input data to preserve privacy without any drop in performance. For performance evaluation, the authors have built a German traffic sign recognition system using a convolutional neural network (CNN) algorithm-based classification system and GeFL. The simulation process is carried out over a wide range of input parameters to analyze the performance at scale. Simulation results of GeFL outperform the conventional FL-based algorithms in terms of accuracy, i.e., 2% higher. Also, the amount of data transferred among the devices in the network is nearly three times less in GeFL compared to the traditional FL.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4315780632",
+   "doi": "https://doi.org/10.1287/opre.2022.2398",
+   "title": "Two-Stage Stochastic Matching and Pricing with Applications to Ride Hailing",
+   "year": 2023,
+   "venue": "Operations Research",
+   "cited_by": 58,
+   "authors": [
+    "Yiding Feng",
+    "Rad Niazadeh",
+    "Amin Saberi"
+   ],
+   "abstract": "Two-Stage Matching and Pricing in Ride-Hailing Platforms Matching and pricing are two critical levers in two-sided marketplaces to connect demand and supply. The platform can produce more efficient matching and pricing decisions by batching the demand requests. We initiate the study of the two-stage stochastic matching problem with or without pricing to enable the platform to make improved decisions in a batch with an eye toward the imminent future demand requests. This problem is motivated in part by applications in online marketplaces, such as ride-hailing platforms. We design online competitive algorithms for vertex-weighted (or unweighted) two-stage stochastic matching for maximizing supply efficiency and two-stage joint matching and pricing for maximizing market efficiency. Using various techniques, such as introducing convex programming–based matching and graph decompositions, submodular maximization, and factor-revealing linear programs, we obtain either optimal competitive or improved approximation algorithms compared with naïve solutions. We enrich our theoretical study by data-driven numerical simulations using DiDi’s ride-sharing data sets.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4322618991",
+   "doi": "https://doi.org/10.1016/j.tre.2023.103080",
+   "title": "Optimization of ride-sharing with passenger transfer via deep reinforcement learning",
+   "year": 2023,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 57,
+   "authors": [
+    "Dujuan Wang",
+    "Qi Wang",
+    "Yunqiang Yin",
+    "T.C.E. Cheng"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391250505",
+   "doi": "https://doi.org/10.1109/jstsp.2024.3359009",
+   "title": "Distributed Digital Twin Migration in Multi-Tier Computing Systems",
+   "year": 2024,
+   "venue": "IEEE Journal of Selected Topics in Signal Processing",
+   "cited_by": 54,
+   "authors": [
+    "Zhixiong Chen",
+    "Wenqiang Yi",
+    "Arumugam Nallanathan",
+    "Jonathon A. Chambers"
+   ],
+   "abstract": "At the network edges, the multi-tier computing framework provides mobile users with efficient cloud-like computing and signal processing capabilities. Deploying digital twins in the multi-tier computing system helps to realize ultra-reliable and low-latency interactions between users and their virtual objects. Considering users in the system may roam between edge servers with limited coverage and increase the data synchronization latency to their digital twins, it is crucial to address the digital twin migration problem to enable real-time synchronization between digital twins and users. To this end, we formulate a joint digital twin migration, communication and computation resource management problem to minimize the data synchronization latency, where the time-varying network states and user mobility are considered. By decoupling edge servers under a deterministic migration strategy, we first derive the optimal communication and computation resource management policies at each server using convex optimization methods. For the digital twin migration problem between different servers, we transform it as a decentralized partially observable Markov decision process (Dec-POMDP). To solve this problem, we propose a novel agent-contribution-enabled multi-agent reinforcement learning (AC-MARL) algorithm to enable distributed digital twin migration for users, in which the counterfactual baseline method is adopted to characterize the contribution of each agent and facilitate cooperation among agents. In addition, we utilize embedding matrices to code agents' actions and states to release the scalability issue under the high dimensional state in AC-MARL. Simulation results based on two real-world taxi mobility trace datasets show that the proposed digital twin migration scheme is able to reduce 23%-30% data synchronization latency for users compared to the benchmark schemes.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4362573817",
+   "doi": "https://doi.org/10.1016/j.trd.2023.103728",
+   "title": "Simulating mobility to plan for electric minibus taxis in Sub-Saharan Africa’s paratransit",
+   "year": 2023,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 51,
+   "authors": [
+    "J.H. Giliomee",
+    "Christopher Hull",
+    "Katherine A. Collett",
+    "Malcolm D. McCulloch",
+    "Marthinus Johannes Booysen"
+   ],
+   "abstract": "Sub-Saharan Africa (SSA) is faced with the challenge to integrate e-mobility into its paratransit (its informal mass transit). Old, unsafe, fuel-inefficient, polluting minibus taxis are the cornerstone of daily commuting for millions in the region. Planning for electrification requires accurate high-frequency mobility data, which is currently unavailable. We analyse and improve on existing simulation models, which predict the energy usage with a micro-traffic simulation, SUMO, that up-samples low-frequency mobility data. We show that, compared to using measured mobility data, the current simulation approach overestimates energy expenditure. Results show a mean energy expenditure per distance overestimation of 14%, and mean energy per trip overestimation of 46%. We identify and virtualisation errors in the current driver and infrastructure models, and identify shortcomings of imposing a virtual road network with simulation software in the SSA context. We recommend and demonstrate virtualisation improvements for accurate electro-mobility planning in future.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389263133",
+   "doi": "https://doi.org/10.1016/j.tra.2023.103912",
+   "title": "Comparative Analysis of Usage Patterns and Underlying Determinants for Ride-hailing and Traditional Taxi Services: A Chicago Case Study",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 49,
+   "authors": [
+    "Zhiqi Wang",
+    "Yufeng Zhang",
+    "Bin Jia",
+    "Ziyou Gao"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386718320",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104326",
+   "title": "Optimal matching for coexisting ride-hailing and ridesharing services considering pricing fairness and user choices",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 49,
+   "authors": [
+    "Ze Zhou",
+    "Claudio Roncoli",
+    "Charalampos Sipetas"
+   ],
+   "abstract": "Mobility-on-demand (MoD) has the potential to revolutionise the patterns of urban mobility. Typically, an MoD platform provides both ride-hailing and ridesharing services, exacerbating the challenges of operating a city-scale real-time MoD system. Existing studies assume that travellers are fully compliant with the platform’s decisions regarding pricing and vehicle assignments, whereas, in reality, travellers can choose different modes based on monetary costs and travel experience, which may conflict with the results derived from the system perspective. In this study, we relax this assumption by accounting for pricing fairness and the travellers’ modal choices within a framework designed to optimise vehicle–traveller matching when both ride-hailing and ridesharing services are provided by an MoD platform. Six fairness principles are defined to characterise fair pricing for shared rides. Computationally efficient optimisation problems are formulated accounting for co-existing ride-hailing and ridesharing services. In numerical experiments, we assess the effectiveness of our method and compare it with state-of-the-art ones using a dataset of taxi requests for New York City. The results show that our optimisation strategy can significantly increase the service ratio and profit without sacrificing the service quality.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4324132502",
+   "doi": "https://doi.org/10.1016/j.trd.2023.103687",
+   "title": "A large-scale empirical study on impacting factors of taxi charging station utilization",
+   "year": 2023,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 48,
+   "authors": [
+    "Haiming Cai",
+    "Fan Wu",
+    "Zhanhong Cheng",
+    "Binliang Li",
+    "Jian Chen Wang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392591491",
+   "doi": "https://doi.org/10.1214/23-aos2350",
+   "title": "Rank and factor loadings estimation in time series tensor factor model by pre-averaging",
+   "year": 2024,
+   "venue": "The Annals of Statistics",
+   "cited_by": 45,
+   "authors": [
+    "Weilin Chen",
+    "Clifford Lam"
+   ],
+   "abstract": "The idiosyncratic components of a tensor time series factor model can exhibit serial correlations, (e.g., finance or economic data), ruling out many state-of-the-art methods that assume white/independent idiosyncratic components. While the traditional higher order orthogonal iteration (HOOI) is proved to be convergent to a set of factor loading matrices, the closeness of them to the true underlying factor loading matrices are in general not established, or only under i.i.d. Gaussian noises. Under the presence of serial and cross-correlations in the idiosyncratic components and time series variables with only bounded fourth-order moments, for tensor time series data with tensor order two or above, we propose a pre-averaging procedure that can be considered a random projection method. The estimated directions corresponding to the strongest factors are then used for projecting the data for a potentially improved re-estimation of the factor loading spaces themselves, with theoretical guarantees and rate of convergence spelt out when not all factors are pervasive. We also propose a new rank estimation method, which utilizes correlation information from the projected data. Extensive simulations are performed and compared to other state-of-the-art or traditional alternatives. A set of tensor-valued NYC taxi data is also analyzed.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4393204727",
+   "doi": "https://doi.org/10.1016/j.trip.2024.101071",
+   "title": "The first mile towards access equity: Is on-demand microtransit a valuable addition to the transportation mix in suburban communities?",
+   "year": 2024,
+   "venue": "Transportation Research Interdisciplinary Perspectives",
+   "cited_by": 44,
+   "authors": [
+    "Alma M. Liezenga",
+    "Trivik Verma",
+    "Jerome R. Mayaud",
+    "Nazli Yonca Aydin",
+    "Bert van Wee"
+   ],
+   "abstract": "As cities grow, the benefits of living in them are increasingly unequally distributed. USA cities, in particular, have experienced rapid suburbanization of poverty and decreased levels of access to jobs for transit-dependent and vulnerable communities. The public transit challenges in suburbs call for innovative forms of transit to turn the tide on urban inequality. On-demand microtransit, a novel type of shared mobility provides efficient, convenient and affordable transportation. Its potential for redressing inequity had yet to be investigated fully in a suburban setting. We presented a case study from the suburbs of Minneapolis-St. Paul in Minnesota, USA. We combined unique datasets of microtransit ridership from two public transit agencies, transit surveys, land use data, and expert interviews, to conduct spatial analysis, accessibility analysis, and equity impact assessments for these suburbs. We found that microtransit enables public transit agencies to reach a larger number of vulnerable riders than fixed-route transit, particularly for commuting and trips to/from commercial areas. Microtransit also provided a cheaper alternative to ride-hailing and a faster alternative to public transit and walking, without cannibalizing ridership from fixed-rout transit alternatives. Finally, microtransit redressed transportation inequities by alleviating access inequality, reaching vulnerable rider groups effectively, and creating travel opportunities that are less spatially concentrated than those provided by traditional, fixed-route public transit. This study provided a framework for further investigations into the impact of microtransit, including in urban core or rural settings, and highlighted the impact of microtransit in reducing access inequity in a suburban environment.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386634520",
+   "doi": "https://doi.org/10.1109/mits.2023.3309653",
+   "title": "Deep Demand Prediction: An Enhanced Conformer Model With Cold-Start Adaptation for Origin–Destination Ride-Hailing Demand Prediction",
+   "year": 2023,
+   "venue": "IEEE Intelligent Transportation Systems Magazine",
+   "cited_by": 42,
+   "authors": [
+    "Hongyi Lin",
+    "Yixu He",
+    "Yang Liu",
+    "Kun Gao",
+    "Xiaobo Qu"
+   ],
+   "abstract": "In intelligent transportation systems, one key challenge for managing ride-hailing services is the balancing of traffic supply and demand while meeting passenger needs within vehicle availability constraints. Accurate origin–destination (OD) demand predictions can empower platforms to execute timely reallocation of cruising vehicles and improve ride-sharing services. Nonetheless, the complexity of OD-based demand prediction arises from intricate spatiotemporal dependencies and a higher need for precision compared to zone-based predictions, which leads to many unprecedented OD pairs. To tackle this issue, we design a comprehensive set of 102 features, including travel demand, passenger count, travel volume, liveliness, weather, and cross features. We also introduce an enhanced conformer model, which is composed of a single conformer block that integrates feedforward layers, multihead self-attention mechanisms, and depth-wise separable convolution layers. To address the cold-start problem and manage large values, we design a specific algorithm for OD pairs lacking training data and apply a technique to handle larger values. Our approach demonstrates a marked improvement in prediction performance, with an 18% decrease in the total travel demand error and up to a 47% reduction for certain larger values in some cases. Through extensive experiments on a dataset collected from a city, provided by a ride-hailing platform, our proposed methods significantly outperform the most advanced models.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4317490094",
+   "doi": "https://doi.org/10.1016/j.tra.2023.103583",
+   "title": "Examining the effects of Automated Mobility-on-Demand services on public transport systems using an agent-based simulation approach",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 42,
+   "authors": [
+    "Duy Quy Nguyen-Phuoc",
+    "Meng Zhou",
+    "Ming Hong Chua",
+    "André Romano Alho",
+    "Simon Oh",
+    "Ravi Seshadri",
+    "Diem-Trinh Le"
+   ],
+   "abstract": "Several cities worldwide have been attempting to adopt “car-lite” policies to reduce traffic congestion and urban pollution. In addition to measures such as re-designing neighbourhoods and encouraging active modes, much expectation has been placed on the adoption of new and innovative modes, particularly shared AVs, or Automated Mobility-on-Demand (AMOD). Although the realisation of AMOD appears to be imminent, little is known about its potential effects on current transport systems. In this paper, using SimMobility, an agent-based microsimulation platform, we explored the impact of AMOD on public transport (PT). Two AV adoption scenarios were simulated: (1) “Partial Automation” where AMOD is introduced alongside existing modes, and (2) “Full Automation” where the use of private human-driven vehicles is prohibited upon the implementation of AMOD. We found that, compared to the base case (where there is no AMOD), the share of PT usage decreased significantly in the Partial Automation scenario whereas it increased in the Full Automation scenario. While the overall congestion level was reduced in the Full Automation scenario, road in the Partial Automation scenario tended to suffer from high travel demand. The increased demand for PT also prompts for a revision of current service schedules. The temporal and spatial analyses of PT demand between scenarios have brought some useful implications on the implementation of AMOD for urban and transport planners.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4379106576",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104172",
+   "title": "Fleet sizing and charging infrastructure design for electric autonomous mobility-on-demand systems with endogenous congestion and limited link space",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 41,
+   "authors": [
+    "Jie Yang",
+    "Michael W. Levin",
+    "Lu Hu",
+    "Haobin Li",
+    "Yangsheng Jiang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4399858654",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104717",
+   "title": "A hierarchical control framework for vehicle repositioning in ride-hailing systems",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 40,
+   "authors": [
+    "Caio Vitor Beojone",
+    "Pengbo Zhu",
+    "Işık İlber Sırmatel",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "This paper introduces a multi-layer control strategy for efficiently repositioning empty ride-hailing vehicles, aiming to bridge the gap between proactive repositioning strategies and micro-management. The proposed framework consists of three layers: an upper-layer employing an aggregated model based on the Macroscopic Fundamental Diagram (MFD) and model predictive control (MPC) to determine optimal vehicle repositioning flows between each pair of regions, a middle-layer converting macroscopic decisions into dispatching commands for individual vehicles, and a lower-layer utilizing a coverage control algorithm for demand-aligned positioning guidance within regions. The upper-layer contributes to the proposed framework by providing a global (macroscopic) view and predictive capabilities including traffic and congestion features. The middle-layer contributes by ensuring and optimal assignment of repositioning vehicles, considering the decision from the upper- and lower- layers. Finally, the lower-layer contributes with operational details at the intersection or node level providing the precision required for microscopic vehicle guidance. Experimental validation using an agent-based simulator on a real network in Shenzhen confirms the effectiveness and efficiency of the framework in improving empty vehicle repositioning strategies for ride-hailing services in terms of average passenger waiting time and abandonment rates.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4396817469",
+   "doi": "https://doi.org/10.1109/tits.2023.3345174",
+   "title": "A Survey of Machine Learning-Based Ride-Hailing Planning",
+   "year": 2024,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 38,
+   "authors": [
+    "Dacheng Wen",
+    "Yupeng Li",
+    "Francis C. M. Lau"
+   ],
+   "abstract": "Ride-hailing is a sustainable transportation paradigm where riders access door-to-door traveling services through a mobile phone application, which has attracted a colossal amount of usage. There are two major planning tasks in a ride-hailing system: 1) matching, i.e., assigning available vehicles to pick up the riders; and 2) repositioning, i.e., proactively relocating vehicles to certain locations to balance the supply and demand of ride-hailing services. Recently, many studies of ride-hailing planning that leverage machine learning techniques have emerged. In this article, we present a comprehensive overview on latest developments of machine learning-based ride-hailing planning. To offer a clear and structured review, we introduce a taxonomy into which we carefully fit the different categories of related works according to the types of their planning tasks and solution schemes, which include collective matching, distributed matching, collective repositioning, distributed repositioning, and joint matching and repositioning. We further shed light on many real-world data sets and simulators that are indispensable for empirical studies on machine learning-based ride-hailing planning strategies. At last, we propose several promising research directions for this rapidly growing research and practical field.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389265823",
+   "doi": "https://doi.org/10.1016/j.inffus.2023.102178",
+   "title": "Optimization of spatial-temporal graph: A taxi demand forecasting model based on spatial-temporal tree",
+   "year": 2023,
+   "venue": "Information Fusion",
+   "cited_by": 38,
+   "authors": [
+    "Jianbo Li",
+    "Zhiqiang Lv",
+    "Zhaobin Ma",
+    "Xiaotong Wang",
+    "Zhihao Xu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4319460070",
+   "doi": "https://doi.org/10.1007/s40840-023-01470-w",
+   "title": "Dynamics of a Harvested Predator–Prey Model with Predator-Taxis",
+   "year": 2023,
+   "venue": "Bulletin of the Malaysian Mathematical Sciences Society",
+   "cited_by": 38,
+   "authors": [
+    "Mengxin Chen",
+    "Ranchao Wu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388896439",
+   "doi": "https://doi.org/10.1088/1748-9326/ad0f00",
+   "title": "The sharing economy is not always greener: a review and consolidation of empirical evidence",
+   "year": 2023,
+   "venue": "Environmental Research Letters",
+   "cited_by": 37,
+   "authors": [
+    "Tamar Meshulam",
+    "Sarah Goldberg",
+    "Diana Ivanova",
+    "Tamar Makov"
+   ],
+   "abstract": "The digital sharing economy is commonly seen as a promising circular consumption model that could potentially deliver environmental benefits through more efficient use of existing product stocks. Yet whether sharing is indeed more environmentally benign than prevalent consumption models and what features shape platforms’ sustainability remains unclear. To address this knowledge gap, we conduct a systematic literature review of empirical peer reviewed and conference proceeding publications. We screen over 2200 papers and compile a dataset of 155 empirical papers, and consolidate reported results on the environmental impacts of the sharing economy. We find that sharing is not inherently better from an environmental perspective. The type of resource shared, logistic operations, and the ways in which sharing influences users’ consumption more broadly affect environmental outcomes. Sharing goods is generally associated with better environmental outcomes compared to shared accommodations or mobility. Within mobility, shared scooters and ride-hailing emerge as particularly prone to negative environmental outcomes. Contrary to previous suggestions, peer-to-peer sharing (vs. centralized ownership) does not seem to be a good proxy for environmental performance. As sharing becomes intertwined with urbanization, efforts to steer digital sharing towards environmental sustainability should consider system levels effects and take into account platform operations as well as potential changes in consumer behavior.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388697150",
+   "doi": "https://doi.org/10.1137/22m1510881",
+   "title": "Global Dynamics and Pattern Formation in a Diffusive Population-Toxicant Model with Negative Toxicant-Taxis",
+   "year": 2023,
+   "venue": "SIAM Journal on Applied Mathematics",
+   "cited_by": 36,
+   "authors": [
+    "Xiumei Deng",
+    "Qihua Huang",
+    "Zhi‐An Wang"
+   ],
+   "abstract": "Because of the significance of remediating contaminated ecosystems, many mathematical models have been developed to describe the interactions between populations and toxicants in polluted aquatic environments. These models typically neglect the consequences of toxicant-induced behavioral changes on population dynamics. Taking into account that individuals may flee from areas with high toxicant concentrations to areas with low toxicant concentrations in order to improve their chances of survival, growth, and reproduction, we develop a diffusive population-toxicant model with toxicant-taxis. We establish the global well-posedness of our model and prove the global stability of spatially homogeneous toxicant-only steady states and population-toxicant coexistence steady states under some conditions. We find conditions under which stable spatially inhomogeneous steady states become unstable to trigger spatial pattern formations as the toxicant-taxis is strong. We also identify a narrow parameter regime in which toxicant-only and population-toxicant coexistence steady states are bistable. Numerical simulations are performed to illustrate that spatial aggregation and segregation patterns between the population and the toxicant will typically emerge. Our study highlights the important effects of toxicant-induced movement responses on the spatial distributions of populations in polluted aquatic environments.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386912169",
+   "doi": "https://doi.org/10.1016/j.trb.2023.102821",
+   "title": "A dynamic multi-region MFD model for ride-sourcing with ridesplitting",
+   "year": 2023,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 36,
+   "authors": [
+    "Caio Vitor Beojone",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4407093840",
+   "doi": "https://doi.org/10.47198/jnaker.v19i3.416",
+   "title": "The Ambiguity of Employment Relationship in Indonesia's Gig Economy: A Study of Online Motorcycle Taxi Drivers",
+   "year": 2024,
+   "venue": "Jurnal Ketenagakerjaan",
+   "cited_by": 35,
+   "authors": [
+    "Muhyiddin Muhyiddin",
+    "Nur Siti Annazah",
+    "Henriko Tobing",
+    "Nugroho Habibi",
+    "Fahimah Fauziyah",
+    "Riesa Istiqamah Putri Harsiwie"
+   ],
+   "abstract": "The rise of the gig economy in Indonesia, driven by digital platforms such as Gojek and Grab, has created significant employment opportunities through online motorcycle taxis (ojek online). However, the employment relationship between digital platforms and online motorcycle taxi drivers remains ambiguous. Currently, no explicit regulation defines the status of gig workers within Indonesia's legal framework. The absence of recognition as formal employees leaves these workers in precarious conditions, devoid of social security, minimum wage guarantees, and collective bargaining rights. This policy paper reviews existing regulations, evaluates international approaches, and identifies the benefits and challenges of unregulated gig work in Indonesia. Comparative benchmarks from Spain, the United States, and Malaysia highlight potential solutions to balance worker protection and platform flexibility. This study proposes a hybrid employment relationship that integrates core labor protections while maintaining work flexibility. Key regulatory components include social security access, algorithm transparency, and dispute resolution mechanisms. Short-term (1-year) and medium-term (5-year) strategies are outlined to achieve comprehensive regulations for Indonesia’s gig economy. Ultimately, this research provides actionable policy recommendations for the Indonesian government to establish fair and sustainable employment relations in the digital era.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390480742",
+   "doi": "https://doi.org/10.1109/tkde.2023.3348491",
+   "title": "Optimizing Long-Term Efficiency and Fairness in Ride-Hailing Under Budget Constraint via Joint Order Dispatching and Driver Repositioning",
+   "year": 2024,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "cited_by": 35,
+   "authors": [
+    "Jiahui Sun",
+    "Haiming Jin",
+    "Zhaoxing Yang",
+    "Lü Su"
+   ],
+   "abstract": "Ride-hailing platforms (e.g., Uber and Didi Chuxing) have become increasingly popular in recent years. Efficiencyhas always been an important metric for such platforms. However, only focusing on efficiency inevitably ignores thefairnessof driver incomes, which could impair the sustainability of ride-hailing systems. To optimize such two essential objectives,order dispatchinganddriver repositioningplay an important role, as they impact not only the immediate, but also the future order-serving outcomes of drivers. In practice, the platform offers monetary incentives to drivers for completing the repositioning and has a budget for the repositioning cost. Therefore, in this paper, we aim to exploit joint order dispatching and driver repositioning to optimize both long-term efficiency and fairness in ride-hailing under the budget constraint. To this end, we propose JDRCL, a novel multi-agent reinforcement learning framework, which integrates a group-based action representation that copes with the variable action space, and a primal-dual iterative training algorithm to learn a constraint-satisfying policy that maximizes both the worst and the overall incomes of drivers. Furthermore, we prove the asymptotic convergence rate of our training algorithm. Extensive experiments based on three real-world ride-hailing order datasets show that JDRCL outperforms state-of-the-art baselines on both efficiency and fairness.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389961183",
+   "doi": "https://doi.org/10.1109/tnsm.2023.3344192",
+   "title": "Learning-Based Microservice Placement and Migration for Multi-Access Edge Computing",
+   "year": 2023,
+   "venue": "IEEE Transactions on Network and Service Management",
+   "cited_by": 35,
+   "authors": [
+    "Kaustabha Ray",
+    "Ansuman Banerjee",
+    "Nanjangud C. Narendra"
+   ],
+   "abstract": "In Multi-Access Edge Computing (MEC), a number of mechanisms exist to determine the optimal placement of monolithic service workflows. For applications designed as microservice workflow architectures, service placement schemes need to be revisited owing to the inherent interdependencies which exist between microservices. The dynamic environment, with stochastic user movement and service invocations, along with a large placement configuration space makes microservice placement in MEC a challenging task. Additionally, owing to user mobility, a placement scheme may need to be recalibrated, triggering service migrations to maintain the advantages offered by MEC. Existing microservice placement and migration schemes consider on-demand strategies. In this work, we take a different route and propose a Reinforcement Learning (RL) based proactive mechanism using a Learning Automata (LA) for microservice placement and migration that on one hand, keeps track of user mobility and resorts to migration when necessary, while on the other hand, keeps track of server residual capacities so that no server is overloaded. We use the San Francisco Taxi dataset to validate our approach. Experimental results show the effectiveness of our approach in comparison to other methods.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388667043",
+   "doi": "https://doi.org/10.1093/biomet/asad068",
+   "title": "Generalized kernel two-sample tests",
+   "year": 2023,
+   "venue": "Biometrika",
+   "cited_by": 35,
+   "authors": [
+    "Hoseung Song",
+    "Hao Chen"
+   ],
+   "abstract": "Summary Kernel two-sample tests have been widely used for multivariate data to test equality of distributions. However, existing tests based on mapping distributions into a reproducing kernel Hilbert space mainly target specific alternatives and do not work well for some scenarios when the dimension of the data is moderate to high due to the curse of dimensionality. We propose a new test statistic that makes use of a common pattern under moderate and high dimensions and achieves substantial power improvements over existing kernel two-sample tests for a wide range of alternatives. We also propose alternative testing procedures that maintain high power with low computational cost, offering easy off-the-shelf tools for large datasets. The new approaches are compared to other state-of-the-art tests under various settings and show good performance. We showcase the new approaches through two applications: the comparison of musks and nonmusks using the shape of molecules, and the comparison of taxi trips starting from John F. Kennedy airport in consecutive months. All proposed methods are implemented in an R package kerTests.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4377694166",
+   "doi": "https://doi.org/10.1093/cjres/rsad011",
+   "title": "The power of platforms—precarity and place",
+   "year": 2023,
+   "venue": "Cambridge Journal of Regions Economy and Society",
+   "cited_by": 35,
+   "authors": [
+    "Anna Ray Davies",
+    "Betsy Donald",
+    "Mia Gray"
+   ],
+   "abstract": "The expanding scale and scope of digital platforms in our lives seem undeniable as they restructure commerce, communication, work, finance, popular culture, and private and public services. However, despite their ubiquity in our lives, platforms’ relationship to increasing inequality and precarity and its implications for places, democracies and civil society remains underexplored. Kenney and Zysman (2020) consider the concentrated power of digital platforms arguing that regional scholars have failed to examine the implications of key internet platforms ‘connecting massive numbers of users/customers with service providers, advertisers or other users’. Some of these firms create profit by selling a commodity, but many others sell labour, capital and attention within the nation-state or globally (Christophers 2020). Kenney and Zysman (2020) call on researchers to study how platforms wield power, paying particular attention to how the practices of platforms impact on the spatial organization of the economy. The urgent need to study the concentration of economic, social and cultural power became even more acute under Covid-19 as a range of platform firms (for example, Amazon, Facebook, Google, Apple and Uber) were able to consolidate market power and market valuation under lockdown as mobility and spending patterns changed both rapidly and radically. Around the world, the prevalence of online purchasing and delivery services increased, resulting in fundamental changes to flows of capital, goods, labour and people (Batty et al., 2022). With the economic and social impacts of the pandemic spread unevenly, many people, firms and regions faced increased precarity and uncertainty under lockdown and beyond (Gray et al., 2023; Montgomerie, 2023). At the same time, the major platforms are being publicly scrutinised and criticised over monopoly practices, tax avoidance and poor labour practices, with many questioning their role and the lack of regulatory oversight. Recently, scholars have begun to theorise this form of capitalism, arguing that these platforms represent new forms of rentier capitalism (Christophers, 2020), labour precariousness (Sadowski, 2020) and surveillance capitalism (Zuboff, 2019). The platforms’ role in reshaping, reorganizing and possibly reclaiming civil society and democratic access is also becoming an urgent question (Diebert, 2020). Lyon (2023) explores these issues and raises troubling questions about platform companies’ ability to create n",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4362589980",
+   "doi": "https://doi.org/10.1108/ijopm-06-2022-0362",
+   "title": "Do ride-hailing drivers' psychological behaviors influence operational performance?",
+   "year": 2023,
+   "venue": "International Journal of Operations & Production Management",
+   "cited_by": 35,
+   "authors": [
+    "Yavuz Idug",
+    "Suman Niranjan",
+    "Ila Manuj",
+    "David Marius Gligor",
+    "Jeffrey A. Ogden"
+   ],
+   "abstract": "Purpose The proliferation of ride-hailing businesses brings significant considerations for improving the driver's operational performance. Informed by the literature on sharing economy, general deterrence theory and protection motivation theory this research investigates the behavioral factors impacting ride-hailing drivers' operational performance. Design/methodology/approach The authors empirically test the antecedents impacting a ride-hailing driver's operational performance using an online survey dataset comprising 513 ride-hailing drivers working for Uber and Lyft in the United States. Findings Ride-hailing drivers' intention to comply with the ride-hailing company guidelines results in better operational performance for the driver. Moreover, drivers believe that ride-hailing companies have effective penalties to deter drivers from violating company guidelines. However, drivers also believe that the chances of being caught while ignoring the company guidelines are low. Practical implications The results of this research support the decision-making processes of ride-hailing company managers and offer insights on how managers can enhance the operational performance of their drivers. Originality/value This study provides unique contributions to emerging research at the intersection of peer-to-peer asset sharing, behavioral studies and technology management. This research is one of the first to explore the role of behavioral factors such as coping mechanisms on the operational performance of sharing economy workers.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4412725128",
+   "doi": "https://doi.org/10.1038/s41598-025-10794-5",
+   "title": "An efficient intelligent transportation system for traffic flow prediction using meta-temporal hyperbolic quantum graph neural networks",
+   "year": 2025,
+   "venue": "Scientific Reports",
+   "cited_by": 33,
+   "authors": [
+    "Manikandan Rajagopal",
+    "S. Ramkumar",
+    "G Anitha",
+    "Krishna Prakash Arunachalam",
+    "Karuppusamy Loganathan",
+    "Mohamed Abd Elhamid Abbas",
+    "Shaeen Kalathil",
+    "Koppula Srinivas Rao"
+   ],
+   "abstract": "Intelligent Transportation Systems (ITS) necessitate scalable, real-time, and adaptive traffic flow prediction models to enhance urban mobility and alleviate congestion. Conventional Graph Neural Network methodologies encounter difficulties in managing extensive road networks, long-range temporal relationships, and computing efficiency for real-time applications. An innovative deep learning framework named Meta Temporal Hyperbolic Quantum Graph Neural Networks that integrates hyperbolic embeddings, meta learning, quantum graph, Neural Ordinary Differential Equation (NODEs) to improve the ITS Performance. Across many cities, meta learning facilitates swift adaptation with minimum retraining whereas hyperbolic graph embeddings efficiently depict hierarchical route configurations The usage of Quantum Graph Neural Networks (QGNNs) enhances graph-based scheming, enabling real-time traffic flow to forecast for extensive networks. Also, NODEs summarize ongoing traffic progress, enhancing precision under dynamic sceneries. Datasets like Los-loop and SZ-taxi datasets are validated by experiments which highlights the impact of the proposed MTH-QGNN model, acquiringamean value RMSE of 4.5 and MAE of 3.5, ensuring minimal prediction error. MTH-QGNN model constantly sustained accuracy above 80% and R2 values exceeding 83%, representing robust predictive trustworthiness. MTH-QGNN effectively captures complex spatiotemporal traffic patterns with a variance score above threshold value.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4406062702",
+   "doi": "https://doi.org/10.1016/j.neucom.2025.129343",
+   "title": "Optimal scheduling of shared autonomous electric vehicles with multi-agent reinforcement learning: A MAPPO-based approach",
+   "year": 2025,
+   "venue": "Neurocomputing",
+   "cited_by": 33,
+   "authors": [
+    "Jingjing Tian",
+    "Hongfei Jia",
+    "Guanfeng Wang",
+    "Qiuyang Huang",
+    "Ruiyi Wu",
+    "Heyao Gao",
+    "Chao Liu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4384926676",
+   "doi": "https://doi.org/10.1080/23249935.2023.2236240",
+   "title": "Integrating ride-hailing services with public transport: a stochastic user equilibrium model for multimodal transport systems",
+   "year": 2023,
+   "venue": "Transportmetrica A Transport Science",
+   "cited_by": 33,
+   "authors": [
+    "Bing Liu",
+    "Yuxiong Ji",
+    "Oded Cats"
+   ],
+   "abstract": "Public transport (PT) agencies are increasingly keen on integrating ride-hailing (RH) services with PT to improve overall mobility. Understanding the traffic flow distribution in the integrated system is vital for the policy decision-making and services design of such a system. We propose a stochastic user equilibrium (SUE) model for multimodal transport systems consisting of private car, PT and RH. The travel costs in the SUE model are investigated using a multimodal graph representation to capture the relationship of different travel modes in the integrated system. We apply the proposed model to a toy case and a real-world case. A RH subsidy strategy is compared with the benchmark to demonstrate travellers' route and mode shifts in the integrated system. Our findings offer insights on subsidising RH services through the proposed model, and provide valuable knowledge on the planning and design of the integrated system.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4411103670",
+   "doi": "https://doi.org/10.1016/j.jare.2025.06.007",
+   "title": "A novel fuzzy system-based genetic algorithm for trajectory segment generation in urban global positioning system",
+   "year": 2025,
+   "venue": "Journal of Advanced Research",
+   "cited_by": 32,
+   "authors": [
+    "Xiaojuan Ran",
+    "Naret Suyaroj",
+    "Worawit Tepsan",
+    "Lei Mu",
+    "Hongjiang Ma",
+    "Xiangbing Zhou",
+    "Wu Deng"
+   ],
+   "abstract": "INTRODUCTION: The widespread adoption of Global Positioning System (GPS) technology has rendered trajectory data pivotal for urban traffic planning and travel pattern analysis. However, the traditional trajectory generation methods are constrained by manual cluster number settings, impeding both automation and optimality. OBJECTIVES: To address this issue, an enhanced Fuzzy System-based Genetic Algorithm (FGA) is proposed for automated trajectory segment generation. METHODS: Based on the angle-based partitioning and cosine-constrained segmentation strategy, the proposed method integrates a fuzzy system into the genetic algorithm to dynamically adjust crossover and mutation probabilities. This enables automatic cluster number determination and sub-trajectory generation without human intervention. Moreover, the algorithm incorporates global search capability to avoid local optima. The FGA is further combined with least squares regression and applied to real-world taxi GPS data for trajectory reconstruction. RESULTS: The experiment results demonstrate that FGA, when combine with different clustering algorithms (K-means, K-median, FCM), consistently identifies appropriate cluster numbers and produces globally optimal, smooth trajectory representations. The method improves clustering quality, trajectory continuity, and stability across multiple clustering strategies. CONCLUSION: The proposed FGA offers an effective and adaptive solution for trajectory segment generation in urban GPS system. Future work will explore enhancing its scalability, robustness to noise, and rule generalization across diverse datasets.",
+   "pull": "recent"
+  }
+ ]
+}

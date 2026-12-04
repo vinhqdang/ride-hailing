@@ -1,0 +1,1135 @@
+{
+ "theme": "safety_trust",
+ "query": "(\"ride-hailing\" OR \"ride-sourcing\" OR Uber OR Didi) AND (safety OR crime OR trust OR accidents OR crashes)",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W2517839752",
+   "doi": "https://doi.org/10.1146/annurev-economics-080315-015325",
+   "title": "Reputation and Feedback Systems in Online Platform Markets",
+   "year": 2016,
+   "venue": "Annual Review of Economics",
+   "cited_by": 685,
+   "authors": [
+    "Steven Tadelis"
+   ],
+   "abstract": "Online marketplaces have become ubiquitous, as sites such as eBay, Taobao, Uber, and Airbnb are frequented by billions of users. The success of these marketplaces is attributed to not only the ease in which buyers can find sellers, but also the trust that these marketplaces help facilitate through reputation and feedback systems. I begin by briefly describing the basic ideas surrounding the role of reputation in facilitating trust and trade, and offer an overview of how feedback and reputation systems work in online marketplaces. I then describe the literature that explores the effects of reputation and feedback systems on online marketplaces and highlight some of the problems of bias in feedback and reputation systems as they appear today. I discuss ways to address these problems to improve the practical design of online marketplaces and suggest some directions for future research.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2987370842",
+   "doi": "https://doi.org/10.1007/s11116-019-10070-2",
+   "title": "Ride-hailing, travel behaviour and sustainable mobility: an international review",
+   "year": 2019,
+   "venue": "Transportation",
+   "cited_by": 600,
+   "authors": [
+    "Alejandro Tirachini"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3122139284",
+   "doi": null,
+   "title": "Uber, TaskRabbit and co: platforms as employers? Rethinking the legal analysis of crowdwork",
+   "year": 2016,
+   "venue": "Oxford University Research Archive (ORA) (University of Oxford)",
+   "cited_by": 479,
+   "authors": [
+    "Jeremias Adams‐Prassl",
+    "Martin E. Risak"
+   ],
+   "abstract": "One of the key assumptions underpinning the rise of ‘crowdsourced work’ – from transport apps including Uber to online platforms such as Amazon’s Mechanical Turk – is the assertion put forward by most platforms that crowdworkers are self-employed, independent contractors. As a result, individuals might find themselves without recourse to worker-protective norms, from minimum wage and working time law to health and safety regulations and unfair dismissal protection. But is this account accurate? In this paper, we hope to challenge prevailing assumptions, arguing that in certain scenarios crowdworkers can, and should, be classified as workers within the scope of domestic employment law. The approach proposed, however, is an initially counterintuitive one: we advocate the adoption of a functional concept of the employer as a regulatory solution to crowdwork employment, with platforms, crowdworkers, and service users each shouldering their appropriate share of employer responsibilities",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3122518694",
+   "doi": "https://doi.org/10.2139/ssrn.2929643",
+   "title": "The Taking Economy: Uber, Information, and Power",
+   "year": 2017,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 467,
+   "authors": [
+    "Ryan Calo",
+    "Alex Rosenblat"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2803753421",
+   "doi": "https://doi.org/10.1177/1461444818773727",
+   "title": "Trusted strangers: Carework platforms’ cultural entrepreneurship in the on-demand economy",
+   "year": 2018,
+   "venue": "New Media & Society",
+   "cited_by": 456,
+   "authors": [
+    "Julia Ticona",
+    "Alexandra Mateescu"
+   ],
+   "abstract": "On-demand labor platforms offer many in-person services, from ride-hailing to childcare. However, scholars have focused on ride-hailing, leading to a model of “Uberization” that entails the informalization of work. We argue that online carework platforms that match nannies and babysitters to families show the limits of this narrative. Based on a discourse analysis of carework platforms and interviews with workers using them, we illustrate that these platforms seek to formalize employment relationships through technologies that increase visibility. We argue that carework platforms are “cultural entrepreneurs” that create and maintain cultural distinctions between populations of workers, and institutionalize those distinctions into platform features. Ultimately, the visibility created by platforms does not realize the formalization of employment relationships, but does serve the interests of platform companies and clients and exacerbate existing inequalities for workers. As one of the first analyses of carework platforms, this study also points to gendered bias in the scholarly literature about the on-demand economy.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3122709765",
+   "doi": "https://doi.org/10.2139/ssrn.2658603",
+   "title": "Efficiencies and Regulatory Shortcuts: How Should We Regulate Companies like Airbnb and Uber?",
+   "year": 2015,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 431,
+   "authors": [
+    "Benjamin G. Edelman",
+    "Damien Géradin"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3122871745",
+   "doi": "https://doi.org/10.1093/restud/rdaa081",
+   "title": "The Gender Earnings Gap in the Gig Economy: Evidence from over a Million Rideshare Drivers",
+   "year": 2020,
+   "venue": "The Review of Economic Studies",
+   "cited_by": 410,
+   "authors": [
+    "Cody Cook",
+    "Rebecca Diamond",
+    "Jonathan V Hall",
+    "John A. List",
+    "Paul Oyer"
+   ],
+   "abstract": "The growth of the “gig” economy generates worker flexibility that, some have speculated, will favour women. We explore this by examining labour supply choices and earnings among more than a million rideshare drivers on Uber in the U.S. We document a roughly 7% gender earnings gap amongst drivers. We show that this gap can be entirely attributed to three factors: experience on the platform (learning-by-doing), preferences and constraints over where to work (driven largely by where drivers live and, to a lesser extent, safety), and preferences for driving speed. We do not find that men and women are differentially affected by a taste for specific hours, a return to within-week work intensity, or customer discrimination. Our results suggest that, in a “gig” economy setting with no gender discrimination and highly flexible labour markets, women’s relatively high opportunity cost of non-paid-work time and gender-based differences in preferences and constraints can sustain a gender pay gap.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2787919713",
+   "doi": "https://doi.org/10.1108/intr-01-2017-0037",
+   "title": "Why people participate in the sharing economy: an empirical investigation of Uber",
+   "year": 2018,
+   "venue": "Internet Research",
+   "cited_by": 403,
+   "authors": [
+    "Zach W. Y. Lee",
+    "Tommy K. H. Chan",
+    "Makam S. Balaji",
+    "Alain Yee‐Loong Chong"
+   ],
+   "abstract": "Purpose The purpose of this paper is to examine the effects of inhibiting, motivating, and technological factors on users’ intention to participate in the sharing economy. Design/methodology/approach A self-reported online survey was conducted among Uber users in Hong Kong. A total of 295 valid responses were collected. The research model was empirically tested using the structural equation modeling technique. Findings The results suggested that perceived risks, perceived benefits, trust in the platform, and perceived platform qualities were significant predictors of users’ intention to participate in Uber. Research limitations/implications This study bridged the research gaps in the sharing economy literature by examining the effects of perceived risks, perceived benefits, and trust in the platform on users’ intention to participate in the sharing economy. Moreover, this study enriched the extended valence framework by incorporating perceived platform qualities into the research model, responding to the calls for the inclusion of technological variables in information systems research. Practical implications The findings provided practitioners with insights into enhancing users’ intention to participate in the sharing economy. Originality/value This study presented one of the first attempts to systematically examine the effects of inhibiting, motivating, and technological factors on users’ intention to participate in the sharing economy.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4200352859",
+   "doi": "https://doi.org/10.3390/jtaer17010005",
+   "title": "What Makes GO-JEK Go in Indonesia? The Influences of Social Media Marketing Activities on Purchase Intention",
+   "year": 2021,
+   "venue": "Journal of theoretical and applied electronic commerce research",
+   "cited_by": 344,
+   "authors": [
+    "Massoud Moslehpour",
+    "Taufiq Ismail",
+    "Bey Ignatius Purba",
+    "Wing‐Keung Wong"
+   ],
+   "abstract": "This research examines the relationship between social media marketing activities and purchase intention mediated by trust and brand image to confirm the constructs with practical applicability, specifically in a growing online ride-hailing service company. This study employs a quantitative approach with a causal research design to test the proposed hypotheses to identify interrelationships between each pair of constructs. Data collection was performed through a survey of 350 respondents via an online questionnaire as the primary data source distributed to social media users in Indonesia who had experienced using GO-JEK services. In addition, EFA, CFA, SEM, and bootstrapping methods were run to analyze these research data. Social media marketing, trust, and brand image affect consumers’ purchase intention significantly. Among the five dimensions of social media marketing, the findings show that two dimensions—namely, entertainment and word of mouth, bring the most significant direct effect on purchase intention. Trust and brand image mediate the relationship between social media marketing and purchase intention. This study suggests practical directions for organizations. First, it reveals the social media dimensions that directly encourage purchase intention among consumers. Second, it explains that trust and brand image can amplify each variable’s influence on the purchase intention among consumers. GO-JEK is an example of the online ride-hailing industry that causes the generalizability issue in different business contexts. Based on our findings, there are some practical directions for GO-JEK. First, it reveals the social media marketing dimensions that directly encourage purchase intention among consumers to use GO-JEK. Second, it explains that trust and brand image can amplify the influence of each variable on consumers’ purchase intention. Very few studies investigated social media marketing’s role in a GO-JEK business model in the Indonesian context. This research delivers in-depth insights into the significant factors that affect Indonesian consumers to decide which product they intend to buy through the influence of social media activities.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2989661412",
+   "doi": "https://doi.org/10.1016/j.techfore.2019.119786",
+   "title": "Consumers’ value co-creation in sharing economy: The role of social support, consumers’ ethical perceptions and relationship quality",
+   "year": 2019,
+   "venue": "Technological Forecasting and Social Change",
+   "cited_by": 344,
+   "authors": [
+    "Waqar Nadeem",
+    "Mari Juntunen",
+    "Farid Shirazi",
+    "Nick Hajli"
+   ],
+   "abstract": "The ancient phenomenon of ‘sharing’ has become mainstream, and transformed the traditional consumer behavior due to proliferation of online sharing economy platforms. Millions of people participate in popular sharing economy platforms (SEPs) such as Airbnb and Uber. Although sharing economy research has gained interest, yet a holistic model that explains the formation of consumer value co-creation intentions on such platforms remains absent. The purpose of this study is to develop a model of the antecedents of consumers value co-creation intentions at SEPs and evaluate it empirically. Building on social support theory, relationship quality theory, value co-creation and marketing ethics literature, we propose a theoretical model that explains the formation of consumers’ value co-creation intentions. Empirical data was collected from n = 342 Generation Y consumers and analyzed using structural equation modeling (SEM). The results reveal that social support influences ethical perceptions, which further influences value co-creation. Ethical perceptions also influence consumers' trust, satisfaction and commitment with the SEP. However, trust and commitment do not influence value co-creation intentions. Our study contributes to the literature on sharing economy by providing a holistic model of the antecedents of consumers’ value co-creation intentions. We also offer important insights for SEP managers.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2980125770",
+   "doi": "https://doi.org/10.3390/su11205591",
+   "title": "Pedestrians and E-Scooters: An Initial Look at E-Scooter Parking and Perceptions by Riders and Non-Riders",
+   "year": 2019,
+   "venue": "Sustainability",
+   "cited_by": 342,
+   "authors": [
+    "Owain James",
+    "John M. Swiderski",
+    "John Hicks",
+    "Denis Teoman",
+    "Ralph Buehler"
+   ],
+   "abstract": "Since 2018, pedestrians in many U.S. cities have been sharing sidewalk space with dockless shared e-scooters. The introduction of e-scooters has received pushback from pedestrians. Complaints reported in the media include e-scooters blocking walkways and sidewalks when parked illegally as well as safety concerns from pedestrians who do not feel safe around moving e-scooters. However, little is known beyond a few initial studies on e-scooter parking and anecdotes about pedestrian perceptions of e-scooter safety. Our case study from Rosslyn, Virginia, helps shed light on these two issues. First, we conducted a survey of 181 e-scooter riders and non-riders asking about their perceived safety around riders of e-scooters and experiences of sidewalks blocked by e-scooters. We found highly divergent responses about safety and sidewalk blocking perceptions from riders and non-riders. Second, we conducted an observational study of 606 parked e-scooters along three mixed-use corridors in Rosslyn to investigate the relationship between the built environment and e-scooter parking. We found that 16% of 606 observed e-scooters were not parked properly and 6% (36 e-scooters) were blocking pedestrian right-of-way. Moreover, our survey showed that e-scooter trips in Rosslyn replaced trips otherwise taken by Uber, Lyft, or a taxi (39%), foot (33%), bicycle (12%), bus (7%), or car (7%).",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1938174871",
+   "doi": "https://doi.org/10.24926/15529541.3715",
+   "title": "Does Sharing Mean Caring? Regulating Innovation in the Sharing Economy",
+   "year": 2015,
+   "venue": "Minnesota journal of law science & technology",
+   "cited_by": 308,
+   "authors": [
+    "Sofia Ranchordás"
+   ],
+   "abstract": "Sharing economy practices have become increasingly popular in recent years. From swapping systems to network transportation to private kitchens, sharing with strangers appears to be the new urban trend. Although Uber, Airbnb, and other online platforms have democratized access to a number of services and facilities, concerns have been raised as to public safety, health, and limited liability of these sharing economy practices. In addition, these innovative activities have been contested by professionals offering similar services who claim that the sharing economy is opening the door to unfair competition. Regulators are at a crossroads: on the one hand, innovation in the sharing economy should not be stifled by excessive and outdated regulation; on the other hand, there is a real need to protect the users of these services from fraud, liability, and unskilled service providers. This dilemma is far more complex than it seems, since regulators are confronted here with an array of challenging questions. First, can these sharing economy practices be qualified as \"innovations\" worth protecting and encouraging? Second, should the regulation of these practices serve the same goals as the existing rules for equivalent commercial services? Third, how can regulation keep",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3017338266",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102638",
+   "title": "Mobility-on-demand: An empirical study of internet-based ride-hailing adoption factors, travel characteristics and mode substitution effects",
+   "year": 2020,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 289,
+   "authors": [
+    "Ransford A. Acheampong",
+    "Alhassan Siiba",
+    "Dennis Kwadwo Okyere",
+    "Justice Prosper Tuffour"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2924096405",
+   "doi": "https://doi.org/10.1016/j.trc.2018.12.016",
+   "title": "What drives the use of ridehailing in California? Ordered probit models of the usage frequency of Uber and Lyft",
+   "year": 2019,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 266,
+   "authors": [
+    "Farzad Alemi",
+    "Giovanni Circella",
+    "Patricia Lyon Mokhtarian",
+    "Susan Handy"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2979251853",
+   "doi": null,
+   "title": "Urban Air Mobility (UAM) Market Study",
+   "year": 2018,
+   "venue": "NASA STI Repository (National Aeronautics and Space Administration)",
+   "cited_by": 263,
+   "authors": [
+    "Rohit Goyal",
+    "Colleen Reiche",
+    "Chris Fernando",
+    "J.D. Jacquie Serrao",
+    "Shawn C. Kimmel",
+    "Adam P. Cohen",
+    "Susan Shaheen"
+   ],
+   "abstract": "The Booz Allen Team explored market size and potential barriers to Urban Air Mobility (UAM) by focusing on three potential markets Airport Shuttle, Air Taxi, and Air Ambulance. We found that the Airport Shuttle and Air Taxi markets are viable, with a significant total available market value in the U.S. of $500 billion, for a fully unconstrained scenario. In this unconstrained best-case scenario, passengers would have the ability to access and fly a UAM at any time, from any location to any destination, without being hindered by constraints such as weather, infrastructure, or traffic volume. Significant legal and regulatory, weather, certification, public perception, and infrastructure constraints exist, which reduce the market potential for these applications to only about 0.5% of the total available market, or $2.5 billion, in the near term. However, we determined that these constraints can be addressed through ongoing intra-governmental partnerships, government and industry collaboration, strong industry commitment, and existing legal and regulatory enablers. We found that the Air Ambulance market is not a viable market if served by electric vertical takeoff and landing (eVTOL) vehicles due to technology constraints but may potentially be viable if a hybrid VTOL aircraft are utilized. The barriers and challenges we characterized in this study can be stratified according to their applicability or potential mitigation through technology as well as market maturity (Figure 1). In the near term, high cost of service will be a key economic challenge. We found potential for significant reduction in service cost through increased vehicle and component efficiency, and automation in a more mature market scenario. Weather conditions also pose a challenge to the UAM market, though there is potential for mitigation of some of these impacts through technology such as sensors enabling operations in low visibility. However, even in a mature market with advanced technology, disruptions are still likely to occur due to weather events such as thunderstorms and strong winds. High density operations will likely stress the current Air Traffic Management (ATM) system in the near term, but technology and new initiatives such as the Air Traffic Management -eXploration project (ATM-X) will enable safe and efficient integration of UAM into the National Airspace System (NAS). Current battery technology creates a barrier in the near term, especially for the Air Ambulance market, as ",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2622529865",
+   "doi": "https://doi.org/10.1016/j.trpro.2017.05.281",
+   "title": "Towards an Understanding of the Travel Behavior Impact of Autonomous Vehicles",
+   "year": 2017,
+   "venue": "Transportation research procedia",
+   "cited_by": 257,
+   "authors": [
+    "Johanna P. Zmud",
+    "Ipek N. Sener"
+   ],
+   "abstract": "This study gathered empirical evidence on adoption patterns of self-driving vehicles, people's likely use of them, and how that might influence amount of travel, mode choice, auto ownership, and other travel behaviour decisions. Because self-driving vehicles are not yet on the market, a car technology acceptance model was applied to understand adoption and use. Researchers implemented a two-stage data collection effort. An online survey was conducted with 556 residents of metropolitan Austin to determine intent to use. Based on results, four “intent to use” categories were determined: (1) extremely unlikely = Rejecters (18%); (2) somewhat unlikely = Conservatives (32%); (3) somewhat likely = Pragmatists (36%); (4) extremely likely = Enthusiasts (14%). Individuals with a higher level of intent to use have any physical conditions that prohibit them from driving; use technology – smartphone, text messaging, Facebook, transportation apps – and are not concerned with data privacy about using online technology; think using self-driving vehicles would be fun, decrease accident risk, and easy to become skilful at using; and believe people whose opinions are valued would like using them. Among those who indicated intent to use, qualitative interviews were conducted to ascertain the impact on their travel behaviour. Most respondents would rather own self-driving vehicles (59%) than just use one (41%), like a Car2Go or Uber taxi. Additionally, respondents reported that using one would have no change on where people would choose to live in Austin (80%), no change to their annual VMT (66%), and no change to the number of vehicles owned (61%).",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2935739837",
+   "doi": "https://doi.org/10.1016/j.trd.2019.02.012",
+   "title": "The roles of users in electric, shared and automated mobility transitions",
+   "year": 2019,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 241,
+   "authors": [
+    "Jonn Axsen",
+    "Benjamin Kenneth Sovacool"
+   ],
+   "abstract": "This paper synthesizes insights from 19 peer-reviewed articles published in this Special Issue on the roles of users in electric, shared and automated mobility. While many researchers and stakeholders remain inspired by the potential low costs and societal benefits of these innovations, less is known about the real-world potential for uptake and usage. To better understand the likelihood and impacts of widespread uptake, we explore the perceptions of actual and potential users, including drivers, passengers, owners, and members, as well as other stakeholders such as pedestrians, planners, and policymakers. The Special Issue examines a range of cases, including plug-in electric vehicles, car-share and bike-share programs, ride-hailing and automated vehicles. For each innovation, we organize insights on user perceptions of benefits and drawbacks into four categories. Much of the research to date focuses on the first category, private-functional perceptions, mainly total cost of ownership (e.g., $/km), time use and comfort. Our synthesis however spans to the three other categories for each innovation: private-symbolic perceptions include the potential for social signaling and communicating identity; societal-functional perceptions include GHG emissions, public safety and noise; and societal-symbolic perceptions include inspiring pro-societal behavior in others, and the potential to combat or reinforce the status quo system of “automobility”. Further, our synthesis demonstrates how different theories and methods can be more or less equipped to “see” different perception categories. We also summarize findings regarding the characteristics of early users, as well as practical insights for strategies and policies seeking societally-beneficial outcomes from mass deployment of these innovations.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3046320181",
+   "doi": "https://doi.org/10.1080/10439463.2020.1803315",
+   "title": "The ‘uberization of policing’? How police negotiate and operationalise predictive policing technology",
+   "year": 2020,
+   "venue": "Policing & Society",
+   "cited_by": 224,
+   "authors": [
+    "Ajay Sandhu",
+    "Pete Fussey"
+   ],
+   "abstract": "Predictive policing generally refers to police work that utilises strategies, algorithmic technologies, and big data to generate near-future predictions about the people and places deemed likely to be involved in or experience crime. Claimed benefits of predictive policing centre on the technology’s ability to enable pre-emptive police work by automating police decisions. The goal is that officers will rely on computer software and smartphone applications to instruct them about where and who to police just as Uber drivers rely on similar technologies to instruct them about where to pick up passengers. Unfortunately, little is known about the experiences of the in-field users of predictive technologies. This article helps fill this gap by addressing the under researched area of how police officers engage with predictive technologies. As such, data is presented that outlines the findings of a qualitative study with UK police organisations involved in designing and trialing predictive policing software. Research findings show that many police officers have a detailed awareness of the limitations of predictive technologies, specifically those brought about by errors and biases in input data. This awareness has led many officers to develop a sceptical attitude towards predictive technologies and, in a few cases, these officers have expressed a reluctance to use predictive technologies. Based on these findings, this paper argues that claims about predictive software’s ability to neutralise the subjectivity of police work overlooks the ongoing struggles of the police officer to assert their agency and mediate the extent to which predictions will be trusted and utilised.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W848657322",
+   "doi": "https://doi.org/10.2139/ssrn.2608017",
+   "title": "The Social Costs of Uber",
+   "year": 2015,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 197,
+   "authors": [
+    "Brishen Rogers"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3009789165",
+   "doi": "https://doi.org/10.1002/soej.12255",
+   "title": "Ride‐Sharing, Fatal Crashes, and Crime",
+   "year": 2018,
+   "venue": "Southern Economic Journal",
+   "cited_by": 184,
+   "authors": [
+    "Angela K. Dills",
+    "Sean Eric Mulholland"
+   ],
+   "abstract": "The advent of smart‐phone based, ride‐sharing applications has revolutionized the vehicle for hire market. Advocates point to the ease of use, lower prices, and shorter wait times compared to hailing a taxi or prearranging limousine service. Others argue that proper government oversight is necessary to protect ride‐share passengers from driver error or vehicle parts failures and violence from unlicensed strangers. Using U.S. county‐level data from 2007 through 2015, we investigate whether the introduction of the ride‐sharing service Uber is associated with changes in fatal vehicle crashes and crime. We find that Uber's entry lowers the rate of DUIs and fatal accidents. For some specifications, we also find declines in arrests for assault and disorderly conduct. Conversely, we observe an increase in vehicle thefts.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3142061170",
+   "doi": "https://doi.org/10.1146/annurev-soc-082620-031411",
+   "title": "The Sharing Economy: Rhetoric and Reality",
+   "year": 2021,
+   "venue": "Annual Review of Sociology",
+   "cited_by": 183,
+   "authors": [
+    "Juliet B. Schor",
+    "Steven P. Vallas"
+   ],
+   "abstract": "The sharing economy is transforming economies around the world, entering markets for lodging, ride hailing, home services, and other sectors that previously lacked robust person-to-person alternatives. Its expansion has been contentious and its meanings polysemic. It launched with a utopian discourse promising economic, social, and environmental benefits, which critics have questioned. In this review, we discuss its origins and intellectual foundations, internal tensions, and appeal for users. We then turn to impacts, focusing on efforts to generate user trust through digital means, tendency to reconfigure and exacerbate class and racial inequalities, and failure to reduce carbon footprints. Though the transformative potential of the sharing economy has been limited by commercialization and more recently by the pandemic, its kernel insight—that digital technology can support logics of reciprocity—retains its relevance even now.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2954517365",
+   "doi": "https://doi.org/10.1007/s11116-019-10029-3",
+   "title": "Modelling the determinants of car-sharing adoption intentions among young adults: the role of attitude, perceived benefits, travel expectations and socio-demographic factors",
+   "year": 2019,
+   "venue": "Transportation",
+   "cited_by": 176,
+   "authors": [
+    "Ransford A. Acheampong",
+    "Alhassan Siiba"
+   ],
+   "abstract": "Major cities in developing countries are increasingly becoming motorized. Thus, effective solutions to address the negative impacts that come with rising car-ownership are needed as part of an overall travel demand management strategy. In developed and emerging economies, shared-mobility in the form of car-sharing is becoming popular as potentially low-cost and environmentally sustainable alternative to car-ownership. Yet, our understanding of car-sharing adoption and diffusion factors in developing countries is limited. In this study, we fill this gap by examining car-sharing adoption intentions among young adults aged between 18 and 35 years in Ghana, Sub-Saharan Africa. Using structural equation modelling, we model car-sharing adoption intentions based on a framework that integrates individuals’ perception of the benefits of car-sharing, attitudes towards the environment and technology, trust of stewardship in car-sharing, perception of innovativeness of car-sharing, travel expectations and socio-demographic factors. We found that pro-technology and pro-environmental attitudes correlate positively with perceived benefits of car-sharing. Perceived benefits of car-sharing, in turn, has the largest predictive effect on intentions to car-share. Other factors, including individuals’ previous experience using Uber on-demand taxi services, gender, education, driver’s licensure and expectation of comfortable and fast travel options, all predict car-sharing adoption intentions. While there exists an interest in both station-based and free-floating car-sharing services, more of the would-be users favour the latter than the former. Also, majority of the potential adopters (62%) would join a car-sharing service within the first 1 year of its introduction. An important finding is that dissatisfaction with existing public transit services underpins car-sharing intentions, implying that relying on car-sharing alone to meet travel needs, without a holistic strategy of providing quality and affordable public transit services, could lead to unsustainable outcomes.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2911680003",
+   "doi": "https://doi.org/10.1108/ijchm-11-2017-0731",
+   "title": "Determinants of consumers’ participation in the sharing economy: A social exchange perspective within an emerging economy context",
+   "year": 2019,
+   "venue": "International Journal of Contemporary Hospitality Management",
+   "cited_by": 170,
+   "authors": [
+    "Henry Boateng",
+    "John Paul Kosiba",
+    "Abednego Feehi Okoe"
+   ],
+   "abstract": "Purpose Consumers’ intentions to participate in the sharing economy have received much attention from researchers in recent times. However, little attention has been paid to consumers’ actual participation in the sharing economy. The purpose of this paper is to examine the factors that drive customers in Ghana to use Uber. Design/methodology/approach The authors used surveys as the research design. There were 500 participants who were users of Uber. Data were collected through self-administered questionnaires. Findings The findings of this study show that trust, customer return on investment and search convenience are the key factors that contribute to riders’ usage of Uber service. Furthermore, this study shows that consumers’ need for prestige and social connection do not play a significant role in consumers’ (riders’) usage of Uber services. Originality/value Studies investigating consumers’ participation in the sharing economy from an emerging economy context using the social exchange theory is limited. This study identifies elements of the economic and socio-emotional dimensions of the social exchange theory and the strength of their impact on people’s participation in the sharing economy.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2953938867",
+   "doi": "https://doi.org/10.1016/j.ssci.2019.06.008",
+   "title": "Models and methods for collision analysis: A comparison study based on the Uber collision with a pedestrian",
+   "year": 2019,
+   "venue": "Safety Science",
+   "cited_by": 168,
+   "authors": [
+    "Neville A. Stanton",
+    "Paul M. Salmon",
+    "Guy H. Walker",
+    "Maggie Stanton"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3009316689",
+   "doi": "https://doi.org/10.1016/j.trip.2020.100099",
+   "title": "Impeding access: The frequency and characteristics of improper scooter, bike, and car parking",
+   "year": 2020,
+   "venue": "Transportation Research Interdisciplinary Perspectives",
+   "cited_by": 155,
+   "authors": [
+    "Anne Brown",
+    "Nicholas J. Klein",
+    "Calvin G. Thigpen",
+    "Nicholas Williams"
+   ],
+   "abstract": "Many cities are grappling with how to regulate new shared mobility modes, including dockless e-scooters and bikes (i.e., “micromobility”). Transportation planners in these cities are particularly concerned about micromobility parking regulations, which have implications for the safety and mobility of riders and the general public. In this research, we investigate the parking practices as well as the frequency and types of parking violations of three types of vehicles operating on city sidewalks and streets: e-scooters, bikes, and motor vehicles. We collected original data on 3666 e-scooters, bikes, motor vehicles, and sidewalk objects in Austin, TX, Portland, OR, San Francisco, CA, Santa Monica, CA, and Washington, DC, to examine micromobility and motor vehicle parking practices. We find that motor vehicles impede access far more (24.7%) than bikes (0.3%) and e-scooters (1.7%). Ride-hail and food delivery drivers disproportionately impede access. Motor vehicles often impeded other travelers' access when dropping off or picking up people or food while double parking, parking in “No Parking” areas, or blocking driveways. Our findings suggest that micromobility companies are just one of several technology-enabled transportation services that should motivate cities to rethink parking policies.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2980211489",
+   "doi": "https://doi.org/10.1007/s11116-019-10058-y",
+   "title": "Effects of perceived safety, involvement and perceived service quality on loyalty intention among ride-sourcing passengers",
+   "year": 2019,
+   "venue": "Transportation",
+   "cited_by": 155,
+   "authors": [
+    "Diep Ngoc Su",
+    "Duy Quy Nguyen-Phuoc",
+    "Lester W. Johnson"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3039508205",
+   "doi": "https://doi.org/10.1007/s11116-020-10127-7",
+   "title": "The sharing economy and the job market: the case of ride-hailing drivers in Chile",
+   "year": 2020,
+   "venue": "Transportation",
+   "cited_by": 135,
+   "authors": [
+    "Andrés Fielbaum",
+    "Alejandro Tirachini"
+   ],
+   "abstract": "Ride-hailing (ridesourcing) companies such as Uber, Lyft, and Didi Chuxing have been a disruptive force in the urban mobility landscape around the world during the past decade. In this paper, we analyse the working conditions, earnings, and job satisfaction of ride-hailing drivers. We begin by discussing the regulatory, labour, financial, and urban mobility effects of ride-hailing companies. Then, we present the results of a self-administered survey to ride-hailing drivers in Chile, which is complemented with the use of online tools for the estimation of driving earnings. Our findings show that the flexibility to choose work times is the most appreciated attribute of this job, even though most drivers follow a somewhat fixed routine each week. By contrast, the level of transparency with which ride-hailing apps determine driver pay is the attribute with the lowest satisfaction score. A large number of respondents drive for long daily and weekly periods, which is a health and safety hazard. Current drivers are not concerned about the future deployment of driverless vehicles for on-demand mobility services. Ordered probit models for job satisfaction show that ride-hailing was better evaluated by drivers who use it as a complement to another part-time job, by those who earn more money per week, and by those who have not experienced undesirable situations while working, such as harassment or traffic crashes.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2980894388",
+   "doi": "https://doi.org/10.1016/j.trf.2019.09.021",
+   "title": "Risk perception and intention to discontinue use of ride-hailing services in China: Taking the example of DiDi Chuxing",
+   "year": 2019,
+   "venue": "Transportation Research Part F Traffic Psychology and Behaviour",
+   "cited_by": 135,
+   "authors": [
+    "Liang Ma",
+    "Xin Zhang",
+    "Xiaoyan Ding",
+    "Gaoshan Wang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2948430636",
+   "doi": "https://doi.org/10.1007/s11116-019-10019-5",
+   "title": "To compete or not compete: exploring the relationships between motorcycle-based ride-sourcing, motorcycle taxis, and public transport in the Jakarta metropolitan area",
+   "year": 2019,
+   "venue": "Transportation",
+   "cited_by": 130,
+   "authors": [
+    "Muhammad Zudhy Irawan",
+    "Prawira Fajarindra Belgiawan",
+    "Ari K.M. Tarigan",
+    "Fajar Wijanarko"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3211605306",
+   "doi": "https://doi.org/10.1108/itp-07-2021-0572",
+   "title": "Digital platforms: customer satisfaction, eWOM and the moderating role of perceived technological innovativeness",
+   "year": 2021,
+   "venue": "Information Technology and People",
+   "cited_by": 128,
+   "authors": [
+    "J. Ruiz-Alba",
+    "Mohamad Abou-Foul",
+    "Alireza Nazarian",
+    "Pantea Foroudi"
+   ],
+   "abstract": "Purpose The paper aims to investigate how customer satisfaction can be achieved in the context of digital platform services, its influence on electronic word of mouth (eWOM) and how such relationships can be moderated by perceived technological innovativeness (PTI). Design/methodology/approach The research framework was developed and empirically tested using an online survey and analysed using structural equation modelling (SEM). Data were gathered from 501 Uber customers in London, UK. Findings The study recognises and confirms that trust and cost saving enhanced customer satisfaction in Uber mobility services, which has a positive impact on eWOM. There are other findings regarding users who share rides vs those who do not share. Furthermore, it has been found that PTI moderates the relationship between customer satisfaction and eWOM. Originality/value The research draws on collaborative consumption literature and contributes to the antecedents of customer satisfaction in digital economy literature: trust, environmental impact, cost saving and utility. The study offers an empirical validation of the role of PTI in enhancing eWOM. The paper breaks new ground for a better understanding of how PTI can moderate the influence of customer satisfaction and eWOM in digital platforms.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4387834923",
+   "doi": "https://doi.org/10.1016/j.trip.2023.100943",
+   "title": "Systematic review on the evaluation of the effects of ride-hailing services on public road transportation",
+   "year": 2023,
+   "venue": "Transportation Research Interdisciplinary Perspectives",
+   "cited_by": 110,
+   "authors": [
+    "Isaac Oyeyemi Olayode",
+    "Alessandro Gaetano Severino",
+    "Frimpong Justice Alex",
+    "Elżbieta Macioszek",
+    "Lagouge Kwanda Tartibu"
+   ],
+   "abstract": "In the last few years, there has been a rise in interest in ride-hailing as a novel form of urban transportation and mobility service. This comprehensive literature analysis evaluates how ride-hailing services affect public road transportation in terms of traffic congestion, safety and security. The evaluation is grounded in the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) methodology, which includes a thorough search for pertinent studies, careful article screening and selection, data extraction, and quality assessment. This systematic literature review analyses and summarises data from 160 studies examining how ride-hailing services affected public road transportation. The literature review results indicated that ride-hailing services affect public road transportation positively and negatively, depending on various variables such as the regulatory environment, user behaviour, and service accessibility. The positives include greater environmental sustainability, lessening traffic congestion, and increased accessibility and comfort for riders. Nevertheless, the negatives comprise heightened competition among public transportation companies, decreased funding for public transit agencies, and perhaps even unfavourable consequences on ride-hailing drivers' working conditions. Based on the results of our literature review, we can conclude that there is a need for additional research to investigate the intricate relationships between ride-hailing services and public road transportation, as well as to develop suitable policy measures to minimise unfavourable effects and maximise the potential benefits of these ride-hailing services.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403978380",
+   "doi": "https://doi.org/10.1080/15389588.2024.2380786",
+   "title": "Comparison of Waymo rider-only crash data to human benchmarks at 7.1 million miles",
+   "year": 2024,
+   "venue": "Traffic Injury Prevention",
+   "cited_by": 109,
+   "authors": [
+    "Kristofer D. Kusano",
+    "John M. Scanlon",
+    "Yin-Hsiu Chen",
+    "Timothy L. McMurry",
+    "Ruoshu Chen",
+    "Tilia Gode",
+    "Trent Victor"
+   ],
+   "abstract": "OBJECTIVES: This article examines the safety performance of the Waymo Driver, an SAE level 4 automated driving system (ADS) used in a rider-only (RO) ride-hailing application without a human driver, either in the vehicle or remotely. METHODS: ADS crash data were derived from NHTSA's Standing General Order (SGO) reporting over 7.14 million RO miles through the end of October 2023 in Phoenix, Arizona, San Francisco, California, and Los Angeles, California, and compared to human benchmarks from the literature. RESULTS: When considering all locations together, the any injury reported crashed vehicle rate was 0.6 incidents per million miles (IPMM) for the ADS vs. 2.80 IPMM for the human benchmark, an 80% reduction or a human crash rate that is 5 times higher than the ADS rate. Police-reported crashed vehicle rates for all locations together were 2.1 IPMM for the ADS vs. 4.68 IPMM for the human benchmark, a 55% reduction or a human crash rate that was 2.2 times higher than the ADS rate. Police-reported crashed vehicle rate reductions for the ADS were statistically significant when compared in San Francisco and Phoenix, as well as combined across all locations and the any-injury-reported reductions were statistically significant in San Francisco and in all locations. The any property damage or injury comparison had statistically significant decreases in 3 comparisons but also nonsignificant results in 3 other benchmarks. When excluding ADS crashes with a delta-V less than 1 mph (a measure of sensitivity to lower reporting threshold), about half of the ADS collisions were excluded, resulting in comparisons that showed a large statistically significant reduction in all comparisons except for one comparison from San Francisco. CONCLUSIONS: The statistically significant reductions in police-reported and any injury reported crash rates indicate a promising positive safety impact of ADS. The direction and significance of comparisons in the any property damage or injury outcome group are inconclusive due to difficulties in estimating a matching human benchmark. More research is needed on defining any property damage or injury benchmarks with clear lower reporting thresholds to reduce the systematic uncertainty in the benchmark rates. Together, these crash rate results contribute to the continuous growth in confidence, together with other methodologies, in a safety case approach.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4396214333",
+   "doi": "https://doi.org/10.1109/access.2024.3394869",
+   "title": "A Comprehensive Review on Deep Learning-Based Motion Planning and End-to-End Learning for Self-Driving Vehicle",
+   "year": 2024,
+   "venue": "IEEE Access",
+   "cited_by": 69,
+   "authors": [
+    "Manikandan Ganesan",
+    "Sivanathan Kandhasamy",
+    "C. Bharatiraja",
+    "Lucian Mihet‐Popa"
+   ],
+   "abstract": "Self-Driving Vehicles (SDVs) are increasingly popular, with companies like Google, Uber, and Tesla investing significantly in self-driving technology. These vehicles could transform commuting, offering safer, and efficient transport. A key SDV aspect is motion planning, generating secure, and efficient routes. This ensures safe navigation and prevents collisions with obstacles, pedestrians, and other vehicles. Deep Learning (DL) could aid SDV motion planning. AI tools and algorithms, like Artificial Neural Networks (ANNs), Machine Learning (ML) and DL can learn from data to create effective driving strategies, enhancing SDV adaptability to changing conditions for improved safety and efficiency. This survey gives a DL-based motion planning overview for SDVs, covering behaviour planning, trajectory planning, and End to End Learning (E2EL). It assesses various DL-based behaviour and trajectory planning methods, comparing and summarizing them. It also reviews diverse E2EL techniques including Imitation Learning (IL) and Reinforcement Learning (RL) gaining traction lately. Additionally, this review emphasizes the significance of two crucial enablers: datasets and simulation deployment frameworks for SDVs. The survey compares strategies using multiple metrics and highlights DL-based SDV implementation challenges, including simulation and real-world use cases. This article also suggests future research directions to address E2EL and DL-based motion planning limitations. The presented article is an excellent reference for scholars, engineers, and decision-makers who have an interest in DL-based SDV motion planning.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388419315",
+   "doi": "https://doi.org/10.1080/01441647.2023.2278446",
+   "title": "Driver fatigue in taxi, ride-hailing, and ridesharing services: a systematic review",
+   "year": 2023,
+   "venue": "Transport Reviews",
+   "cited_by": 69,
+   "authors": [
+    "Saeed Jaydarifard",
+    "Krishna N.S. Behara",
+    "Douglas Baker",
+    "Alexander Paz"
+   ],
+   "abstract": "Driver fatigue is a major cause of road crashes. However, there is limited knowledge regarding the potential consequences of driver fatigue in taxi (conventional and app-based), ride-hailing, and ridesharing services. Driver fatigue is likely to be significantly exacerbated in this population due to the multi-task characteristics of their jobs; thus, conducting a comprehensive study on driver fatigue in these transportation sectors is of utmost importance. This systematic review summarises the current state of knowledge about the causes and consequences of driver fatigue. We also suggested some potential control mechanisms for driver fatigue in taxi and ride-hailing services along a fatigue risk trajectory. We included studies published prior to September 2022 in three databases (Web of Science, Scopus, and PubMed) using a predefined search strategy. Eligible studies were critically appraised using the Joanna Briggs Institute (JBI) critical appraisal checklists. A total of 18 studies met our eligibility criteria as scoped from the 414 initially identified studies. Eight contributing factors to driver fatigue were revealed including long working hours, short rest breaks, limited driving experience, job demand, poor sleep, algorithmic management, traffic congestion, and additional workload. Furthermore, our review identified risk factors for driver fatigue in taxi and ride-hailing services, including road safety, work pressure and driver’s health, optimism bias, job precariousness, and lack of additional benefits. Findings to date suggest that driver fatigue in taxi and ride-hailing industries is as serious as, or more serious than, in other transportation sectors. Understanding the working conditions of these drivers is critical to establish effective policies and practices for reducing crash-related driver fatigue.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4410430116",
+   "doi": "https://doi.org/10.1080/15389588.2025.2499887",
+   "title": "Comparison of Waymo Rider-Only crash rates by crash type to human benchmarks at 56.7 million miles",
+   "year": 2025,
+   "venue": "Traffic Injury Prevention",
+   "cited_by": 68,
+   "authors": [
+    "Kristofer D. Kusano",
+    "John M. Scanlon",
+    "Yin-Hsiu Chen",
+    "Timothy L. McMurry",
+    "Tilia Gode",
+    "Trent Victor"
+   ],
+   "abstract": "OBJECTIVE: SAE Level 4 Automated Driving Systems (ADSs) are deployed on public roads, including Waymo's Rider-Only (RO) ride-hailing service (without a driver behind the steering wheel). The objective of this study was to perform a retrospective safety assessment of Waymo's RO crash rate compared to human benchmarks, including disaggregated by crash type. METHODS: Eleven crash type groups were identified from commonly relied upon crash typologies that are derived from human crash databases. Human benchmarks were developed from state vehicle miles traveled (VMT) and police-reported crash data. Benchmarks were aligned to the same vehicle types, road types, and locations as where the Waymo Driver operated. Waymo crashes were extracted from the NHTSA Standing General Order (SGO). RO mileage was provided by the company via a public website. Any-injury-reported, Airbag Deployment, and Suspected Serious Injury + crash outcomes were examined because they represented previously established, safety-relevant benchmarks where statistical testing could be performed at the current mileage. RESULTS: Data were examined over 56.7 million RO miles through the end of January 2025; resulting in a statistically significant lower crashed vehicle rate for all crashes compared to the benchmarks in Any-Injury-Reported and Airbag Deployment, and Suspected Serious Injury + crashes. Of the crash types, V2V Intersection crash events represented the largest total crash reduction, with a 96% reduction in Any-injury-reported (87-99% confidence interval) and a 91% reduction in Airbag Deployment (76-98% confidence interval) events. Cyclist, Motorcycle, Pedestrian, Secondary Crash, and Single Vehicle crashes were also statistically reduced for the Any-Injury-Reported outcome. There was no statistically significant disbenefit found in any of the 11 crash type groups. CONCLUSIONS: This study represents the first retrospective safety assessment of an RO ADS that made statistical conclusions about more serious crash outcomes (Airbag Deployment and Suspected Serious Injury+) and analyzed crash rates on a crash type basis. The crash type breakdown applied in the current analysis provides unique insight into the direction and magnitude of safety impact being achieved by a currently deployed ADS system. This work should be considered by stakeholders, regulators, and other ADS companies aiming to objectively evaluate the safety impact of ADS technology.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4363679442",
+   "doi": "https://doi.org/10.30574/wjarr.2023.18.1.0568",
+   "title": "Advancements and challenges in achieving fully autonomous self-driving vehicles",
+   "year": 2023,
+   "venue": "World Journal of Advanced Research and Reviews",
+   "cited_by": 62,
+   "authors": [
+    "Venkata Satya Rahul Kosuru",
+    "Ashwin Kavasseri Venkitaraman"
+   ],
+   "abstract": "This article presents a review and analysis of the prospects of achieving full-length autonomous driving, a concept that has long been a dream of humans. Although the automotive industry has made significant progress in many areas, creating fully automated vehicles (level 5) has remained a challenge. This paper examines some companies that are already racing to achieve this feat, such as Tesla, Google's Waymo, and Uber, and the challenges they face, such as ensuring safety and reliability while also dealing with complex and expensive technology. The article highlights the issues that must be addressed when discussing fully automated vehicles, such as legal and regulatory frameworks, public acceptance, and cybersecurity. The current generation of autonomous vehicles has not yet passed road tests, which raises questions about the feasibility of creating and being able to use fully automated vehicles in the near future. Despite the challenges, the article suggests that the high level of technological development implies that fully autonomous vehicles will become a reality someday. The author concludes that while we may not see fully autonomous driving cars on our roads soon, the progress being made in the field is promising, and we may expect to see these vehicles become a common sight on our roads in the future.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392374696",
+   "doi": "https://doi.org/10.1016/j.tranpol.2024.03.001",
+   "title": "Mobility-as-a-Service and unsustainable travel behaviour: Exploring the car ownership and public transport trip replacement side-effects of the MaaS paradigm",
+   "year": 2024,
+   "venue": "Transport Policy",
+   "cited_by": 58,
+   "authors": [
+    "Elena Alyavina",
+    "Alexandros Nikitas",
+    "Eric Tchouamou Njoya"
+   ],
+   "abstract": "Car-centred development adds significantly to the climate change threat our planet faces. Mobility-as-a-Service (MaaS) is a concept looking to generate modal shift via the digital and physical integration of alternative on-demand transport services. Recent research raises concerns, however, that contrary to the hype, MaaS may result in unsustainable travel behaviour. On the one hand, future MaaS users that are now primarily drivers may not be ready to shift away from their cars, while on the other hand people regularly using public transport may substitute some of these journeys with MaaS-enabled car-sharing, ride-sharing and ride-hailing services. Herein, we study the effects of MaaS on intentions to own a car and to substitute public transport trips with car-centric services via a UK- based quantitative survey. We use Principal Component Analysis and Ordinal Regression Modelling to see how MaaS-related perceptions referring to Added Value, Car Use Convenience and Enjoyment, Human Element Externalities, Trust in Functionality, Cost Incentives, Car Use Morality, Trust in Enabling Technology and Car Ownership Necessity affect usage intentions. Our results highlight some, typically less discussed, grey areas of MaaS and inform the design of policies, including car service disincentivitisation, responsible user benefits, MaaS rebranding and public transport investment prioritisation.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4407162580",
+   "doi": "https://doi.org/10.1016/j.trf.2025.01.031",
+   "title": "Transition toward driverless robotaxi: Role of social anxiety, perceived safety, and travel habit",
+   "year": 2025,
+   "venue": "Transportation Research Part F Traffic Psychology and Behaviour",
+   "cited_by": 49,
+   "authors": [
+    "Xinyu Yao",
+    "Jia Liu",
+    "Xueqin Wang",
+    "Yi Xiao",
+    "Guanqiu Qi"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4407644697",
+   "doi": "https://doi.org/10.47363/jeast/2024(6)e167",
+   "title": "Fault-Tolerant Event-Driven Systems- Techniques and Best Practices",
+   "year": 2024,
+   "venue": "Journal of Engineering and Applied Sciences Technology",
+   "cited_by": 49,
+   "authors": [
+    "Ashwin Chavan"
+   ],
+   "abstract": "Reliability is an important feature in modern distributed, event-driven systems to provide simple, easy-to-manage, and fault-tolerant solutions that refrain from degrading into system failures. It is becoming a widespread solution for formulating microservices, serverless, and development of different cloud-native structures. Asynchronous architectures are distinguished by their interconnectedness and geographical dispersion, making them susceptible to failures. This paper aims to analyze some essential fault-tolerant approaches and technologies with the help of real-world examples of significant tech giants such as Netflix, Uber, and GitHub to highlight the problems and solutions in this area. Techniques like redundancy and replication, idempotency, circuit breakers, retry mechanism and event sourcing are considered for their parts in system reliability. Furthermore, more sophisticated techniques such as graceful degradation, systems that heal independently, and sharding are discussed for their ability to improve availability in partial failure scenarios. The use of strategies such as monitoring and observability, as well as fallbacks, are also discussed in this regard. New directions, such as applying Artificial Intelligence in fault detection and Blockchain applications, can positively affect the systems' reliability. In this approach, case studies show how Netflix will maintain uninterrupted streaming with the help of regional redundancy, and Uber will maintain transactional consistency with the help of event sourcing and sagas. GitHub also uses graceful degradation and circuit breaker techniques to support basic functionalities during blackouts. Such considerations illustrate that fault tolerance is essential to improve competitive advantage and customer trust and enable business continuity. This paper encapsulates detailed information and practical solutions that Architects, Developers and Business Executives need to build sustainable, high-availability, fault-tolerant, event-driven systems for a complex computing environment.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4402774477",
+   "doi": "https://doi.org/10.3390/electronics13183660",
+   "title": "A Critical AI View on Autonomous Vehicle Navigation: The Growing Danger",
+   "year": 2024,
+   "venue": "Electronics",
+   "cited_by": 46,
+   "authors": [
+    "Tymoteusz I. Miller",
+    "Irmina Durlik",
+    "Ewelina Kostecka",
+    "Piotr Borkowski",
+    "Adrianna Łobodzińska"
+   ],
+   "abstract": "Autonomous vehicles (AVs) represent a transformative advancement in transportation technology, promising to enhance travel efficiency, reduce traffic accidents, and revolutionize our road systems. Central to the operation of AVs is the integration of artificial intelligence (AI), which enables these vehicles to navigate complex environments with minimal human intervention. This review critically examines the potential dangers associated with the increasing reliance on AI in AV navigation. It explores the current state of AI technologies, highlighting key techniques such as machine learning and neural networks, and identifies significant challenges including technical limitations, safety risks, and ethical and legal concerns. Real-world incidents, such as Uber’s fatal accident and Tesla’s crash, underscore the potential risks and the need for robust safety measures. Future threats, such as sophisticated cyber-attacks, are also considered. The review emphasizes the importance of improving AI systems, implementing comprehensive regulatory frameworks, and enhancing public awareness to mitigate these risks. By addressing these challenges, we can pave the way for the safe and reliable deployment of autonomous vehicles, ensuring their benefits can be fully realized.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4398200599",
+   "doi": "https://doi.org/10.1016/j.joitmc.2024.100306",
+   "title": "What makes consumers attitudinal loyalty on ride-hailing services? An investigation Indonesian consumers' perceived safety in using ride-hailing apps",
+   "year": 2024,
+   "venue": "Journal of Open Innovation Technology Market and Complexity",
+   "cited_by": 45,
+   "authors": [
+    "Prasadja Ricardianto",
+    "Ridho Bramulya Ikhsan",
+    "Abdullah Ade Suryobuwono",
+    "Edhie Budi Setiawan",
+    "Efendhi Prih Raharjo",
+    "Rezha Rahandi",
+    "Dedy Cahyadi"
+   ],
+   "abstract": "Ride-hailing services are a component of the transportation system in many developing countries due to limitations in public transportation services. However, incidents still often occur that are detrimental to passenger safety. Therefore, this research aims to analyze the impact of service quality and perceived safety on passenger satisfaction and attitudinal loyalty in ride-hailing services. This research is quantitative with a data collection method using a questionnaire distributed online to 499 service users in nine major cities in Indonesia using a purposive sampling technique. Survey data were analyzed using the partial least squares-structural equation modeling (PLS-SEM) method. This research proves that ride-hailing service quality positively affects passengers' perceived safety, satisfaction, and attitudinal loyalty. Perceived safety positively affects the satisfaction and attitudinal loyalty of passengers. Finally, satisfaction has a positive effect on passenger attitudinal loyalty. This research contributes that fostering a sense of security is crucial for the ride-hailing industry because it can determine satisfaction and loyalty in ride-hailing services.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391777811",
+   "doi": "https://doi.org/10.1057/s41599-024-02740-z",
+   "title": "Safety of female ride-hailing passengers: Perception and prevention",
+   "year": 2024,
+   "venue": "Humanities and Social Sciences Communications",
+   "cited_by": 43,
+   "authors": [
+    "Shixingyue Hu",
+    "Yazao Yang"
+   ],
+   "abstract": "Ride-hailing, as part of wider transitions to smart city, has emerged as a beneficial complement to urban public transport. However, the frequent occurrence of ride-hailing safety accidents in multiple countries has raised concerns about passenger safety on an international scale. Within this context, this study aims to investigate female passengers’ safety perception and prevention action when using ride-hailing services, helping establish better management and protection mechanisms for passenger safety. Using objective data from 7898 ride-hailing criminal adjudications (674 passenger victimizations) and subjective data from 596 Chinese female respondents, the safety perception scale and prevention tendency scale, with six potential variables, are developed to further examine the heterogeneity of perception and prevention. Results reveal that driver’s words and actions directly influence female passengers’ safety judgments regarding ride-hailing services and that traveling with companions significantly enhances their perceived safety. The main preventative actions identified include relying on mobile phones for information and communication, as well as avoiding risky ride-hailing situations. Furthermore, the analysis of individual heterogeneity has uncovered perception and prevention differences based on factors such as age, education level, residence conditions, ride-hailing frequency, and victimization experiences. These differences are evident in perception biases towards driver attitudes and accompanying travel, as well as variations in risk avoidance behaviors. The insights inductively derived hold fundamental conceptual and empirical value for scholarship on safety evaluation and crime prevention in the context of shared mobility. Additionally, the countermeasures proposed in this study can serve as a theoretical reference for enhancing the safety supervision of ride-hailing services, contributing to the establishment of safer, more reliable and more sustainable shared travel environment.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4322492166",
+   "doi": "https://doi.org/10.1108/ijqss-05-2022-0048",
+   "title": "Interplay between perceived value, trust and continuance intention: evidence in the sharing economy",
+   "year": 2023,
+   "venue": "International Journal of Quality and Service Sciences",
+   "cited_by": 40,
+   "authors": [
+    "John Tumaku",
+    "Jianxin Ren",
+    "Kwabena Gyasi Boakye",
+    "Kwame Simpe Ofori",
+    "Aidatu Abubakari"
+   ],
+   "abstract": "Purpose Over the past decade, research into sharing economy platforms has gained prominence. The purpose of this study is to investigate the role of perceived value (both hedonic and utilitarian) in attracting consumer engagement in the sharing economy, as well as its link with trust. Design/methodology/approach This study used a survey method to empirically tested the proposed model using the partial least squares approach to structural equation modeling on data from 320 DiDi app users. Findings The study's findings revealed that both hedonic and utilitarian value had a significant effect on satisfaction and trust in the platform. Although the results showed no effect of hedonic and utilitarian values on trust in driver, the authors found trust in driver and platform, and satisfaction had significant influences on users’ continued intention to use the Taxi-hailing app. Interestingly, this study suggests that trust in the platform is transferred to trust in the driver. Originality/value The results from the Necessary Condition Analysis shows that satisfaction and utilitarian value are necessary conditions of continuance intention.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4385606776",
+   "doi": "https://doi.org/10.1177/09500170231185212",
+   "title": "Ride-Hail Drivers, Taxi Drivers and Multiple Jobholders: Who Takes the Most Risks and Why?",
+   "year": 2023,
+   "venue": "Work Employment and Society",
+   "cited_by": 38,
+   "authors": [
+    "Alexandra Lefcoe",
+    "Catherine E. Connelly",
+    "Ian R. Gellatly"
+   ],
+   "abstract": "Little is known about how the use of ride-hail apps (e.g. Uber, Lyft) affects drivers’ propensity to engage in risky behaviours. Drawing on labour process theory, this study examines how algorithmic control of ride-hail drivers encourages risky driving (i.e. violating road safety rules, carrying weapons). Furthermore, the theory of work precarity is used to explain why multiple jobholders (MJHers), who work for ride-hail companies, drive taxis and hold other jobs, may be more likely to take risks while driving due to income insecurity and erratic work hours. The hypotheses are tested in a sample ( N = 191) of ride-hail drivers, taxi drivers and MJHers. The results suggest that MJHers are more likely to engage in risky driving in comparison to ride-hail and taxi drivers. Theoretical, practical and policy implications are discussed.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4377694166",
+   "doi": "https://doi.org/10.1093/cjres/rsad011",
+   "title": "The power of platforms—precarity and place",
+   "year": 2023,
+   "venue": "Cambridge Journal of Regions Economy and Society",
+   "cited_by": 35,
+   "authors": [
+    "Anna Ray Davies",
+    "Betsy Donald",
+    "Mia Gray"
+   ],
+   "abstract": "The expanding scale and scope of digital platforms in our lives seem undeniable as they restructure commerce, communication, work, finance, popular culture, and private and public services. However, despite their ubiquity in our lives, platforms’ relationship to increasing inequality and precarity and its implications for places, democracies and civil society remains underexplored. Kenney and Zysman (2020) consider the concentrated power of digital platforms arguing that regional scholars have failed to examine the implications of key internet platforms ‘connecting massive numbers of users/customers with service providers, advertisers or other users’. Some of these firms create profit by selling a commodity, but many others sell labour, capital and attention within the nation-state or globally (Christophers 2020). Kenney and Zysman (2020) call on researchers to study how platforms wield power, paying particular attention to how the practices of platforms impact on the spatial organization of the economy. The urgent need to study the concentration of economic, social and cultural power became even more acute under Covid-19 as a range of platform firms (for example, Amazon, Facebook, Google, Apple and Uber) were able to consolidate market power and market valuation under lockdown as mobility and spending patterns changed both rapidly and radically. Around the world, the prevalence of online purchasing and delivery services increased, resulting in fundamental changes to flows of capital, goods, labour and people (Batty et al., 2022). With the economic and social impacts of the pandemic spread unevenly, many people, firms and regions faced increased precarity and uncertainty under lockdown and beyond (Gray et al., 2023; Montgomerie, 2023). At the same time, the major platforms are being publicly scrutinised and criticised over monopoly practices, tax avoidance and poor labour practices, with many questioning their role and the lack of regulatory oversight. Recently, scholars have begun to theorise this form of capitalism, arguing that these platforms represent new forms of rentier capitalism (Christophers, 2020), labour precariousness (Sadowski, 2020) and surveillance capitalism (Zuboff, 2019). The platforms’ role in reshaping, reorganizing and possibly reclaiming civil society and democratic access is also becoming an urgent question (Diebert, 2020). Lyon (2023) explores these issues and raises troubling questions about platform companies’ ability to create n",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4319298260",
+   "doi": "https://doi.org/10.1108/jmh-11-2022-0066",
+   "title": "The initial survival of the Unicorns: a behavioral perspective of Snapchat",
+   "year": 2023,
+   "venue": "Journal of Management History",
+   "cited_by": 34,
+   "authors": [
+    "Matteo Cristofaro",
+    "Federico Giannetti",
+    "Gianpaolo Abatecola"
+   ],
+   "abstract": "Purpose Unicorn companies, such as Facebook, Uber, and Airbnb, significantly impact our economies. This happens although they had a dramatic initial start – at least in terms of financial performance – that would have let any other “conventional” business close. In other words, Unicorns challenge the start-ups’ problems traditionally associated with early failure (liability of newness). This paper aims to understand what helps Unicorn firms initially survive despite huge losses. Design/methodology/approach By adopting a behavioral lens, this historical case study article focuses on key strategic decisions regarding the famous social media Unicorn Snapchat from 2011 to 2022. The case combines secondary data and a thematic analysis of Snapchat founders’ and investors’ interviews/comments to identify the behavioral antecedents leading to Snapchat’s honeymoon. Findings Snapchat network effect triggered cognitive biases of Snapchat founders’ and investors’ decisions, leading them to provide initial assets (i.e. beliefs/goodwill, trust, financial resources and psychological commitment) to the nascent Unicorn. Therefore, the network effect and biases resulted in significant antecedents for Snapchat’s honeymoon. Originality/value The authors propose a general, theoretical framework advancing the possible impact of biases on Unicorns’ initial survival. The authors argue that some biases of the Unicorns’ founders and investors can positively support a honeymoon period for these new ventures. This is one of the first case studies drawing on a behavioral approach in general and on biases in particular to investigate the liability of newness in the Unicorns’ context.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390065117",
+   "doi": "https://doi.org/10.1016/j.jclepro.2023.140251",
+   "title": "Consumer preferences for ride-hailing: Barriers to an autonomous, shared, and electric future",
+   "year": 2023,
+   "venue": "Journal of Cleaner Production",
+   "cited_by": 33,
+   "authors": [
+    "Tamara Lynn Sheldon",
+    "Rubal Dua"
+   ],
+   "abstract": "Research has shown that automation, carpooling, and electrification combined in a mobility on demand framework have the potential for theoretically large emissions reductions. However, less research has been done regarding consumer preferences and behavioral responses to this vision of transportation of the future. In this paper we use choice experiment data collected from an online ride-hailing survey to quantify consumer preferences for these technologies. Our results suggest there are major barriers to consumers’ willing to ride in such vehicles. We find that respondents require large discounts to ride in driverless vehicles or to carpool with other passengers, even holding ride time constant. Though they are open to riding in EVs and HEVs, they are not willing to pay more to do so. Safety concerns and an unwillingness to ride with strangers appear to be the primary drivers of these preferences.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388550487",
+   "doi": "https://doi.org/10.1016/j.tra.2023.103881",
+   "title": "Changing or unchanging Chinese attitudes toward ride-hailing? A social media analytics perspective from 2018 to 2021",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 33,
+   "authors": [
+    "Long Fei Chen",
+    "Jia-Hui Huang",
+    "Peng Jing",
+    "Bichen Wang",
+    "Xiaozhou Yu",
+    "Ye Zha",
+    "Chengxi Jiang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4406870394",
+   "doi": "https://doi.org/10.1108/pr-07-2024-0688",
+   "title": "Humanized algorithms matter! From enabling social exchange factors to building affective trust mechanism for facilitating gig workers’ task performance",
+   "year": 2025,
+   "venue": "Personnel Review",
+   "cited_by": 31,
+   "authors": [
+    "Jianyu Chen",
+    "Min Chen"
+   ],
+   "abstract": "Purpose Digital platform work monitored by algorithms is increasingly supplementing or substituting standard employment. Though gig workers are faced with the vulnerable, fragile and precarious digital platform work environment, the reason why gig workers remain highly willing to show good task performance has been so far unexamined. Building upon the reciprocity of the social exchange theory, this study aims to explore the antecedents and boundary condition of facilitating gig workers’ task performance. Design/methodology/approach First, to minimize common method variance, decline spurious mood effects and ensure data robustness, we conducted a two-wave time-lagged survey and collected 269 survey responses from gig workers on different gig platforms in China (e.g. Meituan, Eleme, Didi, Credamo, Zaihang) at two time nodes. Second, abiding by two stage procedures of the PLS-SEM (partial least square structural equation model) approach, we analyzed a moderated mediation model in the digital platform work context. Findings Results present that both platform work remuneration and flexibility help gig platforms develop an affective trust relationship with gig workers, thus encouraging them to repay the platform by performing platform tasks well. Algorithmic monitoring shows a “double-edged sword” moderating role since it weakens the indirectly positive relationship between platform work remuneration and task performance via affective trust but enhances the indirectly positive relationship between platform work flexibility and task performance via affective trust. Practical implications Understanding the importance of remuneration and flexibility in developing affective trust can help platforms design effective human resource management (HRM) strategies that enhance worker motivation of maintaining high engagement and performance under precarious working conditions. Additionally, optimizing the “double-edged sword” moderating role of algorithmic monitoring makes it more humanized, enhancing the efficiency with these HRM strategies and making both workers and platforms beneficial. Originality/value These findings offer an affective trust-based explanation for the mechanism of maintaining high work performance motivation in the nonstandard and precarious employment from the social exchange perspective, while understanding the (de)humanized aspect of algorithmic monitoring by revealing its “double-edged sword” moderating role.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4402329822",
+   "doi": "https://doi.org/10.1016/j.aap.2024.107762",
+   "title": "Not the same: How delivery, ride-hailing, and private riders’ roles influence safety behavior",
+   "year": 2024,
+   "venue": "Accident Analysis & Prevention",
+   "cited_by": 31,
+   "authors": [
+    "Duy Quy Nguyen-Phuoc",
+    "Nhat Xuan Mai",
+    "Óscar Oviedo-Trespalacios"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403978524",
+   "doi": "https://doi.org/10.1080/15389588.2024.2380522",
+   "title": "Benchmarks for retrospective automated driving system crash rate analysis using police-reported crash data",
+   "year": 2024,
+   "venue": "Traffic Injury Prevention",
+   "cited_by": 29,
+   "authors": [
+    "John M. Scanlon",
+    "Kristofer D. Kusano",
+    "Laura Fraade-Blanar",
+    "Timothy L. McMurry",
+    "Yin-Hsiu Chen",
+    "Trent Victor"
+   ],
+   "abstract": "OBJECTIVES: With fully automated driving systems (ADS; SAE level 4) ride-hailing services expanding in the U.S., we are now approaching an inflection point in the history of vehicle safety assessment. The process of retrospectively evaluating ADS safety impact (as seen with seatbelts, airbags, electronic stability control, etc.) can start to yield statistically credible conclusions. An ADS safety impact measurement requires a comparison to a \"benchmark\" crash rate. Most benchmarks generated to-date have focused on the current human-driven fleet, which enable researchers to understand the impact of the introduced ADS technology on the current crash record status quo. This study aims to address, update, and extend the existing literature by leveraging police-reported crashes to generate human crash rates for multiple geographic areas with current ADS deployments. Methods: All of the data leveraged is publicly accessible, and the benchmark determination methodology is intended to be repeatable and transparent. Generating a benchmark that is comparable to ADS crash data is associated with certain challenges, including data selection, handling underreporting and reporting thresholds, identifying the population of drivers and vehicles to compare against, choosing an appropriate severity level to assess, and matching crash and mileage exposure data. RESULTS: Consequently, we identify essential steps when generating benchmarks, and present our analyses amongst a backdrop of existing ADS benchmark literature. One analysis presented is the usage of established underreporting correction methodology to publicly available human driver police-reported data to improve comparability to publicly available ADS crash data. We also identified several important crash rate dependencies (geographic region, road type, and vehicle type), and show how failing to account for these features in ADS comparisons can bias results. CONCLUSIONS: Working with police-reported crash data to create crash rate benchmarks is fraught with challenges. Researchers should be cautious in their selection of crash rate benchmarks. We present these challenges, discuss their consequences, and provide analytical guidance for addressing them. This body of work aims to contribute to the ability of the community - researchers, regulators, industry, and experts - to reach consensus on how to estimate accurate benchmarks.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391279931",
+   "doi": "https://doi.org/10.1002/jtr.2629",
+   "title": "Impact of corporate social responsibility on brand trust and brand loyalty: Case of Uber",
+   "year": 2024,
+   "venue": "International Journal of Tourism Research",
+   "cited_by": 29,
+   "authors": [
+    "Joonho Moon",
+    "Jinsoo Hwang",
+    "Won Seok Lee"
+   ],
+   "abstract": "The purpose of this research is to investigate the structural relationship between Uber corporate social responsibility (CSR), brand trust, and brand loyalty. Stakeholder theory is the theoretical foundation of the study. The CSR subdimensions of eco‐friendliness, quarantine, user privacy, user safety, and driver well‐being are used. Amazon Mechanical Turk was employed for data collection. The number of observations is 405. A structural equation model was implemented to test the research hypotheses. This study demonstrated the accountability of stakeholder theory for Uber brand management by showing a significant link between quarantine, user privacy, user safety, driver well‐being, brand trust, and brand loyalty. This study contributes to the literature by validating the explanatory power of stakeholder theory in the case of Uber brand management.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4387776713",
+   "doi": "https://doi.org/10.1177/09731741231202185",
+   "title": "The Political Economy of Gig Work in the Pandemic: Social Hierarchies and Labour Control of Indian Platform Workers",
+   "year": 2023,
+   "venue": "Journal of South Asian Development",
+   "cited_by": 29,
+   "authors": [
+    "Gayatri Nair"
+   ],
+   "abstract": "This article examines capital–labour relations within location-based gig work in India, with a focus on the COVID-19 pandemic. The crisis of the pandemic exacerbated unemployment and created opportunities for platform services to expand, as consumers relied on digital platforms for their needs. This article assesses conditions across three gig services—food delivery, ride hailing and beauty work—based on interviews with 23 gig workers in the Delhi–National Capital Region in India and five organizers of gig worker collectives. The article discusses how workers’ incomes were cut even as they were exposed to higher risks to health and safety, and was accompanied by higher control exerted over their labour ostensibly for the safety of consumers. This control—both algorithmic and bodily—over workers derived its legitimacy from social hierarchies of caste and class between workers and consumers, and between workers and the platform. The article reveals a remarkable similarity in how workers fared across sectors, despite different classifications as essential or non-essential services. It establishes the significance of the pandemic to amplifying processes of labour commodification and labour control in gig work, ultimately contributing to antagonism between platforms and workers and to an emergent class politics of gig workers.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4385522994",
+   "doi": "https://doi.org/10.1016/j.tbs.2023.100645",
+   "title": "Modeling driving styles of online ride-hailing drivers with model identifiability and interpretability",
+   "year": 2023,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 29,
+   "authors": [
+    "Yongfeng Ma",
+    "Zhuopeng Xie",
+    "Wenlu Li",
+    "Shuyan Chen"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403265058",
+   "doi": "https://doi.org/10.1016/j.tranpol.2024.10.010",
+   "title": "Modeling the operational and labor costs of autonomous robotaxi services",
+   "year": 2024,
+   "venue": "Transport Policy",
+   "cited_by": 28,
+   "authors": [
+    "Leah R. Kaplan",
+    "Lola Nurullaeva",
+    "John Paul Helveston"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403045231",
+   "doi": "https://doi.org/10.1016/j.ijnurstu.2024.104920",
+   "title": "Nurses' preferences for working in Uber-style ‘Internet plus’ nursing services: A discrete choice experiment",
+   "year": 2024,
+   "venue": "International Journal of Nursing Studies",
+   "cited_by": 28,
+   "authors": [
+    "Jin Yang",
+    "Bingxin Ma",
+    "Shixiang Chen",
+    "Yaqi Huang",
+    "Yulu Wang",
+    "Ying Chen",
+    "Xiaojun Zhang",
+    "Tingting Ma"
+   ],
+   "abstract": "BACKGROUND: China's 'Internet Plus' nursing services, which are Uber-style home care services with an 'online application, offline service' approach, have been evolving over the past five years. Registered nurses' preference for these Uber-style Internet Plus nursing services are crucial for improving human resource management and service efficiency, yet research in this area remains scarce. OBJECTIVE: This study aimed to explore registered nurses' preferences for Uber-style Internet Plus nursing services and provide optimization recommendations from a supply-side perspective. DESIGN: A cross-sectional study utilising a discrete choice experiment. SETTING(S): Two public tertiary hospitals located in Tianjin, China, which have implemented Internet Plus nursing services. PARTICIPANTS: 211 registered nurses who participated in Internet Plus nursing services. METHODS: The survey was conducted anonymously using an online survey platform. Respondents were presented with choices between two alternatives, based on five key attributes: income, safety and security, patient and family cooperation, commute time, and service type. Mixed logit models estimated the stated preferences for attributes. Relative importance scores, willingness-to-pay estimates, and simulations of service-type uptake rates were calculated. Subgroup analysis and seemingly unrelated regression estimation were performed to examine heterogeneity in preferences. RESULTS: A total of 3202 choice observations were generated. When sorted by the strength of preference, the five attributes related to registered nurses' choice of Uber-style Internet Plus nursing services, measured by their relative importance scores, are as follows: safety and security (30.89 %), income (27.41 %), patient and family cooperation (18.47 %), service type (11.96 %), and commuting time (11.27 %). Elevating safety and security from low to high levels has the same utility as a 31.81 % increase in monthly income, equivalent to 2586.14 yuan. Subgroup analysis showed that senior nurses place more value on safety and security than junior nurses (β = 1.421 vs.β = 0.725; P = 0.011), and unmarried nurses had a stronger preference for family and caregiver cooperation (β = 1.105 vs.β = 0.314; P = 0.023). CONCLUSIONS: The strength and heterogeneity of registered nurses' preferences should be highlighted in the dispatch algorithms model of Uber-style Internet Plus nursing services, thereby enhancing the efficiency and humanity of Uber-styl",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4318988811",
+   "doi": "https://doi.org/10.1108/jrim-01-2022-0012",
+   "title": "Ride-sharing platforms: the effects of online social interactions on loyalty, mediated by perceived benefits",
+   "year": 2023,
+   "venue": "Journal of Research in Interactive Marketing",
+   "cited_by": 28,
+   "authors": [
+    "Jing Zhang",
+    "Linghua Zhang",
+    "Bei Ma"
+   ],
+   "abstract": "Purpose This study examines how customer loyalty among DiDi users in China is affected by two types of online social interaction (transactional and interpersonal) and how the online interaction–customer loyalty relationship is mediated by three kinds of perceived benefits (functional, social-hedonic and safety). Design/methodology/approach This study empirically examines research hypotheses based on a questionnaire survey of 428 DiDi consumers. Findings The results reveal that transactional interactions significantly enhance customer loyalty among DiDi users via the partial mediating effects of customers' perceived functional, social-hedonic and safety benefits. By contrast, interpersonal interactions do not directly influence customer loyalty, and only social-hedonic benefits fully mediate the positive influence of interpersonal interactions on loyalty. Originality/value This study contributes to the theoretical development of interactive marketing management by examining how two types of online social interactions contribute to customer loyalty on sharing economy platforms by influencing the perception of benefits. It also provides useful managerial insights to help ride-sharing platforms design online social interaction functions that improve customer perceptions and loyalty.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403190222",
+   "doi": "https://doi.org/10.3390/su16198631",
+   "title": "Perceptions of Women’s Safety in Transient Environments and the Potential Role of AI in Enhancing Safety: An Inclusive Mobility Study in India",
+   "year": 2024,
+   "venue": "Sustainability",
+   "cited_by": 26,
+   "authors": [
+    "Guilhermina Torrão",
+    "Amal Htait",
+    "Shun Ha Sylvia Wong"
+   ],
+   "abstract": "Travel safety for women is a concern, particularly in India, where gender-based violence and harassment are significant issues. This study examines how the perception of safety influences women’s travel behaviour and assesses the potential of technology solutions to ensure their safety. Additionally, it explores how AI and machine learning techniques may be leveraged to enhance women’s travel safety. A comprehensive mobility survey was designed to uncover the complex relationship between travel behaviour, reasons for mode choice, built environment, feelings, future mobility, and technological solutions. The responses revealed that security and safety are the most critical factors affecting women’s travel mode choices, with 54% and 41%, respectively. Moreover, over 80% of women indicated a willingness to change their travel behaviour after experiencing fear, anxiety, or danger during their everyday journeys. Participants were 24% less willing to use ride-sharing services than ride-hailing services, which could affect the transition towards more sustainable transportation options. Furthermore, AI-based sentiment analysis revealed that 46% of the respondents exhibited signs of ‘anger’ regarding what could help women feel safer in transient environments. The practical implications of this study’s findings are discussed, highlighting the potential of AI to enhance travel safety and optimise future sustainable transport planning.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4411033992",
+   "doi": "https://doi.org/10.1080/01441647.2025.2512251",
+   "title": "Risk factors and safety strategies for mitigating violations, harassment and assault in taxi and ride-hailing services",
+   "year": 2025,
+   "venue": "Transport Reviews",
+   "cited_by": 25,
+   "authors": [
+    "Saeed Jaydarifard",
+    "Tan Yiğitcanlar",
+    "Alexander Paz"
+   ],
+   "abstract": "Recent evidence highlights an alarming rise in violations, assaults, and harassment targeting both drivers and passengers in taxi and ride-hailing services, prompting concerns about the adequacy of current safety measures. This systematic review identifies key risk factors and proposes strategies to enhance safety and security in these services. We analysed documents from Scopus, Web of Science, and PubMed, published between January 2014 and June 2024. Of the 1,783 documents screened, 41 met the inclusion criteria. The review identified several risk factors contributing to increased incidents for both passengers and drivers, including nighttime operations, intoxicated passengers, high-crime areas, lack of surveillance, racial and gender biases, anonymity, inadequate training, and high-stress environments. Strategies to mitigate these risks include installing video and audio recording systems, enhancing app features (e.g. emergency alerts, real-time tracking, verification systems), offering women-only services, keeping interior lights on during dark hours, and displaying signage about surveillance. Training programmes focused on preventing sexual harassment and improving communication were also recommended. Video and audio recordings were identified as particularly effective but must adhere to local legal frameworks. Proper handling and storage of recordings by transportation agencies were emphasised to ensure security and privacy compliance. This paper underscores the need for comprehensive, legally compliant guidelines to address safety concerns in both taxi and ride-hailing services.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4410898045",
+   "doi": "https://doi.org/10.3389/fcomm.2025.1605171",
+   "title": "Loyalty beyond transactions: the role of perceived brand ethics in e-commerce",
+   "year": 2025,
+   "venue": "Frontiers in Communication",
+   "cited_by": 24,
+   "authors": [
+    "Nathalie Peña-García",
+    "Enrique ter Horst"
+   ],
+   "abstract": "Introduction As digital platforms increasingly shape consumer behavior, understanding the factors that drive customer loyalty has become a critical area of research. This study examines the role of Perceived Brand Ethics (PBE), Trust, and Customer Experience (CX) in fostering Brand Engagement (BE) and their subsequent effect on Loyalty within the e-commerce, food delivery, and transportation sectors. Methods Using a cross-sectional survey of 1,032 users of Mercado Libre, Rappi, and Uber in Colombia, an emerging economy, data was analyzed through Partial Least Squares Structural Equation Modeling (PLS-SEM) and Multigroup Analysis (PLS-MGA) to test the proposed hypotheses. Results Results confirm that PBE significantly influences Trust and CX, enhancing consumer perceptions and impacting BE through different pathways. While CX strongly predicts BE, Trust does not directly affect engagement. Additionally, BE demonstrates a robust effect on Loyalty, underscoring the importance of emotional connections in digital consumer relationships. Platform-specific differences highlight variations in these relationships across service categories. Discussion This study contributes to the literature by integrating ethical perceptions into engagement and loyalty models while offering managerial implications for digital platforms seeking to strengthen customer relationships through ethical transparency, experience optimization, and engagement strategies. These findings provide actionable insights for enhancing and sustaining competitive advantage in digital platforms.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4404366455",
+   "doi": "https://doi.org/10.1016/j.tourman.2024.105086",
+   "title": "Passengers as defenders: Unveiling the role of customer-company identification in the trust-customer citizenship behaviour relationship within ride-hailing context",
+   "year": 2024,
+   "venue": "Tourism Management",
+   "cited_by": 24,
+   "authors": [
+    "Linlin Su",
+    "Xusen Cheng",
+    "Alex Zarifis"
+   ],
+   "abstract": "Ride-hailing platforms such as Didi, Uber, and Lyft have changed the travel industry . Promoting the passengers' trust in platform and customer citizenship behaviour (CCB) is both challenging and important. This study employed a mixed-methods design, consisting of 21 interviews and 351 online surveys, to develop and examine the trust-CCB model in the ride-hailing context. Our findings reveal that platforms can foster passengers' trust by sending service-related signals (i.e., service quality and structure assurance) and a firm-related signal (i.e., platform reputation). Customer-company identification (CCI) mediates the relationship between passengers' trust and CCB, where passengers engage in CCB by providing recommendations, exhibiting forgiving behaviour, providing feedback, and participating in research in ride-hailing. Additionally, firm-related signals, including platform size and reputation, enhance the positive relationship between trust and CCI. These findings contribute to the body of knowledge on trust, CCB, and signaling theory, providing potential practical implications for ride-hailing platforms.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4401039605",
+   "doi": "https://doi.org/10.1002/jtr.2676",
+   "title": "Trust dynamics in sharing economy services during a crisis: A comparison between Airbnb and Uber",
+   "year": 2024,
+   "venue": "International Journal of Tourism Research",
+   "cited_by": 24,
+   "authors": [
+    "Alireza Amrollahi",
+    "Tyge‐F. Kummer",
+    "Mohammad Mehdi Rajaeian",
+    "Arghavan Hadinejad"
+   ],
+   "abstract": "This study investigates trust dynamics in sharing economy services during the COVID‐19 crisis, comparing Airbnb and Uber as prominent representatives of accommodation and transportation services in tourism. Guided by two research questions, the study first explores the antecedents and mechanisms of trust creation on these platforms and then examines how the global pandemic affected trust in these services. The findings reveal that structural assurance, privacy protection, and social influence (only for Uber) are key antecedents of trust. Trust, in turn, significantly influences perceived usefulness and the intention to use both platforms. The results also show that perceived risk, heightened by COVID‐19 concerns, negatively moderates the relationship between trust and usage intention. Comparing the two platforms, Airbnb exhibited higher levels of structural assurance, perceived usefulness, social influence, and usage intentions than Uber. Theoretically, this study advances knowledge by integrating technology acceptance literature with trust‐focused insights from tourism research. Practically, the findings guide sharing economy platforms in enhancing user trust and intention, particularly during crises.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4409002707",
+   "doi": "https://doi.org/10.1016/j.jtrangeo.2025.104213",
+   "title": "Spatial-temporal insights into gender gaps in East Asian ride-hailing: Workload, efficiency, nighttime safety, and operational patterns",
+   "year": 2025,
+   "venue": "Journal of Transport Geography",
+   "cited_by": 23,
+   "authors": [
+    "Chutian Zhuang",
+    "Tianqi Gu",
+    "Hyungchul Chung",
+    "Muyi Zhu",
+    "Daniel Yonto"
+   ],
+   "abstract": "This study investigates gender differences in the operational strategies of ride-hailing drivers in Suzhou, China, using identity-confirmed trip data from October 2023. Four novel operational metrics (workload, earning capacity, operational efficiency, and willingness to work far from home) were developed to quantify gender-based operational preferences between male drivers and female drivers, who were further divided into age groups. The Geographically Weighted Random Forest (GWRF) model was applied to examine spatial correlations with socioeconomic and built environment factors in order to understand the spatial and temporal preferences of the drivers. Statistics reveal only 5 % of the drivers are female and within that fewer (5 %) are young female drivers. Spatial-temporal analysis indicated that female drivers generally work shorter distances, earn less, and prioritize trips closer to home, which may be influenced by family caregiving responsibilities, but exhibit similar operational efficiency (indicated by revenue per hour) as male drivers under comparable demand conditions. Age gaps are further observed among female drivers: senior female drivers worked significantly longer during holidays but avoided nighttime operations similarly to younger females, reflecting the former group's heavier financial burdens related to family responsibilities and shared safety concerns with the latter. The results of GWRF show little impact of street safety on daytime pick-up locations across genders which is different than Western contexts. However, nighttime spatial preferences significantly differ among younger female drivers compared to older and male drivers, reflecting higher safety concerns. These insights inform platform operators to prioritize order allocation near female drivers' residences and improve safety measures, thereby supporting gender equity and inclusivity at a government level.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403503757",
+   "doi": "https://doi.org/10.1108/jmp-10-2023-0624",
+   "title": "Casually cynical or trapped? Exploring gig workers’ reactions to psychological contract violation",
+   "year": 2024,
+   "venue": "Journal of Managerial Psychology",
+   "cited_by": 23,
+   "authors": [
+    "Tina Saksida",
+    "Michael David Maffie",
+    "Katarina Katja Mihelič",
+    "Barbara Culiberg",
+    "Ajda Merkuž"
+   ],
+   "abstract": "Purpose Drawing on psychological contract (PC) theory and platform labor research, the purpose of our study was to explore gig workers’ reactions to perceived PC violation. Our study was set against the backdrop of the COVID-19 pandemic, which brought workplace health and safety issues into much sharper focus, even in nonstandard employment arrangements like gig work. Design/methodology/approach This study employed a mixed-methods design. In Study 1, we tested a conceptual model of US-based ride-hail drivers’ (n = 202) affective and cognitive reactions to Uber’s (lack of) commitment to safe working conditions. In Study 2, we conducted interviews with 32 platform workers to further explore an unexpected finding from Study 1. Findings In Study 1, we found that drivers’ perceptions of PC violation were related to decreased trust in Uber and higher intentions to leave this line of work; however, cynicism toward Uber only predicted withdrawal intentions for those drivers who did not believe that they had job alternatives available outside of gig work. We explored this further in Study 2, where we found that workers with low economic dependence on gig work could afford to be casually cynical toward the platform, while high-dependence workers felt “trapped” in this line of work. Originality/value We contribute to the social/relational theoretical approach to gig work more broadly and to the literature on PC in platform work more specifically. We also add to the emerging literature on how economic dependence shapes workers’ experience of platform work. Our findings around low-dependence gig workers experiencing a more indifferent form of cynicism – which we have termed casual cynicism – highlight the importance of treating the context of gig work as unique, not merely an extension of traditional management research.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4367663331",
+   "doi": "https://doi.org/10.1109/tem.2023.3263854",
+   "title": "Risk-Averse Ride-Hailing Platform Operations With Safety Risk-Averse Consumers Under Pandemics: Roles of Blockchain Technology and Government Sponsors",
+   "year": 2023,
+   "venue": "IEEE Transactions on Engineering Management",
+   "cited_by": 23,
+   "authors": [
+    "Tsan‐Ming Choi",
+    "Jiuh‐Biing Sheu"
+   ],
+   "abstract": "Today, ride-hailing platform operations are popular. Facing pandemics (e.g., COVID-19) some customers feel unsafe for the ride-hailing service and possess a “safety risk-averse” (SRA) attitude. The proportion of this type of SRA customers is unfortunately unknown, which makes it difficult for the ride-hailing platform to decide its optimal service price. In this article, understanding that blockchain technology (BT) based systems can help improve market estimation for the proportion of SRA customers, we conduct a theoretical study to explore the impacts that the BT-based system can bring to the platform, customers, and drivers. We consider the case in which the platform is risk-averse (in profit) and serves a market with both SRA and non-SRA customers. We analytically prove that using BT, the optimal service price will be increased and BT is especially helpful for the case with a more risk-averse ride-hailing platform. However, whether it is more or less significant for the more risk-averse SRA customers depends on their degree of risk aversion. We uncover that when the use of BT is beneficial to the customers, it will also be beneficial to the drivers, and vice versa. We derive in closed-form the analytical conditions under which the use of BT can be beneficial to the ride-hailing platform, customers, and drivers (i.e., achieving “all-win”). When all-win cannot be achieved automatically, we explore how governments can provide sponsors to help. We further extend the analysis to consider the general case in which BT incurs both a fixed cost as well as a cost increasing in demand. We prove that the main conclusion remains robust. In addition, we reveal that the required amount of government sponsor to achieve all-win is the same between the two different costing models explored in this article.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4393392815",
+   "doi": "https://doi.org/10.3390/su16072927",
+   "title": "Ride-Hailing Preferences for First- and Last-Mile Connectivity at Intercity Transit Hubs",
+   "year": 2024,
+   "venue": "Sustainability",
+   "cited_by": 22,
+   "authors": [
+    "Nur Oktaviani Widiastuti",
+    "Muhammad Zudhy Irawan"
+   ],
+   "abstract": "This study aims to fill a research gap by focusing on ride-hailing services (RHSs) as first- and last-mile (FLM) modes linking intercity hubs, which have been explored less than metro hubs. Involving 418 RHS users in the Yogyakarta conurbation, Indonesia, this study applies confirmatory factor analysis to identify the motivations for using RHSs as FLM modes and employs a seemingly unrelated regression model to analyse factors influencing RHS usage and the relationship between first-mile and last-mile use, which remains underexplored. The model’s results reveal that the utilization of RHSs for the first mile is mostly seen among younger, educated, and wealthy persons. However, these variables did not impact last-mile-mode use. The model’s results also show that in FLM contexts, vehicle ownership did not substantially impact RHS use. In addition, RHSs are less often used for trips to intercity bus terminals compared to airports and railway stations. This study also highlights the significance of user preferences, such as comfort and safety, seamless transaction and service, and cost and time efficiency, in influencing the use of RHSs for FLM modes. Increasing RHS accessibility at transit hubs, expanding e-payment options, simplifying payments, and prioritizing fairness are suggested strategies to improve urban sustainability through RHSs.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4365999106",
+   "doi": "https://doi.org/10.1145/3579485",
+   "title": "Face Work: A Human-Centered Investigation into Facial Verification in Gig Work",
+   "year": 2023,
+   "venue": "Proceedings of the ACM on Human-Computer Interaction",
+   "cited_by": 22,
+   "authors": [
+    "Elizabeth Anne Watkins"
+   ],
+   "abstract": "Through intensive research on datasets, benchmarks, and models, the computer-vision community has taken great strides to identify the societal biases intrinsic to these technologies. Less is known about the last mile of the computer-vision machine-learning pipeline: on-the-ground integration into the real world. In this paper, I analyze facial verification technology (FVT) through its use as account verification in ride-hail work. Using a sociotechnical framework combined with empirical qualitative research methods, including interviews and analysis of an online community of workers, this research is a deep dive into recognition technologies at the level of local practice. Findings reveal the high-stakes articulation labor demanded of workers to be recognized by these systems, including maintaining multiple mobile devices, repeatedly uploading requisite images, spending time and resources visiting customer-service centers, and making physical changes to their bodies and environments. These strategies constitute repairs to the failures of computer vision in dynamic environments and are required to successfully engage in the sociotechnical interaction protocols demanded by FVT. Drawing on Erving Goffman's terminology around social interaction rituals, I term these cognitive and behavioral negotiations \"face work.\" Drivers' dynamic, responsive, and ad-hoc attempts to become machine-readable have significant implications for relations between identity and power in spaces of security and work, as well as for the integration of machine-learning systems into safety-critical infrastructures. Ultimately, this research emphasizes the crucial role of end users who create and maintain the conditions required for computer vision to produce judgment.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4402502656",
+   "doi": "https://doi.org/10.48550/arxiv.2408.10088",
+   "title": "Recent Surge in Public Interest in Transportation: Sentiment Analysis of Baidu Apollo Go Using Weibo Data",
+   "year": 2024,
+   "venue": "arXiv",
+   "cited_by": 21,
+   "authors": [
+    "Shiqi Wang",
+    "Zhouye Zhao",
+    "Yuhang Xie",
+    "Mingchuan Ma",
+    "Zirui Chen",
+    "Zeyu Wang",
+    "Bo-Hao Su",
+    "Wenrui Xu"
+   ],
+   "abstract": "Urban mobility and transportation systems have been profoundly transformed by the advancement of autonomous vehicle technologies. Baidu Apollo Go, a pioneer robotaxi service from the Chinese tech giant Baidu, has recently been widely deployed in major cities like Beijing and Wuhan, sparking increased conversation and offering a glimpse into the future of urban mobility. This study investigates public attitudes towards Apollo Go across China using Sentiment Analysis with a hybrid BERT model on 36,096 Weibo posts from January to July 2024. The analysis shows that 89.56\\% of posts related to Apollo Go are clustered in July. From January to July, public sentiment was mostly positive, but negative comments began to rise after it became a hot topic on July 21. Spatial analysis indicates a strong correlation between provinces with high discussion intensity and those where Apollo Go operates. Initially, Hubei and Guangdong dominated online posting volume, but by July, Guangdong, Beijing, and international regions had overtaken Hubei. Attitudes varied significantly among provinces, with Xinjiang and Qinghai showing optimism and Tibet and Gansu expressing concerns about the impact on traditional taxi services. Sentiment analysis revealed that positive comments focused on technology applications and personal experiences, while negative comments centered on job displacement and safety concerns. In summary, this study highlights the divergence in public perceptions of autonomous ride-hailing services, providing valuable insights for planners, policymakers, and service providers. The model is published on Hugging Face at https://huggingface.co/wsqstar/bert-finetuned-weibo-luobokuaipao and the repository on GitHub at https://github.com/GIStudio/trb2024.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4408099194",
+   "doi": "https://doi.org/10.1080/10548408.2025.2472247",
+   "title": "Beyond human drivers: understanding female tourists’ acceptance of autonomous vehicles in tourism",
+   "year": 2025,
+   "venue": "Journal of Travel & Tourism Marketing",
+   "cited_by": 20,
+   "authors": [
+    "Xiaohong Wu",
+    "Zhouwei Yang",
+    "Rob Law",
+    "Rongxiu Gong",
+    "Han Xu"
+   ],
+   "abstract": "Artificial intelligence is transforming urban mobility through autonomous vehicle (AV) ride-hailing services, yet consumer acceptance remains underexplored, particularly among female tourists who may benefit from reduced gender-based harassment risks. Drawing on cognitive appraisal theory, this study examines factors influencing female tourists’ continued AV usage and word-of-mouth (WOM) intentions. Surveying 309 female tourists in China, results reveal that performance expectancy and facilitating conditions directly and indirectly influence service adoption and WOM behavior. Sexual harassment reduction and perceived risk significantly shape female tourists’ decisions through trust. These findings advance research on gender-specific innovative technology acceptance and provide insights for destination management.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4401502427",
+   "doi": "https://doi.org/10.1016/j.amar.2024.100350",
+   "title": "Investigating work-related distraction’s impact on male taxi driver safety: A hazard-based duration model",
+   "year": 2024,
+   "venue": "Analytic Methods in Accident Research",
+   "cited_by": 20,
+   "authors": [
+    "Shi Ye",
+    "Tiantian Chen",
+    "Óscar Oviedo-Trespalacios",
+    "N.N. Sze",
+    "Sikai Chen"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4385580279",
+   "doi": "https://doi.org/10.1002/hfm.21007",
+   "title": "Examining gender differences in gig worker safety",
+   "year": 2023,
+   "venue": "Human Factors and Ergonomics in Manufacturing & Service Industries",
+   "cited_by": 20,
+   "authors": [
+    "Jolene A. Cox",
+    "Gemma J. M. Read",
+    "Grant L. Butler",
+    "Paul M. Salmon"
+   ],
+   "abstract": "A critical but often overlooked road safety concern is gender differences in road safety issues. The limited investigations have reported gender differences in road safety issues such as traffic accident rates and crash injuries. An emerging road safety issue is the safety of gig workers. Despite the exponential growth of the gig economy, little is known about road safety issues faced by gig workers, including gender‐specific road safety issues. The present study aimed to investigate whether there are gender differences in gig workers' involvement in road safety incidents and the likelihood of reporting incidents when gig working. Gig workers who provide, or have provided, ride‐hailing, courier, and food delivery services via digital platforms in Australia were invited to participate in an online survey on their involvement in road safety incidents and the likelihood that they would report road and personal safety incidents when gig working. Data from 71 gig workers (35 female gig workers; 36 male gig workers) were reported in the study. No gender differences were found in their involvement in road safety incidents and the likelihood of reporting road and personal safety incidents when gig working. Despite the lack of gender differences observed, findings from the study contributed to the research field and to closing the gender data gap. A research agenda is proposed for further data collection in gig work using a systems thinking approach to better our understanding of factors influencing the gendered participation in the gig workforce, and the health, safety, and wellbeing of gig workers.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4378953721",
+   "doi": "https://doi.org/10.1021/acs.est.2c07030",
+   "title": "Life Cycle Air Pollution, Greenhouse Gas, and Traffic Externality Benefits and Costs of Electrifying Uber and Lyft",
+   "year": 2023,
+   "venue": "Environmental Science & Technology",
+   "cited_by": 20,
+   "authors": [
+    "Aniruddh Mohan",
+    "Matthew Bruchon",
+    "Jeremy J. Michalek",
+    "Parth Vaishnav"
+   ],
+   "abstract": "Transportation network companies (TNCs), such as Uber and Lyft, have pledged to fully electrify their ridesourcing vehicle fleets by 2030 in the United States. In this paper, we introduce AgentX, a novel agent-based model built in Julia for simulating ridesourcing services with high geospatial and temporal resolution. We then instantiate this model to estimate the life cycle air pollution, greenhouse gas, and traffic externality benefits and costs of serving rides based on Chicago TNC trip data from 2019 to 2022 with fully electric vehicles. We estimate that electrification reduces life cycle greenhouse gas emissions by 40-45% (9-10¢ per trip) but increases life cycle externalities from criteria air pollutants by 6-11% (1-2¢ per trip) on average across our simulations, which represent demand patterns on weekdays and weekends across seasons during prepandemic, pandemic, and post-vaccination periods. A novel finding of our work, enabled by our high resolution simulation, is that electrification may increase deadheading for TNCs due to additional travel to and from charging stations. This extra vehicle travel increases estimated congestion, crash risk, and noise externalities by 2-3% (2-3¢ per trip). Overall, electrification reduces net external costs to society by 3-11% (5-24¢ per trip), depending on the assumed social cost of carbon.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4408965595",
+   "doi": "https://doi.org/10.1007/s10676-025-09825-6",
+   "title": "Trust and power in Airbnb’s digital rating and reputation system",
+   "year": 2025,
+   "venue": "Ethics and Information Technology",
+   "cited_by": 18,
+   "authors": [
+    "Tim Christiaens"
+   ],
+   "abstract": "Customer ratings and reviews are playing a key role in the contemporary platform economy. To establish trust among strangers without having to directly monitor platform users themselves, companies ask people to evaluate each other. Firms like Uber, Deliveroo, or Airbnb construct digital reputation scores by combining these consumer data with their own information from the algorithmic surveillance of workers. Trustworthy behavior is subsequently rewarded with a good reputation score and higher potential earnings, while untrustworthy behavior can be algorithmically penalized. However, can these technologies themselves be trusted? Are they reliable communicators of trustworthy market behavior and do they fairly distribute the benefits and burdens of the online economy among platform companies, consumers, and workers? The implementation of Digital Reputation Systems (DRSs) has obvious advantages, like reducing adjudication costs and enhancing consumer trust, but there are also disadvantages that are predominantly offloaded on workers. Taking Airbnb’s DRS as my case study, I use Stephan Lessenich’s theory of the externalization society to argue that DRSs concentrate the benefits of the platform economy among consumers and platform companies while pushing negative externalities mostly unto workers.",
+   "pull": "recent"
+  }
+ ]
+}

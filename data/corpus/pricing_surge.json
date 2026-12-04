@@ -1,0 +1,1208 @@
+{
+ "theme": "pricing_surge",
+ "query": "(\"ride-hailing\" OR \"ride-sourcing\" OR \"ride-sharing\" OR Uber) AND (\"surge pricing\" OR \"dynamic pricing\" OR \"spatial pricing\" OR commission)",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W3124950351",
+   "doi": "https://doi.org/10.1287/msom.2017.0618",
+   "title": "The Role of Surge Pricing on a Service Platform with Self-Scheduling Capacity",
+   "year": 2017,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 852,
+   "authors": [
+    "Gérard P. Cachon",
+    "Kaitlin M. Daniels",
+    "Ruben Lobel"
+   ],
+   "abstract": "Recent platforms, like Uber and Lyft, offer service to consumers via “self-scheduling” providers who decide for themselves how often to work. These platforms may charge consumers prices and pay providers wages that both adjust based on prevailing demand conditions. For example, Uber uses a “surge pricing” policy, which pays providers a fixed commission of its dynamic price. With a stylized model that yields analytical and numerical results, we study several pricing schemes that could be implemented on a service platform, including surge pricing. We find that the optimal contract substantially increases the platform’s profit relative to contracts that have a fixed price or fixed wage (or both), and although surge pricing is not optimal, it generally achieves nearly the optimal profit. Despite its merits for the platform, surge pricing has been criticized because of concerns for the welfare of providers and consumers. In our model, as labor becomes more expensive, providers and consumers are better off with surge pricing because providers are better utilized and consumers benefit both from lower prices during normal demand and expanded access to service during peak demand. We conclude, in contrast to popular criticism, that all stakeholders can benefit from the use of surge pricing on a platform with self-scheduling capacity. The e-companion is available at https://doi.org/10.1287/msom.2017.0618 .",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2766210608",
+   "doi": "https://doi.org/10.1287/opre.2018.1800",
+   "title": "Spatial Pricing in Ride-Sharing Networks",
+   "year": 2017,
+   "venue": "Operations Research",
+   "cited_by": 570,
+   "authors": [
+    "Kostas Bimpikis",
+    "Ozan Candogan",
+    "Daniela Sabán"
+   ],
+   "abstract": "Motivated by the prevalence of ride-sharing platforms, in “Spatial Pricing in Ride-Sharing Networks,” Bimpikis, Candogan, and Saban explore the impact of the demand pattern for rides across a network’s locations on a platform’s optimal pricing and compensation policy, profits, and consumer surplus. They explicitly account for the pricing problem’s spatial dimension and the fact that the drivers endogenously determine whether and where to provide service. Their first contribution is to develop a tractable model to study a platform operating on a network of locations that may differ in both the size of their potential demand and the destination preferences of riders. Second, they provide a characterization of the platform’s optimal policy and identify “balancedness” of the demand pattern as a property that captures the profit potential of a given network. Finally, they discuss the benefits and limitations of a number of alternative pricing and compensation schemes.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2909452395",
+   "doi": "https://doi.org/10.1002/nav.21872",
+   "title": "Dynamic pricing and matching in ride‐hailing platforms",
+   "year": 2019,
+   "venue": "Naval Research Logistics (NRL)",
+   "cited_by": 400,
+   "authors": [
+    "Chiwei Yan",
+    "Helin Zhu",
+    "Nikita Korolko",
+    "Dawn B. Woodard"
+   ],
+   "abstract": "Ride‐hailing platforms such as Uber, Lyft, and DiDi have achieved explosive growth and reshaped urban transportation. The theory and technologies behind these platforms have become one of the most active research topics in the fields of economics, operations research, computer science, and transportation engineering. In particular, advanced matching and dynamic pricing (DP) algorithms—the two key levers in ride‐hailing—have received tremendous attention from the research community and are continuously being designed and implemented at industrial scales by ride‐hailing platforms. We provide a review of matching and DP techniques in ride‐hailing, and show that they are critical for providing an experience with low waiting time for both riders and drivers. Then we link the two levers together by studying a pool‐matching mechanism called dynamic waiting (DW) that varies rider waiting and walking before dispatch, which is inspired by a recent carpooling product Express Pool from Uber. We show using data from Uber that by jointly optimizing DP and DW, price variability can be mitigated, while increasing capacity utilization, trip throughput, and welfare. We also highlight several key practical challenges and directions of future research from a practitioner's perspective.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2509860226",
+   "doi": "https://doi.org/10.1016/j.trc.2016.07.010",
+   "title": "Economic analysis of ride-sourcing markets",
+   "year": 2016,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 387,
+   "authors": [
+    "Liteng Zha",
+    "Yafeng Yin",
+    "Hai Yang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2912582449",
+   "doi": "https://doi.org/10.1287/mnsc.2018.3050",
+   "title": "Your Uber Is Arriving: Managing On-Demand Workers Through Surge Pricing, Forecast Communication, and Worker Incentives",
+   "year": 2019,
+   "venue": "Management Science",
+   "cited_by": 385,
+   "authors": [
+    "Harish Guda",
+    "Upender Subramanian"
+   ],
+   "abstract": "On-demand platforms (e.g., Uber, Lyft) often rely on independent workers, who are not directly under the platform’s control, to be available at the “right” time and locations to serve consumers at short notice. To manage fluctuating demand across market locations (zones), on-demand platforms share market forecasts with workers to inform them where they should be available, and use surge pricing—wherein the price at a particular zone is temporarily raised above the regular price. We analyze these platform strategies in an on-demand marketplace where independent workers can move between adjacent zones, explicitly accounting for the strategic interaction in their moving decisions. We show that, contrary to conventional wisdom, surge pricing can be useful even in zones where supply exceeds demand. Specifically, because workers are strategic agents facing costs to move and competition from other workers who move, simply informing workers where they should be available may not ensure that enough workers move to that zone. Interestingly, more workers can be made to move from a zone with excess supply of workers by strategically using a surge price to throttle demand in that zone. Such strategic surge pricing can increase total platform profit across zones, and even be more profitable than offering workers bonuses to move. Surge pricing in a zone with excess supply can also be useful to credibly communicate the need for more workers to move. In other instances, such surge pricing may be useful to avoid too many workers from moving. Our analysis offers insights for effectively managing on-demand service with independentworkers. The online appendix is available at https://doi.org/10.1287/mnsc.2018.3050 . This paper was accepted by Eric Anderson, marketing.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3125143580",
+   "doi": "https://doi.org/10.2139/ssrn.2568258",
+   "title": "Pricing in Ride-Share Platforms: A Queueing-Theoretic Approach",
+   "year": 2015,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 250,
+   "authors": [
+    "Siddhartha Banerjee",
+    "Carlos Riquelme",
+    "Ramesh Johari"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3122607769",
+   "doi": "https://doi.org/10.1287/msom.2020.0866",
+   "title": "Competition Between Two-Sided Platforms Under Demand and Supply Congestion Effects",
+   "year": 2020,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 247,
+   "authors": [
+    "Fernando Bernstein",
+    "Gregory A. DeCroix",
+    "Nuri Bora Keskin"
+   ],
+   "abstract": "Problem definition : This paper explores the impact of competition between platforms in the sharing economy. Examples include the cases of Uber and Lyft in the context of ride-sharing platforms. In particular, we consider competition between two platforms that offer a common service (e.g., rides) through a set of independent service providers (e.g., drivers) to a market of customers. Each platform sets a price that is charged to customers for obtaining the service provided by a driver. A portion of that price is paid to the driver who delivers the service. Both customers’ and drivers’ utilities are sensitive to the payment terms set by the platform and are also sensitive to congestion in the system (given by the relative number of customers and drivers in the market). We consider two possible settings. The first one, termed “single-homing,” assumes that drivers work through a single platform. In the second setting, termed “multihoming” (or “multiapping,” as it is known in practice), drivers deliver their service through both platforms. Academic/practical relevance : This is one of the first papers to study competition and multihoming in the presence of congestion effects typically observed in the sharing economy. We leverage the model to study some practical questions that have received significant press attention (and stirred some controversies) in the ride-sharing industry. The first involves the issue of surge pricing. The second involves the increasingly common practice of drivers choosing to operate on multiple platforms (multihoming). Methodology : We formulate our problem as a pricing game between two platforms and employ the concept of a Nash equilibrium to analyze equilibrium outcomes in various settings. Results : In both the single-homing and multihoming settings, we study the equilibrium prices that emerge from the competitive interaction between the platforms and explore the supply and demand outcomes that can arise at equilibrium. We build on these equilibrium results to study the impact of surge pricing in response to a surge in demand and to examine the incentives at play when drivers engage in multihoming. Managerial implications : We find that raising prices in response to a surge in demand makes drivers and customers better off than if platforms were constrained to charge the same prices that would arise under normal demand levels. We also compare drivers’ and customers’ performance when all drivers either single-home or multihome. We fi",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3125064629",
+   "doi": "https://doi.org/10.1016/j.trc.2018.04.015",
+   "title": "Geometric Matching and Spatial Pricing in Ride-Sourcing Markets",
+   "year": 2017,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 232,
+   "authors": [
+    "Liteng Zha",
+    "Yafeng Yin",
+    "Zhengtian Xu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3123031201",
+   "doi": "https://doi.org/10.1287/mnsc.2020.3622",
+   "title": "Surge Pricing and Its Spatial Supply Response",
+   "year": 2020,
+   "venue": "Management Science",
+   "cited_by": 212,
+   "authors": [
+    "Omar Besbes",
+    "Francisco Castro",
+    "Ilan Lobel"
+   ],
+   "abstract": "We consider the pricing problem faced by a revenue-maximizing platform matching price-sensitive customers to flexible supply units within a geographic area. This can be interpreted as the problem faced in the short term by a ride-hailing platform. We propose a two-dimensional framework in which a platform selects prices for different locations and drivers respond by choosing where to relocate, in equilibrium, based on prices, travel costs, and driver congestion levels. The platform’s problem is an infinite-dimensional optimization problem with equilibrium constraints. We elucidate structural properties of supply equilibria and the corresponding utilities that emerge and establish a form of spatial decomposition, which allows us to localize the analysis to regions of movement. In turn, uncovering an appropriate knapsack structure to the platform’s problem, we establish a crisp local characterization of the optimal prices and the corresponding supply response. In the optimal solution, the platform applies different treatments to different locations. In some locations, prices are set so that supply and demand are perfectly matched; overcongestion is induced in other locations, and some less profitable locations are indirectly priced out. To obtain insights on the global structure of an optimal solution, we derive in quasi-closed form the optimal solution for a family of models characterized by a demand shock. The optimal solution, although better balancing supply and demand around the shock, quite interestingly also ends up inducing movement away from it. This paper was accepted by David Simchi-Levi, optimization.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3127588010",
+   "doi": "https://doi.org/10.1287/msom.2020.0960",
+   "title": "Surge Pricing and Two-Sided Temporal Responses in Ride Hailing",
+   "year": 2021,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 196,
+   "authors": [
+    "Bin Hu",
+    "Ming Hu",
+    "Zhu Han"
+   ],
+   "abstract": "Problem definition: We investigate surge pricing in ride-hailing platforms from a temporal perspective, highlighting strategic behavior by riders and drivers and that drivers respond to surge pricing much more slowly than riders do. Academic/practical relevance: Surge pricing in ride-hailing platforms is a pivotal and controversial subject. Despite abundant anecdotal evidence, strategic behavior by riders and drivers has not been formally studied in the literature. Methodology: We adopt and analyze a classic two-period, game-theoretical model as in the strategic consumer literature. Results: We identify two types of equilibrium pricing strategies. The first consists of a short-lived, sharp price surge followed by a lower price, which we refer to as skimming surge pricing (SSP). The second consists of a low initial price followed by a higher price, which we refer to as penetration surge pricing (PSP). We find that PSP equilibria are generally superior to SSP equilibria when both exist but require platforms to share demand–supply information with drivers. Managerial implications: The SSP equilibrium rationalizes the controversial sharp surge-pricing practice: the short-lived sharp price surge causes many high-value riders to voluntarily wait out the initial surge period, which attracts additional drivers to the region to serve riders at a much lower price than the initial surge price. The theoretically superior PSP equilibrium suggests that a vastly different approach may improve surge pricing and highlights the potential value and importance for platforms to share demand–supply information with drivers.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2904430055",
+   "doi": "https://doi.org/10.1109/tits.2018.2882861",
+   "title": "Hexagon-Based Convolutional Neural Network for Supply-Demand Forecasting of Ride-Sourcing Services",
+   "year": 2018,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 190,
+   "authors": [
+    "Jintao Ke",
+    "Hai Yang",
+    "Hongyu Zheng",
+    "Xiqun Michael Chen",
+    "Yitian Jia",
+    "Pinghua Gong",
+    "Jieping Ye"
+   ],
+   "abstract": "Ride-sourcing services are becoming an increasingly popular transportation mode in cities all over the world. With real-time information from both drivers and passengers, the ride-sourcing platform can reduce matching frictions and improve efficiencies by surge pricing, optimal vehicle-trip assignment, and proactive ridesplitting strategies. An important foundation of these strategies is the short-term supply-demand forecasting. In this paper, we tackle the problem of predicting the short-term supply-demand gap of ride-sourcing services. In contrast to the previous studies that partitioned a city area into numerous square lattices, we partition the city area into various regular hexagon lattices, which is motivated by the fact that hexagonal segmentation has an unambiguous neighborhood definition, smaller edge-to-area ratio, and isotropy. To capture the spatio-temporal characteristics in a hexagonal manner, we propose three hexagon-based convolutional neural networks (H-CNN), both the input and output of which are numerous local hexagon maps. Moreover, a hexagon-based ensemble mechanism is developed to enhance the prediction performance. Validated by a 3-week real-world ride-sourcing dataset in Guangzhou, China, the H-CNN models are found to significantly outperform the benchmark algorithms in terms of accuracy and robustness. Our approaches can be further extended to a broad range of spatio-temporal forecasting problems in the domain of shared mobility and urban computing.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3048720049",
+   "doi": "https://doi.org/10.1177/0308518x20949266",
+   "title": "“Just-in-Place” labor: Driver organizing in the Uber workplace",
+   "year": 2020,
+   "venue": "Environment and Planning A Economy and Space",
+   "cited_by": 189,
+   "authors": [
+    "Katie J. Wells",
+    "Kafui Ablode Attoh",
+    "Declan Cullen"
+   ],
+   "abstract": "This paper examines the socio-spatial dynamics of worker agency in the platform economy in the Washington, D.C. region. Drawing on the field of labor geography, we document the collective and inherently spatial conditions of laboring under and through new technologies for three years prior to, and six months after, a strike by Uber drivers in May 2019. In doing so, we explore what Uber’s platform means for the production, accumulation, and contestation of power. We argue that the big innovation of this platform is the creation of a “just-in-place” worker. Akin to those materials for assembly lines that arrived just-in-time for production, so too do drivers end up in just the right place for Uber’s services to be offered. We also argue that Uber’s attempts to keep its workers “just-in-place,” which generally isolate and disempower drivers, can actually enable new modes of organization. At a D.C. airport, drivers who were emplaced in a parking lot overcame one of the fundamental conditions of the Uber workplace: socio-spatial atomization. The airport became a space in which the “just-in-place” worker could, at least for a time, challenge such emplacement and exercise a form of collective worker agency by re-working Uber’s dynamic pricing system.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2885582588",
+   "doi": null,
+   "title": "The New Utilities: Private Power, Social Infrastructure, and the Revival of the Public Utility Concept",
+   "year": 2018,
+   "venue": "bepress Legal Repository",
+   "cited_by": 184,
+   "authors": [
+    "K. Sabeel Rahman"
+   ],
+   "abstract": "From the renewed controversies over financial regulation and the problem of too-big-to-fail (TBTF) financial firms, to the clash over the Federal Communications Commission (FCC's) \"net neutrality\" regulations on internet service providers, and more recent questions about Google, Facebook, and online platforms, we are in the midst of a larger policy and political debate about how to regulate modern-day forms of private power. Encompassing different areas of law and policy, the underlying issue in this debate is the following: how should we conceptualize and regulate new forms of concentrated private power, particularly when these firms control the terms of access to vital services-such as finance, broadband internet, or information upon which many communities, constituencies, and economic actors depend? Drawing on historical Progressive Era concepts of private power and public utility, as well as current debates in financial regulation and net neutrality, this Article provides an overarching framework to answer that question. First, the Article argues that what makes firms like TBTF financial giants and internet service providers distinct is that they represent a form of private control over \"infrastructural\" goods that comprise a backbone for much of modern social and economic activity, upon which many communities and constituencies depend. Second, the Article identifies three key elements of a twenty-first century framework for public utility regulation designed to remedy this problem of private control of infrastructural goods: firewalling; imposing public obligations; and creating public options. Third, the Article applies these principles to the emergent debates over private power and infrastructure in the context of internet platforms and helps demonstrate their importance, shedding new light on how to address the myriad of concerns raised by new technology giants like Google, Amazon, or Uber. These public utility concepts offer a portable, trans-substantive legal and policy framework for understanding and contesting private power in a variety of sectors. Fourth, this approach also adds an important missing complement to our current legal frameworks and literatures on the problem of private power in the twenty-first century, particularly by reorienting business law and economic policy back towards a focus on the problems of power and inequality. Moreover, these concepts help bridge the growing literature diagnosing the legal construction of inequality",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3002585184",
+   "doi": "https://doi.org/10.1016/j.ejor.2020.01.033",
+   "title": "Approximate dynamic programming for planning a ride-hailing system using autonomous fleets of electric vehicles",
+   "year": 2020,
+   "venue": "European Journal of Operational Research",
+   "cited_by": 174,
+   "authors": [
+    "Lina Al‐Kanj",
+    "Juliana Nascimento",
+    "Warren B. Powell"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2943821791",
+   "doi": "https://doi.org/10.1016/j.ejor.2019.04.044",
+   "title": "Optimal pricing for ride-sourcing platforms",
+   "year": 2019,
+   "venue": "European Journal of Operational Research",
+   "cited_by": 171,
+   "authors": [
+    "Luoyi Sun",
+    "Ruud H. Teunter",
+    "M. Zied Babaï",
+    "Guowei Hua"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4200391945",
+   "doi": "https://doi.org/10.1177/1350508420974523",
+   "title": "Who is pulling the strings in the platform economy? Accounting for the dark and unexpected sides of algorithmic control",
+   "year": 2021,
+   "venue": "Organization",
+   "cited_by": 160,
+   "authors": [
+    "Édouard Pignot"
+   ],
+   "abstract": "This paper aims to address the dark side perspective on digital control and surveillance by emphasizing the affective grip of ideological control, namely the process that silently ensures the subjugation of digital labour, and which keeps the ‘unexpectedness’ of algorithmic practices at bay: that is, the propensity of users to contest digital prescriptions. In particular, the theoretical contribution of this paper is to combine Labour Process with psychoanalytically-informed, post-structuralist theory, in order to connect to, and further our understanding of, how and why digital workers assent to, or oppose, the interpellations of algorithmic ideology at work. To illustrate the operation of affective control in the Platform Economy, the emblematic example of ride-hailing platforms, such as Uber, and their algorithmic management, is revisited. Thus, the empirical section describes the way drivers are glued to the algorithm (e.g. for one more fare, or for the next surge pricing) in a way that prevents them, although not always, from considering genuine resistance to management. Finally, the paper discusses the central place of ideological fantasy and cynical enjoyment in the Platform Economy, as well as the ethical implications of the study.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2890010334",
+   "doi": "https://doi.org/10.1287/mnsc.2020.3721",
+   "title": "Do Digital Platforms Reduce Moral Hazard? The Case of Uber and Taxis",
+   "year": 2021,
+   "venue": "Management Science",
+   "cited_by": 154,
+   "authors": [
+    "Meng Liu",
+    "Erik Brynjolfsson",
+    "Jason Dowlatabadi"
+   ],
+   "abstract": "Digital platforms provide a variety of technology-enabled tools that enhance market transparency, such as real-time monitoring, ratings of buyers and sellers, and low-cost complaint channels. How do these innovations affect moral hazard and service quality? We investigate this problem by comparing driver routing choices and efficiency on a large digital platform, Uber, with traditional taxis. The identification is enabled by matching taxi and Uber trips at the origin-destination-time level so they are subject to the same underlying optimal route, by exploiting characteristics of the pricing schemes that differentially affect the incentives of taxi and Uber drivers in various circumstances, and by examining changes in behavior when drivers switch from taxis to Uber. We find that (1) taxi drivers route longer in distance than matched Uber drivers on metered airport routes by an average of 8%, with nonlocal passengers on airport routes experiencing even longer routing; (2) no such long routing is found for short trips in dense markets (e.g., within-Manhattan trips) or airport trips with a flat fare; and (3) long routing in general leads to longer travel time, instead of saving passengers time. These findings are consistent with digital platform designs reducing driver moral hazard, but not with competing explanations such as driver selection or differences in driver navigation technologies. We also find evidence of Uber drivers’ long routing on airport trips in times of surge pricing, suggesting that the tech-enabled market designs may not be binding in our setting. This paper was accepted by Chris Forman, information systems.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3029189025",
+   "doi": "https://doi.org/10.1016/j.trb.2020.05.005",
+   "title": "Dynamic optimization strategies for on-demand ride services platform: Surge pricing, commission rate, and incentives",
+   "year": 2020,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 150,
+   "authors": [
+    "Xiqun Michael Chen",
+    "Hongyu Zheng",
+    "Jintao Ke",
+    "Hai Yang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3175370650",
+   "doi": "https://doi.org/10.1257/app.20190655",
+   "title": "Uber versus Taxi: A Driver’s Eye View",
+   "year": 2021,
+   "venue": "American Economic Journal Applied Economics",
+   "cited_by": 146,
+   "authors": [
+    "Joshua D. Angrist",
+    "Sydnee Caldwell",
+    "Jonathan V. Hall"
+   ],
+   "abstract": "Rideshare drivers pay a proportion of their fares to a ride-hailing platform operator, a commission-based compensation model used by many service providers. To Uber drivers, this commission is known as the Uber fee. By contrast, traditional taxi drivers in most US cities make a fixed payment independent of their earnings, usually a weekly or daily medallion lease, keeping every fare dollar net of lease costs and other expenses. We assess these compensation models using an experiment that offered random samples of Boston Uber drivers opportunities to lease a virtual taxi medallion that eliminates the Uber fee. Some drivers were offered a negative fee. Drivers’ labor supply response to our offers reveals a large intertemporal substitution elasticity, on the order of 1.2, and higher for those who accept lease contracts. At the same time, our virtual lease program was undersubscribed: many drivers who would have benefited from buying an inexpensive lease chose to sit out. We use these results to compute the average compensation required to make drivers indifferent between rideshare and taxi-style compensation contracts. The results suggest that rideshare drivers gain considerably from the opportunity to drive without leasing. (JEL J22, J31, L84, L92)",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4230397650",
+   "doi": "https://doi.org/10.1016/j.trb.2017.09.010",
+   "title": "Surge pricing and labor supply in the ride-sourcing market",
+   "year": 2017,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 145,
+   "authors": [
+    "Liteng Zha",
+    "Yafeng Yin",
+    "Yuchuan Du"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2625525922",
+   "doi": "https://doi.org/10.1016/j.trpro.2017.05.002",
+   "title": "Surge Pricing and Labor Supply in the Ride-Sourcing Market",
+   "year": 2017,
+   "venue": "Transportation research procedia",
+   "cited_by": 143,
+   "authors": [
+    "Liteng Zha",
+    "Yafeng Yin",
+    "Yuchuan Du"
+   ],
+   "abstract": "This study proposes equilibrium models under different behavioral assumptions of labor supply in a ride-sourcing market and then investigates the performance of surge pricing. A time-expanded network is first proposed to delineate possible work schedules of drivers. Based on the proposed network, we provide formulations and algorithms for both neoclassical and income-targeting hypotheses to characterize the labor supply of ride-sourcing drivers, i.e., their choices of work hours. We then investigate the impact of surge pricing using a bi-level programing framework, with the lower-level problem capturing the equilibrium work hour choices while the upper-level one representing revenue-maximizing surge pricing. Compared to static pricing, the platform and drivers in general enjoy higher revenue while customers may be made worse off during highly surged periods. A simple regulation scheme to reduce market power is discussed.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4402456054",
+   "doi": "https://doi.org/10.1287/mnsc.2022.00096",
+   "title": "Matching and Pricing in Ride Hailing: Wild Goose Chases and How to Solve Them",
+   "year": 2024,
+   "venue": "Management Science",
+   "cited_by": 141,
+   "authors": [
+    "Juan Camilo Castillo",
+    "Dan Knoepfle",
+    "Eric Glen Weyl"
+   ],
+   "abstract": "We show that ride-hailing markets are prone to a matching failure (“wild goose chases”) in which high demand sets off a harmful feedback cycle of few idle drivers, high pickup times, and low earnings, drastically reducing welfare. After characterizing these failures theoretically and showing empirical evidence of their relevance, we analyze how platforms can avoid them. Raising prices brings demand back under control. Platforms can thus set a uniform high price, or they can use high “surge” pricing during high demand times while keeping prices low at other times. Some adjustments to the matching algorithm can also avoid the problem, but surge pricing performs better than them. This paper was accepted by Itai Ashlagi, revenue management and market analytics. Funding: This research was supported by the Kapnick Foundation Fellowship through a grant to the Stanford Institute for Economic Policy Research and by the John S. and James L. Knight Foundation through a grant to the University of Pennsylvania Center for Technology, Innovation, & Competition and to the Warren Center for Network and Data Sciences’s Economics of Digital Services initiative. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2022.00096 .",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2611804055",
+   "doi": "https://doi.org/10.1016/j.trc.2017.04.008",
+   "title": "Response of electric vehicle drivers to dynamic pricing of parking and charging services: Risky choice in early reservations",
+   "year": 2017,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 141,
+   "authors": [
+    "Charilaos Latinopoulos",
+    "Aruna Sivakumar",
+    "John W. Polak"
+   ],
+   "abstract": "When clusters of electric vehicles charge simultaneously in urban areas, the capacity of the power network might not be adequate to accommodate the additional electricity demand. Recent studies suggest that real-time control strategies, like dynamic pricing of electricity, can spread the demand and help operators to avoid costly infrastructure investments. To assess the effectiveness of dynamic pricing, it is necessary to understand how electric vehicle drivers respond to uncertain future prices when they charge their vehicle away from home. Even when data is available from electric vehicle trials, the lack of variability in electricity prices renders them insufficient for this analysis. We resolve this problem by designing a survey where we observe the stated preferences of the respondents for hypothetical charging services. A novel feature of this survey is its interface, which resembles an online or smartphone application for parking-and-charging reservations. The time-of-booking choices are evaluated within a risky-choice modelling framework, where expected utility and non-expected utility specifications are compared to understand how people perceive price probabilities. In the progress, we bring together theoretical frameworks of forward-looking behaviour in contexts where individuals were subject to equivalent price uncertainties. The results suggest that (a) the majority of the electric vehicle drivers are risk averse by choosing a certain price to an uncertain one and (b) there is a non-linearity in their choices, with a disproportional influence by the upper end of the price distribution. This approach gives new perspectives in the way people plan their travel activities in advance and highlights the impact of uncertainty when managing limited resources in dense urban centres. Similar surveys and analyses could provide valuable insights in a wide range of innovative mobility applications, including car-sharing, ride-sharing and on-demand services.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3041136447",
+   "doi": "https://doi.org/10.1287/mnsc.2021.4058",
+   "title": "Driver Surge Pricing",
+   "year": 2020,
+   "venue": "Management Science",
+   "cited_by": 136,
+   "authors": [
+    "Nikhil Garg",
+    "Hamid Nazerzadeh"
+   ],
+   "abstract": "Ride-hailing marketplaces like Uber and Lyft use dynamic pricing, often called surge, to balance the supply of available drivers with the demand for rides. We study pricing mechanisms for such marketplaces from the perspective of drivers, presenting the theoretical foundation that has informed the design of Uber's new additive driver surge mechanism. We present a dynamic stochastic model to capture the impact of surge pricing on driver earnings and their strategies to maximize such earnings. In this setting, some time periods (surge) are more valuable than others (non-surge), and so trips of different time lengths vary in the induced driver opportunity cost. First, we show that multiplicative surge, historically the standard on ride-hailing platforms, is not incentive compatible in a dynamic setting. We then propose a structured, incentive-compatible pricing mechanism. This closed-form mechanism has a simple form and is well-approximated by Uber's new additive surge mechanism. Finally, through both numerical analysis and real data from a ride-hailing marketplace, we show that additive surge is more incentive compatible in practice than is multiplicative surge.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3090802182",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102829",
+   "title": "Dynamic pricing and fleet management for electric autonomous mobility on demand systems",
+   "year": 2020,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 124,
+   "authors": [
+    "Berkay Turan",
+    "Ramtin Pedarsani",
+    "Mahnoosh Alizadeh"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3039177560",
+   "doi": "https://doi.org/10.1016/j.rtbm.2020.100516",
+   "title": "Understanding ride-sourcing drivers' behaviour and preferences: Insights from focus groups analysis",
+   "year": 2020,
+   "venue": "Research in Transportation Business & Management",
+   "cited_by": 119,
+   "authors": [
+    "Peyman Ashkrof",
+    "Gonçalo Homem de Almeida Correia",
+    "Oded Cats",
+    "Bart van Arem"
+   ],
+   "abstract": "Ride-sourcing has recently been at the centre of attention as the most disruptive mode of transport associated with the so-called shared mobility era. Drivers, riders, the platform, policymakers, and the general public are considered as the main stakeholders of the system. While ride-sourcing platforms have been growing, so did the heightened tension between them and their drivers. That is why understanding drivers' behaviour and preferences is of key importance to ride-sourcing companies in managing their relationship with drivers (also known as driver-partners) and in retaining them in the presence of competence. Ride-sourcing drivers are not only chauffeurs but fleet owners. They can make various operational and tactical decisions that directly influence other stakeholders and the transport system performance as a whole. Conducting a series of focus groups with ride-sourcing drivers in the Netherlands, we have studied their opinions about the system functionalities as well as their possible interactions with the platform and wishes for changes. The focus group results suggest that the main decisions of drivers, which are ride acceptance, relocation strategies, working shift and area in which to work, could be affected by many elements depending on platform strategies, drivers' characteristics, riders' attributes, and exogenous factors. We find that part-time and full-time drivers, as well as experienced and beginning drivers, are characterized by distinctive behaviour. Flexibility and freedom were mentioned as the key reasons for joining the platform while an unfair reputation system, unreliable navigation algorithm, high competition between drivers, passenger-oriented platform, high-commission fee, and misleading guidance were acknowledged as being the main system drawbacks. Based on our findings, we propose a conceptual model that frames the relationship between the tactical and operational decisions of drivers and related factors.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2808920086",
+   "doi": "https://doi.org/10.1016/j.jebo.2018.06.004",
+   "title": "An empirical analysis of taxi, Lyft and Uber rides: Evidence from weather shocks in NYC",
+   "year": 2018,
+   "venue": "Journal of Economic Behavior & Organization",
+   "cited_by": 107,
+   "authors": [
+    "Abel Brodeur",
+    "Kerry Nield"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3176349493",
+   "doi": "https://doi.org/10.1016/j.trc.2021.103272",
+   "title": "Spatial-temporal pricing for ride-sourcing platform with reinforcement learning",
+   "year": 2021,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 92,
+   "authors": [
+    "Chuqiao Chen",
+    "Fugen Yao",
+    "Dong Mo",
+    "Jiangtao Zhu",
+    "Xiqun Michael Chen"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4284961114",
+   "doi": "https://doi.org/10.1177/14614448221099225",
+   "title": "Platform scams: Brazilian workers’ experiences of dishonest and uncertain algorithmic management",
+   "year": 2022,
+   "venue": "New Media & Society",
+   "cited_by": 86,
+   "authors": [
+    "Rafael Grohmann",
+    "Gabriel Pereira",
+    "Abel Guerra",
+    "Ludmila Costhek Abílio",
+    "Bruno Seravali Moreschi",
+    "Amanda Chevtchouk Jurno"
+   ],
+   "abstract": "This article discusses how Brazilian platform workers experience and respond to platform scams through three case studies. Drawing from digital ethnographic research, vlogs/interviews of workers, and literature review, we argue for a conceptualization of “platform scam” that focuses on multiple forms of platform dishonesty and uncertainty. We characterize scam as a structuring element of the algorithmic management enacted by platform labor. The first case engages with when platforms scam workers by discussing Uber drivers’ experiences with the illusive surge pricing. The second case discusses when workers (have to) scam platforms by focusing on Amazon Mechanical Turk microworkers’ experiences with faking their identities. The third case presents when platforms lead workers to scam third parties, by engaging with how Brazilian click farm platforms’ workers use bots/fake accounts to engage with social media. Our focus on “platform scams” thus highlights the particular dimensions of faking, fraud, and deception operating in platform labor. This notion of platform scam expands and complexifies the understanding of scam within platform labor studies. Departing from workers’ experiences, we engage with the asymmetries and unequal power relations present in the algorithmic management of labor.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3184330397",
+   "doi": "https://doi.org/10.1016/j.trc.2022.103783",
+   "title": "Ride acceptance behaviour of ride-sourcing drivers",
+   "year": 2022,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 85,
+   "authors": [
+    "Peyman Ashkrof",
+    "Gonçalo Homem de Almeida Correia",
+    "Oded Cats",
+    "Bart van Arem"
+   ],
+   "abstract": "The performance of ride-sourcing services such as Uber and Lyft is determined by the collective choices of individual drivers who are not only chauffeurs but private fleet providers. In such a context, ride-sourcing drivers are free to decide whether to accept or decline ride requests assigned by the ride-hailing platform. Drivers’ ride acceptance behaviour can significantly influence system performance in terms of riders’ waiting time (associated with the level of service), drivers’ occupation rate and idle time (related to drivers’ income), and platform revenue and reputation. Hence, it is of great importance to identify the underlying determinants of the ride acceptance behaviour of drivers. To this end, we collected a unique dataset from ride-sourcing drivers working in the United States and the Netherlands through a cross-sectional stated preference experiment designed based upon disparate information conveyed to the respondents. Using a choice modelling approach, we estimated the effects of various existing and hypothetical attributes influencing the ride acceptance choice. Employment status, experience level with the platform, and working shift are found to be the key individual-specific determinants. Part-time and beginning drivers who work on midweek days (Monday-Thursday) have a higher tendency to accept ride offers. Results also reveal that pickup time, which is the travel time between the driver’s location and the rider’s waiting spot, has a negative impact on ride acceptance. Moreover, the findings suggest that a guaranteed tip (i.e., the minimum amount of tip that is indicated upfront by the prospective rider, a feature that is currently not available) and an additional income due to surge pricing are valued noticeably higher than trip fare. The provided insights can be used to develop customised matching and pricing strategies to improve system efficiency. Since the study has been conducted during the COVID-19 crisis, the potential implications of the pandemic on ride acceptance behaviour have been examined using an Integrated Choice and Latent Variable (ICLV) model. The results show that drivers with a higher sensitivity to the COVID-19 effects tend to have a lower acceptance rate.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4296199883",
+   "doi": "https://doi.org/10.1016/j.multra.2022.100038",
+   "title": "Demand management for smart transportation: A review",
+   "year": 2022,
+   "venue": "Multimodal Transportation",
+   "cited_by": 84,
+   "authors": [
+    "Xiaoran Qin",
+    "Jintao Ke",
+    "Xiaolei Wang",
+    "Yili Tang",
+    "Hai Yang"
+   ],
+   "abstract": "The current revolutions of automation, electrification, and sharing are reshaping the way we travel, with broad implications for future mobility management. While much uncertainty remains about how these disruptive technologies would exactly impact demand for future mobility and enhancement of transportation supply, it is clear that innovative demand management is equally important as smart supply technology development in solving worsening traffic problems in big cities. In this work, we will discuss the significances, opportunities, and challenges of demand management in the era of smart transportation. Innovative ways of travel demand management for road transportation, public transit, and smart mobility are described, including tradable travel credit schemes for road congestion mitigation, revenue-preserving and Pareto-improving strategies for peak-hour transit demand management, and a novel reward scheme integrated with surge pricing in a ride-sourcing market.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2548049801",
+   "doi": "https://doi.org/10.1145/2994501.2994505",
+   "title": "Dynamic pricing in ridesharing platforms",
+   "year": 2016,
+   "venue": "ACM SIGecom Exchanges",
+   "cited_by": 84,
+   "authors": [
+    "Siddhartha Banerjee",
+    "Ramesh Johari",
+    "Carlos Riquelme"
+   ],
+   "abstract": "We study dynamic pricing policies for ridesharing platforms such as Lyft and Uber. On one hand these platforms are two-sided: this requires economic models that capture the incentives of both drivers and passengers. On the other hand, these platforms support high temporal-resolution for data collection and pricing: this requires stochastic models that capture the dynamics of drivers and passengers in the system. We summarize our main results from [Banerjee et al. 2015], in which we study the role of dynamic pricing in ridesharing platforms using a queueing-theoretic economic model. We build a model of two-sided ridesharing platforms that captures both the stochastic dynamics of the marketplace and the strategic decisions of drivers, passengers and the platform. We show how our model can help explain the success of dynamic pricing in practice: in particular, we argue that the benefit of dynamic pricing over static pricing is not in the optimal performance, but rather, in the robustness of its performance to uncertainty in system parameters.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3046650259",
+   "doi": "https://doi.org/10.1016/j.trb.2020.07.006",
+   "title": "Modeling and managing heterogeneous ride-sourcing platforms with government subsidies on electric vehicles",
+   "year": 2020,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 80,
+   "authors": [
+    "Dong Mo",
+    "Jingru Yu",
+    "Xiqun Michael Chen"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4414151078",
+   "doi": "https://doi.org/10.3982/ecta19106",
+   "title": "Who Benefits From Surge Pricing?",
+   "year": 2025,
+   "venue": "Econometrica",
+   "cited_by": 77,
+   "authors": [
+    "Juan Camilo Castillo"
+   ],
+   "abstract": "New technologies have recently led to a boom in real‐time pricing. I study the most salient example, surge pricing in ride hailing. Using data from Uber, I develop an empirical model of spatial equilibrium to measure the welfare effects of surge pricing. The model is composed of demand, supply, and a matching technology. It allows for temporal and spatial heterogeneity as well as randomness in supply and demand. I find that, relative to a uniform pricing counterfactual in which Uber sets the overall price level, surge pricing increases total welfare by 2.15% of gross revenue. Welfare effects differ substantially across sides of the market: rider surplus increases by 3.57% of gross revenue, whereas driver surplus and the platform's current profits decrease by 0.98% and 0.50% of gross revenue, respectively. Riders at all income levels benefit. Among drivers, those who work long hours are hurt the most, especially women.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2972017928",
+   "doi": "https://doi.org/10.1016/j.trc.2019.08.019",
+   "title": "Predicting real-time surge pricing of ride-sourcing companies",
+   "year": 2019,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 76,
+   "authors": [
+    "Matthew Battifarano",
+    "Sean Qian"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4386626221",
+   "doi": "https://doi.org/10.1287/mnsc.2021.02076",
+   "title": "Decentralized Platforms: Governance, Tokenomics, and ICO Design",
+   "year": 2023,
+   "venue": "Management Science",
+   "cited_by": 67,
+   "authors": [
+    "Jingxing Gan",
+    "Gerry Tsoukalas",
+    "Serguei Netessine"
+   ],
+   "abstract": "Traditional two-sided platforms (e.g., Amazon, Uber) rely primarily on commission contracts to generate revenues and fuel growth, whereas their decentralized counterparts (e.g., Uniswap, Filecoin) often forego these in favor of token retention. What economics underpin this choice? We show that with properly designed initial coin offerings (ICOs), both mechanisms can independently alleviate market failures at the initial fundraising stage and incentivize long-term platform building. However, they achieve this in different ways. Although commission contracts often lead to higher profits for founders, token retention leads to higher service levels, benefiting the users and service providers. In essence, token retention surrenders a fraction of earnings to better align with the tenets of decentralized governance. Combining both mechanisms can add value, but only in relatively limited cases. These findings offer guidance and a possible rationale for why platforms may want to favor one mechanism over the other or use both. This paper was accepted by Will Cong, Special Section of Management Science: Blockchains and Crypto Economics. Funding: This work is funded by the Mack Institute at the Wharton School, University of Pennsylvania. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2021.02076 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4362584456",
+   "doi": "https://doi.org/10.1287/opre.2022.2425",
+   "title": "Real-Time Spatial–Intertemporal Pricing and Relocation in a Ride-Hailing Network: Near-Optimal Policies and the Value of Dynamic Pricing",
+   "year": 2023,
+   "venue": "Operations Research",
+   "cited_by": 66,
+   "authors": [
+    "Qi Chen",
+    "Yanzhe Lei",
+    "Stefanus Jasin"
+   ],
+   "abstract": "In “Real-Time Spatial–Intertemporal Pricing and Relocation in a Ride-Hailing Network: Near-Optimal Policies and The Value of Dynamic Pricing,” Chen, Lei, and Jasin consider a dynamic pricing problem faced by a ride-hailing service provider who manages a fixed number of servers and serves price-sensitive customers within a network. Servers serve arriving customers by relocating from the requested origins to destinations within a certain travel time. The authors first propose a static pricing policy based on the optimal solution to a deterministic relaxation of the original stochastic problem. They show that the proposed static policy matches the best possible asymptotic performance of any static policy. The authors further propose a dynamic pricing policy that adaptively changes the prices in a way that reduces the impact of past demand randomness on the balance of future distributions of servers and customers across the network. They show that the dynamic pricing policy achieves significantly better asymptotical performance. The proposed policies and their performance guarantees are further extended to a case where the firm jointly decides the relocation of vacant servers",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4318498981",
+   "doi": "https://doi.org/10.1016/j.tre.2023.103019",
+   "title": "An economic analysis of on-demand food delivery platforms: Impacts of regulations and integration with ride-sourcing platforms",
+   "year": 2023,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 52,
+   "authors": [
+    "Yang Liu",
+    "Sen Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4313590082",
+   "doi": "https://doi.org/10.1287/msom.2022.1173",
+   "title": "Precommitments in Two-Sided Market Competition",
+   "year": 2023,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 43,
+   "authors": [
+    "Ming Hu",
+    "Yan Liu"
+   ],
+   "abstract": "Problem definition: We consider a two-sided market competition problem where two platforms, such as Uber and Lyft, compete on both supply and demand sides and study the impact of precommitments in a variety of practically motivated instruments on the equilibrium outcomes. Academic/practical relevance: We extend a set of classic oligopoly pricing results to account for two-sided competition under demand uncertainty. Methodology: We investigate multi-stage competition games. Results: We start with a sufficiently low demand uncertainty. First, we show that a precommitment made on the less competitive (demand or supply) side (on price or wage) has a less intense outcome than no commitment (i.e., spot-market price and wage competition). Then we show that, somewhat surprisingly, if the competition intensities of both sides are sufficiently close, the commission precommitment, where the platforms first compete in setting their commission rates and then their prices, is less profitable than no precommitment at all, and vice versa. Furthermore, we show that the capacity precommitment, in which the platforms first commit to a matching capacity and then set price and wage simultaneously subject to the precommitted capacity, leads to the most profitable outcome of all competition modes and extends the celebrated Kreps-Scheinkman equivalency to the two-sided market (without demand uncertainty). Then we extend the comparisons of various competition modes to account for a relatively high demand uncertainty. We show that the comparison between the spot-market price and wage competition and the commission precommitment stays the same as that with a sufficiently low demand uncertainty. In addition, the more flexible competition modes, such as no commitment and commission precommitment, benefit from higher demand uncertainty (with a fixed mean demand) because of their operational flexibility in response to the market changes. Further, a relatively high demand uncertainty may undermine or enhance the value of the wage precommitment, as opposed to no commitment. Finally, we also account for platforms with asymmetric parameters and matching friction and find that our main insights tend to be robust. Managerial implications: Our results caution platforms that a precommitment to the wrong instrument can be worse than no commitment at all. Moreover, the regulation of classifying gig workers as employees, despite many of its benefits to workers, may lead to a less competitive marke",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388507529",
+   "doi": "https://doi.org/10.1016/j.trb.2023.102848",
+   "title": "Scalable reinforcement learning approaches for dynamic pricing in ride-hailing systems",
+   "year": 2023,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 40,
+   "authors": [
+    "Zengxiang Lei",
+    "Satish V. Ukkusuri"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4412708674",
+   "doi": "https://doi.org/10.1287/msom.2022.0502",
+   "title": "Market Formation, Pricing, and Value Generation in Ride-Hailing Services",
+   "year": 2025,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 39,
+   "authors": [
+    "Liu Ming",
+    "Tunay I. Tunca",
+    "Yi Xu",
+    "Weiming Zhu"
+   ],
+   "abstract": "Problem definition: We empirically study the market for ride-hailing services. In particular, we explore the following questions: (i) How do the two-sided market and prices jointly form in ride-hailing marketplaces? (ii) Does surge pricing create value, and for whom? How can its efficiency be improved? (iii) Can platforms’ strategy on revenue sharing with drivers be improved? (iv) What is the value generated by ride-hailing services, including hosting rival taxi services on ride-hailing apps? Methodology/results: We develop a discrete choice model for the formation of mutually dependent demand (customer side) and supply (driver side) that jointly determine pricing. Using this model and a comprehensive data set obtained from the largest mobile ride platform in China, we estimate customer and driver price elasticities and other factors that affect market participation for the company’s two main markets, namely, basic ride-hailing and taxi services. Based on these estimation results and counterfactual analysis, we demonstrate that surge pricing improves customer and driver welfare as well as platform revenues while counterintuitively reducing taxi revenues on the platform. However, surge pricing should be avoided during nonpeak hours because it can hurt both customer and platform surplus. We show that platform revenues can be improved by increasing drivers’ revenue share from the current levels. Finally, we estimate that the platform’s basic ride-hailing services generated customer value equivalent to $13.25 billion in China in 2024, and hosting rival taxi services on the platform boosted customer surplus by $3.6 billion. Managerial implications: Our empirical framework provides ride-hailing companies a way to estimate demand and supply functions, which can help with optimization of multiple aspects of their operations. Our findings suggest that ride-hailing platforms can improve profits by containing surge-pricing to peak hours only and boosting supply by increasing driver compensation. Finally, our results demonstrate that restricting ride-hailing services create significant welfare losses, whereas including taxi services on ride-hail platforms generates substantial economic value. Supplemental Material: The online appendix is available at https://doi.org/10.1287/msom.2022.0502 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4399154552",
+   "doi": "https://doi.org/10.1109/jiot.2024.3407119",
+   "title": "Seeking in Ride-on-Demand Service: A Reinforcement Learning Model With Dynamic Price Prediction",
+   "year": 2024,
+   "venue": "IEEE Internet of Things Journal",
+   "cited_by": 39,
+   "authors": [
+    "Suiming Guo",
+    "Baoying Deng",
+    "Chao Chen",
+    "Jintao Ke",
+    "Jingyuan Wang",
+    "Saiqin Long",
+    "Ke Xu"
+   ],
+   "abstract": "Recent years witness the increasing popularity of ride-on-demand (RoD) services such as Uber and Didi. Compared with traditional taxi, RoD service is more “data-driven” and adopts dynamic pricing to manipulate the supply and demand in real time. Dynamic price could be viewed as an accurate and quantitative indicator of the supply and demand, and could provide clues to drivers, passengers, and the service providers, possibly reshaping the ways in which some problems are solved. In this paper, we focus on the seeking route recommendation problem that aims at increasing driver revenue by recommending highly profitable seeking routes to drivers of vacant cars with the help of dynamic prices. We first justify our motivation by showing the importance of route recommendation and answering why it is necessary to consider dynamic prices, based on the analysis of real service data. We then design a dynamic price prediction model to generate the dynamic prices at any given time and location based on multi-source urban data. After that, a reinforcement learning model is adopted to perform seeking route recommendation based on predicted dynamic prices. We conduct extensive experiments in different spatio-temporal combinations and make comparisons with multiple baselines. Results first show that our dynamic price prediction model achieves an accuracy ranging from 83.82% to 90.67% under different settings. It also proves that considering the real-time predicted dynamic prices significantly increases driver revenue by, for example, 12% and 47.5% during weekday evening rush hours, than merely using the average prices or completely ignoring dynamic prices.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4377694166",
+   "doi": "https://doi.org/10.1093/cjres/rsad011",
+   "title": "The power of platforms—precarity and place",
+   "year": 2023,
+   "venue": "Cambridge Journal of Regions Economy and Society",
+   "cited_by": 35,
+   "authors": [
+    "Anna Ray Davies",
+    "Betsy Donald",
+    "Mia Gray"
+   ],
+   "abstract": "The expanding scale and scope of digital platforms in our lives seem undeniable as they restructure commerce, communication, work, finance, popular culture, and private and public services. However, despite their ubiquity in our lives, platforms’ relationship to increasing inequality and precarity and its implications for places, democracies and civil society remains underexplored. Kenney and Zysman (2020) consider the concentrated power of digital platforms arguing that regional scholars have failed to examine the implications of key internet platforms ‘connecting massive numbers of users/customers with service providers, advertisers or other users’. Some of these firms create profit by selling a commodity, but many others sell labour, capital and attention within the nation-state or globally (Christophers 2020). Kenney and Zysman (2020) call on researchers to study how platforms wield power, paying particular attention to how the practices of platforms impact on the spatial organization of the economy. The urgent need to study the concentration of economic, social and cultural power became even more acute under Covid-19 as a range of platform firms (for example, Amazon, Facebook, Google, Apple and Uber) were able to consolidate market power and market valuation under lockdown as mobility and spending patterns changed both rapidly and radically. Around the world, the prevalence of online purchasing and delivery services increased, resulting in fundamental changes to flows of capital, goods, labour and people (Batty et al., 2022). With the economic and social impacts of the pandemic spread unevenly, many people, firms and regions faced increased precarity and uncertainty under lockdown and beyond (Gray et al., 2023; Montgomerie, 2023). At the same time, the major platforms are being publicly scrutinised and criticised over monopoly practices, tax avoidance and poor labour practices, with many questioning their role and the lack of regulatory oversight. Recently, scholars have begun to theorise this form of capitalism, arguing that these platforms represent new forms of rentier capitalism (Christophers, 2020), labour precariousness (Sadowski, 2020) and surveillance capitalism (Zuboff, 2019). The platforms’ role in reshaping, reorganizing and possibly reclaiming civil society and democratic access is also becoming an urgent question (Diebert, 2020). Lyon (2023) explores these issues and raises troubling questions about platform companies’ ability to create n",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4385521774",
+   "doi": "https://doi.org/10.1109/tits.2023.3297948",
+   "title": "A Poisson-Based Distribution Learning Framework for Short-Term Prediction of Food Delivery Demand Ranges",
+   "year": 2023,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 34,
+   "authors": [
+    "Jian Liang",
+    "Jintao Ke",
+    "Hai Wang",
+    "Hongbo Ye",
+    "Jinjun Tang"
+   ],
+   "abstract": "The COVID-19 pandemic has caused a dramatic change in the demand composition of restaurants and, at the same time, catalyzed on-demand food delivery (OFD) services—such as DoorDash, Grubhub, and Uber Eats—to a large extent. With massive amounts of data on customers, drivers, and merchants, OFD platforms can achieve higher efficiency with better strategic and operational decisions; these include dynamic pricing, order bundling and dispatching, and driver relocation. Some of these decisions, and especially proactive decisions in real time, rely on accurate and reliable short-term predictions of demand ranges or distributions. In this paper, we develop a Poisson-based distribution prediction (PDP) framework equipped with a double-hurdle mechanism to forecast the range and distribution of potential customer demand. Specifically, a multi-objective function is designed to learn the likelihood of zero demand and approximate true demand and label distribution. An uncertainty-based multi-task learning technique is further employed to dynamically assign weights to different objective functions. The proposed model, evaluated by numerical experiments based on a real-world dataset collected from an OFD platform in Singapore, is shown to outperform several benchmarks by achieving more reliable demand range forecasting.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392671664",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103484",
+   "title": "Optimizing consolidated shared charging and electric ride-sourcing services",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 29,
+   "authors": [
+    "Zeen Cai",
+    "Chuanjia Li",
+    "Dong Mo",
+    "Shuyang Xu",
+    "Xiqun Michael Chen",
+    "Der‐Horng Lee"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4385492386",
+   "doi": "https://doi.org/10.1016/j.cie.2023.109507",
+   "title": "Price competition in ride-sharing platforms: A duopoly supply chain perspective",
+   "year": 2023,
+   "venue": "Computers & Industrial Engineering",
+   "cited_by": 28,
+   "authors": [
+    "Sarat Kumar Jena",
+    "Abhijeet Ghadge"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4398159415",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104665",
+   "title": "Competition and evolution in ride-hailing market: A dynamic duopoly game model",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 27,
+   "authors": [
+    "Zeen Cai",
+    "Yong Xin Chen",
+    "Dong Mo",
+    "Chaojie Liu",
+    "Xiqun Michael Chen"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4383113346",
+   "doi": "https://doi.org/10.1109/tcst.2023.3286330",
+   "title": "Hierarchical Pricing Game for Balancing the Charging of Ride-Hailing Electric Fleets",
+   "year": 2023,
+   "venue": "IEEE Transactions on Control Systems Technology",
+   "cited_by": 26,
+   "authors": [
+    "Marko Maljkovic",
+    "Gustav Nilsson",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "Due to the ever-increasing popularity of ride-hailing services and the indisputable shift toward alternative fuel vehicles, the intersection of the ride-hailing market and smart electric mobility provides an opportunity to trade different services to achieve societal optimum. In this work, we present a hierarchical, game-based, control mechanism for balancing the simultaneous charging of multiple ride-hailing fleets. The mechanism takes into account sometimes conflicting interests of the ride-hailing drivers, the ride-hailing company management, and the external agents such as power-providing companies or city governments that will play a significant role in charging management in the future. The upper-level control considers charging price incentives and models the interactions between the external agents and ride-hailing companies as a Reverse Stackelberg game (RSG) with a single leader and multiple followers. The lower-level control motivates the revenue-maximizing drivers to follow the company operator’s requests through surge pricing and models the interactions as a single leader, multiple followers Stackelberg game. We provide a pricing mechanism that ensures the existence of a unique Nash equilibrium of the upper-level game that minimizes the external agent’s objective at the same time. We provide theoretical and experimental robustness analysis of the upper-level control with respect to parameters whose values depend on sensitive information that might not be entirely accessible to the external agent. For the lower-level algorithm, we combine the Nash equilibrium of the upper-level game with a quadratic mixed integer optimization problem to find the optimal surge prices. Finally, we illustrate the performance of the control mechanism in a case study based on real taxi data from Shenzhen, China.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4379793025",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104180",
+   "title": "A data fusion approach for ride-sourcing demand estimation: A discrete choice model with sampling and endogeneity corrections",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 26,
+   "authors": [
+    "Rico Krueger",
+    "Michel Bierlaire",
+    "Prateek Bansal"
+   ],
+   "abstract": "Ride-sourcing services offered by companies like Uber and Didi have grown rapidly in the last decade. Understanding the demand for these services is essential for planning and managing modern transportation systems. Existing studies develop statistical models for ride-sourcing demand estimation at an aggregate level due to limited data availability. These models lack foundations in microeconomic theory, ignore competition of ride-sourcing with other travel modes, and cannot be seamlessly integrated into existing individual-level (disaggregate) activity-based models to evaluate system-level impacts of ride-sourcing services. In this paper, we present and apply an approach for estimating ride-sourcing demand at a disaggregate level using discrete choice models and multiple data sources. We first construct a sample of trip-based mode choices in Chicago, USA by enriching household travel survey with publicly available ride-sourcing and taxi trip records. We then formulate a multivariate extreme value-based discrete choice model with sampling and endogeneity corrections to account for the construction of the estimation sample from multiple data sources and endogeneity biases arising from supply-side constraints and surge pricing mechanisms in ride-sourcing systems. Our analysis of the constructed dataset reveals insights into the influence of various socio-economic, land use and built environment features on ride-sourcing demand. We also derive elasticities of ride-sourcing demand relative to travel cost and time. Finally, we illustrate how the developed model can be employed to quantify the welfare implications of ride-sourcing policies and regulations such as terminating certain types of services and introducing ride-sourcing taxes.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403600382",
+   "doi": "https://doi.org/10.1016/j.commtr.2024.100141",
+   "title": "A multi-functional simulation platform for on-demand ride service operations",
+   "year": 2024,
+   "venue": "Communications in Transportation Research",
+   "cited_by": 25,
+   "authors": [
+    "Siyuan Feng",
+    "Taijie Chen",
+    "Yuhao Zhang",
+    "Jintao Ke",
+    "Zhengfei Zheng",
+    "Hai Yang"
+   ],
+   "abstract": "On-demand ride services or ride-sourcing services have been experiencing fast development and steadily reshaping the way people travel in the past decade. Various optimization algorithms , including reinforcement learning approaches , have been developed to help ride-sourcing platforms design better operational strategies to achieve higher efficiency. However, due to cost and reliability issues, it is commonly infeasible to validate these models and train/test these optimization algorithms within real-world ride-sourcing platforms. Acting as a proper test bed, a simulation platform for ride-sourcing systems will thus be essential for both researchers and industrial practitioners. While previous studies have established simulators for their tasks, they lack a fair and public platform for comparing the models/algorithms proposed by different researchers. In addition, the existing simulators still face many challenges, ranging from their closeness to real environments of ride-sourcing systems to the completeness of tasks they can implement. To address the challenges, we propose a novel simulation platform for ride-sourcing systems on real transportation networks. It provides a few accessible portals to train and test various optimization algorithms, especially reinforcement learning algorithms, for a variety of tasks, including on-demand matching, idle vehicle repositioning, and dynamic pricing . Evaluated on real-world data-based experiments, the simulator is demonstrated to be an efficient and effective test bed for various tasks related to on-demand ride service operations.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4399389761",
+   "doi": "https://doi.org/10.1287/trsc.2024.0507",
+   "title": "Dynamic Usage Allocation and Pricing for Curb Space Operation",
+   "year": 2024,
+   "venue": "Transportation Science",
+   "cited_by": 25,
+   "authors": [
+    "Jisoon Lim",
+    "Neda Masoud"
+   ],
+   "abstract": "The importance of curbside management is quickly growing in a modernized urban setting. Dynamic allocation of curb space to different usages and dynamic pricing for those usages can help meet the growing demand for curb space more effectively and promote user turnover. To model curbside operations, we formulate a Stackelberg leader-follower game between a leader operating curbside spaces, who sets space allocation and pricing of each curbside usage, and multi-followers, one for each type of curbside usage, who accept the proposed prices or reject them in favor of outside options. The proposed model offers flexible adaptability to manage curb space usages characterized by high turnover rates, such as parking and ride-sourcing pickup and drop-off, alongside accommodating usages that require more permanent infrastructure allocation, such as micromobility stations. Furthermore, the proposed model is able to capture the sensitivity of users to both prices, which are determined solely by the operator, and the occupancy levels of the curb space, which are determined by the complex interactions between the curbside operator and the users. We model a Stackelberg leader-follower game as a bilevel nonlinear optimization problem and reconstruct the problem into a single-level convex program by applying the Karush-Kuhn-Tucker conditions, objective function transformation, and constraint linearization. Then, we develop a solution algorithm that leverages valid inequalities produced via Benders decomposition. We validate the practicability of the model and draw insights into curbside management using numerical experiments. History: This paper has been accepted for the Transportation Sci. Special Issue on the ISTTT25 Conference. Funding: This work was supported by the National Science Foundation, Division of Civil, Mechanical and Manufacturing Innovation [Grant 2046372]. Supplemental Material: The online appendix is available at https://doi.org/10.1287/trsc.2024.0507 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4360850961",
+   "doi": "https://doi.org/10.1080/19427867.2023.2192581",
+   "title": "On the Relocation Behavior of Ride-sourcing Drivers",
+   "year": 2023,
+   "venue": "Transportation Letters",
+   "cited_by": 24,
+   "authors": [
+    "Peyman Ashkrof",
+    "Gonçalo Homem de Almeida Correia",
+    "Oded Cats",
+    "Bart van Arem"
+   ],
+   "abstract": "Ride-sourcing drivers, as individual service suppliers, can freely adopt their own relocation strategies, including waiting, cruising freely, or following the platform recommendations. These decisions substantially impact the balance between supply and demand, and consequently affect system performance. We conducted a stated choice experiment to study the searching behaviour of ride-sourcing drivers and examine novel policies. A unique dataset of 576 ride-sourcing drivers working in the US was collected and a choice modelling approach was used to estimate the effects of multiple existing and hypothetical attributes. The results suggest that ride-sourcing drivers’ relocation strategies vary considerably between different drivers groups. Surge pricing significantly stimulates drivers to head toward the designated areas. However, the distance between the driver’s location and surge or high-demand areas demotivates them from following the platform repositioning recommendations. We discuss the implications of our findings for various platform policies on real-time information sharing and platform repositioning guidance.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386335875",
+   "doi": "https://doi.org/10.48130/dts-2023-0014",
+   "title": "Taxi origin and destination demand prediction based on deep learning: a review",
+   "year": 2023,
+   "venue": "Digital Transportation and Safety",
+   "cited_by": 20,
+   "authors": [
+    "Dan Peng",
+    "Mingxia Huang",
+    "Zhibo Xing"
+   ],
+   "abstract": "Taxi demand prediction is a crucial component of intelligent transportation system research. Compared to region-based demand prediction, origin-destination (OD) demand prediction has a wide range of potential applications, including real-time matching, idle vehicle allocation, shared ride-sharing services, and dynamic pricing, among others. However, because OD demand involves complex spatiotemporal dependence, research in this area has been limited thus far. In this paper, we first review existing research from four perspectives: topology construction, temporal and spatial feature processing, and other relevant factors. We then elaborate on the advantages and limitations of OD prediction methods based on deep learning architecture theory. Next, we discuss ongoing challenges in OD prediction, such as dynamics, spatiotemporal dependence, semantic differentiation, time window selection, and data sparsity problems, and summarize and compare potential solutions to each challenge. These findings offer valuable insights for model selection in OD demand prediction. Finally, we provide public datasets and open-source code, along with suggestions for future research directions.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391520703",
+   "doi": "https://doi.org/10.1007/s11134-023-09901-y",
+   "title": "A queueing model of dynamic pricing and dispatch control for ride-hailing systems incorporating travel times",
+   "year": 2024,
+   "venue": "Queueing Systems",
+   "cited_by": 19,
+   "authors": [
+    "Amir Alwan",
+    "Barış Ata",
+    "Yuwei Zhou"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4404481597",
+   "doi": "https://doi.org/10.1287/mnsc.2024.4992",
+   "title": "Customer Voice on Two-Sided Platforms: The Effect of Surge Pricing on Customer Complaints",
+   "year": 2024,
+   "venue": "Management Science",
+   "cited_by": 18,
+   "authors": [
+    "Linli Xu",
+    "Yanhao “Max” Wei",
+    "Yi Zhu"
+   ],
+   "abstract": "Two-sided platforms (e.g., ride-sharing, freelance labor, and lodging) match customers and service providers. Customers can voice their satisfaction level through review/rating systems, which the platforms use to monitor and screen service providers. However, customers may misdirect complaints about platform-level features toward individual service providers. We examine the extent and consequences of this issue in the context of a large ride-sharing platform. We focus on surge pricing as the platform-level feature. Our findings are as follows. First, for an average trip, surge pricing makes it 1.13 times more likely for the driver to receive a complaint (either a low rating or a formal complaint). Second, complaints negatively impact a driver’s future income. Surge-induced complaints offset about 23% of a driver’s immediate gain from the surged fare. Third, after the platform adopted a policy to cap the magnitude of surge prices, the effect of surge on customer complaints reduced. The policy also led to more usage of the platform. The results suggest a close interaction between the pricing and review systems on ride-sharing platforms. More broadly, they point to the importance for online two-sided platforms to identify and address customer complaints about platform-level features that may have been misdirected to service providers. This paper was accepted by Eric Anderson, marketing. Funding: Y. Zhu acknowledges financial support from 3M [Nontenured Faculty Grant]. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2024.4992 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391018712",
+   "doi": "https://doi.org/10.1016/j.tra.2024.103975",
+   "title": "Regulating transportation network companies with a mixture of autonomous vehicles and for-hire human drivers",
+   "year": 2024,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 18,
+   "authors": [
+    "Di Ao",
+    "Jing Gao",
+    "Zhijie Lai",
+    "Sen Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4319878481",
+   "doi": "https://doi.org/10.1109/tits.2023.3243045",
+   "title": "Seeking Based on Dynamic Prices: Higher Earnings and Better Strategies in Ride-on-Demand Services",
+   "year": 2023,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 17,
+   "authors": [
+    "Suiming Guo",
+    "Qianrong Shen",
+    "Zhiquan Liu",
+    "Chao Chen",
+    "Chaoxiong Chen",
+    "Jingyuan Wang",
+    "Zhetao Li",
+    "Ke Xu"
+   ],
+   "abstract": "In recent years, ride-on-demand (RoD) services such as Uber and DiDi are becoming increasingly popular. Different from traditional taxi services, RoD services adopt dynamic pricing mechanisms to manipulate the supply and demand on the road, and such mechanisms improve service capacity and quality. Seeking route recommendation has been widely studied in taxi service. In RoD service, the dynamic price is a new and accurate indicator describing the supply and demand, but it is yet rarely studied in providing clues for drivers to seek for passengers. In this paper, we propose to incorporate the impacts of dynamic prices as a key factor in recommending seeking routes to drivers. We first justfiy why it is necessary to recommend seeking routes and consider dynamic prices, by analyzing real service data from a typical RoD service. We then design a reinforcement learning model based on order and GPS trajectories datasets, and take into account dynamic prices in the design. Results prove that our model improves both driver earnings and seeking strategies. On driver earnings, the reinforcement learning model increases revenue efficiency by up to 34.52%, and considering dynamic prices leads to another increase of 6.19%. On seeking strategies, drivers are encouraged to serve local demand first, and they are redistributed more evenly and effectively.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4415445431",
+   "doi": "https://doi.org/10.1016/j.trc.2025.105314",
+   "title": "Pricing fast and slow: Limitations of dynamic pricing mechanisms in ride-hailing",
+   "year": 2025,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 16,
+   "authors": [
+    "Daniel Freund",
+    "Garrett J. Van Ryzin"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4404285478",
+   "doi": "https://doi.org/10.1186/s12544-024-00686-6",
+   "title": "Exploring factors influencing pedestrian accident severity: a multi-source study in the city of Berlin",
+   "year": 2024,
+   "venue": "European Transport Research Review",
+   "cited_by": 16,
+   "authors": [
+    "Aristomenis Kopsacheilis",
+    "Ioannis Politis"
+   ],
+   "abstract": "Background Road safety remains a critical concern in Europe’s transport sector. In urban areas, where 40% of total road fatalities occur, pedestrians are particularly vulnerable, since according to road safety data accidents involving a pedestrian are 2.8 and 15 times more probable to be fatal than in rural areas and motorways respectively. In line with the Vision Zero concept and the European Commission’s directives, many EU members are taking steps to improve road safety. Accordingly, the identification of the key factors behind pedestrian accident occurrence and pedestrian accident severity in urban areas is ever more relevant. Methodology The proposed methodology employs traditional logistic regression models and artificial neural networks, using accident data from Berlin, Germany, sourced from the Berlin Open Data portal. The dataset comprises information on 3,257 accidents involving pedestrians in 2018 or 2019, including details about involved vehicles, accident details, and injury severity information. Additionally, the dataset was augmented with average network speed data from Uber Movement and road network information from Geographic Information System (GIS) applications. Results Formal analysis results indicated several factors as significant to accident severity, such as involvement of bicycle or heavy vehicles, lighting conditions, speed limit and accident type. Additionally, a comparison between modelling approaches shows a clear performance advantage of ANNs over statistical models. Research findings provide insight for various stakeholders working to enhance pedestrian safety in urban areas.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4399532630",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104697",
+   "title": "Competitive pricing for ride-sourcing platforms with MARL",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 16,
+   "authors": [
+    "Chuqiao Chen",
+    "Haonan Yang",
+    "Chunjie Zhai",
+    "Xiqun Michael Chen",
+    "Dong Mo"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4385541185",
+   "doi": "https://doi.org/10.1016/j.tbs.2023.100638",
+   "title": "Surge pricing and consumer surplus in the ride-hailing market: Evidence from China",
+   "year": 2023,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 16,
+   "authors": [
+    "Min Xu",
+    "Anupriya",
+    "Prateek Bansal"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391785432",
+   "doi": "https://doi.org/10.1177/10591478231224919",
+   "title": "Restaurants’ Platform Partnership for Social Promotion and Resilient Revenue: Is Reward-Based Traffic Really Rewardful?",
+   "year": 2024,
+   "venue": "Production and Operations Management",
+   "cited_by": 15,
+   "authors": [
+    "Baozhuang Niu",
+    "Lei Chen",
+    "Qiyang Li",
+    "Fanzhuo Zeng"
+   ],
+   "abstract": "Restaurants have traditionally operated offline only, but the growth of food delivery platforms has prompted a shift toward online sales. In practice, consumers who share digital coupons offered by the platforms (e.g. Uber Eats and Meituan) in social networks (e.g. Facebook, Twitter, and WeChat) will be rewarded for the social traffic, which effectively attracts many restaurants to open online store. However, this also leads to intensified competition with the restaurant's physical (offline) store. In this article, we formulate the restaurant's tradeoffs among platform traffic benefits, consumers’ heterogeneous utility, and the platform's commission in the online selling decision. Interestingly, we find that the increased platform traffic may be harmful to the restaurant, and even the entire channel system. The platform offering high subsidies may trap restaurants in a pricing dilemma. We also find that restaurants’ online selling will induce a negative externality due to online/offline order congestion, but it will not qualitatively change the main findings.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391735529",
+   "doi": "https://doi.org/10.5210/fm.v29i2.13576",
+   "title": "Governing work through personal data: The case of Uber drivers in Geneva",
+   "year": 2024,
+   "venue": "First Monday",
+   "cited_by": 15,
+   "authors": [
+    "Jessica Pidoux",
+    "Paul-Olivier Dehaye",
+    "Jacob Gursky"
+   ],
+   "abstract": "This article presents an ethnographic account of the advocacy initiative, conducted by NGO PersonalData.IO and the company Hestia.ai, that seeks to empower gig workers by helping them regain access to their personal data through data access rights, using the European Union General Data Protection Regulation. It is based on a case study of Uber drivers in Geneva that has a worldwide relevance for the gig economy. Previously self-employed, drivers are now classified as employees and their working time and earnings must be calculated according to local labour laws. We contribute to debates on algorithmic management in ride-hailing platforms by focusing on participatory methods of accountability through personal data, from an infrastructural perspective. First, we focus on the nexus between personal data protection and algorithmic management to understand the domination of ride-hailing platforms over the workers’ means of production, i.e., their personal data. We provide empirical transparency on the data structures of Uber for the sake of algorithmic accountability. These structures are utilised for their surge pricing algorithms and ultimately govern the workforce. Second, within a collective process of governance, we built participatory tools and methods for empowering gig workers and data scientists. These are means for calculating earnings and working that made explicit a new social meaning of work, i.e., “lost time between rides”.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4400764090",
+   "doi": "https://doi.org/10.1016/j.tra.2024.104167",
+   "title": "The effects of participating in digital ride-hailing on taxi drivers’ business operations",
+   "year": 2024,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 14,
+   "authors": [
+    "Yau‐Huo Shr",
+    "Hung‐Hao Chang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4414142963",
+   "doi": "https://doi.org/10.3390/su17178077",
+   "title": "Driving Sustainable Mobility: Adoption and the Willingness to Participate in Electric Ride-Hailing Service Among Driver Groups in Less-Developed Cities",
+   "year": 2025,
+   "venue": "Sustainability",
+   "cited_by": 13,
+   "authors": [
+    "Miao Wang",
+    "Mingyang Du",
+    "Xuefeng Li",
+    "Jingzong Yang",
+    "Yuxi Shen"
+   ],
+   "abstract": "The decarbonization of urban transport is critical for achieving sustainable development goals, and the electrification of ride-hailing services offers one promising pathway. However, the acceptance of electric ride-hailing services (ERHS) in less-developed cities lags behind that in developed regions, and existing research lacks a systematic analysis. This study fills the gap by conducting a survey in Zhangzhou, China, and employing ordered and binary logit models to analyze the factors influencing the acceptance of ERHS and the willingness to participate in this sustainable program by drivers and potential drivers. The findings indicate the following: (1) For drivers, environmental awareness is an important driving factor for accepting ERHS. Drivers who worry about the potential health effects of EV radiation are less willing to adopt ERHS. Part-time drivers and those who receive operational subsidies are more likely to adopt ERHS. (2) Among potential drivers, males, individuals aged 36 to 45, and those who are insensitive to fuel price fluctuations show a lower willingness to adopt ERHS. Conversely, the perceived fairness of the commission rates of the platform, driving range, and driving experience significantly promote the acceptance. (3) For potential drivers, the willingness to participate in ERHS is significantly affected by recycling subsidies, education level, and the currently driven vehicle type. The results could provide a policy blueprint for accelerating the green transformation of the ride-hailing industry, and could also provide policymakers with the empirical evidence needed for differentiated intervention measures to promote sustainable and low-carbon urban transportation.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4394944582",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103530",
+   "title": "Predicting the price of taxicabs using Artificial Intelligence: A hybrid approach based on clustering and ordinal regression models",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 13,
+   "authors": [
+    "Bhawana Rathore",
+    "Pooja Sengupta",
+    "Baidyanath N. Biswas",
+    "Ajay Kumar"
+   ],
+   "abstract": "With increasing popularity of ride-hailing services, it becomes important to build transparent and explainable pricing models using artificial intelligence (AI). While the literature on this domain is growing steadily, the application of AI in pricing prediction is relatively new. We drew upon the New York City Taxi dataset to build pricing prediction models to bridge this gap. Our contributions are as follows. First, we created unique clusters for yellow and app-based cabs, leading to a dynamic pricing mechanism across different zones in New York City. Second, we converted a prediction problem into a classification problem by transforming the prices into four distinct quartiles. Third, we applied variable importance schemes to generate top predictors in each cluster. Fourth, our study reveals that differential effects of each predictor for cab-pricing across different clusters exist. Fifth, the “congestion surcharge” is significant for only a few clusters, and imposing such surcharges could hurt the overall taxicab industry. In this manner, our study contributes to the academic literature on taxicab pricing by offering transparent and actionable insights for stakeholders and policymakers, informed by robust AI-driven pricing models and empirical analyses of real-world data.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4393177739",
+   "doi": "https://doi.org/10.48550/arxiv.2403.14648",
+   "title": "Initial Indications of Safety of Driverless Automated Driving Systems",
+   "year": 2024,
+   "venue": "arXiv",
+   "cited_by": 13,
+   "authors": [
+    "Jiayu Joyce Chen",
+    "Steven E Shladover"
+   ],
+   "abstract": "As driverless automated driving systems (ADS) start to operate on public roads, there is an urgent need to understand how safely these systems are managing real-world traffic conditions. With data from the California Public Utilities Commission (CPUC) becoming available for Transportation Network Companies (TNCs) operating in California with and without human drivers, there is an initial basis for comparing ADS and human driving safety. This paper analyzes the crash rates and characteristics for three types of driving: Uber ridesharing trips from the CPUC TNC Annual Report in 2020, supervised autonomous vehicles (AV) driving from the California Department of Motor Vehicles (DMV) between December 2020 and November 2022, driverless ADS pilot (testing) and deployment (revenue service) program from Waymo and Cruise between March 2022 and August 2023. All of the driving was done within the city of San Francisco, excluding freeways. The same geographical confinement allows for controlling the exposure to vulnerable road users, population density, speed limit, and other external factors such as weather and road conditions. The study finds that supervised AV has almost equivalent crashes per million miles (CPMM) as Uber human driving, the driverless Waymo AV has a lower CPMM, and the driverless Cruise AV has a higher CPMM than Uber human driving. The data samples are not yet large enough to support conclusions about whether the current automated systems are more or less safe than human-operated vehicles in the complex San Francisco urban environment.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4409379722",
+   "doi": "https://doi.org/10.1016/j.tre.2025.104106",
+   "title": "Optimizing on-demand ride-hailing services in two-sided coupled markets with impatient riders",
+   "year": 2025,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 12,
+   "authors": [
+    "Hui Wang",
+    "Yuanyuan Li",
+    "Yang Liu",
+    "Xiaowei Hu",
+    "Jian Wang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4409362904",
+   "doi": "https://doi.org/10.1287/trsc.2024.0601",
+   "title": "Piggyback on Idle Ride-Sourcing Drivers for Integrated On-Demand and Flexible Intracity Parcel Delivery Services",
+   "year": 2025,
+   "venue": "Transportation Science",
+   "cited_by": 11,
+   "authors": [
+    "Yang Liu",
+    "Sen Li"
+   ],
+   "abstract": "This paper investigates spatial pricing and fleet management strategies for an integrated platform that provides both ride-sourcing and intracity parcel delivery services, leveraging the idle time of ride-sourcing drivers across a transportation network. Specifically, the integrated platform simultaneously offers on-demand ride-sourcing services for passengers and multiple modes of parcel delivery services for customers, including (1) on-demand delivery, where drivers immediately pick up and deliver parcels upon receiving a delivery request; and (2) flexible delivery, where drivers pick up (or drop off) parcels only when they are idle and waiting for the next ride-sourcing order. A semi-Markov process (SMP) model is proposed to characterize the status change of drivers under joint movement of passengers and parcels over the transportation network with limited vehicle capacity, where the service quality of ride-sourcing services, on-demand delivery services, and flexible delivery services are quantified. Building on the SMP model, incentives for ride-sourcing passengers, delivery customers, drivers, and the platform are captured through an economic equilibrium model. Subsequently, we derive the platform’s optimal spatial pricing by solving a nonconvex profit-maximization problem. We establish the well-posedness of the model and introduce a customized algorithm that enhances computation time and numerical stability when determining the platform’s optimal strategies, outperforming the benchmark method. We also validate the proposed model and algorithm through a comprehensive case study of San Francisco. Numerical results indicate that ride-sourcing and parcel delivery services exert both complementary and competitive effects on each other, with the integrated business model’s overall impact hinging on the complex interaction between ride-sourcing orders, on-demand parcel delivery orders, and flexible parcel delivery orders. Funding: This work was supported by the Research Grants Council of Hong Kong [Grants 16202922 and 26200420]. Supplemental Material: The online appendix is available at https://doi.org/10.1287/trsc.2024.0601 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403912350",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103832",
+   "title": "Inhibitors in ridesharing firms from developing Nations: A novel Integrated MCDM – Text Mining approach using Large-Scale data",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 11,
+   "authors": [
+    "Souradeep Koley",
+    "Mukesh Kumar Barua",
+    "Arnab Bisi"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391906212",
+   "doi": "https://doi.org/10.1016/j.ecotra.2024.100343",
+   "title": "The impact of regulatory level of the aggregation platforms on the ride-sourcing market with heterogeneous travelers",
+   "year": 2024,
+   "venue": "Economics of Transportation",
+   "cited_by": 10,
+   "authors": [
+    "Gege Jiang",
+    "Xin Zhang",
+    "Manzi Li",
+    "Chuanyao Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390474489",
+   "doi": "https://doi.org/10.1016/j.eastsj.2023.100121",
+   "title": "How do fares affect the utilization of ride-hailing services: Evidence from Uber Japan's experiments",
+   "year": 2024,
+   "venue": "Asian Transport Studies",
+   "cited_by": 10,
+   "authors": [
+    "Krittanai Sriwongphanawes",
+    "Daisuke Fukuda"
+   ],
+   "abstract": "Ride-hailing has been introduced and has become popular in many major cities worldwide. The service often relies on the use of dynamic pricing, in which fares are adjusted in real time. Therefore, understanding the impact of fare on demand is necessary for the operation of ride-hailing. The aim of this study is to empirically investigate the impact of fares on demand through price elasticities using the session data of Uber taxis from Uber Japan's experiments in two cities: Nagoya and Kyoto. A mixed logit model with a flexible mixing distribution was estimated to capture the taste heterogeneity among riders, which increased the reliability of the result. The estimation results indicated that most riders were price inelastic, with an average price elasticity of approximately −0.2 to −0.1. These findings are useful for ride-hailing companies and policymakers because they provide valuable information to enable the maximization of profit or benefit to customers.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4411334088",
+   "doi": "https://doi.org/10.1016/j.cstp.2025.101533",
+   "title": "Understanding the spatiotemporal dynamics of ride-hailing services: A study of demand and supply patterns using a large-scale driver activity dataset",
+   "year": 2025,
+   "venue": "Case Studies on Transport Policy",
+   "cited_by": 9,
+   "authors": [
+    "Shuoyan Xu",
+    "Nael Alsaleh",
+    "Timur Hamzaev",
+    "Eric J. Miller"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4406906821",
+   "doi": "https://doi.org/10.3390/systems13020080",
+   "title": "Improving Ride-Hailing Platform Operations in Dynamic Markets: A Drivers’ Switching Perspective",
+   "year": 2025,
+   "venue": "Systems",
+   "cited_by": 9,
+   "authors": [
+    "Xingguang Chen",
+    "Hepu Deng"
+   ],
+   "abstract": "Improving the performance of the operations of ride-hailing platforms (RHPs) by adequately considering drivers’ switching behaviors is becoming crucial for their profitability and sustainability. This study explores how to optimize the operations of RHPs by investigating the impact of commission rates on drivers’ switching behaviors in a dynamic mobility market. Two queue-theory-based mathematical models have been developed to explore the relationship between commission rates, drivers’ switching behaviors, and critical platform parameters in optimizing the operations of RHPs. Numerical examples are presented to demonstrate the applicability of such models in determining the best commission rate to optimize the operations of RHPs in duopoly and fully competitive market conditions. The findings suggest that understanding the intricate relationship between commission rates, drivers’ switching behaviors, and critical platform parameters is significant for RHPs in formulating appropriate strategies and policies to ensure their sustainable operations.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4406202746",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104990",
+   "title": "MoMaS: Two-sided Mobility Market Simulation Framework for Modeling Platform Growth Trajectories",
+   "year": 2025,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 9,
+   "authors": [
+    "Farnoud Ghasemi",
+    "Rafał Kucharski"
+   ],
+   "abstract": "Mobility platforms such as Uber and DiDi have been introduced in cities worldwide, each demonstrating varying degrees of success, employing diverse strategies, and exerting distinct impacts on urban mobility. We have observed various growth trajectories in two-sided mobility markets and understood the underlying mechanisms. However, to date, a realistic microscopic model of these markets including phenomena such as network effects has been missing. State-of-the-art methods well estimate the macroscopic equilibrium conditions in the market, but struggle to reproduce the individual human behavior behind and complex growth patterns sensitive to platform strategy and policies. To bridge this gap, we introduce the MoMaS (two-sided Mobility Market Simulation) framework to represent growth mechanism in two-sided mobility markets based on the realistic behavior adjustment of drivers and travelers reactive to platform strategy. In the proposed framework, traveler and driver agents learn the platform utility from multiple channels: their own experience, peers’ word-of-mouth, and the platform’s marketing, all-together constituting the agent’s perceived utility of the platform. Each of these channels is modeled and updated by our S-shaped learning model day-to-day which stabilizes, and at the same time, remains sensitive to the system changes. The platform can simulate any strategy on five levers: trip fare, commission rate, discount rate, incentive rate, and marketing. While detailed empirical data and actual strategies for platform growth remain largely unknown, MoMaS allows to reproduce series of plausible growth trajectories that were previously unattainable. The framework facilitates the modeling of individual-level behaviors such as reluctance, neutrality, and loyalty, alongside aggregate-level dynamics like critical mass, bandwagon effects , and both positive and negative cross-side network effects. We illustrate the capabilities of MoMaS through an extensive set of real-world experiments. Our results demonstrate that once the platform acquires critical mass, it triggers a significant positive cross-side network effect, accelerating growth. However, this can be reversed if a negative cross-side network effect is triggered, leading to the collapse of the platform. MoMaS is applicable for real-sized problems and available on public repository along with reproducible experiments.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4406063977",
+   "doi": "https://doi.org/10.1016/j.tra.2024.104362",
+   "title": "The implications of drivers’ ride acceptance decisions on the operations of ride-sourcing platforms",
+   "year": 2025,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 9,
+   "authors": [
+    "Peyman Ashkrof",
+    "Farnoud Ghasemi",
+    "Rafał Kucharski",
+    "Gonçalo Homem de Almeida Correia",
+    "Oded Cats",
+    "Bart van Arem"
+   ],
+   "abstract": "As a two-sided digital platform, ride-sourcing has disruptively penetrated the mobility market. Ride-sourcing companies provide door-to-door transport services by connecting passengers with independent service suppliers labelled as “driver-partners”. Once a passenger submits a ride request, the platform attempts to match the request with a nearby available driver. Drivers have the freedom to accept or decline ride requests. The consequences of this decision, which is made at the operation level, have remained largely unknown in the literature. Using agent-based simulation modelling on the realistic case study of the city of Amsterdam, the Netherlands, we study the impacts of drivers’ ride acceptance behaviour, estimated from unique empirical data, on the ride-sourcing system where the platform applies regular and surge pricing strategies, and riders may revoke their requests and reject the received offers. Furthermore, we delve into the implications of various supply–demand intensities, a centralised fleet (i.e., mandatory acceptance on each ride request) versus a decentralised fleet (i.e., ride acceptance decision by each driver), ride acceptance rates, and surge pricing settings. We find that the ride acceptance decision of ride-sourcing drivers has far-reaching consequences for system performance in terms of passengers’ waiting time, driver’s revenue, operating costs, and profit, all of which are highly dependent on the ratio between demand and supply. As the system undergoes a transition from undersupplied (i.e., real-time demand locally exceeds available drivers) to balanced and then oversupplied state (i.e., more available drivers than real-time demand), ride acceptance decisions result in higher income inequality . A high acceptance rate among drivers may lead to more rides, but it does not necessarily increase their profit. Surge pricing is found to be asymmetrically in favour of all the parties despite adverse effects on the demand side due to higher trip fare. This study offers insights into both the aggregated and disaggregated levels of ride-sourcing system operations and outlines a series of transport policy and practice implications in cities that offer such ride-sourcing systems.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4412445692",
+   "doi": "https://doi.org/10.1109/tem.2025.3586851",
+   "title": "Charging Station Operation Strategies for the Ride-Hailing Platform With New Energy Vehicles: Independence, Cooperation or Registration",
+   "year": 2025,
+   "venue": "IEEE Transactions on Engineering Management",
+   "cited_by": 9,
+   "authors": [
+    "Meng Zhao",
+    "Bin Li",
+    "Weihua Zhang",
+    "Zeshui Xu"
+   ],
+   "abstract": "With the widespread adoption of new energy vehicles (NEVs) in the ride-hailing market, optimizing charging station operation strategies to enhance service efficiency has become a critical concern for ride-hailing platforms. This study investigates a ride-hailing market comprising a ride-hailing platform, a charging provider, and an NEV rental company. The paper proposes three distinct strategies — independence, cooperation, and registration — and assesses their impact on both the profitability of market participants and the overall social welfare. We find that, when determining the optimal strategy, the platform must consider multiple market factors, including the construction cost coefficient of charging stations. First, under conditions of high commission rates, low government subsidies, and low technology service fees, the platform can achieve maximum profit through the cooperation strategy. Additionally, when the construction cost coefficient reaches a sufficiently high level, the platform still tends to adopt the cooperation strategy even with moderate levels of government subsidies and technology service fees, illustrating the flexibility of feasible conditions. Furthermore, a lower technology service fee is vital to achieve a win-win outcome between the platform and the charging provider. Second, beyond scenarios with high commission rates, subsidies, and technology service fees, the platform also chooses to register a charging service company under scenarios with moderate subsidies and low technology service fees or with low commission rates. Finally, the extended model further explores various real-world scenarios, verifies the robustness of the main conclusions, and reveals several new research findings.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403575260",
+   "doi": "https://doi.org/10.36676/dira.v12.i3.137",
+   "title": "Advanced Algorithms for Surge Pricing Optimization in Multi-City Ride-Sharing Networks",
+   "year": 2024,
+   "venue": "Darpan International Research Analysis",
+   "cited_by": 9,
+   "authors": [
+    "Abhijeet Bajaj",
+    "Satendra Pal Singh",
+    "Murali Mohana Krishna Dandu",
+    "Raja Kumar Kolli",
+    "Om Goel",
+    "Punit Goel"
+   ],
+   "abstract": "In the rapidly evolving landscape of ride-sharing services, surge pricing has emerged as a crucial mechanism for managing demand and supply dynamics, particularly in multi-city networks. This study explores advanced algorithms designed to optimize surge pricing strategies in these complex environments. By leveraging machine learning techniques and real-time data analytics, the proposed algorithms enhance pricing efficiency while ensuring fairness and customer satisfaction. The research incorporates a multi-agent system approach, facilitating coordinated pricing decisions across different cities to minimize price discrepancies and improve service availability. Simulations demonstrate the effectiveness of the algorithms in maximizing revenue while mitigating negative customer experiences associated with high surge rates. This work contributes to the existing literature on ride-sharing economics by providing a comprehensive framework for implementing advanced surge pricing algorithms, ultimately aiming to enhance operational efficiency and user satisfaction in multi-city ride-sharing networks.",
+   "pull": "recent"
+  }
+ ]
+}

@@ -1,0 +1,1059 @@
+{
+ "theme": "fairness_equity",
+ "query": "(\"ride-hailing\" OR \"ride-sourcing\" OR Uber OR \"mobility on demand\") AND (fairness OR equity OR discrimination OR accessibility)",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W2883201703",
+   "doi": "https://doi.org/10.1016/j.tbs.2018.06.002",
+   "title": "What influences travelers to use Uber? Exploring the factors affecting the adoption of on-demand ride services in California",
+   "year": 2018,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 644,
+   "authors": [
+    "Farzad Alemi",
+    "Giovanni Circella",
+    "Susan Handy",
+    "Patricia Lyon Mokhtarian"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3122518694",
+   "doi": "https://doi.org/10.2139/ssrn.2929643",
+   "title": "The Taking Economy: Uber, Information, and Power",
+   "year": 2017,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 467,
+   "authors": [
+    "Ryan Calo",
+    "Alex Rosenblat"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3122871745",
+   "doi": "https://doi.org/10.1093/restud/rdaa081",
+   "title": "The Gender Earnings Gap in the Gig Economy: Evidence from over a Million Rideshare Drivers",
+   "year": 2020,
+   "venue": "The Review of Economic Studies",
+   "cited_by": 410,
+   "authors": [
+    "Cody Cook",
+    "Rebecca Diamond",
+    "Jonathan V Hall",
+    "John A. List",
+    "Paul Oyer"
+   ],
+   "abstract": "The growth of the “gig” economy generates worker flexibility that, some have speculated, will favour women. We explore this by examining labour supply choices and earnings among more than a million rideshare drivers on Uber in the U.S. We document a roughly 7% gender earnings gap amongst drivers. We show that this gap can be entirely attributed to three factors: experience on the platform (learning-by-doing), preferences and constraints over where to work (driven largely by where drivers live and, to a lesser extent, safety), and preferences for driving speed. We do not find that men and women are differentially affected by a taste for specific hours, a return to within-week work intensity, or customer discrimination. Our results suggest that, in a “gig” economy setting with no gender discrimination and highly flexible labour markets, women’s relatively high opportunity cost of non-paid-work time and gender-based differences in preferences and constraints can sustain a gender pay gap.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3200093307",
+   "doi": "https://doi.org/10.1080/0960085x.2021.1977729",
+   "title": "Algorithmic control and gig workers: a legitimacy perspective of Uber drivers",
+   "year": 2021,
+   "venue": "European Journal of Information Systems",
+   "cited_by": 383,
+   "authors": [
+    "Martin J. Wiener",
+    "W. Alec Cram",
+    "Alexander Benlian"
+   ],
+   "abstract": "Organisations increasingly rely on algorithms to exert automated managerial control over workers, referred to as algorithmic control (AC). The use of AC is already commonplace with platform-based work in the gig economy, where independent workers are paid for completing a given task (or “gig”). The combination of independent work alongside intensive managerial monitoring and guidance via AC raises questions about how gig workers perceive AC practices and judge their legitimacy, which could help explain critical worker behaviours such as turnover and non-compliance. Based on a three-dimensional conceptualisation of micro-level legitimacy tailored to the gig work context (autonomy, fairness, and privacy), we develop a research model that links workers’ perceptions of two predominant forms of AC (gatekeeping and guiding) to their legitimacy judgements and behavioural reactions. Using survey data from 621 Uber drivers, we find empirical support for the central role of micro-level legitimacy judgements in mediating the relationships between gig workers’ perceptions of different AC forms and their continuance intention and workaround use. Contrasting prior work, our study results show that workers do not perceive AC as a universally “bad thing” and that guiding AC is in fact positively related to micro-level legitimacy judgements. Theoretical and practical implications are discussed.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2729398129",
+   "doi": "https://doi.org/10.1002/poi3.153",
+   "title": "Discriminating Tastes: Uber's Customer Ratings as Vehicles for Workplace Discrimination",
+   "year": 2017,
+   "venue": "Policy & Internet",
+   "cited_by": 368,
+   "authors": [
+    "Alex Rosenblat",
+    "Karen E. C. Levy",
+    "Solon Barocas",
+    "Tim Hwang"
+   ],
+   "abstract": "Consumer‐sourced rating systems are a dominant method of worker evaluation in platform‐based work. These systems facilitate the semi‐automated management of large, disaggregated workforces, and the rapid growth of service platforms—but may also represent a potential avenue for employment discrimination that negatively impacts members of legally protected groups. We analyze the Uber platform as a case study to explore how bias may creep into evaluations of drivers through consumer‐sourced rating systems, and draw on social science research to demonstrate how such bias emerges in other types of rating and evaluation systems. While companies are legally prohibited from making employment decisions based on protected characteristics of workers, their reliance on potentially biased consumer ratings to make material determinations may nonetheless lead to a disparate impact in employment outcomes. We analyze the limitations of current civil rights law to address this issue, and outline a number of operational, legal, and design‐based interventions that might assist in so doing.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2889102286",
+   "doi": "https://doi.org/10.3390/urbansci2030079",
+   "title": "Trends in Taxi Use and the Advent of Ridehailing, 1995–2017: Evidence from the US National Household Travel Survey",
+   "year": 2018,
+   "venue": "Urban Science",
+   "cited_by": 247,
+   "authors": [
+    "Matthew Conway",
+    "Deborah Salon",
+    "David A. King"
+   ],
+   "abstract": "The advent of ridehailing services such as Uber and Lyft has expanded for-hire vehicle travel. We use data from the 2017 National Household Travel Survey (NHTS) to investigate the extent of this expansion in the United States. We report changes in the for-hire vehicle market since ridehailing services became available and statistically estimate the determinants of ridehailing use. From 2009–2017, the for-hire vehicle market share doubled. While for-hire vehicles still only account for 0.5% of all trips, the percent of all Americans who use ridehailing in any given month is nearly 10%. Within the for-hire vehicle market, this trend of growth has not been uniformly distributed across demographic groups or geographies; it has been greater in mid-sized and large cities, and among younger individuals and wealthier households. This suggests that understanding the equity implications of ridehailing is an important avenue for research. Multivariate analysis provides evidence that both transit and nonmotorized transport use are correlated with ridehailing use, that ridehailing has a negative relationship with vehicle ownership, and that residents of denser areas have higher ridehailing use. Given the rapid growth of ridehailing, it has become important for cities to include for-hire vehicles in their planning going forward. These NHTS data provide a starting point, but more detailed and frequent data collection is needed to fully understand this many-faceted, rapidly-changing market.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3120008363",
+   "doi": "https://doi.org/10.1016/j.tranpol.2020.12.015",
+   "title": "Can sharing a ride make for less traffic? Evidence from Uber and Lyft and implications for cities",
+   "year": 2021,
+   "venue": "Transport Policy",
+   "cited_by": 217,
+   "authors": [
+    "Bruce Schaller"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2910433735",
+   "doi": "https://doi.org/10.1177/0361198118821903",
+   "title": "Substitution of Ride-Hailing Services for More Sustainable Travel Options in the Greater Boston Region",
+   "year": 2019,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 198,
+   "authors": [
+    "Steven R. Gehrke",
+    "Alison Felix",
+    "Timothy G. Reardon"
+   ],
+   "abstract": "The recent and dramatic growth in ride-hailing activity is a bellwether of a coming transportation revolution driven by on-demand services. The impacts of ride-hailing services on the transportation system have been immediate and major. Yet, public agencies are only beginning to understand their magnitude because the private ride-hailing industry has provided limited amounts of meaningful data. Consequently, public agencies responsible for managing congestion and providing transit services are unable to clearly determine who uses ride-hailing services and how their adoption influences established travel modes, or forecast the potential growth of this emergent mode in the future. To address these pressing questions, an intercept survey of ride-hailing passengers was conducted in the Greater Boston region in fall 2017. Ten ride-hailing drivers, recruited and trained by the authors, asked passengers to complete surveys during their ride-hailing trip. The tablet-based survey instrument recorded nearly 1,000 passenger responses with regard to socioeconomic background, mobility options, and trip context. These responses, which enabled a robust description of ride-hailing passengers for the region, were used to analyze how new on-demand mobility services such as Uber and Lyft may be substituting travel by other modes. The study substantiates previous findings and advances knowledge of who is utilizing this new mobility option and what factors influence its adoption over public and active transportation modes. The results are intended to inform public policies ensuring that shared mobility technologies will complement existing multimodal landscapes and not worsen existing environmental concerns or equity gaps related to individual mobility.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W848657322",
+   "doi": "https://doi.org/10.2139/ssrn.2608017",
+   "title": "The Social Costs of Uber",
+   "year": 2015,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 197,
+   "authors": [
+    "Brishen Rogers"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3187289995",
+   "doi": "https://doi.org/10.1080/01972243.2021.1942356",
+   "title": "Systematic evaluation of gig work against decent work standards: The development and application of the Fairwork framework",
+   "year": 2021,
+   "venue": "The Information Society",
+   "cited_by": 176,
+   "authors": [
+    "Richard Heeks",
+    "Mark Graham",
+    "Paul Mungai",
+    "Jean-Paul Van Belle",
+    "Jamie Woodcock"
+   ],
+   "abstract": "Growth of gig work – short-term tasks organized and mediated by digital labor platforms such as Uber and Upwork – is the focus for an increasing body of research. Yet there has been a lack of systematic frameworks that could evaluate this type of labor against decent work standards, and inform consumers and others about relative adherence to those standards across platforms and sectors. In this article we report the development of the “Fairwork framework”, based on five decent work principles of fair pay, conditions, contracts, management, and representation. The framework and its associated methodology were first field-tested in South Africa and we report on its use to rate seven gig economy platforms. A league table of platforms was widely publicized and one platform was persuaded to improve working conditions. We reflect on the use and content of the framework, and its role in future action research on decent gig work.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4237068721",
+   "doi": "https://doi.org/10.1016/j.trb.2019.02.011",
+   "title": "On the supply curve of ride-hailing systems",
+   "year": 2019,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 158,
+   "authors": [
+    "Zhengtian Xu",
+    "Yafeng Yin",
+    "Jieping Ye"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4294051933",
+   "doi": "https://doi.org/10.1016/j.scs.2022.104161",
+   "title": "Bike-sharing, car-sharing, e-scooters, and Uber: Who are the shared mobility users and where do they live?",
+   "year": 2022,
+   "venue": "Sustainable Cities and Society",
+   "cited_by": 154,
+   "authors": [
+    "Kostas Mouratidis"
+   ],
+   "abstract": "This research provides new evidence on factors associated with the use of four different shared mobility options – bike-sharing, e-scooter sharing, car-sharing, and ridehailing (Uber) – in the same urban region. Factors examined are sociodemographic characteristics, concern about climate change, access to a private car, and built environment characteristics of users’ residential locations. The analyses are based on survey and GIS-measured, individual-level geospatial data from Oslo and its surrounding Viken county in Norway. Findings suggest that bike-sharing users are more likely to be younger, men, single, concerned about climate change, and living in denser neighborhoods with good access to public transport. E-scooter sharing users are more likely to be younger, men, without disabilities, and less educated, and live in denser neighborhoods. Car-sharing users are more likely to be living with a partner or spouse and children, not have access to a private car, and live in transit-oriented neighborhoods. Uber users are more likely to be younger and less educated, have higher incomes, be less worried about climate change, and live in proximity to the city center. These outcomes offer input for critical issues of urban and transport planning including compact urban form, sustainable mobility, and transport equity.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2913630874",
+   "doi": "https://doi.org/10.1080/00330124.2018.1531038",
+   "title": "Uber, Public Transit, and Urban Transportation Equity: A Case Study in New York City",
+   "year": 2019,
+   "venue": "The Professional Geographer",
+   "cited_by": 154,
+   "authors": [
+    "Scarlett Ting Jin",
+    "Hui Kong",
+    "Daniel Z. Sui"
+   ],
+   "abstract": "With the explosive growth of Uber and other mobility service providers, their influences on urban mobility have attracted attention from both researchers and policy circles alike, yet few quantitative studies have been conducted on the topic. Using Uber pickup data in New York City in 2014, this article investigates the spatiotemporal relationship between Uber and public transit using buffer analysis and spatial cross-correlation analysis and assesses Uber’s impact on urban transportation equity with the Gini coefficient and correlation analysis. Our results confirm previous arguments that Uber both complements and competes with public transit, but competition is more prevalent in New York City. Specifically, Uber competes with public transit during most hours of the day and in areas with good public transit coverage, whereas it complements public transit at midnight and in places with insufficient public transit services. The distribution of Uber services is highly unequal, and Uber’s role in improving transport equity is insignificant. Correlation analysis shows that there tend to be fewer Uber pickups in low-income areas, which diverges from previous studies suggesting that Uber serves low-income areas well. In addition, a weak negative correlation is detected between the number of Uber pickups and the percentage of minorities.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2325323536",
+   "doi": "https://doi.org/10.3141/2564-03",
+   "title": "Microsimulation of Demand and Supply of Autonomous Mobility On Demand",
+   "year": 2016,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 153,
+   "authors": [
+    "Carlos Lima Azevedo",
+    "Katarzyna Anna Marczuk",
+    "Sebastián Raveau",
+    "Harold Soh",
+    "Muhammad Adnan",
+    "Kakali Basak",
+    "Harish Loganathan",
+    "Neeraj Deshmunkh"
+   ],
+   "abstract": "Agent-based models have gained wide acceptance in transportation planning because with increasing computational power, large-scale people-centric mobility simulations are possible. Several modeling efforts have been reported in the literature on the demand side (with sophisticated activity-based models that focus on an individual’s day activity patterns) and on the supply side (with detailed representation of network dynamics through simulation-based dynamic traffic assignment models). This paper proposes an extension to a state-of-the-art integrated agent-based demand and supply model—SimMobility—for the design and evaluation of autonomous vehicle systems. SimMobility integrates various mobility-sensitive behavioral models in a multiple time-scale structure comprising three simulation levels: ( a) a long-term level that captures land use and economic activity, with special emphasis on accessibility; ( b) a midterm level that handles agents’ activities and travel patterns; and ( c) a short-term level that simulates movement of agents, operational systems, and decisions at a microscopic granularity. In that context, this paper proposes several extensions at the short-term and midterm levels to model and simulate autonomous vehicle systems and their effects on travel behavior. To showcase these features, the first-cut results of a hypothetical on-demand service with autonomous vehicles in a car-restricted zone of Singapore are presented. SimMobility was successfully used in an integrated manner to test and assess the performance of different autonomous vehicle fleet sizes and parking station configurations and to uncover changes in individual mobility patterns, specifically in regard to modal shares, routes, and destinations.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2765659614",
+   "doi": "https://doi.org/10.1016/j.compenvurbsys.2017.09.003",
+   "title": "Spatial disparities of Uber accessibility: An exploratory analysis in Atlanta, USA",
+   "year": 2017,
+   "venue": "Computers Environment and Urban Systems",
+   "cited_by": 151,
+   "authors": [
+    "Mingshu Wang",
+    "Lan Mu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3152800877",
+   "doi": "https://doi.org/10.1371/journal.pone.0262496",
+   "title": "Beyond the dichotomy: How ride-hailing competes with and complements public transport",
+   "year": 2022,
+   "venue": "PLoS ONE",
+   "cited_by": 133,
+   "authors": [
+    "Oded Cats",
+    "Rafał Kucharski",
+    "Santosh Rao Danda",
+    "Menno Yap"
+   ],
+   "abstract": "Since ride-hailing has become an important travel alternative in many cities worldwide, a fervent debate is underway on whether it competes with or complements public transport services. We use Uber trip data in six cities in the United States and Europe to identify the most attractive public transport alternative for each ride. We then address the following questions: (i) How does ride-hailing travel time and cost compare to the fastest public transport alternative? (ii) What proportion of ride-hailing trips do not have a viable public transport alternative? (iii) How does ride-hailing change overall service accessibility? (iv) What is the relation between demand share and relative competition between the two alternatives? Our findings suggest that the dichotomy-competing with or complementing-is false. Though the vast majority of ride-hailing trips have a viable public transport alternative, between 20% and 40% of them have no viable public transport alternative. The increased service accessibility attributed to the inclusion of ride-hailing is greater in our US cities than in their European counterparts. Demand split is directly related to the relative competitiveness of travel times i.e. when public transport travel times are competitive ride-hailing demand share is low and vice-versa.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2975938967",
+   "doi": "https://doi.org/10.1016/j.tra.2019.09.052",
+   "title": "Spatiotemporal evolution of ridesourcing markets under the new restriction policy: A case study in Shanghai",
+   "year": 2019,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 128,
+   "authors": [
+    "Daniel Sun",
+    "Ding Xueqing"
+   ],
+   "abstract": "Identifying and understanding factors that influence the demand of ridesourcing market is essential for online hailing systems to improve the quality of service. This paper proposes a two-level growth model (GM) to identify the potential multi-level factors that may affect online ride-hailing service demand. By using the massive datasets from Didi Chuxing, Inc., including both Didi Express and Didi Taxi services, the order number fluctuations at different urban circle zones after the implementation of restrictions on ridesourcing in Shanghai, 2016 were analyzed, to assess the competition and mutual complementarities between Express and Taxi, the two major services provided by Didi Chuxing. The relative market share of Express was estimated to reveal the possible related spatial and temporal factors, which further demonstrates significant positive associations between ridesourcing demand and built environment factors, such as commercial/residential land use, public transport accessibility, as well as weather conditions. Metro service availability and rainy weather were found correlated with a relatively higher market share of Express service. Additionally, compared to the regular road transit service, the metro system was found to have a stronger correlation with the ridesourcing demand. Findings of this study may provide guidelines for urban planning and traffic operations, which in turn assists to achieve high-quality ridesourcing service for travellers.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2914468061",
+   "doi": "https://doi.org/10.1016/j.trf.2019.01.003",
+   "title": "Rider-to-rider discriminatory attitudes and ridesharing behavior",
+   "year": 2019,
+   "venue": "Transportation Research Part F Traffic Psychology and Behaviour",
+   "cited_by": 125,
+   "authors": [
+    "Joanna Moody",
+    "Scott Middleton",
+    "Jinhua Zhao"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2781810329",
+   "doi": "https://doi.org/10.1016/j.jtrangeo.2017.10.021",
+   "title": "Analysis of Washington, DC taxi demand using GPS and land-use data",
+   "year": 2018,
+   "venue": "Journal of Transport Geography",
+   "cited_by": 125,
+   "authors": [
+    "Zhuo Yi Yang",
+    "Mark L. Franz",
+    "Shanjiang Zhu",
+    "Jina Mahmoudi",
+    "Arefeh A. Nasri",
+    "Lei Zhang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2888085896",
+   "doi": "https://doi.org/10.1016/j.jocm.2018.08.003",
+   "title": "Exploring the latent constructs behind the use of ridehailing in California",
+   "year": 2018,
+   "venue": "Journal of Choice Modelling",
+   "cited_by": 124,
+   "authors": [
+    "Farzad Alemi",
+    "Giovanni Circella",
+    "Patricia Lyon Mokhtarian",
+    "Susan Handy"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3011967978",
+   "doi": "https://doi.org/10.1016/j.trd.2020.102296",
+   "title": "Exploring the influence of built environment on Uber demand",
+   "year": 2020,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 123,
+   "authors": [
+    "Sadegh Sabouri",
+    "Keunhyun Park",
+    "Amy Smith",
+    "Guang Tian",
+    "Reid Ewing"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2786494879",
+   "doi": null,
+   "title": "Mobility on Demand Operational Concept Report",
+   "year": 2017,
+   "venue": "ROSA P",
+   "cited_by": 121,
+   "authors": [
+    "Susan Shaheen",
+    "Adam P. Cohen",
+    "Balaji Yelchuru",
+    "Sara Sarkhili"
+   ],
+   "abstract": "This operational concept report provides an overview of the Mobility on Demand (MOD) concept and its evolution, description of the MOD ecosystem in a supply and demand framework, and its stakeholders and enablers. Leveraging the MOD ecosystem framework, this report reviews the key enablers of the system including business models and partnerships, land use and different urbanization scenarios, social equity and environmental justice, policies and standards, and enabling technologies. This review is mostly focused on the more recent forms of MOD (e.g., shared mobility).",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3042107202",
+   "doi": "https://doi.org/10.1016/j.jpubeco.2020.104205",
+   "title": "Racial discrimination in transportation network companies",
+   "year": 2020,
+   "venue": "Journal of Public Economics",
+   "cited_by": 116,
+   "authors": [
+    "Yanbo Ge",
+    "Christopher R. Knittel",
+    "Don MacKenzie",
+    "Stephen M. Zoepf"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4387834923",
+   "doi": "https://doi.org/10.1016/j.trip.2023.100943",
+   "title": "Systematic review on the evaluation of the effects of ride-hailing services on public road transportation",
+   "year": 2023,
+   "venue": "Transportation Research Interdisciplinary Perspectives",
+   "cited_by": 110,
+   "authors": [
+    "Isaac Oyeyemi Olayode",
+    "Alessandro Gaetano Severino",
+    "Frimpong Justice Alex",
+    "Elżbieta Macioszek",
+    "Lagouge Kwanda Tartibu"
+   ],
+   "abstract": "In the last few years, there has been a rise in interest in ride-hailing as a novel form of urban transportation and mobility service. This comprehensive literature analysis evaluates how ride-hailing services affect public road transportation in terms of traffic congestion, safety and security. The evaluation is grounded in the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) methodology, which includes a thorough search for pertinent studies, careful article screening and selection, data extraction, and quality assessment. This systematic literature review analyses and summarises data from 160 studies examining how ride-hailing services affected public road transportation. The literature review results indicated that ride-hailing services affect public road transportation positively and negatively, depending on various variables such as the regulatory environment, user behaviour, and service accessibility. The positives include greater environmental sustainability, lessening traffic congestion, and increased accessibility and comfort for riders. Nevertheless, the negatives comprise heightened competition among public transportation companies, decreased funding for public transit agencies, and perhaps even unfavourable consequences on ride-hailing drivers' working conditions. Based on the results of our literature review, we can conclude that there is a need for additional research to investigate the intricate relationships between ride-hailing services and public road transportation, as well as to develop suitable policy measures to minimise unfavourable effects and maximise the potential benefits of these ride-hailing services.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4376127184",
+   "doi": "https://doi.org/10.1016/j.aos.2023.101465",
+   "title": "Algorithmic management and the politics of demand: Control and resistance at Uber",
+   "year": 2023,
+   "venue": "Accounting Organizations and Society",
+   "cited_by": 107,
+   "authors": [
+    "Emma McDaid",
+    "Paul Andon",
+    "Clinton Wallace Free"
+   ],
+   "abstract": "Arguably the world's most iconic platform organization, Uber relies on a disaggregated labour force and a technology application accessible to users on mobile devices. The company contracts with over three million drivers worldwide and has curated an infrastructure of platform-based control characterized by algorithmic processes. The effects of this new wave of control on the driver-led workforce are unclear. Drawing on interviews with 36 Uber drivers, mainly from Australia and France, this research investigates how the ‘gig economy’ workforce engages with platform-based control. We find that the platform organization's control algorithms operate with strong disciplinary effects. Drawing on Foucault's concept of self-formation, we examine worker responses to the new order of work. We highlight the way workers engage in practices to ‘take care of oneself’, by enduring, subverting or exiting the conditions of algorithmic management. We find that these practices are related to the distance embedded in the field between management and the workforce. In this way, we argue that the gig economy operates differently upon the ‘governable self’ and urge caution in relation to the use of algorithms to control at a distance.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3215990748",
+   "doi": "https://doi.org/10.1016/j.trd.2021.103125",
+   "title": "The influence of ride-hailing on travel frequency and mode choice",
+   "year": 2021,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 105,
+   "authors": [
+    "Kunbo Shi",
+    "Rui Shao",
+    "Jonas De Vos",
+    "Long Cheng",
+    "Frank Witlox"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3119953680",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102906",
+   "title": "Pooled versus private ride-hailing: A joint revealed and stated preference analysis recognizing psycho-social factors",
+   "year": 2021,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 105,
+   "authors": [
+    "Shuqing Kang",
+    "Aupal Mondal",
+    "Aarti C. Bhat",
+    "Chandra R. Bhat"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4405889407",
+   "doi": "https://doi.org/10.1080/09585192.2024.2441448",
+   "title": "Do algorithms play fair? Analysing the perceived fairness of HR-decisions made by algorithms and their impacts on gig-workers",
+   "year": 2024,
+   "venue": "The International Journal of Human Resource Management",
+   "cited_by": 98,
+   "authors": [
+    "Nura Jabagi",
+    "Anne‐Marie Croteau",
+    "Luc K. Audebrand",
+    "Josianne Marsan"
+   ],
+   "abstract": "On digital labour platforms, algorithms execute a wide range of human resource (HR) decisions including work allocation and performance evaluation. Despite their growing use, our understanding of how people perceive such algorithms, particularly in terms of fairness, is less developed. Using Organisational Justice Theory, we explore how workers perceive the fairness of HR-decisions made by algorithms and how those perceptions impact job satisfaction and perceived organisational support (POS). Results from a survey of 435 Uber drivers indicate that perceptions of algorithmic fairness – and their formation – differ based on the type of HR-decision enacted by an algorithm and whether those decisions are considered to require mechanical or human skills. Results also demonstrate positive significant relationships between perceived algorithmic fairness, POS, and job satisfaction. This study answers calls to investigate perceptions of algorithmic fairness across different HR-decisions and their impacts in real-world settings. Our results suggest that algorithms play an important role in shaping platform-workers’ experiences and attitudes as both technological artefacts and social agents of the organisation. Recommendations for improving the perceived fairness of algorithms for HR-decisions by focusing on transparency and high impact/value fairness indicators are offered.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4376874055",
+   "doi": "https://doi.org/10.1108/itp-02-2022-0122",
+   "title": "Work engagement of online car-hailing drivers: the effects of platforms' algorithmic management",
+   "year": 2023,
+   "venue": "Information Technology and People",
+   "cited_by": 77,
+   "authors": [
+    "Weimo Li",
+    "Yaobin Lu",
+    "Peng Hu",
+    "Sumeet Gupta"
+   ],
+   "abstract": "Purpose Algorithms are widely used to manage various activities in the gig economy. Online car-hailing platforms, such as Uber and Lyft, are exemplary embodiments of such algorithmic management, where drivers are managed by algorithms for task allocation, work monitoring and performance evaluation. Despite employing substantially, the platforms face the challenge of maintaining and fostering drivers' work engagement. Thus, this study aims to examine how the algorithmic management of online car-hailing platforms affects drivers' work engagement. Design/methodology/approach Drawing on the transactional theory of stress, the authors examined the effects of algorithmic monitoring and fairness on online car-hailing drivers' work engagement and revealed the mediation effects of challenge-hindrance appraisals. Based on survey data collected from 364 drivers, the authors' hypotheses were examined using partial least squares structural equation modeling (PLS-SEM). The authors also applied path comparison analyses to further compare the effects of algorithmic monitoring and fairness on the two types of appraisals. Findings This study finds that online car-hailing drivers' challenge-hindrance appraisals mediate the relationship between algorithmic management characteristics and work engagement. Algorithmic monitoring positively affects both challenge and hindrance appraisals in online car-hailing drivers. However, algorithmic fairness promotes challenge appraisal and reduces hindrance appraisal. Consequently, challenge and hindrance appraisals lead to higher and lower work engagement, respectively. Further, the additional path comparison analysis showed that the hindering effect of algorithmic monitoring exceeds its challenging effect, and the challenge-promoting effect of algorithmic fairness is greater than the algorithm's hindrance-reducing effect. Originality/value This paper reveals the underlying mechanisms concerning how algorithmic monitoring and fairness affect online car-hailing drivers' work engagement and fills the gap in the research on algorithmic management in the context of online car-hailing platforms. The authors' findings also provide practical guidance for online car-hailing platforms on how to improve the platforms' algorithmic management systems.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386950651",
+   "doi": "https://doi.org/10.1016/j.trd.2023.103916",
+   "title": "Mobility-on-demand public transport toward spatial justice: Shared mobility or Mobility as a Service",
+   "year": 2023,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 66,
+   "authors": [
+    "Si Qiao",
+    "Anthony G.O. Yeh"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388888799",
+   "doi": "https://doi.org/10.1016/j.cities.2023.104663",
+   "title": "Ride-hailing and transit accessibility considering the trade-off between time and money",
+   "year": 2023,
+   "venue": "Cities",
+   "cited_by": 59,
+   "authors": [
+    "Rafael H. M. Pereira",
+    "Daniel Herszenhut",
+    "Marcus Saraiva",
+    "Steven Farber"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4319997956",
+   "doi": "https://doi.org/10.1109/tits.2023.3237804",
+   "title": "Data-Driven Distributionally Robust Electric Vehicle Balancing for Autonomous Mobility-on-Demand Systems Under Demand and Supply Uncertainties",
+   "year": 2023,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 50,
+   "authors": [
+    "Sihong He",
+    "Zhili Zhang",
+    "Shuo Han",
+    "Lynn Pepin",
+    "Guang Wang",
+    "Desheng Zhang",
+    "John A. Stankovic",
+    "Fei Miao"
+   ],
+   "abstract": "Electric vehicles (EVs) are being rapidly adopted due to their economic and societal benefits. Autonomous mobility-on-demand (AMoD) systems also embrace this trend. However, the long charging time and high recharging frequency of EVs pose challenges to efficiently managing EV AMoD systems. The complicated dynamic charging and mobility process of EV AMoD systems makes the demand and supply uncertainties significant when designing vehicle balancing algorithms. In this work, we design a data-driven distributionally robust optimization (DRO) approach to balance EVs for both the mobility service and the charging process. The optimization goal is to minimize the worst-case expected cost under both passenger mobility demand uncertainties and EV supply uncertainties. We then propose a novel distributional uncertainty sets construction algorithm that guarantees the produced parameters are contained in desired confidence regions with a given probability. To solve the proposed DRO AMoD EV balancing problem, we derive an equivalent computationally tractable convex optimization problem. Based on real-world EV data of a taxi system, we show that with our solution the average total balancing cost is reduced by 14.49%, and the average mobility fairness and charging fairness are improved by 15.78% and 34.51%, respectively, compared to solutions that do not consider uncertainties.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386718320",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104326",
+   "title": "Optimal matching for coexisting ride-hailing and ridesharing services considering pricing fairness and user choices",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 49,
+   "authors": [
+    "Ze Zhou",
+    "Claudio Roncoli",
+    "Charalampos Sipetas"
+   ],
+   "abstract": "Mobility-on-demand (MoD) has the potential to revolutionise the patterns of urban mobility. Typically, an MoD platform provides both ride-hailing and ridesharing services, exacerbating the challenges of operating a city-scale real-time MoD system. Existing studies assume that travellers are fully compliant with the platform’s decisions regarding pricing and vehicle assignments, whereas, in reality, travellers can choose different modes based on monetary costs and travel experience, which may conflict with the results derived from the system perspective. In this study, we relax this assumption by accounting for pricing fairness and the travellers’ modal choices within a framework designed to optimise vehicle–traveller matching when both ride-hailing and ridesharing services are provided by an MoD platform. Six fairness principles are defined to characterise fair pricing for shared rides. Computationally efficient optimisation problems are formulated accounting for co-existing ride-hailing and ridesharing services. In numerical experiments, we assess the effectiveness of our method and compare it with state-of-the-art ones using a dataset of taxi requests for New York City. The results show that our optimisation strategy can significantly increase the service ratio and profit without sacrificing the service quality.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4393204727",
+   "doi": "https://doi.org/10.1016/j.trip.2024.101071",
+   "title": "The first mile towards access equity: Is on-demand microtransit a valuable addition to the transportation mix in suburban communities?",
+   "year": 2024,
+   "venue": "Transportation Research Interdisciplinary Perspectives",
+   "cited_by": 44,
+   "authors": [
+    "Alma M. Liezenga",
+    "Trivik Verma",
+    "Jerome R. Mayaud",
+    "Nazli Yonca Aydin",
+    "Bert van Wee"
+   ],
+   "abstract": "As cities grow, the benefits of living in them are increasingly unequally distributed. USA cities, in particular, have experienced rapid suburbanization of poverty and decreased levels of access to jobs for transit-dependent and vulnerable communities. The public transit challenges in suburbs call for innovative forms of transit to turn the tide on urban inequality. On-demand microtransit, a novel type of shared mobility provides efficient, convenient and affordable transportation. Its potential for redressing inequity had yet to be investigated fully in a suburban setting. We presented a case study from the suburbs of Minneapolis-St. Paul in Minnesota, USA. We combined unique datasets of microtransit ridership from two public transit agencies, transit surveys, land use data, and expert interviews, to conduct spatial analysis, accessibility analysis, and equity impact assessments for these suburbs. We found that microtransit enables public transit agencies to reach a larger number of vulnerable riders than fixed-route transit, particularly for commuting and trips to/from commercial areas. Microtransit also provided a cheaper alternative to ride-hailing and a faster alternative to public transit and walking, without cannibalizing ridership from fixed-rout transit alternatives. Finally, microtransit redressed transportation inequities by alleviating access inequality, reaching vulnerable rider groups effectively, and creating travel opportunities that are less spatially concentrated than those provided by traditional, fixed-route public transit. This study provided a framework for further investigations into the impact of microtransit, including in urban core or rural settings, and highlighted the impact of microtransit in reducing access inequity in a suburban environment.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403588462",
+   "doi": "https://doi.org/10.1016/j.engappai.2024.109415",
+   "title": "Spiking neural networks for autonomous driving: A review",
+   "year": 2024,
+   "venue": "Engineering Applications of Artificial Intelligence",
+   "cited_by": 41,
+   "authors": [
+    "Fernando Sevilla Martínez",
+    "Jordi Casas-Roma",
+    "Laia Subirats",
+    "Raúl Parada"
+   ],
+   "abstract": "The rapid progress of autonomous driving (AD) has triggered a surge in demand for safer and more efficient autonomous vehicles, owing to the intricacy of modern urban environments. Traditional approaches to autonomous driving have heavily relied on conventional machine learning methodologies, particularly convolutional neural networks (CNNs) and recurrent neural networks (RNNs), for tasks such as perception, decision-making, and control. Presently, major companies such as Tesla, Waymo, Uber, and Volkswagen Group (VW) leverage neural networks for advanced perception and autonomous decision-making. However, concerns have been raised about the escalating computational requirements of training these neural models, primarily in terms of energy consumption and environmental impact. In the situation of optimisation and sustainability , Spiking Neural Networks (SNNs), inspired by the temporal processing of the human brain, have come forth as a third-generation of neural networks , famed for their energy efficiency, potential for handling real-time driving scenarios and processing temporal information efficiently. However, SNNs have not yet achieved the performance levels of their predecessors in critical AD tasks, partly due to the intricate dynamics of neurons, their non-differentiable spike operations, and the lack of specialised benchmark workloads and datasets, among others. This paper examines the principles, models, learning rules, and recent advancements of SNNs in the AD domain. Neuromorphic hardware, hand in hand with SNNs, shows potential but has challenges in accessibility, cost, integration, and scalability. This examination aims to bridge gaps by providing a comprehensive understanding of SNNs in the AD field. It emphasises the role of SNNs in shaping the future of AD while considering optimisation and sustainability.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4366998567",
+   "doi": "https://doi.org/10.1007/s13235-023-00503-0",
+   "title": "A Self-Contained Karma Economy for the Dynamic Allocation of Common Resources",
+   "year": 2023,
+   "venue": "Dynamic Games and Applications",
+   "cited_by": 41,
+   "authors": [
+    "Ezzat Elokda",
+    "Saverio Bolognani",
+    "Andrea Censi",
+    "Florian Dörfler",
+    "Emilio Frazzoli"
+   ],
+   "abstract": "This paper presents karma mechanisms, a novel approach to the repeated allocation of a scarce resource among competing agents over an infinite time. Examples include deciding which ride hailing trip requests to serve during peak demand, granting the right of way in intersections or lane mergers, or admitting internet content to a regulated fast channel. We study a simplified yet insightful formulation of these problems where at every instant two agents from a large population get randomly matched to compete over the resource. The intuitive interpretation of a karma mechanism is “If I give in now, I will be rewarded in the future.” Agents compete in an auction-like setting where they bid units of karma, which circulates directly among them and is self-contained in the system. We demonstrate that this allows a society of self-interested agents to achieve high levels of efficiency without resorting to a (possibly problematic) monetary pricing of the resource. We model karma mechanisms as dynamic population games and guarantee the existence of a stationary Nash equilibrium. We then analyze the performance at the stationary Nash equilibrium numerically. For the case of homogeneous agents, we compare different mechanism design choices, showing that it is possible to achieve an efficient and ex-post fair allocation when the agents are future aware. Finally, we test the robustness against agent heterogeneity and propose remedies to some of the observed phenomena via karma redistribution.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4385154203",
+   "doi": "https://doi.org/10.1109/ojits.2023.3297517",
+   "title": "Fairness-Enhancing Deep Learning for Ride-Hailing Demand Prediction",
+   "year": 2023,
+   "venue": "IEEE Open Journal of Intelligent Transportation Systems",
+   "cited_by": 40,
+   "authors": [
+    "Yunhan Zheng",
+    "Qingyi Wang",
+    "Dingyi Zhuang",
+    "Shenhao Wang",
+    "Jinhua Zhao"
+   ],
+   "abstract": "Short-term demand forecasting for on-demand ride-hailing services is a fundamental issue in intelligent transportation systems. However, previous research predominantly focused on improving prediction accuracy, ignoring fairness issues such as systematic underestimations of travel demand in disadvantaged neighborhoods. This study investigates how to measure, evaluate, and enhance prediction fairness between disadvantaged and privileged communities in spatial-temporal demand forecasting of ride-hailing services. We developed a socially-aware neural network (SA-Net) that integrates socio-demographics and ridership information for fair demand prediction, and introduced a bias-mitigation regularization to reduce the prediction error gap between black and non-black, and low-income and high-income communities. The experimental results, using Chicago Transportation Network Company (TNC) data, demonstrate that our de-biasing SA-Net model outperforms other models in both prediction accuracy and fairness. Notably, the SA-Net exhibits a significant improvement in prediction accuracy, reducing 2.3% in Mean Absolute Error (MAE) compared to state-of-the-art models. When coupled with the bias-mitigation regularization, the de-biasing SA-Net effectively bridges the mean percentage prediction error (MPE) gap between the disadvantaged and privileged groups, and protects the disadvantaged regions against systematic underestimation of TNC demand. Specifically, our approach reduces the MPE gap between black and non-black communities by 67% without compromising overall prediction accuracy.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390480742",
+   "doi": "https://doi.org/10.1109/tkde.2023.3348491",
+   "title": "Optimizing Long-Term Efficiency and Fairness in Ride-Hailing Under Budget Constraint via Joint Order Dispatching and Driver Repositioning",
+   "year": 2024,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "cited_by": 35,
+   "authors": [
+    "Jiahui Sun",
+    "Haiming Jin",
+    "Zhaoxing Yang",
+    "Lü Su"
+   ],
+   "abstract": "Ride-hailing platforms (e.g., Uber and Didi Chuxing) have become increasingly popular in recent years. Efficiencyhas always been an important metric for such platforms. However, only focusing on efficiency inevitably ignores thefairnessof driver incomes, which could impair the sustainability of ride-hailing systems. To optimize such two essential objectives,order dispatchinganddriver repositioningplay an important role, as they impact not only the immediate, but also the future order-serving outcomes of drivers. In practice, the platform offers monetary incentives to drivers for completing the repositioning and has a budget for the repositioning cost. Therefore, in this paper, we aim to exploit joint order dispatching and driver repositioning to optimize both long-term efficiency and fairness in ride-hailing under the budget constraint. To this end, we propose JDRCL, a novel multi-agent reinforcement learning framework, which integrates a group-based action representation that copes with the variable action space, and a primal-dual iterative training algorithm to learn a constraint-satisfying policy that maximizes both the worst and the overall incomes of drivers. Furthermore, we prove the asymptotic convergence rate of our training algorithm. Extensive experiments based on three real-world ride-hailing order datasets show that JDRCL outperforms state-of-the-art baselines on both efficiency and fairness.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4385786240",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104284",
+   "title": "Leveraging ride-hailing services for social good: Fleet optimal routing and system optimal pricing",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 35,
+   "authors": [
+    "Zemian Ke",
+    "Sean Qian"
+   ],
+   "abstract": "With the penetration of ride-hailing services, the impacts of transportation network companies (TNC) on network performance grow. TNC comes with a ubiquitous sensing and pricing system that may be leveraged by public agencies to improve transportation system performance. This study first formulates and solves a mixed equilibrium (ME) of personal driving vehicles and ride-hailing vehicles, where TNCs centrally assign routes to ride-hailing vehicles to achieve fleet-wide optimum. We propose a novel fleet behavior desired by TNCs, named fleet-optimal behavior with service constraint (FOSC), which provides a good compromise between total fleet cost minimization and fairness among riders. However, we show that the system state of FOSC can be far from the system optimum state. To this end, we propose a novel Optimal Ride-hailing Pricing (ORHP) scheme for public agencies as an efficient manner to intervene ride-hailing online platforms. The essential idea of ORHP is to regulate and subsidize TNCs, in exchange for guaranteed network performance improvement. Under ORHP, public agencies set the value of a subsidy for each link for any TNC rider using this link. The subsidies are provided to TNCs, not directly to riders. TNC receives subsidies, and determines the best way to provide compensations for each rider who deviates from his/her ”shortest” route, determined by FOSC. TNC’s ultimate goal is to reduce their total cost, including total fleet vehicle travel time and total compensations, subtracted by the total subsidy received from public agencies. The ORHP is likely less controversial than other pricing schemes, since it calls for voluntary participation of travelers who are provided with multiple route options. Because it is built into the TNCs’ fare system, it is cost effective to implement and hard to game. This would be a win-win: a win for public agencies to cost-effectively improve system performance leveraging TNC’s platform without building physical infrastructure or services; and a win for TNC to profit from subsidies and improve service quality. ORHP is formulated as a bi-level optimization problem, solved with a sensitivity analysis based algorithm and tested on two networks implying the ORHP scheme can be effective: a small total subsidy provided to TNC can lead to significant improvement in system performance.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4377694166",
+   "doi": "https://doi.org/10.1093/cjres/rsad011",
+   "title": "The power of platforms—precarity and place",
+   "year": 2023,
+   "venue": "Cambridge Journal of Regions Economy and Society",
+   "cited_by": 35,
+   "authors": [
+    "Anna Ray Davies",
+    "Betsy Donald",
+    "Mia Gray"
+   ],
+   "abstract": "The expanding scale and scope of digital platforms in our lives seem undeniable as they restructure commerce, communication, work, finance, popular culture, and private and public services. However, despite their ubiquity in our lives, platforms’ relationship to increasing inequality and precarity and its implications for places, democracies and civil society remains underexplored. Kenney and Zysman (2020) consider the concentrated power of digital platforms arguing that regional scholars have failed to examine the implications of key internet platforms ‘connecting massive numbers of users/customers with service providers, advertisers or other users’. Some of these firms create profit by selling a commodity, but many others sell labour, capital and attention within the nation-state or globally (Christophers 2020). Kenney and Zysman (2020) call on researchers to study how platforms wield power, paying particular attention to how the practices of platforms impact on the spatial organization of the economy. The urgent need to study the concentration of economic, social and cultural power became even more acute under Covid-19 as a range of platform firms (for example, Amazon, Facebook, Google, Apple and Uber) were able to consolidate market power and market valuation under lockdown as mobility and spending patterns changed both rapidly and radically. Around the world, the prevalence of online purchasing and delivery services increased, resulting in fundamental changes to flows of capital, goods, labour and people (Batty et al., 2022). With the economic and social impacts of the pandemic spread unevenly, many people, firms and regions faced increased precarity and uncertainty under lockdown and beyond (Gray et al., 2023; Montgomerie, 2023). At the same time, the major platforms are being publicly scrutinised and criticised over monopoly practices, tax avoidance and poor labour practices, with many questioning their role and the lack of regulatory oversight. Recently, scholars have begun to theorise this form of capitalism, arguing that these platforms represent new forms of rentier capitalism (Christophers, 2020), labour precariousness (Sadowski, 2020) and surveillance capitalism (Zuboff, 2019). The platforms’ role in reshaping, reorganizing and possibly reclaiming civil society and democratic access is also becoming an urgent question (Diebert, 2020). Lyon (2023) explores these issues and raises troubling questions about platform companies’ ability to create n",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4318824488",
+   "doi": "https://doi.org/10.1016/j.jtrangeo.2023.103531",
+   "title": "Mind the gender gap in ride-hailing from the demand side",
+   "year": 2023,
+   "venue": "Journal of Transport Geography",
+   "cited_by": 35,
+   "authors": [
+    "Si Qiao",
+    "Mengzhu Zhang",
+    "Anthony G.O. Yeh"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388550487",
+   "doi": "https://doi.org/10.1016/j.tra.2023.103881",
+   "title": "Changing or unchanging Chinese attitudes toward ride-hailing? A social media analytics perspective from 2018 to 2021",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 33,
+   "authors": [
+    "Long Fei Chen",
+    "Jia-Hui Huang",
+    "Peng Jing",
+    "Bichen Wang",
+    "Xiaozhou Yu",
+    "Ye Zha",
+    "Chengxi Jiang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4409827829",
+   "doi": "https://doi.org/10.1177/00380261251335371",
+   "title": "Algorithmic control and resistance in the gig economy: A case of Uber drivers in Dhaka",
+   "year": 2025,
+   "venue": "The Sociological Review",
+   "cited_by": 31,
+   "authors": [
+    "Lutfun Nahar Lata"
+   ],
+   "abstract": "This article explores how Uber drivers in Dhaka exercise agency to earn and sustain their livelihoods. Uber drivers not only experience extortion by Uber, but also face various challenges, such as precarious working conditions and algorithmic control of their activities. In most Global South countries, the regulatory practices are not in favour of Uber drivers either. Within this context, drawing on in-depth interviews with 27 Uber drivers and one focus group discussion with members of the Dhaka Ride-Sharing Drivers’ Union, this article makes an original contribution to the discussion of the algorithmic governance of labour and how gig workers in the Global South subvert algorithms utilising everyday tactics to earn their livelihoods. While existing literature mostly demonstrates that Uber drivers use bot apps or switch off their app to protest Uber’s algorithmic control, this article shows that Uber drivers in Bangladesh utilise a different strategy known as khep (contractual ride) to subvert the algorithmic governance of labour and increase their income. Through the presentation of Uber drivers’ overt and covert resistance strategies in Dhaka, this article also advances the theories of the labour movement and industrial relations and the gig economy literature by demonstrating that overt and covert resistance strategies can complement each other if workers are unable to legally form unions to bargain with platforms and claim their rights for fair pay and fair working conditions.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4398763463",
+   "doi": "https://doi.org/10.1016/j.tbs.2024.100836",
+   "title": "Unraveling the travel patterns of ride-hailing users: A latent class cluster analysis across income groups in Yogyakarta, Indonesia",
+   "year": 2024,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 31,
+   "authors": [
+    "Muchlisin Muchlisin",
+    "Jaime Soza‐Parra",
+    "Yusak Octavius Susilo",
+    "Dick Ettema"
+   ],
+   "abstract": "This study provides valuable insights into ride-hailing trip patterns among various income groups, including lower-income groups and those living below the poverty line, groups often overlooked in previous research. Using latent class cluster analysis (LCCA) based on a survey in Yogyakarta Province, Indonesia, we examine how variations in trip pattern characteristics are influenced by socio-demographics, household characteristics, and travel-related attitudes toward ride-hailing usage. Our results establish that six distinct clusters representing different ride-hailing travel patterns can be identified. We found dominant clusters for short and less expensive trips using motorcycle-based ride-hailing services (RH MC). In contrast, longer and more expensive trips are associated with car-based ride-hailing (RH CAR). Moreover, ride-hailing plays an important role in essential trips such as returning home, commuting, and maintenance activities, highlighting its importance in addressing transportation challenges, particularly in regions with limited public transportation access. Lower-income individuals and those living in poverty tend to use ride-hailing primarily for shorter and cheaper trips with RH MC, while those from higher-income brackets utilize it for a broader range of purposes. These findings highlight the diverse effects of ride-hailing across income groups and suggest the potential for ride-hailing to enhance accessibility for low-income individuals in Indonesia. We propose policy recommendations to alleviate transport poverty and enhance transport equity in light of these findings.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392396599",
+   "doi": "https://doi.org/10.1016/j.jpubtr.2024.100082",
+   "title": "The crucial role of motorcycle-based ride-hailing among commuters: The case of Jakarta and Bandung metropolitan areas",
+   "year": 2024,
+   "venue": "Journal of Public Transportation",
+   "cited_by": 31,
+   "authors": [
+    "Adiwan Fahlan Aritenang"
+   ],
+   "abstract": "In Indonesia, issues in the metropolitan transportation sector are considered severe. For instance, peripheral districts in the Jakarta metropolitan area (JMA), such as Bogor, Depok, Tangerang and Bekasi, contribute to the high mobility rate within the metropolitan area. This article examines the extent of motorcycle-based ride-hailing for commuting in the JMA and Bandung metropolitan areas (BMA). In particular, this study explores ride-hailing users’ characteristics—social, economic and spatial—and their proportion to the total commuter mobility in a metropolitan area. The study employed descriptive statistical models using commuter data in the JMA and BMA, respectively. Our results indicate that young and lower-income commuters are the dominant users of ride-hailing services. As motorcycle taxi services are relatively cheaper and accessible, young and lower-income commuters, including informal workers, prefer ride-hailing services. The study also suggests the impact of the intensification of inter-peri-urban mobilities of post-suburbanisation on the increasing demand for ride-hailing. In this sense, the study proposes that the long-overdue strengthening of metropolitan-scale governance is urgently required. It is also crucial for metropolitan governments to issue appropriate inter-district public transportation policies and engage in development.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403978524",
+   "doi": "https://doi.org/10.1080/15389588.2024.2380522",
+   "title": "Benchmarks for retrospective automated driving system crash rate analysis using police-reported crash data",
+   "year": 2024,
+   "venue": "Traffic Injury Prevention",
+   "cited_by": 29,
+   "authors": [
+    "John M. Scanlon",
+    "Kristofer D. Kusano",
+    "Laura Fraade-Blanar",
+    "Timothy L. McMurry",
+    "Yin-Hsiu Chen",
+    "Trent Victor"
+   ],
+   "abstract": "OBJECTIVES: With fully automated driving systems (ADS; SAE level 4) ride-hailing services expanding in the U.S., we are now approaching an inflection point in the history of vehicle safety assessment. The process of retrospectively evaluating ADS safety impact (as seen with seatbelts, airbags, electronic stability control, etc.) can start to yield statistically credible conclusions. An ADS safety impact measurement requires a comparison to a \"benchmark\" crash rate. Most benchmarks generated to-date have focused on the current human-driven fleet, which enable researchers to understand the impact of the introduced ADS technology on the current crash record status quo. This study aims to address, update, and extend the existing literature by leveraging police-reported crashes to generate human crash rates for multiple geographic areas with current ADS deployments. Methods: All of the data leveraged is publicly accessible, and the benchmark determination methodology is intended to be repeatable and transparent. Generating a benchmark that is comparable to ADS crash data is associated with certain challenges, including data selection, handling underreporting and reporting thresholds, identifying the population of drivers and vehicles to compare against, choosing an appropriate severity level to assess, and matching crash and mileage exposure data. RESULTS: Consequently, we identify essential steps when generating benchmarks, and present our analyses amongst a backdrop of existing ADS benchmark literature. One analysis presented is the usage of established underreporting correction methodology to publicly available human driver police-reported data to improve comparability to publicly available ADS crash data. We also identified several important crash rate dependencies (geographic region, road type, and vehicle type), and show how failing to account for these features in ADS comparisons can bias results. CONCLUSIONS: Working with police-reported crash data to create crash rate benchmarks is fraught with challenges. Researchers should be cautious in their selection of crash rate benchmarks. We present these challenges, discuss their consequences, and provide analytical guidance for addressing them. This body of work aims to contribute to the ability of the community - researchers, regulators, industry, and experts - to reach consensus on how to estimate accurate benchmarks.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389202923",
+   "doi": "https://doi.org/10.13169/workorgalaboglob.17.2.0071",
+   "title": "Searching for a better job: Indonesian gig workers and the limits of decent work agendas",
+   "year": 2023,
+   "venue": "Work Organisation Labour & Globalisation",
+   "cited_by": 29,
+   "authors": [
+    "Arif Novianto",
+    "Anindya Dessi Wulansari",
+    "Yeremias Torontuan Keban"
+   ],
+   "abstract": "The conditions of gig workers, such as platform drivers, differ sharply between countries in central and peripheral capitalism. Working conditions with long working hours, low incomes and lack of social protection tend to be more severe for gig workers in peripheral than in central capitalism. This article draws on a survey of 290 drivers working for ride-hailing, food-delivery and courier platforms in one of the peripheral capitalist countries, namely Indonesia. It examines the precariousness of their working conditions in relation to the International Labour Organization’s Decent Work Indicators and concludes that of the ten decent work indicators, platform drivers only receive two. However, this decent work agenda has limitations: first, the decent work indicators have not been able to protect specific forms of work in digital labour; second, the minimum wage in decent work in Indonesia does not represent a living wage, so is rejected by many platform drivers; and third, the concept of decent work cannot be extended to cover future working conditions that are fair and without exploitation.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403265058",
+   "doi": "https://doi.org/10.1016/j.tranpol.2024.10.010",
+   "title": "Modeling the operational and labor costs of autonomous robotaxi services",
+   "year": 2024,
+   "venue": "Transport Policy",
+   "cited_by": 28,
+   "authors": [
+    "Leah R. Kaplan",
+    "Lola Nurullaeva",
+    "John Paul Helveston"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4383113346",
+   "doi": "https://doi.org/10.1109/tcst.2023.3286330",
+   "title": "Hierarchical Pricing Game for Balancing the Charging of Ride-Hailing Electric Fleets",
+   "year": 2023,
+   "venue": "IEEE Transactions on Control Systems Technology",
+   "cited_by": 26,
+   "authors": [
+    "Marko Maljkovic",
+    "Gustav Nilsson",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "Due to the ever-increasing popularity of ride-hailing services and the indisputable shift toward alternative fuel vehicles, the intersection of the ride-hailing market and smart electric mobility provides an opportunity to trade different services to achieve societal optimum. In this work, we present a hierarchical, game-based, control mechanism for balancing the simultaneous charging of multiple ride-hailing fleets. The mechanism takes into account sometimes conflicting interests of the ride-hailing drivers, the ride-hailing company management, and the external agents such as power-providing companies or city governments that will play a significant role in charging management in the future. The upper-level control considers charging price incentives and models the interactions between the external agents and ride-hailing companies as a Reverse Stackelberg game (RSG) with a single leader and multiple followers. The lower-level control motivates the revenue-maximizing drivers to follow the company operator’s requests through surge pricing and models the interactions as a single leader, multiple followers Stackelberg game. We provide a pricing mechanism that ensures the existence of a unique Nash equilibrium of the upper-level game that minimizes the external agent’s objective at the same time. We provide theoretical and experimental robustness analysis of the upper-level control with respect to parameters whose values depend on sensitive information that might not be entirely accessible to the external agent. For the lower-level algorithm, we combine the Nash equilibrium of the upper-level game with a quadratic mixed integer optimization problem to find the optimal surge prices. Finally, we illustrate the performance of the control mechanism in a case study based on real taxi data from Shenzhen, China.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403600382",
+   "doi": "https://doi.org/10.1016/j.commtr.2024.100141",
+   "title": "A multi-functional simulation platform for on-demand ride service operations",
+   "year": 2024,
+   "venue": "Communications in Transportation Research",
+   "cited_by": 25,
+   "authors": [
+    "Siyuan Feng",
+    "Taijie Chen",
+    "Yuhao Zhang",
+    "Jintao Ke",
+    "Zhengfei Zheng",
+    "Hai Yang"
+   ],
+   "abstract": "On-demand ride services or ride-sourcing services have been experiencing fast development and steadily reshaping the way people travel in the past decade. Various optimization algorithms , including reinforcement learning approaches , have been developed to help ride-sourcing platforms design better operational strategies to achieve higher efficiency. However, due to cost and reliability issues, it is commonly infeasible to validate these models and train/test these optimization algorithms within real-world ride-sourcing platforms. Acting as a proper test bed, a simulation platform for ride-sourcing systems will thus be essential for both researchers and industrial practitioners. While previous studies have established simulators for their tasks, they lack a fair and public platform for comparing the models/algorithms proposed by different researchers. In addition, the existing simulators still face many challenges, ranging from their closeness to real environments of ride-sourcing systems to the completeness of tasks they can implement. To address the challenges, we propose a novel simulation platform for ride-sourcing systems on real transportation networks. It provides a few accessible portals to train and test various optimization algorithms, especially reinforcement learning algorithms, for a variety of tasks, including on-demand matching, idle vehicle repositioning, and dynamic pricing . Evaluated on real-world data-based experiments, the simulator is demonstrated to be an efficient and effective test bed for various tasks related to on-demand ride service operations.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391883863",
+   "doi": "https://doi.org/10.3390/electronics13040775",
+   "title": "Fairness-Aware Dynamic Ride-Hailing Matching Based on Reinforcement Learning",
+   "year": 2024,
+   "venue": "Electronics",
+   "cited_by": 24,
+   "authors": [
+    "Yuan Liang"
+   ],
+   "abstract": "The core issue in ridesharing is designing reasonable algorithms to match drivers and passengers. The ridesharing matching problem, influenced by various constraints such as weather, traffic, and supply–demand dynamics in real-world scenarios, requires optimization of multiple objectives like total platform revenue and passenger waiting time. Due to its complexity in terms of constraints and optimization goals, the ridesharing matching problem becomes a central issue in the field of mobile transportation. However, the existing research lacks exploration into the fairness of driver income, and some algorithms are not practically applicable in the industrial context. To address these shortcomings, we have developed a fairness-oriented dynamic matching algorithm for ridesharing, effectively optimizing overall platform efficiency (expected total driver income) and income fairness among drivers (entropy of weighted amortization fairness information between drivers). Firstly, we introduced a temporal dependency of matching outcomes on subsequent matches in the scenario setup and used reinforcement learning to predict these temporal dependencies, overcoming the limitation of traditional matching algorithms that rely solely on historical data and current circumstances for order allocation. Then, we implemented a series of optimization solutions, including the introduction of a time window matching model, pruning operations, and metric representation adjustments, to enhance the algorithm’s adaptability and scalability for large datasets. These solutions also ensure the algorithm’s efficiency. Finally, experiments conducted on real datasets demonstrate that our fairness-oriented algorithm based on reinforcement learning achieves improvements of 81.4%, 28.5%, and 79.7% over traditional algorithms in terms of fairness, platform utility, and matching efficiency, respectively.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391127846",
+   "doi": "https://doi.org/10.61091/jcmcc117-03",
+   "title": "The Appropriate Scale of Competition Between Online Taxis and Taxis Based on the Lotka-Volterra Evolutionary Model",
+   "year": 2023,
+   "venue": "Journal of Combinatorial Mathematics and Combinatorial Computing",
+   "cited_by": 24,
+   "authors": [
+    "Yi Zeng",
+    "Beijun Chu"
+   ],
+   "abstract": "In order to determine the optimal scale for urban ride-hailing services and taxis while promoting their sustainable growth, we have developed a Lotka-Volterra evolutionary model that accounts for the competitive, cooperative, and mixed dynamics between these two entities. This model is rooted in the theory of synergistic evolution and is supported by data simulation and analysis. By employing this model, we can identify the appropriate size for urban ride-hailing services and taxis when they reach equilibrium under different environmental conditions. The study’s findings reveal that the evolutionary outcomes of online ride-hailing services and traditional taxis are closely linked to the competitive impact coefficient and the cooperative effect coefficient. In highly competitive environments, intense rivalry can lead to the elimination of the less competitive party, while the dominant player ultimately attains a specific size threshold. As competition moderates, both entities can achieve a balanced and stable coexistence in the market. In cooperative environments, both online ride-hailing services and traditional taxis have more room for development, which facilitates the integration of existing and innovative business models. In environments marked by competition, the development trends of both entities mirror those in competitive settings, but cooperation can slow down the decline of the less competitive party. In conclusion, we propose strategies to foster fair competition between online ride-hailing services and traditional taxis, consider the coexistence of old and new business models, and promote their integrated development.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4409002707",
+   "doi": "https://doi.org/10.1016/j.jtrangeo.2025.104213",
+   "title": "Spatial-temporal insights into gender gaps in East Asian ride-hailing: Workload, efficiency, nighttime safety, and operational patterns",
+   "year": 2025,
+   "venue": "Journal of Transport Geography",
+   "cited_by": 23,
+   "authors": [
+    "Chutian Zhuang",
+    "Tianqi Gu",
+    "Hyungchul Chung",
+    "Muyi Zhu",
+    "Daniel Yonto"
+   ],
+   "abstract": "This study investigates gender differences in the operational strategies of ride-hailing drivers in Suzhou, China, using identity-confirmed trip data from October 2023. Four novel operational metrics (workload, earning capacity, operational efficiency, and willingness to work far from home) were developed to quantify gender-based operational preferences between male drivers and female drivers, who were further divided into age groups. The Geographically Weighted Random Forest (GWRF) model was applied to examine spatial correlations with socioeconomic and built environment factors in order to understand the spatial and temporal preferences of the drivers. Statistics reveal only 5 % of the drivers are female and within that fewer (5 %) are young female drivers. Spatial-temporal analysis indicated that female drivers generally work shorter distances, earn less, and prioritize trips closer to home, which may be influenced by family caregiving responsibilities, but exhibit similar operational efficiency (indicated by revenue per hour) as male drivers under comparable demand conditions. Age gaps are further observed among female drivers: senior female drivers worked significantly longer during holidays but avoided nighttime operations similarly to younger females, reflecting the former group's heavier financial burdens related to family responsibilities and shared safety concerns with the latter. The results of GWRF show little impact of street safety on daytime pick-up locations across genders which is different than Western contexts. However, nighttime spatial preferences significantly differ among younger female drivers compared to older and male drivers, reflecting higher safety concerns. These insights inform platform operators to prioritize order allocation near female drivers' residences and improve safety measures, thereby supporting gender equity and inclusivity at a government level.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4313594474",
+   "doi": "https://doi.org/10.1016/j.cstp.2023.100950",
+   "title": "Car versus motorcycle ride-hailing applications: User behaviors and adoption factors in Bangkok, Thailand",
+   "year": 2023,
+   "venue": "Case Studies on Transport Policy",
+   "cited_by": 23,
+   "authors": [
+    "Phathinan Thaithatkul",
+    "Saksith Chalermpong",
+    "Wattana Laosinwattana",
+    "Jamison Liang",
+    "Hironori Kato"
+   ],
+   "abstract": "Ride-hailing applications (RHA) have surged in popularity in Southeast Asia, yet research comparing car and motorcycle RHA user characteristics, trip behaviors, and factors influencing adoption remain limited. To fill this gap, this study investigated motorcycle RHA use individually and in conjunction with use of car RHA by using the bivariate probit regression to analyze traveler intercept survey data from Bangkok, Thailand. Our findings revealed that car RHA has a higher market penetration rate than motorcycle RHA but that motorcycle RHA is used more frequently. Motorcycle RHA was adopted and used more frequently by individuals who have access to a private car and reside in areas with high urban rail accessibility. Notably, motorcycle RHA was used to connect to urban rail significantly more than car RHA, illustrating the need for policies that facilitate the connective role of motorcycle RHA in accessing public transportation. Overall, our results support the synergy hypothesis between car and motorcycle RHA based on the highly significant correlation between the two modes in the bivariate probit models.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4399139388",
+   "doi": "https://doi.org/10.1007/s43681-024-00498-3",
+   "title": "Unveiling and mitigating bias in ride-hailing pricing for equitable policy making",
+   "year": 2024,
+   "venue": "AI and Ethics",
+   "cited_by": 22,
+   "authors": [
+    "Nripsuta Ani Saxena",
+    "Wenbin Zhang",
+    "Cyrus Shahabi"
+   ],
+   "abstract": "Ride-hailing services have skyrocketed in popularity due to their convenience. However, recent research has shown that their pricing strategies can have a disparate impact on some riders, such as those living in disadvantaged neighborhoods with a greater share of residents of color or residents below the poverty line. Analyzing real-world data, we additionally show that these communities tend to be more dependent on ride-hailing services (e.g., for work commutes) due to a lack of adequate public transportation infrastructure. To this end, we present the first thorough study on fair pricing for ride-hailing services by first devising applicable fairness measures to quantify this bias and then proposing novel fair pricing mechanisms to alleviate this bias. We present two pricing mechanisms to provide flexibility and account for different platform needs. By taking affordability into account and potentially providing discounts that may be government-subsidized, our approaches result in an increased number and more affordable rides for the disadvantaged community. Experiments on real-world Chicago ride-hailing data demonstrate worse scores for the proposed fairness metrics for rides corresponding to disadvantaged neighborhoods than those of a control group (random mix of neighborhoods). Subsequently, the results show that our fair pricing mechanisms eliminate this inequality gap. Our mechanisms provide a basis for the government and the ride-hailing platforms to implement fair ride-hailing policies.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4393392815",
+   "doi": "https://doi.org/10.3390/su16072927",
+   "title": "Ride-Hailing Preferences for First- and Last-Mile Connectivity at Intercity Transit Hubs",
+   "year": 2024,
+   "venue": "Sustainability",
+   "cited_by": 22,
+   "authors": [
+    "Nur Oktaviani Widiastuti",
+    "Muhammad Zudhy Irawan"
+   ],
+   "abstract": "This study aims to fill a research gap by focusing on ride-hailing services (RHSs) as first- and last-mile (FLM) modes linking intercity hubs, which have been explored less than metro hubs. Involving 418 RHS users in the Yogyakarta conurbation, Indonesia, this study applies confirmatory factor analysis to identify the motivations for using RHSs as FLM modes and employs a seemingly unrelated regression model to analyse factors influencing RHS usage and the relationship between first-mile and last-mile use, which remains underexplored. The model’s results reveal that the utilization of RHSs for the first mile is mostly seen among younger, educated, and wealthy persons. However, these variables did not impact last-mile-mode use. The model’s results also show that in FLM contexts, vehicle ownership did not substantially impact RHS use. In addition, RHSs are less often used for trips to intercity bus terminals compared to airports and railway stations. This study also highlights the significance of user preferences, such as comfort and safety, seamless transaction and service, and cost and time efficiency, in influencing the use of RHSs for FLM modes. Increasing RHS accessibility at transit hubs, expanding e-payment options, simplifying payments, and prioritizing fairness are suggested strategies to improve urban sustainability through RHSs.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391074360",
+   "doi": "https://doi.org/10.1016/j.trd.2024.104064",
+   "title": "Incorporating walking into ride-hailing: The potential benefits of flexible pick-up and drop-off",
+   "year": 2024,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 21,
+   "authors": [
+    "Fangyi Ding",
+    "Shuting Chen",
+    "Zhan Zhao"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390529003",
+   "doi": "https://doi.org/10.48550/arxiv.2401.00093",
+   "title": "Fairness-Enhancing Vehicle Rebalancing in the Ride-hailing System",
+   "year": 2024,
+   "venue": "arXiv",
+   "cited_by": 21,
+   "authors": [
+    "Xiaotong Guo",
+    "Hanyong Xu",
+    "Dingyi Zhuang",
+    "Yunhan Zheng",
+    "Jinhua Zhao"
+   ],
+   "abstract": "The rapid growth of the ride-hailing industry has revolutionized urban transportation worldwide. Despite its benefits, equity concerns arise as underserved communities face limited accessibility to affordable ride-hailing services. A key issue in this context is the vehicle rebalancing problem, where idle vehicles are moved to areas with anticipated demand. Without equitable approaches in demand forecasting and rebalancing strategies, these practices can further deepen existing inequities. In the realm of ride-hailing, three main facets of fairness are recognized: algorithmic fairness, fairness to drivers, and fairness to riders. This paper focuses on enhancing both algorithmic and rider fairness through a novel vehicle rebalancing method. We introduce an approach that combines a Socio-Aware Spatial-Temporal Graph Convolutional Network (SA-STGCN) for refined demand prediction and a fairness-integrated Matching-Integrated Vehicle Rebalancing (MIVR) model for subsequent vehicle rebalancing. Our methodology is designed to reduce prediction discrepancies and ensure equitable service provision across diverse regions. The effectiveness of our system is evaluated using simulations based on real-world ride-hailing data. The results suggest that our proposed method enhances both accuracy and fairness in forecasting ride-hailing demand, ultimately resulting in more equitable vehicle rebalancing in subsequent operations. Specifically, the algorithm developed in this study effectively reduces the standard deviation and average customer wait times by 6.48% and 0.49%, respectively. This achievement signifies a beneficial outcome for ride-hailing platforms, striking a balance between operational efficiency and fairness.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388168539",
+   "doi": "https://doi.org/10.1016/j.tra.2023.103875",
+   "title": "Book-ahead ride-hailing trip and its determinants: Findings from large-scale trip records in China",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 21,
+   "authors": [
+    "Wu Li",
+    "Shengchuan Zhao",
+    "Jingwen Ma",
+    "Otto Anker Nielsen",
+    "Yu Jiang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4401330471",
+   "doi": "https://doi.org/10.1016/j.ifacol.2024.07.361",
+   "title": "On Accessibility Fairness in Intermodal Autonomous Mobility-on-Demand Systems",
+   "year": 2024,
+   "venue": "IFAC-PapersOnLine",
+   "cited_by": 19,
+   "authors": [
+    "Mauro Salazar",
+    "Sara Betancur Giraldo",
+    "Fabio Paparella",
+    "Leonardo Pedroso"
+   ],
+   "abstract": "Research on the operation of mobility systems so far has mostly focused on minimizing cost-centered metrics such as average travel time, distance driven, and operational costs. Whilst capturing economic indicators, such metrics do not account for transportation justice aspects. In this paper, we present an optimization model to plan the operation of Intermodal Autonomous Mobility-on-Demand (I-AMoD) systems, where self-driving vehicles provide on-demand mobility jointly with public transit and active modes, with the goal to minimize the accessibility unfairness experienced by the population. Specifically, we first leverage a previously developed network flow model to compute the I-AMoD system operation in a minimum-time manner. Second, we formally define accessibility unfairness, and use it to frame the minimum-accessibility-unfairness problem and cast it as a linear program. We showcase our framework for a real-world case-study in the city of Eindhoven, NL. Our results show that it is possible to reach an operation that is on average fully fair at the cost of a slight travel time increase compared to a minimum-travel-time solution. Thereby we observe that the accessibility fairness of individual paths is, on average, worse than the average values obtained from flows, setting the stage for a discussion on the definition of accessibility fairness itself.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4387801407",
+   "doi": "https://doi.org/10.1016/j.tra.2023.103861",
+   "title": "Understanding market competition between transportation network companies using big data",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 19,
+   "authors": [
+    "Guan Huang",
+    "Yuebing Liang",
+    "Zhan Zhao"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391018712",
+   "doi": "https://doi.org/10.1016/j.tra.2024.103975",
+   "title": "Regulating transportation network companies with a mixture of autonomous vehicles and for-hire human drivers",
+   "year": 2024,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 18,
+   "authors": [
+    "Di Ao",
+    "Jing Gao",
+    "Zhijie Lai",
+    "Sen Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4377164333",
+   "doi": "https://doi.org/10.1080/10447318.2023.2210887",
+   "title": "Towards the Socio-Algorithmic Construction of Fairness: The Case of Automatic Price-Surging in Ride-Hailing",
+   "year": 2023,
+   "venue": "International Journal of Human-Computer Interaction",
+   "cited_by": 18,
+   "authors": [
+    "Mateusz Dolata",
+    "Gerhard Schwabe"
+   ],
+   "abstract": "Algorithms take decisions that affect humans, and have been shown to perpetuate biases and discrimination. Decisions by algorithms are subject to different interpretations. Algorithms’ behaviors are basis for the construal of moral assessment and standards. Yet we lack an understanding of how algorithms impact on social construction processes, and vice versa. Without such understanding, social construction processes may be disrupted and, eventually, may impede moral progress in society. We analyze the public discourse that emerged after a significant (five-fold) price-surge following the Brooklyn Subway Shooting on April 12 2022, in New York City. There was much controversy around the two ride-hailing firms’ algorithms’ decisions. The discussions evolved around various notions of fairness and the algorithms’ decisions’ justifiability. Our results indicate that algorithms, even if not explicitly addressed in the discourse, strongly impact on constructing fairness assessments and notions. They initiate the exchange, form people’s expectations, evoke people’s solidarity with specific groups, and are a vehicle for moral crusading. However, they are also subject to adjustments based on social forces. We claim that the process of constructing notions of fairness is no longer just social; it has become a socio-algorithmic process. We propose a theory of socio-algorithmic construction as a mechanism for establishing notions of fairness and other ethical constructs.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4406978433",
+   "doi": "https://doi.org/10.1016/j.tranpol.2025.01.031",
+   "title": "Cutting across the curb – A review of recent developments in municipal curb management policy in America and Canada",
+   "year": 2025,
+   "venue": "Transport Policy",
+   "cited_by": 17,
+   "authors": [
+    "Kelly Gregg",
+    "Jordana L. Maisel"
+   ],
+   "abstract": "The curb is perhaps the most complex and dynamic space within the urban street right-of-way. With the rise of urban freight, ride-hailing, cycling, outdoor dining and other uses, competition for curb space is increasing. In response to this pressure for space, municipalities are developing new policies to manage these demands. To inform this new policy development , this research focuses on analyzing the content of 26 recent curb management policies from American and Canadian municipalities. Specifically questioning to what extent the policies: identify the range of potential uses of the curb; recognize the competing interests; and/or acknowledge the dynamic nature of demand for curb space? We find that policies are rethinking the use of the curb beyond parking and are clearly seeking to manage demand for: urban freight, ride-hailing, and transit. Despite these policy innovations, there are opportunities to improve considerations for: bicycle accommodation; outdoor dining; mobility challenges; emergency services; utilities, and equity and inclusion among curb. Our research findings are limited to the analysis of existing curb management policies in America and Canada. Further research could explore how policies are operationalized, how streets are reconfigured, and how other similar municipal policies relate to curb management. Planning and transportation practitioners are uniquely positioned to bridge divides between competing interests and find equitable solutions for managing the curb.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4404409265",
+   "doi": "https://doi.org/10.1016/j.healthplace.2024.103380",
+   "title": "The healthiness of Australian food outlets available through online delivery platforms, by level of socioeconomic disadvantage and remoteness",
+   "year": 2024,
+   "venue": "Health & Place",
+   "cited_by": 17,
+   "authors": [
+    "Rebecca Bennett",
+    "Laura Veronica Alston",
+    "Christina Zorbas",
+    "Sachin Wasnik",
+    "Claire Lemke",
+    "Cindy Needham"
+   ],
+   "abstract": "Online food delivery platforms are an emerging but poorly understood aspect of food retail environments. We collected data via web scraping methods from the two leading online food delivery platforms in Victoria, Australia, identifying 11,154 food outlets from Menulog, and 12,939 from Uber Eats (with 21,733 unique outlets available across both platforms). Outlets were classified according to their healthiness using a tool developed with Australian dietitians and public health nutritionists, and assigned a food environment score. Area level (suburb/neighbourhood) socioeconomic disadvantage was determined using the Socio-Economic Indexes for Areas Index of Relative Socio-economic Disadvantage, and relative remoteness was determined using both the Accessibility/Remoteness Index of Australia and the Modified Monash Model. Across both food delivery platforms, approximately 15% of food outlets were classified as \"unhealthy\", 82% were classified as \"less healthy\", and 3% were classified as \"healthy\". More food outlets were available in areas of socioeconomic advantage, and in metropolitan areas. Food environment scores indicated that unhealthy outlets were significantly more available in areas with higher socioeconomic disadvantage and greater relative remoteness. Disparities in the healthiness of food outlets available through online food delivery platforms may have a negative influence on the purchasing and dietary behaviours of residents in these areas, thereby widening diet related health inequalities. Further research is required to understand the potential influence of online food delivery platforms on inequities in population diets and health.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4402976326",
+   "doi": "https://doi.org/10.1073/pnas.2408936121",
+   "title": "Ride-hailing technology mitigates effects of driver racial discrimination, but effects of residential segregation persist",
+   "year": 2024,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "cited_by": 17,
+   "authors": [
+    "Anna Cobb",
+    "Aniruddh Mohan",
+    "Corey D. Harper",
+    "Destenie S. Nock",
+    "Jeremy J. Michalek"
+   ],
+   "abstract": "We assess racial disparities in the service quality of app-based ride-hailing services, like Uber and Lyft, by simulating their operations in the city of Chicago using empirical data. To generate driver cancellation rate disparities consistent with controlled experiments (up to twice as large for Black riders as for White riders), we estimate that more than 3% of drivers discriminate by race. We find that the capabilities of ride-hailing technology to rapidly rematch after a cancellation and prioritize long-waiting customers heavily mitigates the effects of driver discrimination on rider wait times, reducing average discrimination-induced disparities to less than 1 min-an order of magnitude less than traditional taxis. However, our results suggest that even in the absence of direct driver discrimination, Black riders in Chicago wait about 50% longer, on average, than White riders because of historically informed geographic residential patterns. We estimate that if Black riders in the city had the same wait times as White riders, the collective travel time saved would be worth $4.2 million to $7.0 million per year.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4400674918",
+   "doi": "https://doi.org/10.1016/j.rtbm.2024.101173",
+   "title": "The role of built environment in shaping reserved ride-hailing services: Insights from interpretable machine learning approach",
+   "year": 2024,
+   "venue": "Research in Transportation Business & Management",
+   "cited_by": 17,
+   "authors": [
+    "Wu Li",
+    "Jingwen Ma",
+    "Haiming Cai",
+    "Fang Chen",
+    "Wenwen Qin"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  }
+ ]
+}

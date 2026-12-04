@@ -1,0 +1,1380 @@
+{
+ "theme": "matching_dispatch",
+ "query": "(\"ride-hailing\" OR \"ride-sourcing\" OR \"mobility on demand\" OR taxi) AND (matching OR dispatch OR \"order dispatching\" OR assignment)",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W2565919573",
+   "doi": "https://doi.org/10.1073/pnas.1611675114",
+   "title": "On-demand high-capacity ride-sharing via dynamic trip-vehicle assignment",
+   "year": 2017,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "cited_by": 1544,
+   "authors": [
+    "Javier Alonso–Mora",
+    "Samitha Samaranayake",
+    "Alex Wallar",
+    "Emilio Frazzoli",
+    "Daniela L. Rus"
+   ],
+   "abstract": "Ride-sharing services are transforming urban mobility by providing timely and convenient transportation to anybody, anywhere, and anytime. These services present enormous potential for positive societal impacts with respect to pollution, energy consumption, congestion, etc. Current mathematical models, however, do not fully address the potential of ride-sharing. Recently, a large-scale study highlighted some of the benefits of car pooling but was limited to static routes with two riders per vehicle (optimally) or three (with heuristics). We present a more general mathematical model for real-time high-capacity ride-sharing that (i) scales to large numbers of passengers and trips and (ii) dynamically generates optimal routes with respect to online demand and vehicle locations. The algorithm starts from a greedy assignment and improves it through a constrained optimization, quickly returning solutions of good quality and converging to the optimal assignment over time. We quantify experimentally the tradeoff between fleet size, capacity, waiting time, travel delay, and operational costs for low- to medium-capacity vehicles, such as taxis and van shuttles. The algorithm is validated with ∼3 million rides extracted from the New York City taxicab public dataset. Our experimental study considers ride-sharing with rider capacity of up to 10 simultaneous passengers per vehicle. The algorithm applies to fleets of autonomous vehicles and also incorporates rebalancing of idling vehicles to areas of high demand. This framework is general and can be used for many real-time multivehicle, multitask assignment problems.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1988580225",
+   "doi": "https://doi.org/10.1109/tits.2013.2262376",
+   "title": "Predicting Taxi–Passenger Demand Using Streaming Data",
+   "year": 2013,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 856,
+   "authors": [
+    "Luís Moreira-Matias",
+    "João Manuel Portela da Gama",
+    "Michel Ferreira",
+    "João Mendes‐Moreira",
+    "Lúıs Damas"
+   ],
+   "abstract": "Informed driving is increasingly becoming a key feature for increasing the sustainability of taxi companies. The sensors that are installed in each vehicle are providing new opportunities for automatically discovering knowledge, which, in return, delivers information for real-time decision making. Intelligent transportation systems for taxi dispatching and for finding time-saving routes are already exploring these sensing data. This paper introduces a novel methodology for predicting the spatial distribution of taxi-passengers for a short-term time horizon using streaming data. First, the information was aggregated into a histogram time series. Then, three time-series forecasting techniques were combined to originate a prediction. Experimental tests were conducted using the online data that are transmitted by 441 vehicles of a fleet running in the city of Porto, Portugal. The results demonstrated that the proposed framework can provide effective insight into the spatiotemporal distribution of taxi-passenger demand for a 30-min horizon.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2987370842",
+   "doi": "https://doi.org/10.1007/s11116-019-10070-2",
+   "title": "Ride-hailing, travel behaviour and sustainable mobility: an international review",
+   "year": 2019,
+   "venue": "Transportation",
+   "cited_by": 600,
+   "authors": [
+    "Alejandro Tirachini"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2160865385",
+   "doi": "https://doi.org/10.3141/2536-12",
+   "title": "Operations of Shared Autonomous Vehicle Fleet for Austin, Texas, Market",
+   "year": 2016,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 434,
+   "authors": [
+    "Daniel J. Fagnant",
+    "Kara Maria Kockelman",
+    "Prateek Bansal"
+   ],
+   "abstract": "The emergence of automated vehicles holds great promise for the future of transportation. Although commercial sales of fully self-driving vehicles will not commence for several more years, once these sales are possible a new transportation mode for personal travel promises to arrive. This new mode is the shared autonomous (or fully automated) vehicle (SAV), combining features of short-term, on-demand rentals with self-driving capabilities: in essence, a driverless taxi. This investigation examined the potential implications of the SAV at a low level of market penetration (1.3% of regional trips) by simulating a feet of SAVs serving travelers in the 12-mi by 24-mi regional core of Austin, Texas. The simulation used a sample of trips from the region's planning model to generate demand across traffic analysis zones and a 32,272-link network. Trips called on the vehicles in 5-min departure time windows, with link-level travel times varying by hour of day based on MATSIM's dynamic traffic assignment simulation software. Results showed that each SAV could replace about nine conventional vehicles within the 24-mi by 12-mi area while still maintaining a reasonable level of service (as proxied by user wait times, which averaged just 1 min). Additionally, approximately 8% more vehicle miles traveled (VMT) may be generated because of SAV's ability to journey unoccupied to the next traveler or relocate to a more favorable position in anticipation of its next period demand.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2909452395",
+   "doi": "https://doi.org/10.1002/nav.21872",
+   "title": "Dynamic pricing and matching in ride‐hailing platforms",
+   "year": 2019,
+   "venue": "Naval Research Logistics (NRL)",
+   "cited_by": 400,
+   "authors": [
+    "Chiwei Yan",
+    "Helin Zhu",
+    "Nikita Korolko",
+    "Dawn B. Woodard"
+   ],
+   "abstract": "Ride‐hailing platforms such as Uber, Lyft, and DiDi have achieved explosive growth and reshaped urban transportation. The theory and technologies behind these platforms have become one of the most active research topics in the fields of economics, operations research, computer science, and transportation engineering. In particular, advanced matching and dynamic pricing (DP) algorithms—the two key levers in ride‐hailing—have received tremendous attention from the research community and are continuously being designed and implemented at industrial scales by ride‐hailing platforms. We provide a review of matching and DP techniques in ride‐hailing, and show that they are critical for providing an experience with low waiting time for both riders and drivers. Then we link the two levers together by studying a pool‐matching mechanism called dynamic waiting (DW) that varies rider waiting and walking before dispatch, which is inspired by a recent carpooling product Express Pool from Uber. We show using data from Uber that by jointly optimizing DP and DW, price variability can be mitigated, while increasing capacity utilization, trip throughput, and welfare. We also highlight several key practical challenges and directions of future research from a practitioner's perspective.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2509860226",
+   "doi": "https://doi.org/10.1016/j.trc.2016.07.010",
+   "title": "Economic analysis of ride-sourcing markets",
+   "year": 2016,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 387,
+   "authors": [
+    "Liteng Zha",
+    "Yafeng Yin",
+    "Hai Yang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2768256553",
+   "doi": "https://doi.org/10.1080/13658816.2017.1400548",
+   "title": "Fast map matching, an algorithm integrating hidden Markov model with precomputation",
+   "year": 2017,
+   "venue": "International Journal of Geographical Information Science",
+   "cited_by": 336,
+   "authors": [
+    "Can Yang",
+    "Győző Gidófalvi"
+   ],
+   "abstract": "Wide deployment of global positioning system (GPS) sensors has generated a large amount of data with numerous applications in transportation research. Due to the observation error, a map matching (MM) process is commonly performed to infer a path on a road network from a noisy GPS trajectory. The increasing data volume calls for the design of efficient and scalable MM algorithms. This article presents fast map matching (FMM), an algorithm integrating hidden Markov model with precomputation, and provides an open-source implementation. An upper bounded origin-destination table is precomputed to store all pairs of shortest paths within a certain length in the road network. As a benefit, repeated routing queries known as the bottleneck of MM are replaced with hash table search. Additionally, several degenerate cases and a problem of reverse movement are identified and addressed in FMM. Experiments on a large collection of real-world taxi trip trajectories demonstrate that FMM has achieved a considerable single-processor MM speed of 25,000–45,000 points/second varying with the output mode. Investigation on the running time of different steps in FMM reveals that after precomputation is employed, the new bottleneck is located in candidate search, and more specifically, the projection of a GPS point to the polyline of a road edge. Reverse movement in the result is also effectively reduced by applying a penalty.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3091903741",
+   "doi": "https://doi.org/10.1016/j.tre.2020.102090",
+   "title": "Air taxi service for urban mobility: A critical review of recent developments, future challenges, and opportunities",
+   "year": 2020,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 299,
+   "authors": [
+    "Suchithra Rajendran",
+    "Sharan Srinivas"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2464962161",
+   "doi": "https://doi.org/10.1016/j.tre.2016.05.011",
+   "title": "Pricing strategies for a taxi-hailing platform",
+   "year": 2016,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 299,
+   "authors": [
+    "Xiaolei Wang",
+    "Fang He",
+    "Hai Yang",
+    "H. Oliver Gao"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1973508784",
+   "doi": "https://doi.org/10.1006/juec.1996.0035",
+   "title": "Taxi Travel Should Be Subsidized",
+   "year": 1996,
+   "venue": "Journal of Urban Economics",
+   "cited_by": 272,
+   "authors": [
+    "Richard Arnott"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2909640002",
+   "doi": "https://doi.org/10.1287/opre.2018.1763",
+   "title": "Online Vehicle Routing: The Edge of Optimization in Large-Scale Applications",
+   "year": 2019,
+   "venue": "Operations Research",
+   "cited_by": 268,
+   "authors": [
+    "Dimitris Bertsimas",
+    "Patrick Jaillet",
+    "Sébastien Martin"
+   ],
+   "abstract": "With the emergence of ride-sharing companies that offer transportation on demand at a large scale and the increasing availability of corresponding demand data sets, new challenges arise to develop routing optimization algorithms that can solve massive problems in real time. In “Online Vehicle Routing: The Edge of Optimization in Large-Scale Applications,” D. Bertsimas, P. Jaillet, and S. Martin present a novel and generalizable backbone algorithm that uses integer optimization to find high-quality solutions to large routing optimization problems. The algorithm, together with the real-time routing optimization software framework developed and shared by the authors, can dispatch thousands of taxis serving more than 25,000 customers per hour. An extensive study with historical simulations of Yellow Cabs in New York City is used to both show that the algorithm improves on the performance of existing heuristics and to provide insights on the optimization opportunities of a large ride-sharing fleet.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2981176894",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102858",
+   "title": "Predicting origin-destination ride-sourcing demand with a spatio-temporal encoder-decoder residual multi-graph convolutional network",
+   "year": 2020,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 262,
+   "authors": [
+    "Jintao Ke",
+    "Xiaoran Qin",
+    "Hai Yang",
+    "Zhengfei Zheng",
+    "Zheng Zhu",
+    "Jieping Ye"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1524863253",
+   "doi": "https://doi.org/10.1016/j.trc.2014.01.008",
+   "title": "Stochastic dynamic itinerary interception refueling location problem with queue delay for electric taxi charging stations",
+   "year": 2014,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 261,
+   "authors": [
+    "Jaeyoung Jung",
+    "Joseph Y.J. Chow",
+    "R. Jayakrishnan",
+    "Ji Young Park"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2916868346",
+   "doi": "https://doi.org/10.1016/j.trc.2019.01.019",
+   "title": "Real-time city-scale ridesharing via linear assignment problems",
+   "year": 2019,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 256,
+   "authors": [
+    "Andrea Simonetto",
+    "Julien Monteil",
+    "Claudio Gambella"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2968301466",
+   "doi": "https://doi.org/10.1109/tits.2019.2931830",
+   "title": "DeepPool: Distributed Model-Free Algorithm for Ride-Sharing Using Deep Reinforcement Learning",
+   "year": 2019,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 235,
+   "authors": [
+    "Abubakr O. Al-Abbasi",
+    "Arnob Ghosh",
+    "Vaneet Aggarwal"
+   ],
+   "abstract": "The success of modern ride-sharing platforms crucially depends on the profit of the ride-sharing fleet operating companies, and how efficiently the resources are managed. Further, ride-sharing allows sharing costs and, hence, reduces the congestion and emission by making better use of vehicle capacities. In this paper, we develop a distributed model-free, DeepPool, that uses deep Q-network (DQN) techniques to learn optimal dispatch policies by interacting with the environment. Further, DeepPool efficiently incorporates travel demand statistics and deep learning models to manage dispatching vehicles for improved ride sharing services. Using real-world dataset of taxi trip records in New York, DeepPool performs better than other strategies, proposed in the literature, that do not consider ride sharing or do not dispatch the vehicles to regions where the future demand is anticipated. Finally, DeepPool can adapt rapidly to dynamic environments since it is implemented in a distributed manner in which each vehicle solves its own DQN individually without coordination.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2103253102",
+   "doi": "https://doi.org/10.1109/tase.2009.2028577",
+   "title": "A Collaborative Multiagent Taxi-Dispatch System",
+   "year": 2009,
+   "venue": "IEEE Transactions on Automation Science and Engineering",
+   "cited_by": 234,
+   "authors": [
+    "Kiam Tian Seow",
+    "Nam Hai Dang",
+    "Der‐Horng Lee"
+   ],
+   "abstract": "This paper presents a novel multiagent approach to automating taxi dispatch that services current bookings in a distributed fashion. The existing system in use by a taxi operator in Singapore and elsewhere, attempts to increase customer satisfaction locally, by sequentially dispatching nearby taxis to service customers. The proposed dispatch system attempts to increase customer satisfaction more globally, by concurrently dispatching multiple taxis to the same number of customers in the same geographical region, andvis-à-vishuman driver satisfaction. To realize the system, a multiagent architecture is proposed, populated with software collaborative agents that can actively negotiate on behalf of taxi drivers in groups of size N for available customer bookings. Theoretically, an analysis of the boundary and optimal multiagent taxi-dispatch situations is presented along with a discussion of their implications. Experimentally, the operational efficiency of the existing and proposed dispatch systems was evaluated through computer simulations. The empirical results, obtained for a 1000-strong taxi fleet over a discrete range of N , show that the proposed system can dispatch taxis with reduction in customer waiting and empty taxi cruising times of up to 33.1% and 26.3%, respectively; and up to 41.8% and 41.2% reduction when a simple negotiation speedup heuristic was applied.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3124581460",
+   "doi": "https://doi.org/10.1287/msom.2020.0880",
+   "title": "We Are on the Way: Analysis of On-Demand Ride-Hailing Systems",
+   "year": 2020,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 232,
+   "authors": [
+    "Guiyun Feng",
+    "Guangwen Kong",
+    "Zizhuo Wang"
+   ],
+   "abstract": "Problem definition : Recently, there has been a rapid rise of on-demand ride-hailing platforms, such as Uber and Didi, which allow passengers with smartphones to submit trip requests and match them to drivers based on their locations and drivers’ availability. This increased demand has raised questions about how such a new matching mechanism will affect the efficiency of the transportation system—in particular, whether it will help reduce passengers’ average waiting time compared with traditional street-hailing systems. Academic/practical relevance : The on-demand ride-hailing problem has gained much academic interest recently. The results we find in the ride-hailing system have a significant deviation from classic queueing theory where en route time does not play a role. Methodology : In this paper, we shed light on this question by building a stylized model of a circular road and comparing the average waiting times of passengers under various matching mechanisms. Results : We discover the inefficiency in the on-demand ride-hailing system when the en route time is long, which may result in nonmonotonicity of passengers’ average waiting time as the passenger arrival rate increases. After identifying key trade-offs between different mechanisms, we find that the on-demand matching mechanism could result in lower efficiency than the traditional street-hailing mechanism when the system utilization level is medium and the road length is long. Managerial implications : To overcome the disadvantage of both systems, we further propose adding response caps to the on-demand ride-hailing mechanism and develop a heuristic method to calculate a near-optimal cap. We also examine the impact of passenger abandonments, idle time strategies of taxis, and traffic congestion on the performance of the ride-hailing systems. The results of this research would be instrumental for understanding the trade-offs of the new service paradigm and thus enable policy makers to make more informed decisions when enacting regulations for this emerging service paradigm.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3125064629",
+   "doi": "https://doi.org/10.1016/j.trc.2018.04.015",
+   "title": "Geometric Matching and Spatial Pricing in Ride-Sourcing Markets",
+   "year": 2017,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 232,
+   "authors": [
+    "Liteng Zha",
+    "Yafeng Yin",
+    "Zhengtian Xu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2198072198",
+   "doi": "https://doi.org/10.1016/j.eswa.2015.04.060",
+   "title": "Taxi and Ride Sharing: A Dynamic Dial-a-Ride Problem with Money as an Incentive",
+   "year": 2015,
+   "venue": "Expert Systems with Applications",
+   "cited_by": 231,
+   "authors": [
+    "Douglas Oliveira dos Santos",
+    "Eduardo C. Xavier"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2065195978",
+   "doi": "https://doi.org/10.3141/1882-23",
+   "title": "Taxi Dispatch System Based on Current Demands and Real-Time Traffic Conditions",
+   "year": 2004,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 225,
+   "authors": [
+    "Der‐Horng Lee",
+    "Hao Wang",
+    "Ruey Long Cheu",
+    "Siew Hoon Teo"
+   ],
+   "abstract": "The existing taxi dispatch system that taxi operators in Singapore use to handle current bookings was studied. This dispatch system adopts the Global Positioning System and is based on the nearest-coordinate method: the taxi assigned for each booking is the one with the shortest, direct, straight-line distance to the customer location. However, the taxi assigned under this system often is not capable of reaching the customer in the shortest time possible. An alternative dispatch system is proposed, whereby the dispatch of taxis is determined by real-time traffic conditions. In the proposed system, the taxi assigned the booking job is the one with the shortest time path, reaching the customer in the shortest time. This dispatch ensures that customers are served within the shortest period of time and increases customer satisfaction. The effectiveness of both the existing and the proposed dispatch systems is investigated through computer simulations. The results from a simulation model of the Singapore central business district network are presented and analyzed. Data from the simulations show that the proposed dispatch system is capable of being more efficient in dispatching taxis more quickly and leads to more than 50% reductions in passenger pickup times and average travel distances. A more efficient dispatch system would result in higher standards of customer service and a more organized taxi fleet to meet customer demands better.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2006834651",
+   "doi": "https://doi.org/10.1007/s11116-014-9531-8",
+   "title": "“Not just a taxi”? For-profit ridesharing, driver strategies, and VMT",
+   "year": 2014,
+   "venue": "Transportation",
+   "cited_by": 224,
+   "authors": [
+    "Donald Nathan Anderson"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2994334274",
+   "doi": "https://doi.org/10.1016/j.trb.2019.11.005",
+   "title": "Optimizing matching time interval and matching radius in on-demand ride-sourcing markets",
+   "year": 2019,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 222,
+   "authors": [
+    "Hai Yang",
+    "Xiaoran Qin",
+    "Jintao Ke",
+    "Jieping Ye"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2799554165",
+   "doi": "https://doi.org/10.1016/j.jtrangeo.2018.05.006",
+   "title": "Motorcycle-taxis in sub-Saharan Africa: Current knowledge, implications for the debate on “informal” transport and research needs",
+   "year": 2018,
+   "venue": "Journal of Transport Geography",
+   "cited_by": 222,
+   "authors": [
+    "Daniel Ehebrecht",
+    "Dirk Heinrichs",
+    "Barbara Lenz"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3123031201",
+   "doi": "https://doi.org/10.1287/mnsc.2020.3622",
+   "title": "Surge Pricing and Its Spatial Supply Response",
+   "year": 2020,
+   "venue": "Management Science",
+   "cited_by": 212,
+   "authors": [
+    "Omar Besbes",
+    "Francisco Castro",
+    "Ilan Lobel"
+   ],
+   "abstract": "We consider the pricing problem faced by a revenue-maximizing platform matching price-sensitive customers to flexible supply units within a geographic area. This can be interpreted as the problem faced in the short term by a ride-hailing platform. We propose a two-dimensional framework in which a platform selects prices for different locations and drivers respond by choosing where to relocate, in equilibrium, based on prices, travel costs, and driver congestion levels. The platform’s problem is an infinite-dimensional optimization problem with equilibrium constraints. We elucidate structural properties of supply equilibria and the corresponding utilities that emerge and establish a form of spatial decomposition, which allows us to localize the analysis to regions of movement. In turn, uncovering an appropriate knapsack structure to the platform’s problem, we establish a crisp local characterization of the optimal prices and the corresponding supply response. In the optimal solution, the platform applies different treatments to different locations. In some locations, prices are set so that supply and demand are perfectly matched; overcongestion is induced in other locations, and some less profitable locations are indirectly priced out. To obtain insights on the global structure of an optimal solution, we derive in quasi-closed form the optimal solution for a family of models characterized by a demand shock. The optimal solution, although better balancing supply and demand around the shock, quite interestingly also ends up inducing movement away from it. This paper was accepted by David Simchi-Levi, optimization.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4382985772",
+   "doi": "https://doi.org/10.1287/msom.2023.1221",
+   "title": "Ride-Hailing Networks with Strategic Drivers: The Impact of Platform Control Capabilities on Performance",
+   "year": 2023,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 200,
+   "authors": [
+    "Philipp Afèche",
+    "Zhe Liu",
+    "Costis Maglaras"
+   ],
+   "abstract": "Problem definition: Motivated by ride-hailing platforms such as Uber, Lyft and Didi, we study the problem of matching riders with self-interested drivers over a spatial network. We focus on the performance impact of two operational platform controls—demand-side admission control and supply-side repositioning control—considering the interplay with two practically important challenges: (i) spatial demand imbalances prevail for extended periods of time; and (ii) self-interested drivers strategically decide whether to join the network, and, if so, whether to reposition when not serving riders. Methodology/results: We develop and analyze the steady-state behavior of a novel game-theoretic fluid model of a two-location, four-route loss network. First, we fully characterize and compare the steady-state system equilibria under three control regimes, from minimal control to centralized control. Second, we provide insights on how and why platform control impacts equilibrium performance, notably with new findings on the role of admission control: the platform may find it optimal to strategically reject demand at the low-demand location even if drivers are in excess supply, to induce repositioning to the high-demand location. We provide necessary and sufficient conditions for this policy. Third, we derive upper bounds on the platform’s and drivers’ benefits caused by increased platform control; these are more significant under moderate capacity and significant cross-location demand imbalance. Managerial implications: Our results contribute important guidelines on the optimal operations of ride-hailing networks. Our model can also inform the design of driver compensation structures that support more centralized network control. Supplemental Material: The e-companion and Supplemental Material are available at https://doi.org/10.1287/msom.2023.1221 .",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2332425246",
+   "doi": "https://doi.org/10.1109/tase.2016.2529580",
+   "title": "Taxi Dispatch With Real-Time Sensing Data in Metropolitan Areas: A Receding Horizon Control Approach",
+   "year": 2016,
+   "venue": "IEEE Transactions on Automation Science and Engineering",
+   "cited_by": 199,
+   "authors": [
+    "Fei Miao",
+    "Shuo Han",
+    "Shan Lin",
+    "John A. Stankovic",
+    "Desheng Zhang",
+    "Sirajum Munir",
+    "Hua Huang",
+    "Tian He"
+   ],
+   "abstract": "Traditional taxi systems in metropolitan areas often suffer from inefficiencies due to uncoordinated actions as system capacity and customer demand change. With the pervasive deployment of networked sensors in modern vehicles, large amounts of information regarding customer demand and system status can be collected in real time. This information provides opportunities to perform various types of control and coordination for large-scale intelligent transportation systems. In this paper, we present a receding horizon control (RHC) framework to dispatch taxis, which incorporates highly spatiotemporally correlated demand/supply models and real-time Global Positioning System (GPS) location and occupancy information. The objectives include matching spatiotemporal ratio between demand and supply for service quality with minimum current and anticipated future taxi idle driving distance. Extensive trace-driven analysis with a data set containing taxi operational records in San Francisco, CA, USA, shows that our solution reduces the average total idle distance by 52%, and reduces the supply demand ratio error across the city during one experimental time slot by 45%. Moreover, our RHC framework is compatible with a wide variety of predictive models and optimization problem formulations. This compatibility property allows us to solve robust optimization problems with corresponding demand uncertainty models that provide disruptive event information.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2105834060",
+   "doi": "https://doi.org/10.1111/mice.12157",
+   "title": "Dynamic Shared‐Taxi Dispatch Algorithm with Hybrid‐Simulated Annealing",
+   "year": 2015,
+   "venue": "Computer-Aided Civil and Infrastructure Engineering",
+   "cited_by": 198,
+   "authors": [
+    "Jaeyoung Jung",
+    "R. Jayakrishnan",
+    "Ji Young Park"
+   ],
+   "abstract": "Taxi is certainly the most popular type of on-demand transportation service in urban areas because taxi-dispatching systems offer more and better services in terms of shorter wait times and passenger travel convenience. However, a shortage of taxicabs has always been critical in many urban contexts especially during peak hours, and taxi has great potential to maximize its efficiency by employing the shared-ride concept. There are recent successes in dynamic ride-sharing projects that are expected to bring substantial benefits arising from energy consumption and operation efficiency and thus, it is essential to develop advanced shared-taxi-dispatch algorithms and investigate the collective benefits of dynamic ride-sharing by maximizing occupancy and minimizing travel times in real-time. This article investigates how taxi services can be improved by proposing shared-taxi algorithms and what type of objective functions and constraints could be employed to prevent excessive passenger detours. Hybrid-simulated annealing (HSA) is applied to dynamically assign passenger requests efficiently. A series of simulations are conducted with two different taxi operation strategies. The simulation results reveal that allowing ride-sharing for taxicabs increases productivity over the various demand levels and HSA can be considered as a suitable solution to maximize the system efficiency of dynamic ride-sharing.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2067210658",
+   "doi": "https://doi.org/10.1097/mej.0b013e3280146508",
+   "title": "Why are people without medical needs transported by ambulance? A study of indications for pre-hospital care",
+   "year": 2007,
+   "venue": "European Journal of Emergency Medicine",
+   "cited_by": 195,
+   "authors": [
+    "Lena Hj lte",
+    "Björn‐Ove Suserud",
+    "Johan D. Herlitz",
+    "Ingvar H. Karlberg"
+   ],
+   "abstract": "OBJECTIVE: The purpose of this report was to describe the characteristics of patients transported by ambulance, in spite of being evaluated by the ambulance staff at the scene as not requiring prehospital care. A second aim was to compare these patients with those judged as being in need of this care. METHODS: Three ambulance service districts located in different rural and metropolitan geographical areas were included in the study and all three were covered by a single emergency dispatch centre. Following the dispatch of ambulances, the staff assessed and recorded the medical needs of the patients at the scene, according to a questionnaire developed for the study. In addition to the questionnaire, data were extracted from the ambulance medical records database for each patient. If the patients were just transported by ambulance without receiving any other prehospital intervention, they were assessed as not being in need of the emergency service. The evaluation included events at the scene and during transportation. The ambulance staff making the needs assessments were emergency medical technicians and registered nurses. In this report, 604 patients who did not require prehospital care are described and compared with the remaining group of patients who required this care (1373). For analysis, descriptive statistics were used to analyse the data. RESULTS: The ambulance staff assessed that, among patients reported by the emergency medical dispatch centre as having abdominal or urinary problems, 42% did not need the ambulance service. Even among intrahospital transports (patients for whom medical personnel made the request for an ambulance), 45% did not require ambulance transport, as judged by the ambulance staff. Among patients reported by the emergency medical dispatch centre as having chest pain or other heart symptoms or trauma/accidents, respectively, only small percentages (18%) and (17%) did not require the ambulance service, as assessed by the ambulance staff. Most of the patients without obvious medical needs had been allocated an ambulance response for nonurgent conditions, that is priority level 2 or 3, but patients without medical needs were even found at the highest priority level 1. Of the patients who did not require an ambulance, more than half (55%) would have been able to get to a hospital in their own car or by taxi, whereas the remainder of the patients needed a transport vehicle in which they could lie down, but which was not equipped an",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2071952920",
+   "doi": "https://doi.org/10.1016/s0191-2615(00)00021-7",
+   "title": "Modeling urban taxi services in congested road networks with elastic demand",
+   "year": 2001,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 194,
+   "authors": [
+    "K. I. Wong",
+    "S.C. Wong",
+    "Hai Yang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2094965226",
+   "doi": "https://doi.org/10.1287/trsc.30.3.195",
+   "title": "A Stochastic Formulation of the Dynamic Assignment Problem, with an Application to Truckload Motor Carriers",
+   "year": 1996,
+   "venue": "Transportation Science",
+   "cited_by": 192,
+   "authors": [
+    "Warren B. Powell"
+   ],
+   "abstract": "The dynamic assignment problem arises in a number of application areas in transportation and logistics. Taxi drivers have to be assigned to pick up passengers, police have to be assigned to emergencies, and truck drivers have to pick up and carry loads of freight. All of these problems are characterized by demands that arrive continuously and randomly throughout the day, and require a dispatcher to assign a driver to handle a specific demand. We use as our motivating application the load matching problem that arises in long-haul truckload trucking, where we have to assign drivers to loads on a real-time basis. A hybrid model is presented that handles the detailed assignment of drivers to loads, as well as handling forecasts of future loads. Numerical experiments demonstrate that our stochastic, dynamic model outperforms standard myopic models that are widely used in practice.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2904430055",
+   "doi": "https://doi.org/10.1109/tits.2018.2882861",
+   "title": "Hexagon-Based Convolutional Neural Network for Supply-Demand Forecasting of Ride-Sourcing Services",
+   "year": 2018,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 190,
+   "authors": [
+    "Jintao Ke",
+    "Hai Yang",
+    "Hongyu Zheng",
+    "Xiqun Michael Chen",
+    "Yitian Jia",
+    "Pinghua Gong",
+    "Jieping Ye"
+   ],
+   "abstract": "Ride-sourcing services are becoming an increasingly popular transportation mode in cities all over the world. With real-time information from both drivers and passengers, the ride-sourcing platform can reduce matching frictions and improve efficiencies by surge pricing, optimal vehicle-trip assignment, and proactive ridesplitting strategies. An important foundation of these strategies is the short-term supply-demand forecasting. In this paper, we tackle the problem of predicting the short-term supply-demand gap of ride-sourcing services. In contrast to the previous studies that partitioned a city area into numerous square lattices, we partition the city area into various regular hexagon lattices, which is motivated by the fact that hexagonal segmentation has an unambiguous neighborhood definition, smaller edge-to-area ratio, and isotropy. To capture the spatio-temporal characteristics in a hexagonal manner, we propose three hexagon-based convolutional neural networks (H-CNN), both the input and output of which are numerous local hexagon maps. Moreover, a hexagon-based ensemble mechanism is developed to enhance the prediction performance. Validated by a 3-week real-world ride-sourcing dataset in Guangzhou, China, the H-CNN models are found to significantly outperform the benchmark algorithms in terms of accuracy and robustness. Our approaches can be further extended to a broad range of spatio-temporal forecasting problems in the domain of shared mobility and urban computing.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2906957789",
+   "doi": "https://doi.org/10.1016/j.tre.2019.07.002",
+   "title": "A dynamic ridesharing dispatch and idle vehicle repositioning strategy with integrated transit transfers",
+   "year": 2019,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 188,
+   "authors": [
+    "Tai-Yu Ma",
+    "Saeid Rasulkhani",
+    "Joseph Y.J. Chow",
+    "Sylvain Klein"
+   ],
+   "abstract": "We propose a ridesharing strategy with integrated transit in which a private on-demand mobility service operator may drop off a passenger directly door-to-door, commit to dropping them at a transit station or picking up from a transit station, or to both pickup and drop off at two different stations with different vehicles. We study the effectiveness of online solution algorithms for this proposed strategy. Queueing-theoretic vehicle dispatch and idle vehicle relocation algorithms are customized for the problem. Several experiments are conducted first with a synthetic instance to design and test the effectiveness of this integrated solution method, the influence of different model parameters, and measure the benefit of such cooperation. Results suggest that rideshare vehicle travel time can drop by 40–60% consistently while passenger journey times can be reduced by 50–60% when demand is high. A case study of Long Island commuters to New York City (NYC) suggests having the proposed operating strategy can substantially cut user journey times and operating costs by up to 54% and 60% each for a range of 10–30 taxis initiated per zone. This result shows that there are settings where such service is highly warranted.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3039969618",
+   "doi": "https://doi.org/10.1109/tkde.2020.3006084",
+   "title": "Learning to Delay in Ride-Sourcing Systems: A Multi-Agent Deep Reinforcement Learning Framework",
+   "year": 2020,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "cited_by": 187,
+   "authors": [
+    "Jintao Ke",
+    "Feng Xiao",
+    "Hai Yang",
+    "Jieping Ye"
+   ],
+   "abstract": "Ride-sourcing services are now reshaping the way people travel by effectively connecting drivers and passengers through mobile internets. Online matching between idle drivers and waiting passengers is one of the most key components in a ride-sourcing system. The average pickup distance or time is an important measurement of system efficiency since it affects both passengers’ waiting time and drivers’ utilization rate. It is naturally expected that a more effective bipartite matching (with smaller average pickup time) can be implemented if the platform accumulates more idle drivers and waiting passengers in the matching pool. A specific passenger request can also benefit from a delayed matching since he/she may be matched with closer idle drivers after waiting for a few seconds. Motivated by the potential benefits of delayed matching, this paper establishes a two-stage framework which incorporates a combinatorial optimization and multi-agent deep reinforcement learning methods. The multi-agent reinforcement learning methods are used to dynamically determine the delayed time for each passenger request (or the time at which each request enters the matching pool), while the combinatorial optimization conducts an optimal bipartite matching between idle drivers and waiting passengers in the matching pool. Four tailored reinforcement learning methods, delayed multi-agent deep Q learning (Delayed-M-DQN), delayed multi-agent actor-critic (Delayed-M-A2C), delayed multi-agent Proximal Policy Optimization (Delayed-M-PPO), and delayed multi-agent actor-critic with experience replay (Delayed-M-ACER), are developed. Through extensive empirical experiments with a well-designed simulator, we show that the proposed framework is able to remarkably improve system performances, by well balancing the trade-off among pick-up time, matching time, successful matching rate.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4247188141",
+   "doi": "https://doi.org/10.1016/j.trb.2019.05.019",
+   "title": "Ride-Sourcing modeling and pricing in non-equilibrium two-sided markets",
+   "year": 2019,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 183,
+   "authors": [
+    "Mehdi Nourinejad",
+    "Mohsen Ramezani"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4225984100",
+   "doi": "https://doi.org/10.1016/j.tre.2022.102694",
+   "title": "Deep dispatching: A deep reinforcement learning approach for vehicle dispatching on online ride-hailing platform",
+   "year": 2022,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 182,
+   "authors": [
+    "Yang Liu",
+    "Fanyou Wu",
+    "Cheng Lyu",
+    "Shen Li",
+    "Jieping Ye",
+    "Xiaobo Qu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3087809036",
+   "doi": "https://doi.org/10.1287/inte.2020.1047",
+   "title": "Ride-Hailing Order Dispatching at DiDi via Reinforcement Learning",
+   "year": 2020,
+   "venue": "INFORMS Journal on Applied Analytics",
+   "cited_by": 181,
+   "authors": [
+    "Zhiwei Tony Qin",
+    "Xiaocheng Tang",
+    "Yan Jiao",
+    "Fan Zhang",
+    "Zhe Xu",
+    "Hongtu Zhu",
+    "Jieping Ye"
+   ],
+   "abstract": "Order dispatching is instrumental to the marketplace engine of a large-scale ride-hailing platform, such as the DiDi platform, which continuously matches passenger trip requests to drivers at a scale of tens of millions per day. Because of the dynamic and stochastic nature of supply and demand in this context, the ride-hailing order-dispatching problem is challenging to solve for an optimal solution. Added to the complexity are considerations of system response time, reliability, and multiple objectives. In this paper, we describe how our approach to this optimization problem has evolved from a combinatorial optimization approach to one that encompasses a semi-Markov decision-process model and deep reinforcement learning. We discuss the various practical considerations of our solution development and real-world impact to the business.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2982210950",
+   "doi": "https://doi.org/10.1109/tits.2019.2947408",
+   "title": "Operating Electric Vehicle Fleet for Ride-Hailing Services With Reinforcement Learning",
+   "year": 2019,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 180,
+   "authors": [
+    "Jie Shi",
+    "Yuanqi Gao",
+    "Wang Wei",
+    "Nanpeng Yu",
+    "Pétros Ioannou"
+   ],
+   "abstract": "Providing ride-hailing services with electric vehicles can help reduce greenhouse gas emissions and solve the last mile problem. This paper develops a reinforcement learning based algorithm to operate a community owned electric vehicle fleet, which provides ride-hailing services to local residents. The goals of operating the electric vehicle fleet are to minimize customer waiting time, electricity cost, and operational costs of the vehicles. A novel framework characterized by decentralized learning and centralized decision making is proposed to solve the electric vehicle fleet dispatch problem. The decentralized learning process allows the individual vehicles to share their operating experiences and deep neural network model for state-value function estimation, which mitigates the curse of dimensionality of state and action domains. The centralized decision making framework converts the vehicle fleet coordination problem into a linear assignment problem, which has polynomial time complexity. Numerical study results show that the proposed approach outperforms the benchmark algorithms in terms of societal cost reduction.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3088811657",
+   "doi": "https://doi.org/10.1109/tsg.2020.3025082",
+   "title": "Mobility-Aware Charging Scheduling for Shared On-Demand Electric Vehicle Fleet Using Deep Reinforcement Learning",
+   "year": 2020,
+   "venue": "IEEE Transactions on Smart Grid",
+   "cited_by": 178,
+   "authors": [
+    "Yanchang Liang",
+    "Zhaohao Ding",
+    "Tao Ding",
+    "Wei‐Jen Lee"
+   ],
+   "abstract": "With the emerging concept of sharing-economy, shared electric vehicles (EVs) are playing a more and more important role in future mobility-on-demand traffic system. This article considers joint charging scheduling, order dispatching, and vehicle rebalancing for large-scale shared EV fleet operator. To maximize the welfare of fleet operator, we model the joint decision making as a partially observable Markov decision process (POMDP) and apply deep reinforcement learning (DRL) combined with binary linear programming (BLP) to develop a near-optimal solution. The neural network is used to evaluate the state value of EVs at different times, locations, and states of charge. Based on the state value, dynamic electricity prices and order information, the online scheduling is modeled as a BLP problem where the decision variables representing whether an EV will 1) take an order, 2) rebalance to a position, or 3) charge. We also propose a constrained rebalancing method to improve the exploration efficiency of training. Moreover, we provide a tabular method with proved convergence as a fallback option to demonstrate the near-optimal characteristics of the proposed approach. Simulation experiments with real-world data from Haikou City verify the effectiveness of the proposed method.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1932811023",
+   "doi": "https://doi.org/10.1002/atr.1283",
+   "title": "An agent‐based simulation model to assess the impacts of introducing a shared‐taxi system: an application to Lisbon (Portugal)",
+   "year": 2014,
+   "venue": "Journal of Advanced Transportation",
+   "cited_by": 178,
+   "authors": [
+    "Luis Martínez",
+    "Gonçalo Homem de Almeida Correia",
+    "José Manuel Viegas"
+   ],
+   "abstract": "Summary This paper presents a new concept of urban shared‐taxi services. The proposed system has a new organisational design and pricing scheme that aims to use the capacity in traditional taxi services in a more efficient way. In this system, a taxi acting in ‘sharing’ mode offers lower prices to its clients, in exchange for them to accept sharing the vehicle with other persons who have compatible trips (time and space). The paper proposes and tests an agent‐based simulation model in which a set of rules for space and time matching between a request of a client and the candidate shared taxis is identified. It considers that the client is only willing to accept a maximum deviation from his or her direct route and establishes an objective function for selecting the best candidate taxi. The function considers the minimum travel time combination of pickup and drop‐off of all the pool of clients sharing each taxi while allowing to establish a policy of bonuses to competing taxis with certain number of occupants. An experiment for the city of Lisbon is presented with the objectives of testing the proposed simulation conceptual model and showing the potential of sharing taxis for improving mobility management in urban areas. Results show that the proposed system may lead to significant fare and travel time savings to passengers, while not jeopardising that much the taxi revenues. Copyright © 2014 John Wiley & Sons, Ltd.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3002585184",
+   "doi": "https://doi.org/10.1016/j.ejor.2020.01.033",
+   "title": "Approximate dynamic programming for planning a ride-hailing system using autonomous fleets of electric vehicles",
+   "year": 2020,
+   "venue": "European Journal of Operational Research",
+   "cited_by": 174,
+   "authors": [
+    "Lina Al‐Kanj",
+    "Juliana Nascimento",
+    "Warren B. Powell"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2279201314",
+   "doi": "https://doi.org/10.1109/mis.2016.2",
+   "title": "An Assignment-Based Approach to Efficient Real-Time City-Scale Taxi Dispatching",
+   "year": 2016,
+   "venue": "IEEE Intelligent Systems",
+   "cited_by": 165,
+   "authors": [
+    "Michal Maciejewski",
+    "Joschka Bischoff",
+    "Kai Nagel"
+   ],
+   "abstract": "This study proposes and evaluates an efficient real-time taxi dispatching strategy that solves the linear assignment problem to find a globally optimal taxi-to-request assignment at each decision epoch. The authors compare the assignment-based strategy with two popular rule-based strategies. They evaluate dispatching strategies in detail in the city of Berlin and the neighboring region of Brandenburg using the microscopic large-scale MATSim simulator. The assignment-based strategy produced better results for both drivers (less idle driving) and passengers (less waiting). However, computing the assignments for thousands of taxis in a huge road network turned out to be computationally demanding. Certain adaptations pertaining to the cost matrix calculation were necessary to increase the computational efficiency and assure real-time responsiveness.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2073642889",
+   "doi": "https://doi.org/10.1016/j.tranpol.2007.04.010",
+   "title": "Entry controls in taxi regulation: Implications of US and Canadian experience for taxi regulation and deregulation",
+   "year": 2007,
+   "venue": "Transport Policy",
+   "cited_by": 160,
+   "authors": [
+    "Bruce Schaller"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4285384024",
+   "doi": "https://doi.org/10.1016/j.commtr.2022.100075",
+   "title": "How machine learning informs ride-hailing services: A survey",
+   "year": 2022,
+   "venue": "Communications in Transportation Research",
+   "cited_by": 159,
+   "authors": [
+    "Yang Liu",
+    "Ruo Jia",
+    "Jieping Ye",
+    "Xiaobo Qu"
+   ],
+   "abstract": "In recent years, online ride-hailing services have emerged as an important component of urban transportation system, which not only provide significant ease for residents’ travel activities, but also shape new travel behavior and diversify urban mobility patterns. This study provides a thorough review of machine-learning-based methodologies for on-demand ride-hailing services. The importance of on-demand ride-hailing services in the spatio-temporal dynamics of urban traffic is first highlighted, with machine-learning-based macro-level ride-hailing research demonstrating its value in guiding the design, planning, operation, and control of urban intelligent transportation systems. Then, the research on travel behavior from the perspective of individual mobility patterns, including carpooling behavior and modal choice behavior, is summarized. In addition, existing studies on order matching and vehicle dispatching strategies, which are among the most important components of on-line ride-hailing systems, are collected and summarized. Finally, some of the critical challenges and opportunities in ride-hailing services are discussed.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3088503202",
+   "doi": "https://doi.org/10.1287/serv.2020.0258",
+   "title": "Frontiers in Service Science: Ride Matching for Peer-to-Peer Ride Sharing: A Review and Future Directions",
+   "year": 2020,
+   "venue": "Service Science",
+   "cited_by": 158,
+   "authors": [
+    "Amirmahdi Tafreshian",
+    "Neda Masoud",
+    "Yafeng Yin"
+   ],
+   "abstract": "As a consequence of the sharing economy attaining more popularity, there has been a shift toward shared-use mobility services in recent years, especially those that encourage users to share their personal vehicles with others. To date, different variants of these services have been proposed that call for different settings and give rise to different research questions. Peer-to-peer (P2P) ride sharing is one such service that provides a platform for drivers to share their personal trips with riders who have similar itineraries. Unlike ride-sourcing services, drivers in P2P ride sharing have their own individual trips to make and are not driving for the sole purpose of serving rider requests. Unlike traditional carpooling, P2P ride sharing can serve on-demand and one-time trip requests. P2P ride sharing has been identified as a sustainable mode of transportation that results in several individual and societal benefits. The core of a P2P ride-sharing system is a ride-matching problem that determines ride-sharing plans for users. This paper reviews the major studies on the operations of P2P ride-sharing systems, with a focus on modeling and solution methodologies for matching, routing, and scheduling. In this paper, we classify ride-sharing systems based on their operational features and review the existing methodologies for each class. We further discuss a number of important directions for future research.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2911960731",
+   "doi": "https://doi.org/10.1016/j.trb.2019.09.008",
+   "title": "Regulating TNCs: Should Uber and Lyft set their own rules?",
+   "year": 2019,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 158,
+   "authors": [
+    "Sen Li",
+    "Hamidreza Tavafoghi",
+    "Kameshwar R. Poolla",
+    "Pravin P. Varaiya"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3122559771",
+   "doi": "https://doi.org/10.1257/aer.20161720",
+   "title": "Frictions in a Competitive, Regulated Market: Evidence from Taxis",
+   "year": 2019,
+   "venue": "American Economic Review",
+   "cited_by": 158,
+   "authors": [
+    "Guillaume R Fréchette",
+    "Alessandro Lizzeri",
+    "Tobias Salz"
+   ],
+   "abstract": "This paper presents a dynamic equilibrium model of a taxi market. The model is estimated using data from New York City yellow cabs. Two salient features by which most taxi markets deviate from the efficient market ideal are, first, matching frictions created by the need for both market sides to physically search for trading partners, and second, regulatory limitations to entry. To assess the importance of these features, we use the model to simulate the effect of changes in entry, alternative matching technologies, and different market density. We use the geographical features of the matching process to back out unobserved demand through a matching simulation. The matching function exhibits increasing returns to scale, which is important to understand the impact of changes in this market and has welfare implications. For instance, although alternative dispatch platforms can be more efficient than street-hailing, platform competition is harmful because it reduces effective density. (JEL C78, L51, L84, L92, L98, R48)",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4402456054",
+   "doi": "https://doi.org/10.1287/mnsc.2022.00096",
+   "title": "Matching and Pricing in Ride Hailing: Wild Goose Chases and How to Solve Them",
+   "year": 2024,
+   "venue": "Management Science",
+   "cited_by": 141,
+   "authors": [
+    "Juan Camilo Castillo",
+    "Dan Knoepfle",
+    "Eric Glen Weyl"
+   ],
+   "abstract": "We show that ride-hailing markets are prone to a matching failure (“wild goose chases”) in which high demand sets off a harmful feedback cycle of few idle drivers, high pickup times, and low earnings, drastically reducing welfare. After characterizing these failures theoretically and showing empirical evidence of their relevance, we analyze how platforms can avoid them. Raising prices brings demand back under control. Platforms can thus set a uniform high price, or they can use high “surge” pricing during high demand times while keeping prices low at other times. Some adjustments to the matching algorithm can also avoid the problem, but surge pricing performs better than them. This paper was accepted by Itai Ashlagi, revenue management and market analytics. Funding: This research was supported by the Kapnick Foundation Fellowship through a grant to the Stanford Institute for Economic Policy Research and by the John S. and James L. Knight Foundation through a grant to the University of Pennsylvania Center for Technology, Innovation, & Competition and to the Warren Center for Network and Data Sciences’s Economics of Digital Services initiative. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2022.00096 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403978380",
+   "doi": "https://doi.org/10.1080/15389588.2024.2380786",
+   "title": "Comparison of Waymo rider-only crash data to human benchmarks at 7.1 million miles",
+   "year": 2024,
+   "venue": "Traffic Injury Prevention",
+   "cited_by": 109,
+   "authors": [
+    "Kristofer D. Kusano",
+    "John M. Scanlon",
+    "Yin-Hsiu Chen",
+    "Timothy L. McMurry",
+    "Ruoshu Chen",
+    "Tilia Gode",
+    "Trent Victor"
+   ],
+   "abstract": "OBJECTIVES: This article examines the safety performance of the Waymo Driver, an SAE level 4 automated driving system (ADS) used in a rider-only (RO) ride-hailing application without a human driver, either in the vehicle or remotely. METHODS: ADS crash data were derived from NHTSA's Standing General Order (SGO) reporting over 7.14 million RO miles through the end of October 2023 in Phoenix, Arizona, San Francisco, California, and Los Angeles, California, and compared to human benchmarks from the literature. RESULTS: When considering all locations together, the any injury reported crashed vehicle rate was 0.6 incidents per million miles (IPMM) for the ADS vs. 2.80 IPMM for the human benchmark, an 80% reduction or a human crash rate that is 5 times higher than the ADS rate. Police-reported crashed vehicle rates for all locations together were 2.1 IPMM for the ADS vs. 4.68 IPMM for the human benchmark, a 55% reduction or a human crash rate that was 2.2 times higher than the ADS rate. Police-reported crashed vehicle rate reductions for the ADS were statistically significant when compared in San Francisco and Phoenix, as well as combined across all locations and the any-injury-reported reductions were statistically significant in San Francisco and in all locations. The any property damage or injury comparison had statistically significant decreases in 3 comparisons but also nonsignificant results in 3 other benchmarks. When excluding ADS crashes with a delta-V less than 1 mph (a measure of sensitivity to lower reporting threshold), about half of the ADS collisions were excluded, resulting in comparisons that showed a large statistically significant reduction in all comparisons except for one comparison from San Francisco. CONCLUSIONS: The statistically significant reductions in police-reported and any injury reported crash rates indicate a promising positive safety impact of ADS. The direction and significance of comparisons in the any property damage or injury outcome group are inconclusive due to difficulties in estimating a matching human benchmark. More research is needed on defining any property damage or injury benchmarks with clear lower reporting thresholds to reduce the systematic uncertainty in the benchmark rates. Together, these crash rate results contribute to the continuous growth in confidence, together with other methodologies, in a safety case approach.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4384161802",
+   "doi": "https://doi.org/10.1287/msom.2020.0247",
+   "title": "Multiobjective Stochastic Optimization: A Case of Real-Time Matching in Ride-Sourcing Markets",
+   "year": 2023,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 90,
+   "authors": [
+    "Guodong Lyu",
+    "Wang Chi Cheung",
+    "Chung‐Piaw Teo",
+    "Hai Wang"
+   ],
+   "abstract": "Problem definition: The job of any marketplace is to facilitate the matching of supply with demand in real time. Success is often measured using various metrics. The challenge is to design matching algorithms to balance the tradeoffs among multiple objectives in a stochastic environment, to arrive at a “compromise” solution, which minimizes say the [Formula: see text]-norm–based distance function between the attained performance metrics and the target performances. Methodology/results: We observe that the sample average approximation formulation of this multiobjective stochastic optimization problem can be solved by an online algorithm that uses only gradient information from “historical” (i.e., past) sample information and not on the current state of the system. The online algorithm relies on a set of weight functions, which are updated adaptively over time, based on real-time tracking of the gaps in attained performance and the performance target. This allows us to recast the online algorithm as a randomized algorithm to solve the original stochastic problem. When the predetermined performance targets are attainable, our randomized policy achieves the targets with a near-optimal performance guarantee (measured by regret, or deviation away from the optimal performance). When the targets are not attainable, our policy generates a compromise solution to the multiobjective stochastic optimization problem, even when the efficient frontier for this stochastic optimization problem cannot be explicitly characterized a priori. We implement our model to address a challenge faced by a ride-sourcing platform that matches passengers and drivers in real time. Four performance metrics—platform revenue, driver service score, pick-up distance, and number of matched pairs—are simultaneously considered in the design of ride-matching algorithm, without prespecifying the weight on each performance metric. This mechanism has been extensively tested using synthetic and real data. Managerial implications: We show that, under appropriate conditions, all parties in the ride-sourcing ecosystem, from drivers, passengers, to the platform, can be better off under our compromise matching policy compared with other popular policies currently in use. In particular, the platform can obtain higher revenue and ensure better drivers (with higher service scores) are assigned more orders, and passengers are more likely to be matched to better drivers (albeit with a slight increase in the wait",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4414813236",
+   "doi": "https://doi.org/10.1177/03611981251367699",
+   "title": "Large Language Models for Mobility Analysis in Transportation Systems: A Survey on Forecasting Tasks",
+   "year": 2025,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 88,
+   "authors": [
+    "Zijian Zhang",
+    "Yujie Sun",
+    "Zepu Wang",
+    "Yuqi Nie",
+    "Xiaobo Ma",
+    "Ruolin Li",
+    "Peng Sun",
+    "Xuegang Jeff Ban"
+   ],
+   "abstract": "Mobility analysis is a crucial element in the research area of transportation systems. Forecasting traffic information offers a viable solution to address the conflict between increasing transportation demands and the limitations of transportation infrastructure. Predicting human travel is significant in aiding various transportation and urban management tasks, such as taxi dispatch and urban planning. Machine learning and deep learning methods are favored for their flexibility and accuracy. Nowadays, with the advent of large language models (LLMs), many researchers have combined these models with previous techniques or applied LLMs to directly predict future traffic information and human travel behaviors. However, there is a lack of comprehensive studies on how LLMs can contribute to this field. This survey explores existing approaches using LLMs for time series forecasting problems for mobility in transportation systems. We provide a literature review concerning the forecasting applications within transportation systems, elucidating how researchers utilize LLMs, showcasing recent state-of-the-art advancements, and identifying the challenges that must be overcome to fully leverage LLMs in this domain.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4414151078",
+   "doi": "https://doi.org/10.3982/ecta19106",
+   "title": "Who Benefits From Surge Pricing?",
+   "year": 2025,
+   "venue": "Econometrica",
+   "cited_by": 77,
+   "authors": [
+    "Juan Camilo Castillo"
+   ],
+   "abstract": "New technologies have recently led to a boom in real‐time pricing. I study the most salient example, surge pricing in ride hailing. Using data from Uber, I develop an empirical model of spatial equilibrium to measure the welfare effects of surge pricing. The model is composed of demand, supply, and a matching technology. It allows for temporal and spatial heterogeneity as well as randomness in supply and demand. I find that, relative to a uniform pricing counterfactual in which Uber sets the overall price level, surge pricing increases total welfare by 2.15% of gross revenue. Welfare effects differ substantially across sides of the market: rider surplus increases by 3.57% of gross revenue, whereas driver surplus and the platform's current profits decrease by 0.98% and 0.50% of gross revenue, respectively. Riders at all income levels benefit. Among drivers, those who work long hours are hurt the most, especially women.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4316814277",
+   "doi": "https://doi.org/10.1287/trsc.2022.1188",
+   "title": "Two-Sided Deep Reinforcement Learning for Dynamic Mobility-on-Demand Management with Mixed Autonomy",
+   "year": 2023,
+   "venue": "Transportation Science",
+   "cited_by": 74,
+   "authors": [
+    "Jiaohong Xie",
+    "Yang Liu",
+    "Nan Chen"
+   ],
+   "abstract": "Autonomous vehicles (AVs) are expected to operate on mobility-on-demand (MoD) platforms because AV technology enables flexible self-relocation and system-optimal coordination. Unlike the existing studies, which focus on MoD with pure AV fleet or conventional vehicles (CVs) fleet, we aim to optimize the real-time fleet management of an MoD system with a mixed autonomy of CVs and AVs. We consider a realistic case that heterogeneous boundedly rational drivers may determine and learn their relocation strategies to improve their own compensation. In contrast, AVs are fully compliant with the platform’s operational decisions. To achieve a high level of service provided by a mixed fleet, we propose that the platform prioritizes human drivers in the matching decisions when on-demand requests arrive and dynamically determines the AV relocation tasks and the optimal commission fee to influence drivers’ behavior. However, it is challenging to make efficient real-time fleet management decisions when spatiotemporal uncertainty in demand and complex interactions among human drivers and operators are anticipated and considered in the operator’s decision making. To tackle the challenges, we develop a two-sided multiagent deep reinforcement learning (DRL) approach in which the operator acts as a supervisor agent on one side and makes centralized decisions on the mixed fleet, and each CV driver acts as an individual agent on the other side and learns to make decentralized decisions noncooperatively. We establish a two-sided multiagent advantage actor-critic algorithm to simultaneously train different agents on the two sides. For the first time, a scalable algorithm is developed here for mixed fleet management. Furthermore, we formulate a two-head policy network to enable the supervisor agent to efficiently make multitask decisions based on one policy network, which greatly reduces the computational time. The two-sided multiagent DRL approach is demonstrated using a case study in New York City using real taxi trip data. Results show that our algorithm can make high-quality decisions quickly and outperform benchmark policies. The efficiency of the two-head policy network is demonstrated by comparing it with the case using two separate policy networks. Our fleet management strategy makes both the platform and the drivers better off, especially in scenarios with high demand volume. History: This paper has been accepted for the Transportation Science Special Issue on Emerging To",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4316926779",
+   "doi": "https://doi.org/10.1016/j.tra.2022.103580",
+   "title": "Integrating parcel deliveries into a ride-pooling service—An agent-based simulation study",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 68,
+   "authors": [
+    "Fabian Fehn",
+    "Roman Engelhardt",
+    "Florian Dandl",
+    "Klaus Bogenberger",
+    "Fritz Busch"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4315780632",
+   "doi": "https://doi.org/10.1287/opre.2022.2398",
+   "title": "Two-Stage Stochastic Matching and Pricing with Applications to Ride Hailing",
+   "year": 2023,
+   "venue": "Operations Research",
+   "cited_by": 58,
+   "authors": [
+    "Yiding Feng",
+    "Rad Niazadeh",
+    "Amin Saberi"
+   ],
+   "abstract": "Two-Stage Matching and Pricing in Ride-Hailing Platforms Matching and pricing are two critical levers in two-sided marketplaces to connect demand and supply. The platform can produce more efficient matching and pricing decisions by batching the demand requests. We initiate the study of the two-stage stochastic matching problem with or without pricing to enable the platform to make improved decisions in a batch with an eye toward the imminent future demand requests. This problem is motivated in part by applications in online marketplaces, such as ride-hailing platforms. We design online competitive algorithms for vertex-weighted (or unweighted) two-stage stochastic matching for maximizing supply efficiency and two-stage joint matching and pricing for maximizing market efficiency. Using various techniques, such as introducing convex programming–based matching and graph decompositions, submodular maximization, and factor-revealing linear programs, we obtain either optimal competitive or improved approximation algorithms compared with naïve solutions. We enrich our theoretical study by data-driven numerical simulations using DiDi’s ride-sharing data sets.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4322618991",
+   "doi": "https://doi.org/10.1016/j.tre.2023.103080",
+   "title": "Optimization of ride-sharing with passenger transfer via deep reinforcement learning",
+   "year": 2023,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 57,
+   "authors": [
+    "Dujuan Wang",
+    "Qi Wang",
+    "Yunqiang Yin",
+    "T.C.E. Cheng"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386718320",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104326",
+   "title": "Optimal matching for coexisting ride-hailing and ridesharing services considering pricing fairness and user choices",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 49,
+   "authors": [
+    "Ze Zhou",
+    "Claudio Roncoli",
+    "Charalampos Sipetas"
+   ],
+   "abstract": "Mobility-on-demand (MoD) has the potential to revolutionise the patterns of urban mobility. Typically, an MoD platform provides both ride-hailing and ridesharing services, exacerbating the challenges of operating a city-scale real-time MoD system. Existing studies assume that travellers are fully compliant with the platform’s decisions regarding pricing and vehicle assignments, whereas, in reality, travellers can choose different modes based on monetary costs and travel experience, which may conflict with the results derived from the system perspective. In this study, we relax this assumption by accounting for pricing fairness and the travellers’ modal choices within a framework designed to optimise vehicle–traveller matching when both ride-hailing and ridesharing services are provided by an MoD platform. Six fairness principles are defined to characterise fair pricing for shared rides. Computationally efficient optimisation problems are formulated accounting for co-existing ride-hailing and ridesharing services. In numerical experiments, we assess the effectiveness of our method and compare it with state-of-the-art ones using a dataset of taxi requests for New York City. The results show that our optimisation strategy can significantly increase the service ratio and profit without sacrificing the service quality.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403217479",
+   "doi": "https://doi.org/10.1287/mnsc.2020.03112",
+   "title": "Capturing the Benefits of Autonomous Vehicles in Ride Hailing: The Role of Market Configuration",
+   "year": 2024,
+   "venue": "Management Science",
+   "cited_by": 41,
+   "authors": [
+    "Zhen Lian",
+    "Garrett J. Van Ryzin"
+   ],
+   "abstract": "We develop an economic model of autonomous vehicle (AV) ride-hailing markets, in which uncertain aggregate demand is served with a combination of a fixed fleet of AVs and a flexible pool of human drivers (HVs). Dispatch efficiencies increase with scale because of density effects. We analyze market outcomes in this setting under four market configurations, defined by two dispatch platform structures (common platform versus independent platforms) and two levels of supply competition (monopoly AV versus competitive AV). A key result of our analysis is that the lower cost of AVs does not necessarily translate into lower prices; the price impact of AVs is ambiguous and depends critically on both the dispatch platform structure and the level of AV supply competition. In the extreme case, we show that if AVs and HVs operate on independent dispatch platforms, there is a monopoly AV supplier, and labor supply elasticity is sufficiently high, then prices are even higher than in a pure-HV market. Indeed, to guarantee consistently lower prices (relative to a pure HV market) in all scenarios and under all supply and density elasticities, a common dispatch platform between AVs and HVs is required. Furthermore, competitive AVs lead to lower prices than monopoly AVs in every such scenario. Our results illustrate the critical role that market configuration plays in realizing potential welfare gains from AVs. This paper was accepted by Omar Besbes, revenue management and market analytics. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2020.03112 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4379106576",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104172",
+   "title": "Fleet sizing and charging infrastructure design for electric autonomous mobility-on-demand systems with endogenous congestion and limited link space",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 41,
+   "authors": [
+    "Jie Yang",
+    "Michael W. Levin",
+    "Lu Hu",
+    "Haobin Li",
+    "Yangsheng Jiang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4381946427",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104158",
+   "title": "Dynamic ride-sourcing systems for city-scale networks - Part I: Matching design and model formulation and validation",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 41,
+   "authors": [
+    "Mohsen Ramezani",
+    "Amir Hosein Valadkhani"
+   ],
+   "abstract": "The ubiquity of smart devices enables the foundation for emerging fast-growing ride-sourcing companies that challenge traditional taxi services. Two design aspects of on-demand mobility systems are: (i) the matching mechanism between idle ride-sourcing vehicles and passenger travel requests (i.e., vehicle–passenger matching) and (ii) the repositioning mechanism of idle vehicles. In this paper, we propose a macroscopic non-equilibrium dynamic model of ride-sourcing systems with capabilities of investigating the efficiency of vehicle–passenger matching and idle vehicle repositioning methods. A spatio-temporal vehicle–passenger matching method is introduced to determine dynamically and jointly the matching time instances and maximum matching distances to minimize passengers’ waiting time (i.e., from the travel request until the pickup) while considering the network congestion levels. Designing a controller for repositioning idle vehicles to balance vehicle supply and passenger travel demand based on the proposed model is scrutinized in the companion paper (Part II). The accuracy of the proposed model and the performance of the matching method under noticeable variations of traffic congestion and passenger travel requests are investigated with microsimulation. The results demonstrate the accuracy of the model in predicting the evolution of the number of ride-sourcing vehicles in different states (idle, transferred, dispatched, and occupied) and passengers (waiting and assigned) in each region of the network. Furthermore, the effectiveness of the proposed matching method is demonstrated by the decrease in the waiting times of ride-sourcing vehicles and passengers.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4399858654",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104717",
+   "title": "A hierarchical control framework for vehicle repositioning in ride-hailing systems",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 40,
+   "authors": [
+    "Caio Vitor Beojone",
+    "Pengbo Zhu",
+    "Işık İlber Sırmatel",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "This paper introduces a multi-layer control strategy for efficiently repositioning empty ride-hailing vehicles, aiming to bridge the gap between proactive repositioning strategies and micro-management. The proposed framework consists of three layers: an upper-layer employing an aggregated model based on the Macroscopic Fundamental Diagram (MFD) and model predictive control (MPC) to determine optimal vehicle repositioning flows between each pair of regions, a middle-layer converting macroscopic decisions into dispatching commands for individual vehicles, and a lower-layer utilizing a coverage control algorithm for demand-aligned positioning guidance within regions. The upper-layer contributes to the proposed framework by providing a global (macroscopic) view and predictive capabilities including traffic and congestion features. The middle-layer contributes by ensuring and optimal assignment of repositioning vehicles, considering the decision from the upper- and lower- layers. Finally, the lower-layer contributes with operational details at the intersection or node level providing the precision required for microscopic vehicle guidance. Experimental validation using an agent-based simulator on a real network in Shenzhen confirms the effectiveness and efficiency of the framework in improving empty vehicle repositioning strategies for ride-hailing services in terms of average passenger waiting time and abandonment rates.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4396817469",
+   "doi": "https://doi.org/10.1109/tits.2023.3345174",
+   "title": "A Survey of Machine Learning-Based Ride-Hailing Planning",
+   "year": 2024,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 38,
+   "authors": [
+    "Dacheng Wen",
+    "Yupeng Li",
+    "Francis C. M. Lau"
+   ],
+   "abstract": "Ride-hailing is a sustainable transportation paradigm where riders access door-to-door traveling services through a mobile phone application, which has attracted a colossal amount of usage. There are two major planning tasks in a ride-hailing system: 1) matching, i.e., assigning available vehicles to pick up the riders; and 2) repositioning, i.e., proactively relocating vehicles to certain locations to balance the supply and demand of ride-hailing services. Recently, many studies of ride-hailing planning that leverage machine learning techniques have emerged. In this article, we present a comprehensive overview on latest developments of machine learning-based ride-hailing planning. To offer a clear and structured review, we introduce a taxonomy into which we carefully fit the different categories of related works according to the types of their planning tasks and solution schemes, which include collective matching, distributed matching, collective repositioning, distributed repositioning, and joint matching and repositioning. We further shed light on many real-world data sets and simulators that are indispensable for empirical studies on machine learning-based ride-hailing planning strategies. At last, we propose several promising research directions for this rapidly growing research and practical field.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4367322132",
+   "doi": "https://doi.org/10.1016/j.energy.2023.127618",
+   "title": "Calculation and analysis of new taxiing methods on aircraft fuel consumption and pollutant emissions",
+   "year": 2023,
+   "venue": "Energy",
+   "cited_by": 38,
+   "authors": [
+    "Feng Cao",
+    "Tie‐Qiao Tang",
+    "Yunqi Gao",
+    "You Feng",
+    "Jian Zhang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4407864930",
+   "doi": "https://doi.org/10.1186/s43020-025-00159-8",
+   "title": "Sidewalk matching: a smartphone-based GNSS positioning technique for pedestrians in urban canyons",
+   "year": 2025,
+   "venue": "Satellite Navigation",
+   "cited_by": 37,
+   "authors": [
+    "Duojie Weng",
+    "Wu Chen",
+    "Mengyu Ding",
+    "Simin Liu",
+    "Jingxian Wang"
+   ],
+   "abstract": "In urban canyons, most of Global Navigation Satellite System (GNSS) signals are blocked or reflected by high-rising buildings. The lack of redundant fault-free measurements poses a great challenge for detecting and isolating faulty measurements, degrading the GNSS positioning accuracy, particularly in the cross-street direction. The current GNSS positioning accuracy in urban canyons is not sufficient for identifying the sides of a street, which is highly demanded by numerous pedestrian applications. To address this issue, this study proposes a sidewalk matching technique to improve the redundancy of fault-free measurements and achieve positioning accuracy at sidewalk level in urban canyons. The technique relies on a simple pedestrian map and smartphone sensors, without Three-Dimensional (3D) building models. A new algorithm is proposed to identify the sides of the street, and a searching algorithm is developed to find GNSS position under constraints of the sidewalk. Extensive evaluation of the proposed technique based on a real-time platform demonstrated that the accuracy of GNSS positioning was less than 5 m, enabling seamless determination of the street sides in urban canyons. The new sidewalk matching technique can be used in various real-life applications, including pedestrian collision avoidance systems, online ride-hailing service, and jaywalking monitoring.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4411146462",
+   "doi": "https://doi.org/10.1287/ijoc.2024.0637",
+   "title": "Learning-Based Online Optimization for Autonomous Mobility-on-Demand Fleet Control",
+   "year": 2025,
+   "venue": "INFORMS journal on computing",
+   "cited_by": 35,
+   "authors": [
+    "Kai Jungel",
+    "Axel Parmentier",
+    "Maximilian Schiffer",
+    "Thibaut Vidal"
+   ],
+   "abstract": "Autonomous mobility-on-demand systems are a viable alternative to mitigate many transportation-related externalities in cities, such as rising vehicle volumes in urban areas and transportation-related pollution. However, the success of these systems heavily depends on efficient and effective fleet control strategies. In this context, we study online control algorithms for autonomous mobility-on-demand systems and develop a novel hybrid combinatorial optimization-enriched machine learning pipeline which learns online dispatching and rebalancing policies from optimal full-information solutions. We test our hybrid pipeline on large-scale real-world scenarios with different vehicle fleet sizes and various request densities. We show that our pipeline outperforms greedy and model-predictive control approaches with respect to various key performance indicators (KPIs), for example, by up to 17.1% and on average by 6.3% in terms of realized profit, and on average by 4.7% in terms of satisfied customers. History: Accepted by Andrea Lodi, Area Editor for Design & Analysis of Algorithms–Discrete. Funding: This work was supported by Deutsche Forschungsgemeinschaft [Grant 449261765]. Supplemental Material: The software that supports the findings of this study is available within the paper and its Supplemental Information ( https://pubsonline.informs.org/doi/suppl/10.1287/ijoc.2024.0637 ) as well as from the IJOC GitHub software repository ( https://github.com/INFORMSJoC/2024.0637 ). The complete IJOC Software and Data Repository is available at https://informsjoc.github.io/ .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390480742",
+   "doi": "https://doi.org/10.1109/tkde.2023.3348491",
+   "title": "Optimizing Long-Term Efficiency and Fairness in Ride-Hailing Under Budget Constraint via Joint Order Dispatching and Driver Repositioning",
+   "year": 2024,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "cited_by": 35,
+   "authors": [
+    "Jiahui Sun",
+    "Haiming Jin",
+    "Zhaoxing Yang",
+    "Lü Su"
+   ],
+   "abstract": "Ride-hailing platforms (e.g., Uber and Didi Chuxing) have become increasingly popular in recent years. Efficiencyhas always been an important metric for such platforms. However, only focusing on efficiency inevitably ignores thefairnessof driver incomes, which could impair the sustainability of ride-hailing systems. To optimize such two essential objectives,order dispatchinganddriver repositioningplay an important role, as they impact not only the immediate, but also the future order-serving outcomes of drivers. In practice, the platform offers monetary incentives to drivers for completing the repositioning and has a budget for the repositioning cost. Therefore, in this paper, we aim to exploit joint order dispatching and driver repositioning to optimize both long-term efficiency and fairness in ride-hailing under the budget constraint. To this end, we propose JDRCL, a novel multi-agent reinforcement learning framework, which integrates a group-based action representation that copes with the variable action space, and a primal-dual iterative training algorithm to learn a constraint-satisfying policy that maximizes both the worst and the overall incomes of drivers. Furthermore, we prove the asymptotic convergence rate of our training algorithm. Extensive experiments based on three real-world ride-hailing order datasets show that JDRCL outperforms state-of-the-art baselines on both efficiency and fairness.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4377694166",
+   "doi": "https://doi.org/10.1093/cjres/rsad011",
+   "title": "The power of platforms—precarity and place",
+   "year": 2023,
+   "venue": "Cambridge Journal of Regions Economy and Society",
+   "cited_by": 35,
+   "authors": [
+    "Anna Ray Davies",
+    "Betsy Donald",
+    "Mia Gray"
+   ],
+   "abstract": "The expanding scale and scope of digital platforms in our lives seem undeniable as they restructure commerce, communication, work, finance, popular culture, and private and public services. However, despite their ubiquity in our lives, platforms’ relationship to increasing inequality and precarity and its implications for places, democracies and civil society remains underexplored. Kenney and Zysman (2020) consider the concentrated power of digital platforms arguing that regional scholars have failed to examine the implications of key internet platforms ‘connecting massive numbers of users/customers with service providers, advertisers or other users’. Some of these firms create profit by selling a commodity, but many others sell labour, capital and attention within the nation-state or globally (Christophers 2020). Kenney and Zysman (2020) call on researchers to study how platforms wield power, paying particular attention to how the practices of platforms impact on the spatial organization of the economy. The urgent need to study the concentration of economic, social and cultural power became even more acute under Covid-19 as a range of platform firms (for example, Amazon, Facebook, Google, Apple and Uber) were able to consolidate market power and market valuation under lockdown as mobility and spending patterns changed both rapidly and radically. Around the world, the prevalence of online purchasing and delivery services increased, resulting in fundamental changes to flows of capital, goods, labour and people (Batty et al., 2022). With the economic and social impacts of the pandemic spread unevenly, many people, firms and regions faced increased precarity and uncertainty under lockdown and beyond (Gray et al., 2023; Montgomerie, 2023). At the same time, the major platforms are being publicly scrutinised and criticised over monopoly practices, tax avoidance and poor labour practices, with many questioning their role and the lack of regulatory oversight. Recently, scholars have begun to theorise this form of capitalism, arguing that these platforms represent new forms of rentier capitalism (Christophers, 2020), labour precariousness (Sadowski, 2020) and surveillance capitalism (Zuboff, 2019). The platforms’ role in reshaping, reorganizing and possibly reclaiming civil society and democratic access is also becoming an urgent question (Diebert, 2020). Lyon (2023) explores these issues and raises troubling questions about platform companies’ ability to create n",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4406062702",
+   "doi": "https://doi.org/10.1016/j.neucom.2025.129343",
+   "title": "Optimal scheduling of shared autonomous electric vehicles with multi-agent reinforcement learning: A MAPPO-based approach",
+   "year": 2025,
+   "venue": "Neurocomputing",
+   "cited_by": 33,
+   "authors": [
+    "Jingjing Tian",
+    "Hongfei Jia",
+    "Guanfeng Wang",
+    "Qiuyang Huang",
+    "Ruiyi Wu",
+    "Heyao Gao",
+    "Chao Liu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4381059775",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104200",
+   "title": "Spatio-temporal pricing algorithm for ride-hailing platforms where drivers can decline ride requests",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 31,
+   "authors": [
+    "Mana Meskar",
+    "Shirin Aslani",
+    "Mohammad Modarres"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391923386",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104519",
+   "title": "Operations and regulations for a ride-sourcing market with a mixed fleet of human drivers and autonomous vehicles",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 30,
+   "authors": [
+    "Zhenxiao Chen",
+    "Yuhan Miao",
+    "Jintao Ke",
+    "Qiao‐Chu He"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388015550",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104375",
+   "title": "Relocation incentives for ride-sourcing drivers with path-oriented revenue forecasting based on a Markov Chain model",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 30,
+   "authors": [
+    "Caio Vitor Beojone",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "Proper positioning of ride-sourcing drivers may improve vacant travel times, waiting times, and matching opportunities. Herein, we evaluate the potential repositioning response of drivers when provided guidance based on estimates of their earnings in a system offering ride-hailing (solo) and ridesplitting (shared) rides. Therefore, we develop a strategy that enumerates the best regional repositioning destination based on the expected number of requests a driver will encounter during the forecast horizon. A mixed continuous-discrete time Markov Chain (MDCTMC) is developed to predict a driver’s activities and the associated revenues. In summary, the developed strategy provides a group of drivers with individualized near-future revenue estimates guiding drivers toward repositioning decisions that are more likely to maximize their earnings. Our main findings indicate that if the operator selects only a fraction of active drivers to provide guidance, these are likely to expect higher earnings than those without guidance. We also show that it manages to decrease the number of unserved requests compared to several state-of-art benchmarks while increasing vehicle occupancy and decreasing the deadheading.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403978524",
+   "doi": "https://doi.org/10.1080/15389588.2024.2380522",
+   "title": "Benchmarks for retrospective automated driving system crash rate analysis using police-reported crash data",
+   "year": 2024,
+   "venue": "Traffic Injury Prevention",
+   "cited_by": 29,
+   "authors": [
+    "John M. Scanlon",
+    "Kristofer D. Kusano",
+    "Laura Fraade-Blanar",
+    "Timothy L. McMurry",
+    "Yin-Hsiu Chen",
+    "Trent Victor"
+   ],
+   "abstract": "OBJECTIVES: With fully automated driving systems (ADS; SAE level 4) ride-hailing services expanding in the U.S., we are now approaching an inflection point in the history of vehicle safety assessment. The process of retrospectively evaluating ADS safety impact (as seen with seatbelts, airbags, electronic stability control, etc.) can start to yield statistically credible conclusions. An ADS safety impact measurement requires a comparison to a \"benchmark\" crash rate. Most benchmarks generated to-date have focused on the current human-driven fleet, which enable researchers to understand the impact of the introduced ADS technology on the current crash record status quo. This study aims to address, update, and extend the existing literature by leveraging police-reported crashes to generate human crash rates for multiple geographic areas with current ADS deployments. Methods: All of the data leveraged is publicly accessible, and the benchmark determination methodology is intended to be repeatable and transparent. Generating a benchmark that is comparable to ADS crash data is associated with certain challenges, including data selection, handling underreporting and reporting thresholds, identifying the population of drivers and vehicles to compare against, choosing an appropriate severity level to assess, and matching crash and mileage exposure data. RESULTS: Consequently, we identify essential steps when generating benchmarks, and present our analyses amongst a backdrop of existing ADS benchmark literature. One analysis presented is the usage of established underreporting correction methodology to publicly available human driver police-reported data to improve comparability to publicly available ADS crash data. We also identified several important crash rate dependencies (geographic region, road type, and vehicle type), and show how failing to account for these features in ADS comparisons can bias results. CONCLUSIONS: Working with police-reported crash data to create crash rate benchmarks is fraught with challenges. Researchers should be cautious in their selection of crash rate benchmarks. We present these challenges, discuss their consequences, and provide analytical guidance for addressing them. This body of work aims to contribute to the ability of the community - researchers, regulators, industry, and experts - to reach consensus on how to estimate accurate benchmarks.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388994754",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104427",
+   "title": "Demand forecasting and predictability identification of ride-sourcing via bidirectional spatial-temporal transformer neural processes",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 29,
+   "authors": [
+    "Chuanjia Li",
+    "Maosi Geng",
+    "Yong Chen",
+    "Zeen Cai",
+    "Zheng Zhu",
+    "Xiqun Michael Chen"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389114038",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104414",
+   "title": "Quick taxi route assignment via real-time intersection state prediction with a spatial-temporal graph neural network",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 28,
+   "authors": [
+    "Fujun Wang",
+    "Jun Bi",
+    "Dongfan Xie",
+    "Xiaomei Zhao"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4384937907",
+   "doi": "https://doi.org/10.1016/j.ins.2023.119401",
+   "title": "A robust deep reinforcement learning approach to driverless taxi dispatching under uncertain demand",
+   "year": 2023,
+   "venue": "Information Sciences",
+   "cited_by": 28,
+   "authors": [
+    "Xiaoting Zhou",
+    "Lubin Wu",
+    "Yu Zhang",
+    "Zhen‐Song Chen",
+    "Shancheng Jiang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4376956160",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104159",
+   "title": "Dynamic ride-sourcing systems for city-scale networks, Part II: Proactive vehicle repositioning",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 28,
+   "authors": [
+    "Amir Hosein Valadkhani",
+    "Mohsen Ramezani"
+   ],
+   "abstract": "The emergence of ride-sourcing systems has unprecedentedly changed the market for on-demand mobility services. The service quality of the ride-sourcing systems and their effects on transportation networks rely on effective matching and redistributing of idle vehicles. In Part I, we introduced a vehicle–passenger matching method that jointly determines the maximum matching distance and matching intervals to minimize passengers waiting time. Moreover, a non-equilibrium macroscopic model is developed to predict the evolution of the ride-sourcing system states. In this paper, we propose a control method to transfer idle vehicles to balance the passengers’ demand and supply of ride-sourcing vehicles by repositioning the idle vehicles in locations where there is a higher possibility of faster pickups of new passengers. This paper develops a Nonlinear Model Predictive Controller (NMPC) that proactively transfers idle vehicles based on the predicted future state of the ride-sourcing system using the non-equilibrium model developed in Part I paper. The proposed NMPC implements an optimum rolling horizon strategy that solves a constrained optimization problem at each transferring sample time. The proposed method considers the effect of network congestion and impatient passengers and drivers. We show that the proactiveness of the NMPC incentivizes the drivers to follow the transferring commands instead of random cruising during idle periods. In microsimulation experiments, the designed controller improves the performance of the ride-sourcing system by reducing passengers’ average unassigned time (-20.4%) and waiting times (-12.4%), vehicles’ average waiting times (-8.8%), the fleet size (-18.6%), and increasing the number of the served trip requests (9.7%).",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4402667227",
+   "doi": "https://doi.org/10.1016/j.trb.2024.103070",
+   "title": "An aggregate matching and pick-up model for mobility-on-demand services",
+   "year": 2024,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 27,
+   "authors": [
+    "Xinwei Li",
+    "Jintao Ke",
+    "Hai Yang",
+    "Hai Wang",
+    "Yaqian Zhou"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4364365580",
+   "doi": "https://doi.org/10.1016/j.tranpol.2023.04.001",
+   "title": "Ride-matching for the ride-hailing platform with heterogeneous drivers",
+   "year": 2023,
+   "venue": "Transport Policy",
+   "cited_by": 27,
+   "authors": [
+    "Junxin Shi",
+    "Xiangyong Li",
+    "Y.P. Aneja",
+    "Xiaonan Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4413102519",
+   "doi": "https://doi.org/10.1287/msom.2023.0416",
+   "title": "The Impact of Automation on Workers When Workers Are Strategic: The Case of Ride-Hailing",
+   "year": 2025,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 26,
+   "authors": [
+    "Saif Benjaafar",
+    "Zicheng Wang",
+    "Xiaotang Yang"
+   ],
+   "abstract": "Problem definition: Motivated by the behavior of drivers on ride-hailing platforms (individual drivers decide whether to work based on the offered wage and where to locate themselves in anticipation of future fares), we examine how the introduction of autonomous vehicles impacts the strategic behavior of human drivers and driver welfare. Specifically, we consider a setting in which a ride-hailing platform deploys a mixed fleet of conventional vehicles (CVs) and autonomous vehicles (AVs). The CVs are operated by human drivers who make independent decisions about whether to work for the platform and where to position themselves when they become idle. The AVs are under the control of the platform. The platform decides on the wage it pays the drivers, the size of the AV fleet, and how the AVs are positioned spatially when they are idle. The platform can also make decisions on whether to prioritize the AVs or the CVs in assigning vehicles to customer requests. Methodology/results: We use a fluid model to characterize the optimal decisions of the platform and contrast those with the optimal decisions in the absence of AVs. We examine the impact of automation on strategic drivers and the ride-hailing platform. We show that, although the introduction of AVs can displace drivers and depress effective wages, there are settings in which the introduction of AVs leads to higher effective wages and more drivers being hired. We discuss how these results can, in part, be explained by the interplay of two counteracting effects: (i) the introduction of AVs provides the platform with an additional source of supply and renders human driver substitutable (displacement effect), and (ii) having access to and control over AVs enables the platform to influence the strategic behavior of CVs, thereby reducing the inefficiency from self-interested behavior (incentive effect). The relative strength of these two effects depends on the cost of AVs and the vehicle dispatching policy. Managerial implications: Our results uncover a new effect through which the introduction of AVs affects the welfare of human drivers (the incentive effect) and another mechanism to mitigate inefficiencies because of human drivers acting strategically. Our results have potentially broader applications to other areas in which automation is introduced and workers are strategic. Funding: This work was supported by the National Science Foundation [Grant SCC-1831140]. The Guangdong (China) Provincial Key Laborator",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4381251226",
+   "doi": "https://doi.org/10.1016/j.cor.2023.106317",
+   "title": "An integrated ride-matching and vehicle-rebalancing model for shared mobility on-demand services",
+   "year": 2023,
+   "venue": "Computers & Operations Research",
+   "cited_by": 26,
+   "authors": [
+    "Kerem S. Tuncel",
+    "Haris N. Koutsopoulos",
+    "Zhenliang Ma"
+   ],
+   "abstract": "Shared mobility on demand (MoD) services are receiving increased attention as many high-volume ride-hailing companies are offering shared services (e.g. UberPool, LyftLine) at an increasing rate. Also, the advent of autonomous vehicles (AVs) promises further operational opportunities to benefit from these developments as AVs enable a centrally operated and fully connected fleet. There are two fundamental tasks for a shared MoD service: ride-matching and vehicle-rebalancing. Traditionally, these two tasks are optimized sequentially and independently. The paper formulates an integrated ride-matching and vehicle-rebalancing problem for shared MoD services which simultaneously optimizes these two tasks. We propose a graph-based methodology to solve the integrated ride-matching and vehicle-rebalancing problem with a novel rebalancing cost term quantifying supply contributions of vehicle scheduling to zonal supply deficit balances (deviations from the desired supply level) in the network. The integrated model performance is validated using a large-scale empirical shared MoD dataset by comparing with state-of-the-art sequential models. Generally, the integrated model improves the level of service and sustainability performance compared to the sequential model. The detailed analysis shows that the vehicle rebalancing in the integrated model is replaced by a more effective ride-matching and penalizing singly served trips in the integrated model can further improve its sustainability performance.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4315471679",
+   "doi": "https://doi.org/10.1016/j.trc.2022.103995",
+   "title": "Dispatching a fleet of electric towing vehicles for aircraft taxiing with conflict avoidance and efficient battery charging",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 26,
+   "authors": [
+    "Simon J. van Oosterom",
+    "Mihaela Mitici",
+    "Jacco M. Hoekstra"
+   ],
+   "abstract": "Following the Paris Accords, the aviation industry aims to become climate neutral by 2050. In this line, electric vehicles that tow aircraft during taxiing are a promising emerging technology to reduce emissions at airports. This paper proposes an end-to-end optimization framework for electric towing vehicles (ETVs) dispatchment at large airports. We integrate the routing of the ETVs in the taxiway system where minimum separation distances are ensured at all times, with the assignment of these ETVs to aircraft towing tasks and scheduling ETV battery recharging. For ETV recharging, we consider a preemptive charging policy where the charging times depend on the residual state-of-charge of the battery. We illustrate our model for one day of operations at a large European airport. The results show that the 913 arriving and departing flights can be towed with 38 ETVs, with battery charging distributed throughout the day. The fleet size is shown to increase approximately linear with the number of flights in the schedule. We also propose a greedy dispatchment of the ETVs, which is shown to achieve an optimality gap of 6% with respect to the number of required vehicles and with 22% with respect to the maximum delay during towing. We also show that both algorithms can be leveraged to account for flight delays using a rolling horizon approach, and that over 95% of the flights can be reallocated if delays occur. Overall, we propose a roadmap for ETV management at large airports, considering realistic ETV specifications (battery capabilities, kinematic properties) and requirements for aircraft collision avoidance during towing.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403600382",
+   "doi": "https://doi.org/10.1016/j.commtr.2024.100141",
+   "title": "A multi-functional simulation platform for on-demand ride service operations",
+   "year": 2024,
+   "venue": "Communications in Transportation Research",
+   "cited_by": 25,
+   "authors": [
+    "Siyuan Feng",
+    "Taijie Chen",
+    "Yuhao Zhang",
+    "Jintao Ke",
+    "Zhengfei Zheng",
+    "Hai Yang"
+   ],
+   "abstract": "On-demand ride services or ride-sourcing services have been experiencing fast development and steadily reshaping the way people travel in the past decade. Various optimization algorithms , including reinforcement learning approaches , have been developed to help ride-sourcing platforms design better operational strategies to achieve higher efficiency. However, due to cost and reliability issues, it is commonly infeasible to validate these models and train/test these optimization algorithms within real-world ride-sourcing platforms. Acting as a proper test bed, a simulation platform for ride-sourcing systems will thus be essential for both researchers and industrial practitioners. While previous studies have established simulators for their tasks, they lack a fair and public platform for comparing the models/algorithms proposed by different researchers. In addition, the existing simulators still face many challenges, ranging from their closeness to real environments of ride-sourcing systems to the completeness of tasks they can implement. To address the challenges, we propose a novel simulation platform for ride-sourcing systems on real transportation networks. It provides a few accessible portals to train and test various optimization algorithms, especially reinforcement learning algorithms, for a variety of tasks, including on-demand matching, idle vehicle repositioning, and dynamic pricing . Evaluated on real-world data-based experiments, the simulator is demonstrated to be an efficient and effective test bed for various tasks related to on-demand ride service operations.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4400986402",
+   "doi": "https://doi.org/10.1016/j.tra.2024.104184",
+   "title": "Human-Machine collaborative decision-making approach to scheduling customized buses with flexible departure times",
+   "year": 2024,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 25,
+   "authors": [
+    "Tao Liu",
+    "Hyun-Bae You",
+    "Konstantinos Gkiotsalitis",
+    "Oded Cats"
+   ],
+   "abstract": "Public transport agencies need to leverage on emerging technologies to remain competitive in a mobility landscape that is increasingly subject to disruptive mobility services ranging from ride-hailing to shared micro-mobility. Customized bus (CB) is an innovative transit system that provides advanced, personalized, and flexible demand-responsive transit service by using digital travel platforms. One of the challenging tasks in planning and operating a CB system is to efficiently and practically schedule a set of CB vehicles while meeting passengers’ personalized travel demand. Previous studies assume that CB passengers’ preferred pickup or delivery time is within a pre-defined hard time window, which is fixed and cannot change. However, some recent studies show that introducing soft flexible time windows can further reduce operational costs. Considering soft flexible time windows, this study first proposes a nearest neighbour-based passenger-to-vehicle assignment algorithm to assign CB passengers to vehicle trips and generate the required vehicle service trips. Then, a novel bi-objective integer programming model is proposed to optimize CB operation cost (measured by fleet size) and level of service (measured by passenger departure time deviation penalty cost). Model reformulations are conducted to make the bi-objective model solvable by using commercial optimization solvers, together with a deficit function-based graphical vehicle scheduling technique. A novel two-stage human–machine collaborative optimization methodology, which makes use of both machine intelligence and human intelligence to collaboratively solve the problem, is developed to generate more practical Pareto-optimal CB scheduling results. Computation results of a real-world CB system demonstrate the effectiveness and advantages of the proposed optimization model and solution methodology.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4387762982",
+   "doi": "https://doi.org/10.1016/j.trb.2023.102833",
+   "title": "Mathematical modeling of the platform assignment problem in a ride-sourcing market with a third-party integrator",
+   "year": 2023,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 25,
+   "authors": [
+    "Yue Bao",
+    "Guangzhi Zang",
+    "Hai Yang",
+    "Ziyou Gao",
+    "Jiancheng Long"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4387717566",
+   "doi": "https://doi.org/10.1109/tsg.2023.3325102",
+   "title": "Stochastic Optimization of Coupled Power Distribution-Urban Transportation Network Operations With Autonomous Mobility on Demand Systems",
+   "year": 2023,
+   "venue": "IEEE Transactions on Smart Grid",
+   "cited_by": 25,
+   "authors": [
+    "Han Wang",
+    "Xiaoyuan Xu",
+    "Yue Chen",
+    "Zheng Yan",
+    "Mohammad Shahidehpour",
+    "Jiaqi Li",
+    "Shaolun Xu"
+   ],
+   "abstract": "Autonomous mobility on demand systems (AMoDS) will significantly affect the operation of coupled power distribution-urban transportation networks (PTNs) by the optimal dispatch of electric vehicles (EVs). This paper proposes an uncertainty method to analyze the operational states of PTNs with AMoDS. First, a PTN operation framework is designed considering the controllable EVs dispatched by AMoDS as well as the uncontrollable driving behaviors of other vehicle users. Then, a bi-level power-traffic flow (PTF) model is proposed to characterize the interaction of power distribution networks (PDNs) and urban transportation networks (UTNs). In the upper level, a social optimum model is established to minimize the operating cost of PDNs and UTNs embedded with controllable EVs. In the lower level, a stochastic user equilibrium (SUE) model is established to minimize the operating cost of uncontrollable EVs and gasoline vehicles (GVs) in UTNs. Finally, a probabilistic PTF analysis method is developed to evaluate PTN operations under environmental and human uncertainties. A regional sensitivity analysis method is proposed to identify the critical uncertainties and quantify the impacts of their distribution ranges on PTN operations. The effectiveness of the proposed method is verified by the PTN consisting of a 21-bus PDN and a 20-node UTN.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4366979832",
+   "doi": "https://doi.org/10.1016/j.apenergy.2023.121102",
+   "title": "Feasibility, economic and carbon reduction benefits of ride-hailing vehicle electrification by coupling travel trajectory and charging infrastructure data",
+   "year": 2023,
+   "venue": "Applied Energy",
+   "cited_by": 25,
+   "authors": [
+    "Yinan Zhao",
+    "Yifan Wen",
+    "Fang Wang",
+    "Wei Tu",
+    "Shaojun Zhang",
+    "Ye Wu",
+    "Jiming Hao"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4366609655",
+   "doi": "https://doi.org/10.1016/j.tre.2023.103107",
+   "title": "Optimal cancellation penalty for competing ride-sourcing platforms under waiting time uncertainty",
+   "year": 2023,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 25,
+   "authors": [
+    "Manzi Li",
+    "Gege Jiang",
+    "Hong Kam Lo"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7149945803",
+   "doi": "https://doi.org/10.51903/jtie.v4i2.501",
+   "title": "Digital-Twin Dispatching for Urban Mobility via Spatio-Temporal Transformers and Offline Reinforcement Learning",
+   "year": 2025,
+   "venue": "Journal of Technology Informatics and Engineering",
+   "cited_by": 24,
+   "authors": [
+    "Long Zhang",
+    "Ruiyan Ma",
+    "Peter Greg"
+   ],
+   "abstract": "This study addresses the challenge of optimizing ride-hailing dispatch and repositioning under data limitations by proposing an end-to-end digital-twin dispatching framework that integrates spatio-temporal demand forecasting with offline reinforcement learning. Using publicly available NYC FOIL ride-hailing data aggregated at the dispatching-base level, the research aims to evaluate whether coarse-grained data can still support reliable, reproducible decision-making pipelines. The methodology consists of two main components: (i) multivariate time-series forecasting using baseline models, a temporal convolutional network (TCN), and a spatio-temporal transformer to predict next-day demand; and (ii) a digital-twin simulation combined with an action-constrained offline reinforcement learning approach, including behavior cloning (BC) and Conservative Q-Learning (CQL), to optimize fleet repositioning decisions. Experimental results show that the TCN achieves the best forecasting accuracy on the test period, although dominant demand regions largely drive performance gains. In the control phase, conservative policies such as CQL demonstrate stable performance with reduced repositioning costs, but do not significantly outperform behavior cloning due to limited training data. The findings indicate that, in coarse aggregate settings, operational improvements are more influenced by controlling policy sensitivity than by marginal forecasting gains. This study contributes a reproducible benchmark pipeline and highlights the importance of conservative control strategies, transparent assumptions, and sensitivity analysis when deploying AI-driven mobility systems based on limited or aggregated data.",
+   "pull": "recent"
+  }
+ ]
+}

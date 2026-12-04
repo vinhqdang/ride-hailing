@@ -1,0 +1,1437 @@
+{
+ "theme": "autonomous_fleets",
+ "query": "(\"shared autonomous vehicles\" OR \"autonomous mobility-on-demand\" OR robotaxi OR \"autonomous taxi\") AND (fleet OR simulation OR operations)",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W1555872275",
+   "doi": "https://doi.org/10.1016/j.trc.2013.12.001",
+   "title": "The travel and environmental implications of shared autonomous vehicles, using agent-based model scenarios",
+   "year": 2014,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 1510,
+   "authors": [
+    "Daniel J. Fagnant",
+    "Kara Maria Kockelman"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2515943586",
+   "doi": "https://doi.org/10.1007/s11116-016-9729-z",
+   "title": "Dynamic ride-sharing and fleet sizing for a system of shared autonomous vehicles in Austin, Texas",
+   "year": 2016,
+   "venue": "Transportation",
+   "cited_by": 791,
+   "authors": [
+    "Daniel J. Fagnant",
+    "Kara Maria Kockelman"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2756327937",
+   "doi": "https://doi.org/10.1016/j.tranpol.2017.09.005",
+   "title": "Cost-based analysis of autonomous mobility services",
+   "year": 2017,
+   "venue": "Transport Policy",
+   "cited_by": 751,
+   "authors": [
+    "Patrick M. Bösch",
+    "Félix Bécker",
+    "Henrik Becker",
+    "Kay Werner Axhausen"
+   ],
+   "abstract": "Fast advances in autonomous driving technology trigger the question of suitable operational models for future autonomous vehicles. A key determinant of such operational models’ viability is the competitiveness of their cost structures. Using a comprehensive analysis of the respective cost structures, this research shows that public transportation (in its current form) will only remain economically competitive where demand can be bundled to larger units. In particular, this applies to dense urban areas, where public transportation can be offered at lower prices than autonomous taxis (even if pooled) and private cars. Wherever substantial bundling is not possible, shared and pooled vehicles serve travel demand more efficiently. Yet, in contrast to current wisdom, shared fleets may not be the most efficient alternative. Higher costs and more effort for vehicle cleaning could change the equation. Moreover, the results suggest that a substantial share of vehicles may remain in private possession and use due to their low variable costs. Even more than today, high fixed costs of private vehicles will continue to be accepted, given the various benefits of a private mobility robot.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1009846835",
+   "doi": "https://doi.org/10.1016/j.scs.2015.07.006",
+   "title": "Exploring the impact of shared autonomous vehicles on urban parking demand: An agent-based simulation approach",
+   "year": 2015,
+   "venue": "Sustainable Cities and Society",
+   "cited_by": 527,
+   "authors": [
+    "Wendy Zhang",
+    "Subhrajit Guhathakurta",
+    "Jinqi Fang",
+    "Ge Zhang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W855132903",
+   "doi": "https://doi.org/10.1177/0278364915581863",
+   "title": "Control of robotic mobility-on-demand systems: A queueing-theoretical perspective",
+   "year": 2015,
+   "venue": "The International Journal of Robotics Research",
+   "cited_by": 463,
+   "authors": [
+    "Rick Zhang",
+    "Marco Pavone"
+   ],
+   "abstract": "In this paper we present queueing-theoretical methods for the modeling, analysis, and control of autonomous mobility-on-demand (MOD) systems wherein robotic, self-driving vehicles transport customers within an urban environment and rebalance themselves to ensure acceptable quality of service throughout the network. We first cast an autonomous MOD system within a closed Jackson network model with passenger loss. It is shown that an optimal rebalancing algorithm minimizing the number of (autonomously) rebalancing vehicles while keeping vehicle availabilities balanced throughout the network can be found by solving a linear program. The theoretical insights are used to design a robust, real-time rebalancing algorithm, which is applied to a case study of New York City and implemented on an eight-vehicle mobile robot testbed. The case study of New York shows that the current taxi demand in Manhattan can be met with about 8,000 robotic vehicles (roughly 70% of the size of the current taxi fleet operating in Manhattan). Finally, we extend our queueing-theoretical setup to include congestion effects, and study the impact of autonomously rebalancing vehicles on overall congestion. Using a simple heuristic algorithm, we show that additional congestion due to autonomous rebalancing can be effectively avoided on a road network. Collectively, this paper provides a rigorous approach to the problem of system-wide coordination of autonomously driving vehicles, and provides one of the first characterizations of the sustainability benefits of robotic transportation networks.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2160865385",
+   "doi": "https://doi.org/10.3141/2536-12",
+   "title": "Operations of Shared Autonomous Vehicle Fleet for Austin, Texas, Market",
+   "year": 2016,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 434,
+   "authors": [
+    "Daniel J. Fagnant",
+    "Kara Maria Kockelman",
+    "Prateek Bansal"
+   ],
+   "abstract": "The emergence of automated vehicles holds great promise for the future of transportation. Although commercial sales of fully self-driving vehicles will not commence for several more years, once these sales are possible a new transportation mode for personal travel promises to arrive. This new mode is the shared autonomous (or fully automated) vehicle (SAV), combining features of short-term, on-demand rentals with self-driving capabilities: in essence, a driverless taxi. This investigation examined the potential implications of the SAV at a low level of market penetration (1.3% of regional trips) by simulating a feet of SAVs serving travelers in the 12-mi by 24-mi regional core of Austin, Texas. The simulation used a sample of trips from the region's planning model to generate demand across traffic analysis zones and a 32,272-link network. Trips called on the vehicles in 5-min departure time windows, with link-level travel times varying by hour of day based on MATSIM's dynamic traffic assignment simulation software. Results showed that each SAV could replace about nine conventional vehicles within the 24-mi by 12-mi area while still maintaining a reasonable level of service (as proxied by user wait times, which averaged just 1 min). Additionally, approximately 8% more vehicle miles traveled (VMT) may be generated because of SAV's ability to journey unoccupied to the next traveler or relocate to a more favorable position in anticipation of its next period demand.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2800674507",
+   "doi": "https://doi.org/10.1016/j.tra.2018.04.004",
+   "title": "Integrating shared autonomous vehicle in public transportation system: A supply-side simulation of the first-mile service in Singapore",
+   "year": 2018,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 413,
+   "authors": [
+    "Yu Shen",
+    "Hongmou Zhang",
+    "Jinhua Zhao"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2757963268",
+   "doi": "https://doi.org/10.3141/2606-14",
+   "title": "Economic Effects of Automated Vehicles",
+   "year": 2017,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 327,
+   "authors": [
+    "Lewis M. Clements",
+    "Kara Maria Kockelman"
+   ],
+   "abstract": "Connected and fully automated or autonomous vehicles (CAVs) may soon dominate the automotive industry. Once CAVs are sufficiently reliable and affordable, they will penetrate markets and thereby generate economic ripple effects throughout industries. This paper synthesizes and expands on existing analyses of the economic effects of CAVs in the United States across 13 industries and the overall economy. CAVs will soon be central to the automotive industry, with software composing a greater share of vehicle value than previously. The number of vehicles purchased each year may fall because of vehicle sharing, but rising travel distances may increase vehicle sales. The opportunity for heavy-truck drivers to do other work or rest during long drives may lower freight costs and increase capacity. Personal transport may shift toward shared autonomous vehicle fleet use, reducing that of taxis, buses, and other forms of group travel. Fewer collisions and more law-abiding vehicles will lower demand for auto repair, traffic police, medical, insurance, and legal services. CAVs will also lead to new methods for managing travel demand and the repurposing of curbside and off-street parking and will generate major savings from productivity gains during hands-free travel and reduction of pain and suffering costs from crashes. If CAVs eventually capture a large share of the automotive market, they are estimated to have economic impacts of $1.2 trillion or $3,800 per American per year. This paper presents important considerations for CAVs’ overall effects and quantifies those impacts.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2897737779",
+   "doi": "https://doi.org/10.1016/j.trc.2018.10.007",
+   "title": "Dynamic ride sharing using traditional taxis and shared autonomous taxis: A case study of NYC",
+   "year": 2018,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 298,
+   "authors": [
+    "Mustafa Lokhandwala",
+    "Hua Cai"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2612340487",
+   "doi": "https://doi.org/10.1016/j.compenvurbsys.2017.04.006",
+   "title": "A general framework for modeling shared autonomous vehicles with dynamic network-loading and dynamic ride-sharing application",
+   "year": 2017,
+   "venue": "Computers Environment and Urban Systems",
+   "cited_by": 285,
+   "authors": [
+    "Michael W. Levin",
+    "Kara Maria Kockelman",
+    "Stephen D. Boyles",
+    "Tianxin Li"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2749760279",
+   "doi": "https://doi.org/10.1007/s11116-017-9811-1",
+   "title": "Tracking a system of shared autonomous vehicles across the Austin, Texas network using agent-based simulation",
+   "year": 2017,
+   "venue": "Transportation",
+   "cited_by": 260,
+   "authors": [
+    "Jun Liu",
+    "Kara Maria Kockelman",
+    "Patrick M. Bösch",
+    "Francesco Ciari"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3045845471",
+   "doi": "https://doi.org/10.1080/15568318.2020.1798571",
+   "title": "The role of shared autonomous vehicle systems in delivering smart urban mobility: A systematic review of the literature",
+   "year": 2020,
+   "venue": "International Journal of Sustainable Transportation",
+   "cited_by": 258,
+   "authors": [
+    "Fahimeh Golbabaei",
+    "Tan Yiğitcanlar",
+    "Jonathan M. Bunker"
+   ],
+   "abstract": "Emerging autonomous driving technologies are claimed to create new opportunities for realizing smart and sustainable urban mobility initiatives. In this perspective, some studies identified shared autonomous vehicles (SAVs) as being a crucial element of on-demand mobility services. There is, however, limited evidence from practice on what roles SAVs play in delivering smart urban mobility. In other words, SAV in the context of smart urban mobility is an understudied area of research with limited review studies. To bridge this gap in the literature, this study aims to investigate and map out the service attributes and impacts of SAVs on urban mobility, infrastructure and land use, travel behavior, and the environment. As the methodological approach, the paper adopts the systematic literature review technique. The study findings reveal that: (a) Providing dynamic ridesharing services could result in significant reduction of SAV fleet size, congestion, travel cost, parking demand, vehicle ownership, and emissions; (b) Positive environmental outcomes could be enhanced with full electrification of SAV fleet through renewable energy charging; (c) Integration of SAV, as a smart urban mobility system with dynamic ridesharing services, could promote sustainability and social and transportation equity, and their adoption. In the light of the findings, this study advocates the consolidation of urban/transport policy to achieve desired urban mobility outcomes.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2789764619",
+   "doi": "https://doi.org/10.1016/j.trc.2018.01.019",
+   "title": "Shared autonomous electric vehicle (SAEV) operations across the Austin, Texas network with charging infrastructure decisions",
+   "year": 2018,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 251,
+   "authors": [
+    "Benjamin Loeb",
+    "Kara Maria Kockelman",
+    "Jun Liu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2908678568",
+   "doi": "https://doi.org/10.1016/j.trc.2019.01.011",
+   "title": "Optimization of shared autonomous electric vehicles operations with charge scheduling and vehicle-to-grid",
+   "year": 2019,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 250,
+   "authors": [
+    "Riccardo Iacobucci",
+    "Benjamin Craig McLellan",
+    "Tetsuo Tezuka"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2767127672",
+   "doi": "https://doi.org/10.3141/2651-09",
+   "title": "Parking Spaces in the Age of Shared Autonomous Vehicles: How Much Parking Will We Need and Where?",
+   "year": 2017,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 235,
+   "authors": [
+    "Wenwen Zhang",
+    "Subhrajit Guhathakurta"
+   ],
+   "abstract": "The world is on the cusp of a new era in mobility given that the enabling technologies for autonomous vehicles (AVs) are almost ready for deployment and testing. Although the technological frontiers for deploying AVs are being crossed, transportation planners and engineers know far less about the potential impact of such technologies on urban form and land use patterns. This paper attempts to address those issues by simulating the operation of shared AVs (SAVs) in the city of Atlanta, Georgia, by using the real transportation network with calibrated link-level travel speeds and a travel demand origin–destination matrix. The model results suggest that the SAV system can reduce parking land by 4.5% in Atlanta at a 5% market penetration level. In charged-parking scenarios, parking demand will move from downtown to adjacent low-income neighborhoods. The results also reveal that policy makers may consider combining charged-parking policies with additional regulations to curb excessive vehicle miles traveled and alleviate potential social equity problems.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2791688454",
+   "doi": "https://doi.org/10.1080/15568318.2018.1443178",
+   "title": "Shared autonomous vehicles and their potential impacts on household vehicle ownership: An exploratory empirical assessment",
+   "year": 2018,
+   "venue": "International Journal of Sustainable Transportation",
+   "cited_by": 221,
+   "authors": [
+    "Nikhil Menon",
+    "Natalia Barbour",
+    "Yu Zhang",
+    "Abdul Rawoof Pinjari",
+    "Fred Mannering"
+   ],
+   "abstract": "Emerging transportation technologies have the potential to significantly reshape the transportation systems and household vehicle ownership. Key among these transportation technologies are the autonomous vehicles, particularly when introduced in shared vehicle fleets. In this paper, we focus on the potential impact that fleets of shared autonomous vehicles might have on household vehicle ownership. To obtain initial insights into this issue, we asked a sample of university personnel and members of the American Automobile Association as to how likely they would consider relinquishing one of their household's personal vehicles if shared autonomous vehicles were available (thus reducing their household vehicle ownership level by one). For single-vehicle households, this would be relinquishing their only vehicle, and for multivehicle households (households owning two or more vehicles) this would be relinquishing just one of their vehicles. Possible responses to the question about relinquishing a household vehicle if shared autonomous vehicles are present are: extremely unlikely, unlikely, unsure, likely, and extremely likely. To determine the factors that influence this response, random parameters ordered probit models are estimated to account for the likelihood that considerable unobserved heterogeneity is likely to be present in the data. The findings show that a wide range of socioeconomic factors affects people's likelihood of vehicle relinquishment in the presence of shared autonomous vehicles. Key among these are gender effects, generational elements, commuting patterns, and respondents' vehicle crash history and experiences. While people's opinions of shared autonomous vehicles are evolving with the continual introduction of new autonomous vehicle technologies and shifting travel behavior, the results of this study provide important initial insights into the likely effects of shared autonomous vehicles on household vehicle ownership.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2731786593",
+   "doi": "https://doi.org/10.1016/j.trc.2017.06.020",
+   "title": "Congestion-aware system optimal route choice for shared autonomous vehicles",
+   "year": 2017,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 185,
+   "authors": [
+    "Michael W. Levin"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3038905673",
+   "doi": "https://doi.org/10.3390/ijerph17134868",
+   "title": "Factors Influencing the Adoption of Shared Autonomous Vehicles",
+   "year": 2020,
+   "venue": "International Journal of Environmental Research and Public Health",
+   "cited_by": 183,
+   "authors": [
+    "Kum Fai Yuen",
+    "Do Thi Khanh Huyen",
+    "Xueqin Wang",
+    "Guanqiu Qi"
+   ],
+   "abstract": "Shared autonomous vehicles (SAVs), which have several potential benefits, are an emerging innovative technology in the market. However, the successful operation of SAVs largely depends on the extent of travellers' intention to adopt them. This study aims to analyse the factors that influence the adoption of SAVs by integrating two theoretical perspectives: the unified theory of acceptance and use of technology 2 (UTAUT2) and the theory of planned behaviour (TPB). A valid survey sample of 268 participants in Da Nang, Vietnam was collected. Subsequently, structural equation modelling was deployed to test the research model. The results indicate that the five dimensions of UTUAT2: performance expectation, effort expectation, habit, price value and hedonic motivation, are mediated by the attitudes toward using SAVs. Further, the TPB constructs, namely attitude, subject norm, perceived behavioural control, along with its perceived facilitating conditions, are all effective predictors of intention to use SAVs. The findings of this study can serve as a crucial resource for transport operators and the government to enhance transportation services and policies.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2949407720",
+   "doi": "https://doi.org/10.1016/j.trc.2019.08.006",
+   "title": "Shared autonomous vehicle simulation and service design",
+   "year": 2019,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 182,
+   "authors": [
+    "Reza Vosooghi",
+    "Jakob Puchinger",
+    "Marija Janković",
+    "Anthony Vouillon"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2914866200",
+   "doi": "https://doi.org/10.1016/j.tra.2019.01.025",
+   "title": "Fleet performance and cost evaluation of a shared autonomous electric vehicle (SAEV) fleet: A case study for Austin, Texas",
+   "year": 2019,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 182,
+   "authors": [
+    "Benjamin Loeb",
+    "Kara Maria Kockelman"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3215163487",
+   "doi": "https://doi.org/10.1146/annurev-control-042920-012811",
+   "title": "Analysis and Control of Autonomous Mobility-on-Demand Systems",
+   "year": 2021,
+   "venue": "Annual Review of Control Robotics and Autonomous Systems",
+   "cited_by": 169,
+   "authors": [
+    "Gioele Zardini",
+    "Nicolas Lanzetti",
+    "Marco Pavone",
+    "Emilio Frazzoli"
+   ],
+   "abstract": "Challenged by urbanization and increasing travel needs, existing transportation systems need new mobility paradigms. In this article, we present the emerging concept of autonomous mobility-on-demand, whereby centrally orchestrated fleets of autonomous vehicles provide mobility service to customers. We provide a comprehensive review of methods and tools to model and solve problems related to autonomous mobility-on-demand systems. Specifically, we first identify problem settings for their analysis and control, from both operational and planning perspectives. We then review modeling aspects, including transportation networks, transportation demand, congestion, operational constraints, and interactions with existing infrastructure. Thereafter, we provide a systematic analysis of existing solution methods and performance metrics, highlighting trends and trade-offs. Finally, we present various directions for further research.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2616803378",
+   "doi": "https://doi.org/10.1016/j.trpro.2017.03.035",
+   "title": "Autonomous Shared Mobility-On-Demand: Melbourne Pilot Simulation Study",
+   "year": 2017,
+   "venue": "Transportation research procedia",
+   "cited_by": 164,
+   "authors": [
+    "Hussein Dia",
+    "Farid Javanshour"
+   ],
+   "abstract": ": This paper presents results from a simulation-based study which aimed to demonstrate the feasibility of using agent-based simulation tools to model the impacts of shared autonomous vehicles. First, the paper outlines a research framework for the development and evaluation of low carbon mobility solutions driven by two disruptive forces which are changing the mobility landscape and providing consumers with more choices to meet their transport needs: automated self-driving and on-demand shared mobility services. The focus of this paper is on development of rigorous models for understanding the demand for travel in the age of connected mobility, and assessing their impacts particularly under scenarios of autonomous or self-driving on-demand shared mobility. To demonstrate the feasibility of the approach, the paper provides initial results from a pilot study on a small road network in Melbourne, Australia. A base case scenario representing the current situation of using traditional privately owned vehicles, and two autonomous mobility on-demand (AMoD) scenarios were simulated on a real transport network. In the first scenario (AMoD1), it was assumed that the on-demand vehicles were immediately available to passengers (maximum waiting times is zero). This constraint was relaxed in the second scenario (AMoD2) by increasing the allowable passenger waiting times up to a maximum of 5 minutes. The results showed that using the AMoD system resulted in a significant reduction in both the number of vehicles required to meet the transport needs of the community (reduction of 43% in AMoD1, and 88% in AMoD2), and the required on-street parking space (reduction of 58% in AMoD1 and 83% in AMoD2). However, the simulation also showed that this was achieved at the expense of a less significant increase in the total VKT (increase of 29% in AMoD1 and 10% in AMoD2). The paper concludes by describing how the model is being extended, the remaining challenges that need to be overcome in this research, and outlines the next steps to achieve the desired outcomes.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2325323536",
+   "doi": "https://doi.org/10.3141/2564-03",
+   "title": "Microsimulation of Demand and Supply of Autonomous Mobility On Demand",
+   "year": 2016,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 153,
+   "authors": [
+    "Carlos Lima Azevedo",
+    "Katarzyna Anna Marczuk",
+    "Sebastián Raveau",
+    "Harold Soh",
+    "Muhammad Adnan",
+    "Kakali Basak",
+    "Harish Loganathan",
+    "Neeraj Deshmunkh"
+   ],
+   "abstract": "Agent-based models have gained wide acceptance in transportation planning because with increasing computational power, large-scale people-centric mobility simulations are possible. Several modeling efforts have been reported in the literature on the demand side (with sophisticated activity-based models that focus on an individual’s day activity patterns) and on the supply side (with detailed representation of network dynamics through simulation-based dynamic traffic assignment models). This paper proposes an extension to a state-of-the-art integrated agent-based demand and supply model—SimMobility—for the design and evaluation of autonomous vehicle systems. SimMobility integrates various mobility-sensitive behavioral models in a multiple time-scale structure comprising three simulation levels: ( a) a long-term level that captures land use and economic activity, with special emphasis on accessibility; ( b) a midterm level that handles agents’ activities and travel patterns; and ( c) a short-term level that simulates movement of agents, operational systems, and decisions at a microscopic granularity. In that context, this paper proposes several extensions at the short-term and midterm levels to model and simulate autonomous vehicle systems and their effects on travel behavior. To showcase these features, the first-cut results of a hypothetical on-demand service with autonomous vehicles in a car-restricted zone of Singapore are presented. SimMobility was successfully used in an integrated manner to test and assess the performance of different autonomous vehicle fleet sizes and parking station configurations and to uncover changes in individual mobility patterns, specifically in regard to modal shares, routes, and destinations.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2754552554",
+   "doi": "https://doi.org/10.1109/tcns.2019.2923384",
+   "title": "On the Interaction Between Autonomous Mobility-on-Demand Systems and the Power Network: Models and Coordination Algorithms",
+   "year": 2018,
+   "venue": "IEEE Transactions on Control of Network Systems",
+   "cited_by": 145,
+   "authors": [
+    "Federico Rossi",
+    "Ramón Iglesias",
+    "Mahnoosh Alizadeh",
+    "Marco Pavone"
+   ],
+   "abstract": "This paper studies the interaction between a fleet of electric, self-driving vehicles servicing on-demand transportation requests (referred to as Autonomous Mobility-on-Demand, or AMoD, system) and the electric power network. We propose a joint linear model that captures the coupling between the two systems stemming from the vehicles' charging requirements. The model subsumes existing network flow models for AMoD systems and DC models for the power network, and it captures time-varying customer demand and power generation costs, road congestion, and power transmission and distribution constraints. We then leverage the model to jointly optimize the operation of both systems. We devise an algorithmic procedure to losslessly reduce the problem size by bundling customer requests, allowing it to be efficiently solved by off-the-shelf linear programming solvers. We then study the implementation of a hypothetical electric-powered AMoD system in Dallas-Fort Worth, and its impact on the Texas power network. We show that coordination between the AMoD system and the power network can reduce the overall energy expenditure compared to the case where no cars are present (despite the increased demand for electricity) and yield savings of $182M/year compared to an uncoordinated scenario. Finally, we provide a closed-loop receding-horizon implementation. Collectively, the results of this paper provide a first-of-a-kind characterization of the interaction between electric-powered AMoD systems and the power network, and shed additional light on the economic and societal value of AMoD.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2811391846",
+   "doi": "https://doi.org/10.1016/j.compenvurbsys.2018.05.008",
+   "title": "Analyzing the dynamic ride-sharing potential for shared autonomous vehicle fleets using cellphone data from Orlando, Florida",
+   "year": 2018,
+   "venue": "Computers Environment and Urban Systems",
+   "cited_by": 142,
+   "authors": [
+    "Krishna Murthy Gurumurthy",
+    "Kara Maria Kockelman"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2804442660",
+   "doi": "https://doi.org/10.1155/2018/8969353",
+   "title": "Shared Autonomous Vehicles Effect on Vehicle-Km Traveled and Average Trip Duration",
+   "year": 2018,
+   "venue": "Journal of Advanced Transportation",
+   "cited_by": 139,
+   "authors": [
+    "Ana Tsui Moreno",
+    "Andrzej Michalski",
+    "Carlos Llorca",
+    "Rolf Moeckel"
+   ],
+   "abstract": "Intermediate modes of transport, such as shared vehicles or ride sharing, are starting to increase their market share at the expense of traditional modes of car, public transport, and taxi. In the advent of autonomous vehicles, single occupancy shared vehicles are expected to substitute at least in part private conventional vehicle trips. The objective of this paper is to estimate the impact of shared autonomous vehicles on average trip duration and vehicle-km traveled in a large metropolitan area. A stated preference online survey was designed to gather data on the willingness to use shared autonomous vehicles. Then, commute trips and home-based other trips were generated microscopically for a synthetic population in the greater Munich metropolitan area. Individuals who traveled by auto were selected to switch from a conventional vehicle to a shared autonomous vehicle subject to their willingness to use them. The effect of shared autonomous vehicles on urban mobility was assessed through traffic simulations in MATSim with a varying autonomous taxi fleet size. The results indicated that the total traveled distance increased by up to 8% after autonomous fleets were introduced. Current travel demand can still be satisfied with an acceptable waiting time when 10 conventional vehicles are replaced with 4 shared autonomous vehicles.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2806301036",
+   "doi": "https://doi.org/10.1177/0739456x18776062",
+   "title": "Residential Location Choice in the Era of Shared Autonomous Vehicles",
+   "year": 2018,
+   "venue": "Journal of Planning Education and Research",
+   "cited_by": 131,
+   "authors": [
+    "Wenwen Zhang",
+    "Subhrajit Guhathakurta"
+   ],
+   "abstract": "This study examines the potential changes in residential location choice in a scenario where shared autonomous vehicles (SAVs) are a popular mode of travel in the Atlanta metropolitan area. This hypothetical study is based on an agent-based simulation approach, which integrates residential location choice models with a SAV simulation model. The coupled model simulates future home location choices given current home location preferences and real estate development patterns. The results indicate that commuters may relocate to neighborhoods with better public schools and more amenities due to reductions in commute costs.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3090802182",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102829",
+   "title": "Dynamic pricing and fleet management for electric autonomous mobility on demand systems",
+   "year": 2020,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 124,
+   "authors": [
+    "Berkay Turan",
+    "Ramtin Pedarsani",
+    "Mahnoosh Alizadeh"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3007003662",
+   "doi": "https://doi.org/10.1016/j.trd.2020.102283",
+   "title": "Shared autonomous electric vehicle service performance: Assessing the impact of charging infrastructure",
+   "year": 2020,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 122,
+   "authors": [
+    "Reza Vosooghi",
+    "Jakob Puchinger",
+    "Joschka Bischoff",
+    "Marija Janković",
+    "Anthony Vouillon"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2561543594",
+   "doi": "https://doi.org/10.1016/j.trpro.2016.12.078",
+   "title": "Autonomous Taxicabs in Berlin – A Spatiotemporal Analysis of Service Performance",
+   "year": 2016,
+   "venue": "Transportation research procedia",
+   "cited_by": 118,
+   "authors": [
+    "Joschka Bischoff",
+    "Michal Maciejewski"
+   ],
+   "abstract": "Autonomous taxi (AT) fleets have the potential to take over a significant amount of traffic handled nowadays by conventionally driven vehicles (CDV). In this paper, we simulate a city-wide replacement of private cars with AT fleets of various sizes. The simulation model comprises microscopic demand for all private car trips in Berlin (including incoming and outgoing traffic), out of which the internal ones are exclusively served by ATs. With a fleet of 100,000 vehicles the city will be served at an appropriate level of service. Waiting times for an AT will generally be higher in the outskirts where the distance in between rides is higher. Additional traffic originating from ATs driving empty to pick up the next customer is here also expected to be considerably higher. Further results also suggest that a reduction of the service area to cover only the city center might be more efficient and that additional demand for AT services by people switching from public transit needs to be met by a proportionally bigger fleet size.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2963689411",
+   "doi": "https://doi.org/10.1177/0278364918780335",
+   "title": "A BCMP network approach to modeling and controlling autonomous mobility-on-demand systems",
+   "year": 2018,
+   "venue": "The International Journal of Robotics Research",
+   "cited_by": 115,
+   "authors": [
+    "Ramón Iglesias",
+    "Federico Rossi",
+    "Rick Zhang",
+    "Marco Pavone"
+   ],
+   "abstract": "In this paper we present a queuing network approach to the problem of routing and rebalancing a fleet of self-driving vehicles providing on-demand mobility within a capacitated road network. We refer to such systems as autonomous mobility-on-demand (AMoD) systems. We first cast an AMoD system into a closed, multi-class Baskett–Chandy–Muntz–Palacios (BCMP) queuing network model capable of capturing the passenger arrival process, traffic, the state-of-charge of electric vehicles, and the availability of vehicles at the stations. Second, we propose a scalable method for the synthesis of routing and charging policies, with performance guarantees in the limit of large fleet sizes. Third, we explore the applicability of our theoretical results on a case study of Manhattan. Collectively, this paper provides a unifying framework for the analysis and control of AMoD systems, which provides a large set of modeling options (e.g. the inclusion of road capacities and charging constraints), and subsumes earlier Jackson and network flow models.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2750745830",
+   "doi": "https://doi.org/10.3846/16484142.2017.1347827",
+   "title": "CONGESTION EFFECTS OF AUTONOMOUS TAXI FLEETS",
+   "year": 2017,
+   "venue": "Transport",
+   "cited_by": 113,
+   "authors": [
+    "Michal Maciejewski",
+    "Joschka Bischoff"
+   ],
+   "abstract": "Fleets of shared Autonomous Vehicles (AVs) could replace private cars by providing a taxi-like service but at a cost similar to driving a private car. On the one hand, large Autonomous Taxi (AT) fleets may result in increased road capacity and lower demand for parking spaces. On the other hand, an increase in vehicle trips is very likely, as travelling becomes more convenient and affordable, and additionally, ATs need to drive unoccupied between requests. This study evaluates the impact of a city-wide introduction of ATs on traffic congestion. The analysis is based on a multi-agent transport simulation (MATSim) of Berlin (Germany) and the neighbouring Brandenburg area. The central focus is on precise simulation of both real-time AT operation and mixed autonomous/conventional vehicle traffic flow. Different ratios of replacing private car trips with AT trips are used to estimate the possible effects at different stages of introducing such services. The obtained results suggest that large fleets operating in cities may have a positive effect on traffic if road capacity increases according to current predictions. ATs will practically eliminate traffic congestion, even in the city centre, despite the increase in traffic volume. However, given no flow capacity improvement, such services cannot be introduced on a large scale, since the induced additional traffic volume will intensify today’s congestion.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3153417592",
+   "doi": "https://doi.org/10.1016/j.trc.2021.103058",
+   "title": "Competition between shared autonomous vehicles and public transit: A case study in Singapore",
+   "year": 2021,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 110,
+   "authors": [
+    "Baichuan Mo",
+    "Zhejing Cao",
+    "Hongmou Zhang",
+    "Yu Shen",
+    "Jinhua Zhao"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2886813916",
+   "doi": "https://doi.org/10.1109/tits.2018.2857208",
+   "title": "Comparing Future Autonomous Electric Taxis With an Existing Free-Floating Carsharing System",
+   "year": 2018,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 108,
+   "authors": [
+    "Florian Dandl",
+    "Klaus Bogenberger"
+   ],
+   "abstract": "When considering autonomous mobility on demand (AMoD) trends, it is probably safe to assume that they will have a large market share in the near future. In the introductory phases, users of current non-autonomous mobility on demand services such as ride-hailing and carsharing are expected to be among the first users of AMoD systems. The research presented in this paper aims to estimate fares for an AMoD system in this early stages based on rental and financial data provided by a free-floating CS provider. It demonstrates that an autonomous taxi (aTaxi) model requires less vehicles to serve the same demand resulting in the possibility to lower fares. In our model, user behavior is represented by defining three maximal waiting times and three monetary values reflecting their dissatisfaction in the case, where they cannot be served in due time. Two bipartite optimization problems for vehicle-to-user and relocation assignments build the core of the introduced aTaxi model. Fleet size and relocation parameters are chosen according to a utility function representing profit and opportunity costs of users not being served. We compute the reduction in fares to break-even with the current CS profit. Results of a case-study in Munich, Germany, indicate that one aTaxi can replace 2.8-3.7 CS vehicles. The aTaxi operator can therefore reduce fares by 29%-35% to achieve the same profit assuming the same cost structures as in free-floating CS.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2987620918",
+   "doi": "https://doi.org/10.1109/tits.2019.2950720",
+   "title": "Intermodal Autonomous Mobility-on-Demand",
+   "year": 2019,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 106,
+   "authors": [
+    "Mauro Salazar",
+    "Nicolas Lanzetti",
+    "Federico Rossi",
+    "Maximilian Schiffer",
+    "Marco Pavone"
+   ],
+   "abstract": "In this paper we study models and coordination policies for intermodal Autonomous Mobility-on-Demand (AMoD), wherein a fleet of self-driving vehicles provides on-demand mobility jointly with public transit. Specifically, we first present a network flow model for intermodal AMoD, where we capture the coupling between AMoD and public transit and the goal is to maximize social welfare. Second, leveraging such a model, we design a pricing and tolling scheme that allows the system to recover a social optimum under the assumption of a perfect market with selfish agents. Third, we present real-world case studies for the transportation networks of New York City and Berlin, which allow us to quantify the general benefits of intermodal AMoD, as well as the societal impact of different vehicles. In particular, we show that vehicle size and powertrain type heavily affect intermodal routing decisions and, thus, system efficiency. Our studies reveal that the cooperation between AMoD fleets and public transit can yield significant benefits compared to an AMoD system operating in isolation, whilst our proposed tolling policies appear to be in line with recent discussions for the case of New York City.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3016377781",
+   "doi": "https://doi.org/10.1016/j.ijtst.2020.03.009",
+   "title": "Assessing the impacts of shared autonomous vehicles on congestion and curb use: A traffic simulation study in The Hague, Netherlands",
+   "year": 2020,
+   "venue": "International Journal of Transportation Science and Technology",
+   "cited_by": 105,
+   "authors": [
+    "Irene Overtoom",
+    "Gonçalo Homem de Almeida Correia",
+    "Yilin Huang",
+    "Alexander Verbraeck"
+   ],
+   "abstract": "New developments in the automotive world have the power to change mobility, but because of high uncertainties, municipalities are adopting a wait-and-see attitude. Nonetheless, autonomous, connected and shared vehicle technologies are in a far stage of development and it is only a matter of time before shared autonomous vehicles (SAVs) enter urban traffic. This research aims to provide insights into the congestion effects of SAVs on urban traffic, focusing on the differences in microscopic behaviour from conventional cars, and to investigate which easy-to-implement solutions a municipality could apply to facilitate the new mix of traffic. This was researched by performing a simulation study, using the traffic simulation package Vissim and a case study of a network in the city of The Hague during the morning peak in 2040. Several SAV market penetration scenarios were tested: 0%, 3%, 25%, 50% and 100% SAV usage by travellers. Additionally, two network designs were implemented: dedicated lanes for SAVs and kiss & ride (K&R)-facilities. From the results, it was clear that while the autonomous driving capabilities of SAVs help reduce traffic congestion, they also have a negative effect by stopping on the curbside to drop off passengers, forming bottlenecks for other road users, and by circulating on the network using low capacity links. Below the line, this adds up to an overall negative effect on urban traffic congestion according to our results. The dedicated lanes design was unsuccessful at reducing this congestion caused by SAVs. The K&R design, however, was successful at reducing delays, but only for SAV penetration rates higher than 25%. These exact effects are not generalizable due to limitations in network size and simulation software. However, the results can be seen as indicative for planning purposes. Similar effects could be expected in cities where transport network companies (TNCs) such as Uber become exceptionally popular with non-autonomous cars. The advice for municipalities is to closely monitor the situation and to account for SAVs (and TNCs) in each new infrastructural project.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2883440163",
+   "doi": "https://doi.org/10.1016/j.ifacol.2018.07.064",
+   "title": "Integrating People and Freight Transportation Using Shared Autonomous Vehicles with Compartments",
+   "year": 2018,
+   "venue": "IFAC-PapersOnLine",
+   "cited_by": 94,
+   "authors": [
+    "Breno A. Beirigo",
+    "Frederik Schulte",
+    "Rudy R. Negenborn"
+   ],
+   "abstract": "In the realm of human urban transportation, many recent studies have shown that comparatively smaller fleets of shared autonomous vehicles (SAVs) are able to provide efficient door-to-door transportation services for city dwellers. However, because of the steady growth of e-commerce and same-day delivery services, new city logistics approaches will also be required to deal with last-mile parcel delivery challenges. We focus on modeling a variation of the people and freight integrated transportation problem (PFIT problem) in which both passenger and parcel requests are pooled in mixed-purpose compartmentalized SAVs. Such vehicles are supposed to combine freight and passenger overlapping journeys on the shared mobility infrastructure network. We formally address the problem as the share-a-ride with parcel lockers problem (SARPLP), implement a mixed-integer linear programming (MILP) formulation, and compare the performance of single-purpose and mixed-purpose fleets on 216 transportation scenarios. For 149 scenarios where the solver gaps of the experimental results are negligible (less than 1%), we have shown that mixed-purpose fleets perform in average 11% better than single-purpose fleets. Additionally, the results indicate that the busier is the logistical scenario the better is the performance of the mixed-purpose fleet setting.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1656524111",
+   "doi": "https://doi.org/10.3141/2416-09",
+   "title": "A Driverless Alternative: Fleet Size and Cost Requirements for a Statewide Autonomous Taxi Network in New Jersey",
+   "year": 2014,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 91,
+   "authors": [
+    "Chris Brownell",
+    "Alain L. Kornhauser"
+   ],
+   "abstract": "Over the past six decades, as private automobiles have become more affordable and more universal among American families, previously uncounted costs for cars have come to the forefront of the modern transportation debate, with some activists calling for an end to cars. This paper identifies five transit criteria that a transportation system must satisfy if it hopes to dethrone the individually owned and operated car as king of the road: (a) a solution to the congestion problem, (b) safety improvements over conventional manually operated cars, (c) lesser impact on the environment, (d) economic feasibility, and (e) comfort and convenience to rival the automobile. Given recent advancements in the field of vehicle autonomy, a potential solution to the car's growing problems has presented itself: an autonomous taxi network (ATN). Drawing from the classic personal rapid transit model as well as Mark Gorton's idea of smart paratransit, two potential designs for an ATN are presented and compared with one another, and the viability of the ATN concept is explored in view of statewide transportation demand in New Jersey. With travel demand as generated by Talal Mufti in 2012, the smart paratransit model emerges as the more economically viable implementation, requiring a fleet size between 1.6 and 2.8 million six-passenger vehicles to meet the state's travel demand in its entirety, at a cost to consumers of $16.30 to $23.50 per person per day.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3217060326",
+   "doi": "https://doi.org/10.1109/tsg.2021.3131804",
+   "title": "Deep Reinforcement Learning-Based Charging Pricing for Autonomous Mobility-on-Demand System",
+   "year": 2021,
+   "venue": "IEEE Transactions on Smart Grid",
+   "cited_by": 90,
+   "authors": [
+    "Ying Lü",
+    "Yanchang Liang",
+    "Zhaohao Ding",
+    "Qiuwei Wu",
+    "Tao Ding",
+    "Wei‐Jen Lee"
+   ],
+   "abstract": "The autonomous mobility-on-demand (AMoD) system plays an important role in the urban transportation system. The charging behavior of AMoD fleet becomes a critical link between charging system and transportation system. In this paper, we investigate a strategic charging pricing scheme for charging station operators (CSOs) based on a non-cooperative Stackelberg game framework. The Stackelberg equilibrium investigates the pricing competition among multiple CSOs, and explores the nexus between the CSOs and AMoD operator. In the proposed framework, the responsive behavior of AMoD operator (order-serving, repositioning, and charging) is formulated as a multi-commodity network flow model to solve an energy-aware traffic flow problem. Meanwhile, a soft actor-critic based multi-agent deep reinforcement learning algorithm is developed to solve the proposed equilibrium framework while considering privacy-conservation constraints among CSOs. A numerical case study with city-scale real-world data is used to validate the effectiveness of the proposed framework.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2983480070",
+   "doi": "https://doi.org/10.1016/j.tra.2020.03.032",
+   "title": "Towards welfare optimal operation of innovative mobility concepts: External cost pricing in a world of shared autonomous vehicles",
+   "year": 2020,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 89,
+   "authors": [
+    "Ihab Kaddoura",
+    "Joschka Bischoff",
+    "Kai Nagel"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W850604540",
+   "doi": null,
+   "title": "Dynamic Ride-Sharing and Optimal Fleet Sizing for a System of Shared Autonomous Vehicles",
+   "year": 2015,
+   "venue": "Transportation Research Board 94th Annual MeetingTransportation Research Board",
+   "cited_by": 88,
+   "authors": [
+    "Daniel J. Fagnant",
+    "Kara Maria Kockelman"
+   ],
+   "abstract": "Shared autonomous (fully-automated) vehicles (SAVs) represent an emerging transportation mode for driverless and on-demand transport. Early actors include Google and Europe’s CityMobil2, who are seeking early pilot deployments in low-speed settings. This work seeks to understand SAVs’ potential for U.S. urban areas via multiple applications across the Austin, Texas, network. This work describes advances to existing agent- and network-based SAV simulations by enabling dynamic ride-sharing (DRS, to pool multiple travelers with similar origins, destinations and departure times in the same vehicle), optimizing fleet sizing, and anticipating profitability for operators in settings with no speed limitations on the vehicles and at adoption levels below 10 percent of all personal trip-making in the region. Results suggest that DRS reduces total service times (wait times plus in-vehicle travel times) and travel costs for SAV users, even after accounting for extra passenger pick-ups, drop-offs and non-direct routings. While the base-case scenario (serving 56,324 person-trips per day, on average) showed that a fleet of SAVs allowing for DRS may result in vehicle-miles traveled that exceed person-trip miles demanded (due to anticipatory relocations of empty vehicles, between trip calls), it is possible to reduce overall VMT as trip-making intensity (SAV membership) rises and/or DRS users become more flexible in their trip timing and routing. Finally, these simulation results suggest that a private fleet operator paying $70,000 per new SAV could earn a 19% annual (long-term) return on investment while offering SAV services at $1.00 per mile of a non-shared trip (which is less than a third of Austin’s average taxi cab fares).",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3014141732",
+   "doi": "https://doi.org/10.1109/mits.2019.2962159",
+   "title": "A Deep Reinforcement Learning Approach to Ride-Sharing Vehicle Dispatching in Autonomous Mobility-on-Demand Systems",
+   "year": 2020,
+   "venue": "IEEE Intelligent Transportation Systems Magazine",
+   "cited_by": 85,
+   "authors": [
+    "Ge Guo",
+    "Yangguang Xu"
+   ],
+   "abstract": "This paper investigates a ride-sharing vehicle dispatching and routing problem in ride-sharing autonomous mobility-on-demand systems. We present a new method that can optimize both operation cost and passenger quality of service in a global and farsighted view by leveraging the historical data. It comprises two parts, one for vehicle routing decision making and the other for request-vehicle assignment. In particular, the vehicle routing decision making procedure is formulated as a Markov decision process considering idle vehicle rebalancing, with properly designed states, actions, and rewards. By sampling the future requests according to the historical probability distribution, the look-ahead decision making is realized via a deep reinforcement learning framework, which is composed of a Convolutional Neural Network and a double deep Q-learning module. Then a request-vehicle assignment scheme is presented based on the learning value attained from vehicle routing. Satisfactory performances (e.g, service rate, average waiting time and travel distance) of the method are demonstrated by experimental results under various fleet sizes and different vehicle capacities.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2894610774",
+   "doi": "https://doi.org/10.1016/j.trpro.2018.12.173",
+   "title": "Exploring the Impact of User Preferences on Shared Autonomous Vehicle Modal Split: A Multi-Agent Simulation Approach",
+   "year": 2019,
+   "venue": "Transportation research procedia",
+   "cited_by": 82,
+   "authors": [
+    "Joseph Kamel",
+    "Reza Vosooghi",
+    "Jakob Puchinger",
+    "Feirouz Ksontini",
+    "Göknur Sirin"
+   ],
+   "abstract": "Shared autonomous vehicles are considered to have a transformative impact on future urban transportation and especially Shared Mobility. In order to assess the transport-related impact of this new mode, various models and simulations are under development. The majority of recently proposed simulations are based on activity-based multi-agent approaches. Thanks to the disaggregated level of data in multi-agent simulation, the traveler decision-making mechanisms might be individualized according the attributes. In this paper, we try to take in advantage of this granularity in order to explore the impact of user preferences on the modal split of shared autonomous vehicles. To illustrate the proposed methodology the transport system of Paris is simulated by using an activity-based multi-agent tool called MATSim. The traveler preferences toward shared autonomous vehicles use are also summarized based on the literature review.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2597851987",
+   "doi": "https://doi.org/10.3141/2653-04",
+   "title": "Taxonomy of Shared Autonomous Vehicle Fleet Management Problems to Inform Future Transportation Mobility",
+   "year": 2017,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 82,
+   "authors": [
+    "Michael F. Hyland",
+    "Hani S. Mahmassani"
+   ],
+   "abstract": "This paper presents a taxonomy for classifying vehicle fleet management problems, across several dimensions, to inform future research on autonomous vehicle (AV) fleets. Modeling the AV fleet management problem will bring about new classes of vehicle routing, scheduling, and fleet management problems; nevertheless, the existing literature related to vehicle routing, scheduling, and fleet management is a valuable foundation for future research on the AV fleet management problem. This paper classifies the broadly defined AV fleet management problem by using existing taxonomic categories in the literature; adds additional, or more nuanced, dimensions to existing taxonomic categories; and presents new taxonomic categories to classify specific AV fleet management problems. The broadly defined AV fleet management problem can be classified as a dynamic multivehicle pickup and delivery problem with explicit or implicit time window constraints. Existing studies that fit into this class of fleet management problems are reviewed. New taxonomy categories presented in this paper include fleet size elasticity, reservation structure, accept–reject decision maker, reservation time frame, ridesharing, vehicle repositioning, underlying network structure, and network congestion. Two goals of the taxonomy presented in this study are to provide researchers with a valuable reference as they begin to model AV fleet management problems and to present novel AV fleet management problems to spur interest from researchers.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2987616316",
+   "doi": "https://doi.org/10.1016/j.trc.2019.10.007",
+   "title": "A linear program for optimal integration of shared autonomous vehicles with public transit",
+   "year": 2019,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 81,
+   "authors": [
+    "Michael W. Levin",
+    "Michael Odell",
+    "Shaluka Samarasena",
+    "Adam Schwartz"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4397022341",
+   "doi": "https://doi.org/10.1186/s12544-024-00644-2",
+   "title": "Shared autonomous vehicles and agent based models: a review of methods and impacts",
+   "year": 2024,
+   "venue": "European Transport Research Review",
+   "cited_by": 49,
+   "authors": [
+    "Christos Karolemeas",
+    "Stefanos Tsigdinos",
+    "Evi Moschou",
+    "Konstantinos L. Kepaptsoglou"
+   ],
+   "abstract": "Shared Autonomous Vehicles (SAVs) are expected to have a transformative role in future transportation systems, by reducing vehicle ownership, helping in alleviating congestion, improving accessibility and traffic safety, and changing travel behavior and urban infrastructure. The potential introduction of SAVs in transportation systems has triggered the need of exploiting suitable tools for designing and planning SAV operations and services and assessing their impacts. An explicit category of such tools are agent-based models (ABMs), whose advantage in efficiently representing transportation systems with a fine level of detail, has allowed them to gain importance in modeling SAVs. This paper systematically reviews and organizes the current state-of-the-art on ABMs dealing with SAVs. The review is two-fold: first, the methodological aspects of exploiting ABMs in the context of SAV services and operations are analyzed and second, ABM-based findings on the anticipated impacts of SAVs to traffic, travel behavior, land uses, the environment and so on, are presented and discussed. The paper concludes with recommendations for future research on SAVs and other, potential ABM applications for that purpose.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4404101118",
+   "doi": "https://doi.org/10.1109/tits.2024.3486152",
+   "title": "Multi-Objective Optimization for Robotaxi Dispatch With Safety-Carpooling Mode in Pandemic Era",
+   "year": 2024,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 43,
+   "authors": [
+    "Liang Qi",
+    "Mengqi Li",
+    "Xiwang Guo",
+    "Wenjing Luan"
+   ],
+   "abstract": "Autonomous driving has been successfully implemented in such particular areas as logistics distribution centers, container terminals, and university campuses. Robotaxi represents one of its important applications. This work studies a robotaxi dispatch problem during the pandemic era. It aims to design a robotaxi dispatch approach according to a defined severity degree of the pandemic, which can decrease a virus infection rate by reducing contact among passengers. It develops a multi-objective optimization model to minimize travel cost of robotaxis, waiting time of both robotaxis and passengers, and contact among passengers. A two-stage nondominated sorting genetic algorithm (NSGA-TS) is proposed to solve the problem. Three operations are designed to generate new solutions, which can ensure its solution diversity and speed up its convergence. Its effectiveness is verified via its comparison with two popular multi-objective optimization algorithms, i.e., multi-objective evolutionary algorithm based on decomposition (MOEA/D) and nondominated sorting genetic algorithm II (NSGA-II). Experimental results show that the proposed model can effectively reduce travel cost and waiting time. Besides, it can reduce the virus infection rate by decreasing contact among passengers at different severity degrees of the pandemic. This work is conducive for our society to building intelligent transportation systems in the post-pandemic era.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4385160910",
+   "doi": "https://doi.org/10.1016/j.tre.2023.103217",
+   "title": "Trip planning for a mobility-as-a-service system: Integrating metros and shared autonomous vehicles",
+   "year": 2023,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 41,
+   "authors": [
+    "Shuang Yang",
+    "Jianjun Wu",
+    "Huijun Sun",
+    "Yunchao Qu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4379106576",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104172",
+   "title": "Fleet sizing and charging infrastructure design for electric autonomous mobility-on-demand systems with endogenous congestion and limited link space",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 41,
+   "authors": [
+    "Jie Yang",
+    "Michael W. Levin",
+    "Lu Hu",
+    "Haobin Li",
+    "Yangsheng Jiang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4376140142",
+   "doi": "https://doi.org/10.1016/j.tra.2023.103699",
+   "title": "Future transport vision propensity segments: A latent class analysis of autonomous taxi market",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 40,
+   "authors": [
+    "Jingchen Dai",
+    "Xiaokun Cara Wang",
+    "Wenxin Ma",
+    "Ruimin Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389916218",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104457",
+   "title": "Charging autonomous electric vehicle fleet for mobility-on-demand services: Plug in or swap out?",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 38,
+   "authors": [
+    "Jing Gao",
+    "Sen Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4380304829",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104196",
+   "title": "Anticipatory rebalancing of RoboTaxi systems",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 37,
+   "authors": [
+    "Shir Tavor",
+    "Tal Raviv"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4411146462",
+   "doi": "https://doi.org/10.1287/ijoc.2024.0637",
+   "title": "Learning-Based Online Optimization for Autonomous Mobility-on-Demand Fleet Control",
+   "year": 2025,
+   "venue": "INFORMS journal on computing",
+   "cited_by": 35,
+   "authors": [
+    "Kai Jungel",
+    "Axel Parmentier",
+    "Maximilian Schiffer",
+    "Thibaut Vidal"
+   ],
+   "abstract": "Autonomous mobility-on-demand systems are a viable alternative to mitigate many transportation-related externalities in cities, such as rising vehicle volumes in urban areas and transportation-related pollution. However, the success of these systems heavily depends on efficient and effective fleet control strategies. In this context, we study online control algorithms for autonomous mobility-on-demand systems and develop a novel hybrid combinatorial optimization-enriched machine learning pipeline which learns online dispatching and rebalancing policies from optimal full-information solutions. We test our hybrid pipeline on large-scale real-world scenarios with different vehicle fleet sizes and various request densities. We show that our pipeline outperforms greedy and model-predictive control approaches with respect to various key performance indicators (KPIs), for example, by up to 17.1% and on average by 6.3% in terms of realized profit, and on average by 4.7% in terms of satisfied customers. History: Accepted by Andrea Lodi, Area Editor for Design & Analysis of Algorithms–Discrete. Funding: This work was supported by Deutsche Forschungsgemeinschaft [Grant 449261765]. Supplemental Material: The software that supports the findings of this study is available within the paper and its Supplemental Information ( https://pubsonline.informs.org/doi/suppl/10.1287/ijoc.2024.0637 ) as well as from the IJOC GitHub software repository ( https://github.com/INFORMSJoC/2024.0637 ). The complete IJOC Software and Data Repository is available at https://informsjoc.github.io/ .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4400645556",
+   "doi": "https://doi.org/10.1016/j.compenvurbsys.2024.102148",
+   "title": "How far are we towards sustainable Carfree cities combining shared autonomous vehicles with park-and-ride: An agent-based simulation assessment for Brussels",
+   "year": 2024,
+   "venue": "Computers Environment and Urban Systems",
+   "cited_by": 27,
+   "authors": [
+    "Jingjun Li",
+    "Evy Rombaut",
+    "Lieselot Vanhaverbeke"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4366254397",
+   "doi": "https://doi.org/10.1016/j.seta.2023.103214",
+   "title": "Integrating shared autonomous vehicles in Last-Mile public transportation",
+   "year": 2023,
+   "venue": "Sustainable Energy Technologies and Assessments",
+   "cited_by": 27,
+   "authors": [
+    "Akif Fidanoglu",
+    "Ilgın Gökaşar",
+    "Muhammet Deveci"
+   ],
+   "abstract": "While public transportation (PT) plays a critical role in urban mobility, the discomfort and the disutility of the last-mile trips make PT unattractive. We study the feasibility of shared autonomous vehicles (AV) as an on-demand alternative to fixed-route buses for last-mile travel. To this end, the bus routes that operate along the edges of the PT network in Bursa, Turkey are selected. The origin and destination (OD) pairs of the trips made on these bus routes are inferred at an individual level. The vehicle routing problem is then formulated by considering the proposed transportation service. Several solution methods are developed for both solution construction and solution improvement phases of the problem. To assess solution methods with real-world data, an agent-based simulation framework is built. It is found that the solution methods successfully solved a dynamic problem. The results show that the integration of PT using AVs is well-suited to improve the service quality and energy efficiency in the last-mile mobility.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4323657152",
+   "doi": "https://doi.org/10.1177/01600176231160498",
+   "title": "Curb Allocation and Pick-Up Drop-Off Aggregation for a Shared Autonomous Vehicle Fleet",
+   "year": 2023,
+   "venue": "International Regional Science Review",
+   "cited_by": 27,
+   "authors": [
+    "Christian B. Hunter",
+    "Kara Maria Kockelman",
+    "Shadi Djavadian"
+   ],
+   "abstract": "Advances in information technologies and vehicle automation have birthed new transportation services, including shared autonomous vehicles (SAVs). Shared autonomous vehicles are on-demand self-driving taxis, with flexible routes and schedules, able to replace personal vehicles for many trips in the near future. The siting and density of pick-up and drop-off (PUDO) points for SAVs, much like bus stops, can be key in planning SAV fleet operations, since PUDOs impact SAV demand, route choices, passenger wait times, and network congestion. Unlike traditional human-driven taxis and ride-hailing vehicles like Lyft and Uber, SAVs are unlikely to engage in quasi-legal procedures, like double parking or fire hydrant pick-ups. In congested settings, like central business districts (CBD) or airport curbs, SAVs and others will not be allowed to pick up and drop off passengers wherever they like. This paper uses an agent-based simulation to model the impact of different PUDO locations and densities in the Austin, Texas CBD, where land values are highest and curb spaces are coveted. In this paper 18 scenarios were tested, varying PUDO density, fleet size and fare price. The results show that for a given fare price and fleet size, PUDO spacing (e.g., one block vs. three blocks) has significant impact on ridership, vehicle-miles travelled, vehicle occupancy, and revenue. A good fleet size to serve the region’s 80 core square miles is 4000 SAVs, charging a $1 fare per mile of travel distance, and with PUDOs spaced three blocks of distance apart from each other in the CBD.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4387717566",
+   "doi": "https://doi.org/10.1109/tsg.2023.3325102",
+   "title": "Stochastic Optimization of Coupled Power Distribution-Urban Transportation Network Operations With Autonomous Mobility on Demand Systems",
+   "year": 2023,
+   "venue": "IEEE Transactions on Smart Grid",
+   "cited_by": 25,
+   "authors": [
+    "Han Wang",
+    "Xiaoyuan Xu",
+    "Yue Chen",
+    "Zheng Yan",
+    "Mohammad Shahidehpour",
+    "Jiaqi Li",
+    "Shaolun Xu"
+   ],
+   "abstract": "Autonomous mobility on demand systems (AMoDS) will significantly affect the operation of coupled power distribution-urban transportation networks (PTNs) by the optimal dispatch of electric vehicles (EVs). This paper proposes an uncertainty method to analyze the operational states of PTNs with AMoDS. First, a PTN operation framework is designed considering the controllable EVs dispatched by AMoDS as well as the uncontrollable driving behaviors of other vehicle users. Then, a bi-level power-traffic flow (PTF) model is proposed to characterize the interaction of power distribution networks (PDNs) and urban transportation networks (UTNs). In the upper level, a social optimum model is established to minimize the operating cost of PDNs and UTNs embedded with controllable EVs. In the lower level, a stochastic user equilibrium (SUE) model is established to minimize the operating cost of uncontrollable EVs and gasoline vehicles (GVs) in UTNs. Finally, a probabilistic PTF analysis method is developed to evaluate PTN operations under environmental and human uncertainties. A regional sensitivity analysis method is proposed to identify the critical uncertainties and quantify the impacts of their distribution ranges on PTN operations. The effectiveness of the proposed method is verified by the PTN consisting of a 21-bus PDN and a 20-node UTN.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4396577129",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103546",
+   "title": "Real-time scheduling and routing of shared autonomous vehicles considering platooning in intermittent segregated lanes and priority at intersections in urban corridors",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 24,
+   "authors": [
+    "Zhimian Wang",
+    "Kun An",
+    "Gonçalo Homem de Almeida Correia",
+    "Wanjing Ma"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7117587559",
+   "doi": "https://doi.org/10.26599/jicv.2025.9210071",
+   "title": "Integrated Operation and Charging Controls for Ride-Sharing Electric Autonomous Mobility-on-Demand Systems",
+   "year": 2025,
+   "venue": "Journal of Intelligent and Connected Vehicles",
+   "cited_by": 23,
+   "authors": [
+    "Wei Zhou",
+    "Haoye Chen",
+    "Pei Yu Huang",
+    "Zhenliang Ma"
+   ],
+   "abstract": "This study proposes an integer linear program model for ride-sharing, electric, autonomous mobility on demand (RE-AMoD) system operations and develops a model predictive control (MPC) algorithm to optimize the decisions of ride matching, vehicle routing, rebalancing, and charging. The system ensures that electric autonomous vehicles provide transportation services for up to two customers to share a ride and that they can be charged automatically during the operating period. The RE-AMoD problem is formulated as a network flow optimization problem considering ride-sharing and charging control. The objective is to minimize the customers' waiting time while minimizing the system's energy consumption. An iterative MPC is developed to compute the optimal control policy for real-time control. The case study uses real-world data from San Francisco to validate the model performance by comparing benchmark models in an RE-AMoD simulation platform and investigating the impact of ride-sharing and smart charging strategies on system performance by comparing models with no ride-sharing and heuristic charging strategies. The results show that the smart charging policy is critical for realizing ride-sharing's full advantages in RE-AMoD systems. Allowing the sharing of trips significantly improves system performance in terms of reducing fleet sizes and energy consumption while improving the customer level of service.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4409069717",
+   "doi": "https://doi.org/10.3390/su17073092",
+   "title": "Sustainable Mobility and Shared Autonomous Vehicles: A Systematic Literature Review of Travel Behavior Impacts",
+   "year": 2025,
+   "venue": "Sustainability",
+   "cited_by": 23,
+   "authors": [
+    "Alessandro La Delfa",
+    "Zheng Han"
+   ],
+   "abstract": "Shared autonomous vehicles (SAVs) are emerging as a potential tool for sustainable transportation, yet their impact on travel behavior and environmental outcomes remains uncertain. This review evaluates the sustainability implications of SAV adoption, including its potential to reduce emissions through optimized fleet operations, enhance social equity by improving mobility access, and increase economic efficiency through resource-sharing models. This systematic literature review examines 107 articles from English and Chinese databases, focusing on SAVs’ effects on total travel demand, mode choice, and in-vehicle time use. Findings indicate that SAVs could increase vehicle miles traveled due to unoccupied relocation and new demand from previously underserved demographics, though advanced booking and dispatch systems may mitigate this increase. The study identifies 59 factors influencing SAV adoption, categorized as user-centric, contextual, and psycho-attitudinal. Analysis of in-vehicle time use shows varied activities, from productivity to leisure, with contradictory findings in the value of travel time (VOT) compared to conventional vehicles: while some studies report up to 34% lower VOT for SAVs due to multitasking opportunities, others find up to 29% higher VOT. Privacy and personal space emerge as important factors, with users showing a high willingness to pay to avoid additional passengers. The review highlights underexplored variables and methodological limitations in current research, including psychological influences and mode substitution dynamics. These insights inform policymakers and urban planners on how to integrate SAVs into sustainable transportation systems by mitigating their environmental impact, promoting equitable access, and ensuring alignment with smart urban planning strategies.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4400975277",
+   "doi": "https://doi.org/10.1109/tits.2024.3428569",
+   "title": "Electric Autonomous Mobility-on-Demand: Jointly Optimal Vehicle Design and Fleet Operation",
+   "year": 2024,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 22,
+   "authors": [
+    "Fabio Paparella",
+    "Théo Hofman",
+    "Mauro Salazar"
+   ],
+   "abstract": "The advent of autonomous driving and electrification is enabling the deployment of Electric Autonomous Mobility-on-Demand (E-AMoD) systems, whereby electric autonomous vehicles provide on-demand mobility. Crucially, the design of the individual vehicles and the fleet, and the operation of the system are strongly coupled. Hence, to maximize the system-level performance, they must be optimized in a joint fashion. To this end, this paper presents a framework to jointly optimize the fleet design in terms of battery capacity and number of vehicles, and the operational strategies of the E-AMoD system, with the aim of maximizing the operator’s total profit. Specifically, we first formulate this joint optimization problem using directed acyclic graphs as a mixed integer linear program, which can be solved using commercial solvers with optimality guarantees. Second, to solve large instances of the problem, we propose a solution algorithm that solves for randomly sampled sub-problems, providing a more conservative solution of the full problem, and devise a heuristic approach to tackle larger individual sub-problem instances. Finally, we showcase our framework on a real-world case study in Manhattan, where we demonstrate the interdependence between the number of vehicles, their battery size, and operational and fixed costs. Our results indicate that to maximize a mobility operator’s profit, a fleet of small and light vehicles with battery capacity of 20kWh only can strike the best trade-off in terms of battery degradation, fixed costs and operational efficiency.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389987707",
+   "doi": "https://doi.org/10.1109/tits.2023.3340253",
+   "title": "Spatiotemporal Pricing and Fleet Management of Autonomous Mobility-on-Demand Networks: A Decomposition and Dynamic Programming Approach With Bounded Optimality Gap",
+   "year": 2023,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 22,
+   "authors": [
+    "Zhijie Lai",
+    "Sen Li"
+   ],
+   "abstract": "This paper studies spatiotemporal pricing and fleet management for autonomous mobility-on-demand (AMoD) systems while taking elastic demand into account. We consider a platform that offers ride-hailing services using a fleet of autonomous vehicles and makes pricing, rebalancing, and fleet sizing decisions in response to demand fluctuations. A network flow model is developed to characterize the evolution of system states over space and time, which captures the vehicle-passenger matching process and demand elasticity with respect to price and waiting time. The platform’s objective of maximizing profit is formulated as a constrained optimal control problem, which is highly nonconvex due to the nonlinear demand model and complex supply-demand interdependence. To address this challenge, an integrated decomposition and dynamic programming approach is proposed, where we first relax the problem through a change of variable, then separate the relaxed problem into a few small-scale subproblems via dual decomposition, and finally solve each subproblem using dynamic programming. Despite the nonconvexity, our approach establishes a theoretical upper bound to evaluate the solution optimality. The proposed model and methodology are validated in numerical studies for Manhattan. We find that compared to the benchmark case, the proposed upper bound is significantly tighter. We also find that compared to pricing alone, joint pricing and fleet rebalancing can only offer a minor profit improvement when demand can be accurately predicted. However, during unanticipated demand surges, joint pricing and rebalancing can lead to substantially improved profits, and the impacts of demand shocks, despite being more widespread, can dissipate faster.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4383893469",
+   "doi": "https://doi.org/10.1016/j.scs.2023.104755",
+   "title": "Emission-concerned coordinated dispatching of electrified autonomous mobility-on-demand system and power system incorporating heterogeneous spatiotemporal scales",
+   "year": 2023,
+   "venue": "Sustainable Cities and Society",
+   "cited_by": 22,
+   "authors": [
+    "Yujie Sheng",
+    "Yanxi Lin",
+    "Hongtai Zeng",
+    "Yu Yang",
+    "Qinglai Guo",
+    "Shiwei Xie"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4402725430",
+   "doi": "https://doi.org/10.1108/srt-02-2024-0002",
+   "title": "Exploring attitudes and perceptions regarding a self-driving demonstration",
+   "year": 2024,
+   "venue": "Smart and Resilient Transport",
+   "cited_by": 21,
+   "authors": [
+    "Ronik Ketankumar Patel",
+    "Roya Etminani-Ghasrodashti",
+    "Apurva Pamidimukkala",
+    "Sharareh Kermanshachi",
+    "Jay Michael Rosenberger",
+    "Ann W. Foss"
+   ],
+   "abstract": "Purpose Public opinion regarding autonomous vehicles (AV) heavily influences how quickly the technology will be implemented and adopted in the future. However, there is a dearth of empirical evaluations in the literature about riders' perceptions toward service characteristics of shared autonomous vehicles (SAVs) and their attitudes toward developing AVs. Therefore, the aim of this study is to identify attitudes, views and concerns regarding a self-driving demonstration called RAPID (Rideshare, Automation and Payment Integration Demonstration) incorporated with an already-existing on-demand ridesharing service in Arlington, Texas. Design/methodology/approach This study developed a ridership survey to collect data from those who had experience using the service at least once during the service deployment. As the RAPID service operations were restricted to the areas near the University of Texas at Arlington (UTA) campus, sample population of this study is highly skewed with all participants being affiliated with UTA. Findings Findings indicated that survey respondents positively perceived the service features, including comfort, boarding the vehicles, ride safety, booking and scheduling, vehicle speed, climate control and service cost. To complement the survey results, the authors conducted interviews and a focus group study and used conventional content analysis to gain more in-depth insights about RAPID service operations from the perspectives of users and non-users in the post-implementation period. The results indicated that geographic accessibility, service availability and trip cost were the primary concerns of the focus group participants. Originality/value This study offers critical insights into individual attitudes and perceptions toward shared AVs (SAVs) that will assist local, state and federal transit authorities and planners in formulating policies and transportation strategies to target SAV ridership when the service is more widespread.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4367595720",
+   "doi": "https://doi.org/10.1080/15472450.2023.2205021",
+   "title": "The demand potential of shared autonomous vehicles: a large-scale simulation using mobility survey data",
+   "year": 2023,
+   "venue": "Journal of Intelligent Transportation Systems",
+   "cited_by": 21,
+   "authors": [
+    "Riccardo Iacobucci",
+    "Jonas Donhauser",
+    "Jan‐Dirk Schmöcker",
+    "Marco Pruckner"
+   ],
+   "abstract": "Shared Autonomous Vehicles (SAV), or robotaxis, are expected to be commercially available within this decade. This new transport mode has the potential to revolutionize travel, offering a level of service comparable to traditional taxis with much lower prices. This may attract travelers currently using other modes, impacting the economic sustainability of public transport as well as car ownership levels. We investigate this potential demand using a scalable SAV simulation framework. We do not establish a future equilibrium considering the interaction between all users on a detailed road network, but establish the potential demand for a large metropolitan area. Travelers can choose between their current mode and the new SAV mode, with fare and waiting times which depend on real-time demand. For our input data we train a statistical model on a large transport survey from Germany for an urban region, allowing us to generate a large number of trips with realistic characteristics. We conduct a sensitivity analysis to study the effect of several key parameters on the modal shift. We find that SAVs can be attractive to many active mode and public transport users unless regulations are put in place. Our results also show that due to SAV fleet constraints, changes in incentives for travelers currently using cars may have significant consequences on the behavior of other travelers. We further calculate key economic indicators for the fleet, which can inform the discussion on the fleet size and fare level that operators are likely to choose when maximizing their own profit.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403289088",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104881",
+   "title": "Multimodal traffic assignment considering heterogeneous demand and modular operation of shared autonomous vehicles",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 20,
+   "authors": [
+    "Ting Wang",
+    "Sisi Jian",
+    "Chengdong Zhou",
+    "Bin Jia",
+    "Jiancheng Long"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4404552665",
+   "doi": "https://doi.org/10.1016/j.conengprac.2024.106169",
+   "title": "Ride-pooling Electric Autonomous Mobility-on-Demand: Joint optimization of operations and fleet and infrastructure design",
+   "year": 2024,
+   "venue": "Control Engineering Practice",
+   "cited_by": 19,
+   "authors": [
+    "Fabio Paparella",
+    "Karni Chauhan",
+    "Luc Koenders",
+    "Théo Hofman",
+    "Mauro Salazar"
+   ],
+   "abstract": "This paper presents a modeling and design optimization framework for an Electric Autonomous Mobility-on-Demand system that allows for ride-pooling, i.e., multiple users can be transported at the same time towards a similar direction to decrease vehicle hours traveled by the fleet at the cost of additional waiting time and delays caused by detours. In particular, we first devise a multi-layer time-invariant network flow model that jointly captures the position and state of charge of the vehicles. Second, we frame the time-optimal operational problem of the fleet, including charging and ride-pooling decisions as a mixed-integer linear program , whereby we jointly optimize the placement of the charging infrastructure. Finally, we perform a case-study using Manhattan taxi-data. Our results indicate that jointly optimizing the charging infrastructure placement allows to decrease overall energy consumption of the fleet and vehicle hours traveled by approximately 1% compared to a heuristic placement. Most significantly, ride-pooling can decrease such costs considerably more, and up to 45%. Finally, we investigate the impact of the vehicle choice on the energy consumption of the fleet, comparing a lightweight two-seater with a heavier four-seater, whereby our results show that the former and latter designs are most convenient for low- and high-demand areas, respectively.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4401330471",
+   "doi": "https://doi.org/10.1016/j.ifacol.2024.07.361",
+   "title": "On Accessibility Fairness in Intermodal Autonomous Mobility-on-Demand Systems",
+   "year": 2024,
+   "venue": "IFAC-PapersOnLine",
+   "cited_by": 19,
+   "authors": [
+    "Mauro Salazar",
+    "Sara Betancur Giraldo",
+    "Fabio Paparella",
+    "Leonardo Pedroso"
+   ],
+   "abstract": "Research on the operation of mobility systems so far has mostly focused on minimizing cost-centered metrics such as average travel time, distance driven, and operational costs. Whilst capturing economic indicators, such metrics do not account for transportation justice aspects. In this paper, we present an optimization model to plan the operation of Intermodal Autonomous Mobility-on-Demand (I-AMoD) systems, where self-driving vehicles provide on-demand mobility jointly with public transit and active modes, with the goal to minimize the accessibility unfairness experienced by the population. Specifically, we first leverage a previously developed network flow model to compute the I-AMoD system operation in a minimum-time manner. Second, we formally define accessibility unfairness, and use it to frame the minimum-accessibility-unfairness problem and cast it as a linear program. We showcase our framework for a real-world case-study in the city of Eindhoven, NL. Our results show that it is possible to reach an operation that is on average fully fair at the cost of a slight travel time increase compared to a minimum-travel-time solution. Thereby we observe that the accessibility fairness of individual paths is, on average, worse than the average values obtained from flows, setting the stage for a discussion on the definition of accessibility fairness itself.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4413168523",
+   "doi": "https://doi.org/10.1007/s13177-025-00536-2",
+   "title": "Optimization-based Approaches for Traffic and Fleet Management of Connected and Autonomous Vehicles: A Systematic Literature Review",
+   "year": 2025,
+   "venue": "International Journal of Intelligent Transportation Systems Research",
+   "cited_by": 18,
+   "authors": [
+    "Emmanouil Nisyrios",
+    "Konstantinos Gkiotsalitis"
+   ],
+   "abstract": "The rapid advancement of Connected and Autonomous Vehicle (CAV) technology has driven research into innovative optimization strategies for enhancing the efficiency and safety of CAVs. This paper systematically reviews the current state of optimization approaches for managing CAVs in mixed-traffic environments and classifies them based on the investigated problem. It begins with an examination of CAV management at unsignalized intersections, focusing on trajectory planning, conflict resolution, and energy efficiency. While significant progress has been made, extending these methods to multiple multi-lane intersections, considering lane changes, market penetration, and communication quality remains a critical research need. The paper also explores platooning optimization on highways and near intersections, emphasizing the role of lane-changing models in maximizing capacity in mixed traffic. Additionally, real-time data integration and calibration in mixed-traffic connected environments are identified as crucial for future advancements. The study examines various optimization-based strategies, such as autonomous mobility on-demand services and dynamic lane reversal, and their implications for traffic flow and capacity. Finally, it highlights the transformative potential of artificial intelligence, including reinforcement learning and deep learning techniques, in optimizing CAV fleet and traffic management strategies. Overall, this study provides a comprehensive overview of current research and outlines critical directions for future advancements in CAV traffic and fleet management.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392672600",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104551",
+   "title": "A filtering system to solve the large-scale shared autonomous vehicles Dial-a-Ride Problem",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 18,
+   "authors": [
+    "Chijia Liu",
+    "Alain Quilliot",
+    "Hélène Toussaint",
+    "Dominique Feillet"
+   ],
+   "abstract": "Shared autonomous vehicles are rapidly becoming one of the most popular topics in the fields of transportation and operations research. This paper studies a prospective transportation system in which shared autonomous vehicles (SAVs) providing Dial-a-Ride services in urban and rural areas must meet a large number of passenger requests (at least 105 per day). We consider those SAVs likely to replace, in the future, most of the individual vehicles inside urban areas. We address this very large-scale problem with a greedy insertion heuristic that involves a specific filtering system design in order to speed up the decision process and relies on an original network-driven encoding of the routes. Experimental results show that en-route vehicles can be drastically reduced by such systems using a fleet of SAVs of capacity 10, decreasing the vehicle number by more than 98%, compared to a situation where all travel demands would rely on personal vehicles. In addition, thanks to the filtering system, the total execution time can be reduced by almost 97% compared to the classic best-fit insertion heuristic, while maintaining the quality of the solution. This opens the way to the adaptation of our algorithms to a dynamic real-time context.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391384072",
+   "doi": "https://doi.org/10.1061/jtepbs.teeng-7955",
+   "title": "Parking Strategies and Outcomes for Shared Autonomous Vehicle Fleet Operations",
+   "year": 2024,
+   "venue": "Journal of Transportation Engineering Part A Systems",
+   "cited_by": 18,
+   "authors": [
+    "Fatemeh Fakhrmoosavi",
+    "Krishna Murthy Gurumurthy",
+    "Kara Maria Kockelman",
+    "Christian B. Hunter",
+    "Matthew D. Dean"
+   ],
+   "abstract": "Parking spots are a premium commodity, especially in dense downtown settings, so this study examines the service impacts of shared autonomous vehicles (SAVs) parking in legal on- or off-street locations when idle across Travis County in Austin, Texas. Using an agent-based activity-based travel demand model with dynamic traffic simulation, two restricted-parking strategies for SAVs were simulated. SAVs either found the nearest available parking spot or the lowest-cost spot (via a tradeoff of parking fees and distance-based costs). Two comparisons were conducted to analyze the impacts of these strategies. First, two restricted parking strategies were compared, where SAVs park without competition with private human-driven vehicles (HVs) for parking locations. Second, a more realistic analysis compared two SAV parking strategies with a scenario where SAVs remain idle in place. Private HVs in all scenarios and strategies of this comparison park at the closest designated location unless they opt for private parking. Using a supply of 8,400 aggregated parking locations in Austin, this study simulated fleet performance under different trip demands, with SAV fares of $0.62 per kilometer ($1 per mile) plus a $1 fixed pickup fee with dynamic ridesharing permitted. Parking costs were negligible in both SAV parking search strategies applied to the Austin network because of the region’s provision of mostly free parking. Requiring SAVs to park on designated on- and off-street parking locations and parking lots (restricted parking) also increased parking costs for HV drivers by up to 22% since SAVs occupied some free parking spaces, especially in the least-cost parking search strategy.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4383163092",
+   "doi": "https://doi.org/10.1016/j.tre.2023.103213",
+   "title": "Optimal planning of parking infrastructure and fleet size for Shared Autonomous Vehicles",
+   "year": 2023,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 18,
+   "authors": [
+    "Seongjin Choi",
+    "Jinwoo Lee"
+   ],
+   "abstract": "Parking is a crucial element of the driving experience in urban transportation systems. Especially in the coming era of Shared Autonomous Vehicles (SAVs), parking operations in urban transportation networks may inevitably change. Parking stations are likely to serve as storage places for unused vehicles and depots that control the level-of-service of SAVs. This study presents an Analytical Parking Planning Model (APPM) for the SAV environment to provide broader insights into parking planning decisions. Two specific planning scenarios are considered for the APPM: (i) Single-zone APPM (S-APPM), which considers the target area as a single homogeneous zone, and (ii) Two-zone APPM (T-APPM), which considers the target area as two different zones, such as city center and suburban area. S-APPM offers a closed-form solution to find the optimal density of parking stations and parking spaces and the optimal number of SAV fleets, which is beneficial for understanding the explicit relationship between planning decisions and the given environments, including demand density and cost factors. In addition, to incorporate different macroscopic characteristics across two zones, T-APPM accounts for inter- and intra-zonal passenger trips and the relocation of vehicles. We conduct a case study to demonstrate the proposed method with the actual data collected in Seoul Metropolitan Area, South Korea. We find that the optimal densities of parking stations and spaces in the target area are much lower than the current situation. Sensitivity analyses with respect to cost factors are performed to provide decision-makers with further insights.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392939528",
+   "doi": "https://doi.org/10.1109/tcst.2024.3375765",
+   "title": "A Coverage Control-Based Idle Vehicle Rebalancing Approach for Autonomous Mobility-on-Demand Systems",
+   "year": 2024,
+   "venue": "IEEE Transactions on Control Systems Technology",
+   "cited_by": 17,
+   "authors": [
+    "Pengbo Zhu",
+    "Işık İlber Sırmatel",
+    "Giancarlo Ferrari-Trecate",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "As an emerging mode of urban transportation, autonomous mobility-on-demand (AMoD) systems show the potential in improving mobility in cities through timely and door-to-door services. However, the spatiotemporal imbalances between mobility demand and supply may lead to inefficiencies and a low quality of service. Vehicle rebalancing (i.e., dispatching idle vehicles to high-demand areas) is a potential solution for efficient AMoD fleet management. In this article, we formulate the vehicle rebalancing problem as a coverage control problem for the deployment of a fleet of mobile agents for AMoD operation in urban areas. Performance is demonstrated via microscopic simulations representing a large urban road network in Shenzhen, China. The results reveal the potential of the proposed method in improving service rates and decreasing passenger waiting times.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392359326",
+   "doi": "https://doi.org/10.1080/15568318.2024.2311125",
+   "title": "Optimal planning of urban air mobility systems accounting for ground access trips",
+   "year": 2024,
+   "venue": "International Journal of Sustainable Transportation",
+   "cited_by": 17,
+   "authors": [
+    "Heeseung Shon",
+    "Sanggyu Kim",
+    "Jinwoo Lee"
+   ],
+   "abstract": "The concept of Urban Air Mobility (UAM), an on-demand aviation service using air vehicles for urban short-distance trips, such as electric vertical takeoff and landing aircraft (eVTOL), has recently drawn public attention as one of possible solutions to traffic congestion in metropolitan areas. We present an optimal planning framework for fleet size and vertiport numbers using generalized cost models of UAM trip chains with two different ground access modes for first and last mile trips, including taxis and robotaxis (i.e. autonomous taxis or shared autonomous vehicles). As it is a relatively new and untested mode of transportation, our research aims to provide a decision-making tool for initial UAM system planning and analysis of its economic feasibility, appropriately considering its unique characteristics, such as high free-flow speed, low circuity, needs for ground access, and specific cost factors, such as vertiport and electric vertical takeoff and landing aircraft costs. Through a parametric study, we quantitatively examine the necessary conditions for UAM, with or without ridesharing, to become more economically viable than other ground-only modes. The study confirms that UAM can have potential economic benefits especially in large cities with longer average trip lengths and severe traffic congestion, where the average ground vehicle speed is low.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4317677575",
+   "doi": "https://doi.org/10.1016/j.cie.2023.109025",
+   "title": "Addressing the urban-scale vehicle assignment and rebalancing problems in shared autonomous vehicle system while simultaneously considering immediate, reservation, shareable, and unshareable requests",
+   "year": 2023,
+   "venue": "Computers & Industrial Engineering",
+   "cited_by": 17,
+   "authors": [
+    "Leyi Duan",
+    "Yuguang Wei",
+    "Jinchuan Zhang",
+    "Yang Xia"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4404515009",
+   "doi": "https://doi.org/10.1016/j.apergo.2024.104408",
+   "title": "Understanding older adults’ needs for and perceptions of shared autonomous vehicle interior features: A focus group and user enactment study",
+   "year": 2024,
+   "venue": "Applied Ergonomics",
+   "cited_by": 16,
+   "authors": [
+    "Nade Liang",
+    "Ashima Krishna",
+    "Brandon J. Pitts",
+    "Stacey L. Connaughton",
+    "Ksenia K. Kozak",
+    "Konstantina Gkritza"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4399532630",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104697",
+   "title": "Competitive pricing for ride-sourcing platforms with MARL",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 16,
+   "authors": [
+    "Chuqiao Chen",
+    "Haonan Yang",
+    "Chunjie Zhai",
+    "Xiqun Michael Chen",
+    "Dong Mo"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4416418722",
+   "doi": "https://doi.org/10.1016/j.trc.2025.105415",
+   "title": "An integrated framework of routing and rebalancing for RoboTaxi systems",
+   "year": 2025,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 15,
+   "authors": [
+    "Aoyong Li",
+    "Yaotian Tan",
+    "Wei Zhang",
+    "Kai Wang",
+    "Xiaobo Qu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4398249568",
+   "doi": "https://doi.org/10.1109/tits.2024.3398562",
+   "title": "Modeling, Analysis, and Control of Autonomous Mobility-on-Demand Systems: A Discrete-Time Linear Dynamical System and a Model Predictive Control Approach",
+   "year": 2024,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 15,
+   "authors": [
+    "Ali Aalipour",
+    "Alireza Khani"
+   ],
+   "abstract": "Autonomous vehicles are rapidly evolving and will soon enable large-scale mobility-on-demand (MoD) systems applications. Managing the fleets of available vehicles, commonly known as “rebalancing”, is crucial to ensure that vehicles are distributed properly to meet customer demands. This paper presents an optimal control approach to optimize vehicle scheduling and rebalancing in an autonomous mobility-on-demand (AMoD) system. We use graph theory to model a city partitioned into virtual zones. Zones represent small areas of the city where vehicles can stop and pick up/drop off customers, whereas links denote corridors of the city along which autonomous vehicles can move. They are considered vertices and edges in the graph. Vehicles employed in the AMoD scheme are autonomous, and rebalancing can be executed by dispatching available empty vehicles to areas undersupplied. Rebalancing is performed on the graph’s vertices, i.e., between city areas. We propose a linear, discrete-time model of an AMoD system using a transformed network. After acquiring the model, the desired number of rebalancing vehicles for the AMoD model is derived through an optimization problem. Moreover, the well-posedness of the model is illustrated. To leverage the proposed model, we implemented the model predictive control (MPC) framework to find the optimal rebalancing and scheduling policy. We show the MPC’s effectiveness and how the MPC framework can be implemented in real-time for a real-world case study. The numerical results show that the MPC with a linear cost function and linear reference, which it tracks, is effective, outperforming other MPC-based and state-of-the-art algorithms across all evaluation criteria.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4410191410",
+   "doi": "https://doi.org/10.1080/15472450.2025.2497503",
+   "title": "Robotaxis in China: Firsthand perspectives of traffic law enforcement officers from Chinese cities with operational fleets",
+   "year": 2025,
+   "venue": "Journal of Intelligent Transportation Systems",
+   "cited_by": 14,
+   "authors": [
+    "Dan Zhao",
+    "Ningzhe Xu",
+    "Jun Liu"
+   ],
+   "abstract": "The rapid deployment of autonomous vehicle technologies, particularly robotaxis, offers numerous benefits such as improved mobility and traffic efficiency. However, these innovations also present unique challenges for traffic management and law enforcement. This study conducted an online survey specifically targeting traffic law enforcement officers in Chinese cities with operational robotaxi fleets, such as Luobo Kuaipao, which provide on-demand ride-hailing services across more than 10 major cities, including Beijing, Shanghai, Wuhan, Guangzhou, Shenzhen, and Chongqing. The survey received over 4,000 responses from officers in these cities, gathering essential data on their perceptions of robotaxi deployment, attitudes toward its integration, and concerns related to safety, compliance, and day-to-day operations. Results show that surveyed officers generally held favorable views toward robotaxis, with many believing that robotaxis improve safety compared to traditional taxis and enhance traffic efficiency. However, significant concerns remain regarding safety, rule compliance, and cybersecurity vulnerabilities. Fisher’s exact tests and statistical models were employed to examine the relationships between these perceptions and various factors, identifying key influences such as officers’ familiarity with automation technology, prior experience with robotaxis, and perceptions of robotaxi driving behavior. Officers who were more familiar with automation technology, had prior experience with robotaxis, and rated robotaxi driving behavior positively were more likely to support their operations. The findings provide valuable insights into the perspectives of those on the frontline of traffic management and offer recommendations for policymakers to better support the integration of self-driving vehicles into urban transportation systems.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4402300378",
+   "doi": "https://doi.org/10.1109/tcst.2024.3448300",
+   "title": "Hierarchical Control for Vehicle Repositioning in Autonomous Mobility-on-Demand Systems",
+   "year": 2024,
+   "venue": "IEEE Transactions on Control Systems Technology",
+   "cited_by": 14,
+   "authors": [
+    "Pengbo Zhu",
+    "Giancarlo Ferrari-Trecate",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "Balancing passenger demand and vehicle availability is crucial for ensuring the sustainability and effectiveness of urban transportation systems. To address this challenge, we propose a novel hierarchical strategy for the efficient distribution of empty vehicles in urban areas. The proposed approach employs a data-enabled predictive control (DeePC) algorithm to develop a high-level controller, which guides the inter-regional allocation of idle vehicles. This algorithm utilizes historical data on passenger demand and vehicle supply in each region to construct a nonparametric representation of the system, enabling it to determine the optimal number of vehicles to be repositioned or retained in their current regions without modeling the system. At the low level, a coverage control-based controller is designed to provide inter-regional position guidance, determining the desired road intersection each vehicle should target. With the objective of optimizing area coverage, it aligns the vehicle distribution with the demand across different districts within a single region. The effectiveness of the proposed method is validated through simulation experiments on the real road network of Shenzhen, China. The integration of the two layers provides better performance compared to applying either layer in isolation, demonstrating its potential to reduce passenger waiting time and answer more requests, thus promoting the development of more efficient and sustainable transportation systems.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391401723",
+   "doi": "https://doi.org/10.1177/03611981231223752",
+   "title": "Estimation of Environmental Rebound Effect Induced by Shared Automated Passenger Transport Service in a Mid-Size European City via Microsimulation",
+   "year": 2024,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 14,
+   "authors": [
+    "Ada Garus",
+    "Borja Alonso",
+    "María Alonso Raposo",
+    "Andromachi Mourtzouchou",
+    "Rubén Cordera",
+    "Carlos Lima Azevedo",
+    "Luigi dell’Olio",
+    "Ravi Seshadri"
+   ],
+   "abstract": "The introduction of autonomous vehicles will revolutionize transport in urban and rural areas. Nevertheless, before we allow autonomous vehicles to roam our streets, we should strive to predict the impact that they could have and prevent as many negative externalities as possible. Moreover, it is expected that the ability to let go of the wheel and multitask could substantially decrease the in-vehicle value of time, triggering travel behavioral changes, which could in turn have a negative impact on the environmental sustainability of the transport system. Thus, we tried to estimate the environmental rebound effect linked to behavioral changes caused by shared autonomous vehicle deployment. This study presents results of a simulation of the transport system of Santander (Spain), performed by linking the activity-based demand estimation developed in SimMobility to microsimulation in Aimsun and its battery consumption and pollutant emissions models. The results yielded by the study present the magnitude to which identified travel behavioral changes could affect the environmental performance of the transport system, as well as the overall outcome of all identified behavioral changes. The outcomes show that the rebound effect could increase the CO 2 emissions by almost 40% compared with a scenario with no behavioral changes. We believe this topic to be particularly interesting for policy makers, urban planners and regional authorities.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4381546480",
+   "doi": "https://doi.org/10.1016/j.tbs.2023.100619",
+   "title": "Understanding individuals’ choice-making mechanism in trip chains of shared autonomous vehicles",
+   "year": 2023,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 14,
+   "authors": [
+    "Chengdong Zhou",
+    "Xiaomei Zhao",
+    "Dongfan Xie",
+    "Jun Bi"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4377985901",
+   "doi": "https://doi.org/10.1080/23249935.2023.2214968",
+   "title": "FMS-dispatch: a fast maximum stability dispatch policy for shared autonomous vehicles including exiting passengers under stochastic travel demand",
+   "year": 2023,
+   "venue": "Transportmetrica A Transport Science",
+   "cited_by": 14,
+   "authors": [
+    "Te Xu",
+    "Maria Cieniawski",
+    "Michael W. Levin"
+   ],
+   "abstract": "Shared autonomous vehicles (SAVs) are a fleet of autonomous taxis that provide point-to-point transportation services for travellers, and have the potential to reshape the nature of the transportation market in terms of operational costs, environmental outcomes, increased tolling efficiency, etc. However, the number of waiting passengers could become arbitrarily large when the fleet size is too small for travel demand, which could cause an unstable network. An unstable network will make passengers impatient and some people will choose some other alternative travel modes, such as metro or bus. To achieve stable and reliable SAV services, this study designs a dynamic queueing model for waiting passengers and provides a fast maximum stability dispatch policy for SAVs when the average number of waiting for passengers is bounded in expectation, which is analytically proven by the Lyapunov drift techniques. After that, we expand the stability proof to a more realistic scenario accounting for the existence of exiting passengers. Unlike previous work, this study considers exiting passengers in stability analyses for the first time. Moreover, the maximum stability of the network doesn't require a planning horizon based on the proposed dispatch policy. The simulation results show that the proposed dispatch policy can ensure the waiting queues and the number of exiting passengers remain bound in several experimental settings.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4367146873",
+   "doi": "https://doi.org/10.1109/tits.2023.3268158",
+   "title": "Maximum Throughput Dispatch for Shared Autonomous Vehicles Including Vehicle Rebalancing",
+   "year": 2023,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 14,
+   "authors": [
+    "Jake Robbennolt",
+    "Michael W. Levin"
+   ],
+   "abstract": "Shared autonomous vehicles (SAVs) provide on demand point-to-point transportation for passengers. This service has been extensively studied using dispatch heuristics and agent based simulations of large urban areas. However, these approaches make no mathematical guarantees of the passenger throughput for the SAV network. This study builds on the dynamic queuing model design of Kang and Levin which provides a maximum stability dispatch policy for SAVs. This model is extended to include rebalancing of empty vehicles to regions of high demand. The modified dispatch policy is proven to maximize throughput. Simulation results show that this dispatch policy reduces waiting times (between vehicle dispatch and passenger pickup) compared to the original formulation. However, vehicle time traveling empty increases in some scenarios. Simulation results also show that rebalancing often reduces passenger waiting times, but not when too many vehicles rebalance at once and are not available for dispatch.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4417241830",
+   "doi": "https://doi.org/10.1109/tcns.2026.3691597",
+   "title": "Robo-Taxi Fleet Coordination at Scale via Reinforcement Learning",
+   "year": 2026,
+   "venue": "IEEE Transactions on Control of Network Systems",
+   "cited_by": 13,
+   "authors": [
+    "Luigi Tresca",
+    "Carolin Schmidt",
+    "James Harrison",
+    "Filipe Rodrigues",
+    "Gioele Zardini",
+    "Daniele Gammelli",
+    "Marco Pavone"
+   ],
+   "abstract": "Fleets of robo-taxis offering on-demand transportation services, commonly known as Autonomous Mobility-on-Demand (AMoD) systems, hold significant promise for societal benefits, such as reducing pollution, energy consumption, and urban congestion. However, orchestrating these systems at scale remains a critical challenge, with existing coordination algorithms often failing to exploit the systems' full potential. This work introduces a novel decision-making framework that unites mathematical modeling with data-driven techniques. In particular, we present the AMoD coordination problem through the lens of reinforcement learning and propose a graph network-based framework that exploits the main strengths of graph representation learning, reinforcement learning, and classical operations research tools. Extensive evaluations across diverse simulation fidelities and scenarios demonstrate the flexibility of our approach, achieving superior system performance, computational efficiency, and generalizability compared to prior methods. Finally, motivated by the need to democratize research efforts in this area, we release publicly available benchmarks, datasets, and simulators for network-level coordination alongside an open-source codebase designed to provide accessible simulation platforms and establish a standardized validation process for comparing methodologies.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4413485925",
+   "doi": "https://doi.org/10.3390/wevj16090482",
+   "title": "Autonomous Public Transport: Evolution, Benefits, and Challenges in the Future of Urban Mobility",
+   "year": 2025,
+   "venue": "World Electric Vehicle Journal",
+   "cited_by": 13,
+   "authors": [
+    "Dalia Hafiz",
+    "Mariam AlKhafagy",
+    "Ismail Zohdy"
+   ],
+   "abstract": "Autonomous public transport (APT) is revolutionizing urban mobility by integrating advanced technologies, including electric autonomous buses and shared autonomous vehicles (SAVs). This paper examines the historical evolution of APT, from early automation efforts in the 1920s to the deployment of autonomous shuttles in contemporary cities. It highlights technological milestones, legislative developments, and shifts in public perception that have influenced the adoption of APT. The research identifies key benefits of APT, including enhanced road safety, reduced greenhouse gas emissions, and improved cost-efficiency in public transport operations. Additionally, the environmental potential of SAVs to reduce traffic congestion and emissions is explored, particularly when integrated with renewable energy sources and sustainable urban planning. However, the study also addresses significant challenges, such as handling emergencies without human intervention, rising cybersecurity threats, and employment displacement in the transportation sector. Social equity concerns are also discussed, especially regarding access and the risk of increasing urban inequality. This paper contributes to the broader discourse on sustainable mobility, transportation innovation, and the future of smart cities by providing a comprehensive analysis of both opportunities and obstacles. Effective policy frameworks and inclusive planning are essential for the successful implementation of APT systems worldwide.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4404576376",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103871",
+   "title": "Fleet sizing and pricing for hybrid ownership of shared autonomous vehicles in a multimodal transportation system",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 13,
+   "authors": [
+    "Qing Li",
+    "Feixiong Liao",
+    "Wei Xu",
+    "Hai Huang"
+   ],
+   "abstract": "Shared privately-owned autonomous vehicles (SPAVs) are expected to be a primary alternative to existing car-sharing and on-demand mobility services when fully automated vehicles are soon to be privatized. In this paradigm, PAV owners make decisions on whether/when/where/for how long to share their PAVs, which would make a dynamic fleet of SPAVs. To improve the effectiveness of such a mobility system, a certain fleet of shared business-owned autonomous vehicles (SBAVs) may also be required. This study proposes a bi-level programming model considering the hybrid ownership of shared autonomous vehicles (SAVs). The upper level optimizes the fleet size of SBAVs and rental price of SAVs involving an endogenous fleet of SPAVs, and the lower level involves an SAV self-relocation strategy and attends to travelers’ daily activity-travel scheduling behaviors. A memetic algorithm involving iterative adjustments of the supply and demand sides is developed for the bi-level model. Results from numerical examples indicate that SBAVs provided by the operator complement SPAVs to serve the mobility demand to improve system performance, while PAVs owners adapt sharing behaviors and daily schedules to reduce activity-travel disutilities.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4399882581",
+   "doi": "https://doi.org/10.1109/mrl.2024.3412874",
+   "title": "Lessons From the Cruise Robotaxi Pedestrian Dragging Mishap",
+   "year": 2024,
+   "venue": "IEEE reliability magazine ",
+   "cited_by": 13,
+   "authors": [
+    "Philip John Koopman"
+   ],
+   "abstract": "A Robotaxi Dragged a pedestrian 20 feet down a San Francisco street on the evening of 2 October 2023, coming to rest with its rear wheel on that woman’s legs. The mishap was complex, involving a first impact by a different, human-driven vehicle. The following weeks saw Cruise stand down its road operations amid allegations of withholding crucial mishap information from regulators. The pedestrian has survived her severe injuries, but the robotaxi industry is still wrestling with the aftermath.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4399329011",
+   "doi": "https://doi.org/10.1080/03081060.2024.2360678",
+   "title": "Leveraging shared autonomous vehicles for vulnerable populations during pre-disaster evacuation",
+   "year": 2024,
+   "venue": "Transportation Planning and Technology",
+   "cited_by": 13,
+   "authors": [
+    "Jooyong Lee",
+    "Kara Maria Kockelman"
+   ],
+   "abstract": "More and more severe weather events necessitate better evacuation strategies, particularly for vulnerable populations without access to private vehicles. This study investigates opportunities for shared autonomous vehicles (SAVs) in faster evacuation of the Houston, Texas coastline, with a focus on the crucial first-mile connection to bus stations. Microsimulations of various scenarios reveal performance of SAV systems with different seating capacities, fleet sizes, shared-ride acceptance levels, and coordination with bus departures to shelters. The Houston evacuations appear most effective with smaller, 5-seater SAVs, operated at a ratio of 1 SAV per 14 evacuees. The results underscore the importance of SAV-to-bus coordination, demonstrating that strategic ride-sharing and scheduling can significantly reduce evacuee wait times and fleet operating costs while maintaining timely arrivals at distant shelters. This work illuminates the practical implications of integrating SAV technology with existing transit systems to improve emergency management for carless populations.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390022434",
+   "doi": "https://doi.org/10.1016/j.retrec.2023.101387",
+   "title": "How does autonomous vehicles affect taxi industry? A two-stage Van Damme based tripartite evolutionary game perspective",
+   "year": 2023,
+   "venue": "Research in Transportation Economics",
+   "cited_by": 13,
+   "authors": [
+    "Lipo Mo",
+    "Zhaoyu Cui",
+    "Rongwen Tina Jia",
+    "Kangyin Y. Dong",
+    "Chuan Zhao"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389232323",
+   "doi": "https://doi.org/10.1016/j.tbs.2023.100709",
+   "title": "Designing railway transit network with first-mile access via ride-sharing autonomous vehicle service",
+   "year": 2023,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 13,
+   "authors": [
+    "Ali Shan",
+    "Kun An",
+    "Nam Hong Hoang",
+    "Hai L. Vu"
+   ],
+   "abstract": "The rail transit system is an essential component of a sustainable transport system, but its accessibility remains a barrier owing to inadequate transit network coverage. Ride-sharing autonomous vehicle (RAV) service is anticipated to be a potentially viable option to improve the economics of rail-based transportation systems (RTS) by substantially lowering the upfront and ongoing costs. In this study, we model and evaluate the impact of RAVs on integrated RTS + first-mile autonomous vehicle design where the commuters' waiting time at railway stations is capped to ensure the level of quality service for rail. The proposed framework optimizes the RAV fleet size while allowing their relocations to tackle the vehicle imbalance problem in the network to assist operators in optimally and effectively running their services. To this end, this study intends to help the relevant Government agency in their planning, where the RTS extension design and RAV operations are planned concurrently to maximize the coverage area with improved accessibility. The modeling framework is solved using mixed-integer linear programming. We applied our proposed framework to the Doncaster railway extension in Melbourne, Australia, to demonstrate the applicability of our modeling framework. Our findings show that increasing ride-share capacity enhanced the operational performance of the integrated services, increased the percentage of AVs performing ride-sharing, and resulted in a shorter RTS alignment and that the RAV-only service is always a costlier option. Finally, the RTS alignment is found to be robust against the variations in capped commuters’ waiting time, the disutility of commuter delays by the RAV service, and changes in headway between train trips.",
+   "pull": "recent"
+  }
+ ]
+}

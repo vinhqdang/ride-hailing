@@ -1,0 +1,1318 @@
+{
+ "theme": "market_equilibrium_economics",
+ "query": "(\"ride-hailing\" OR \"ride-sourcing\" OR \"on-demand ride\") AND (equilibrium OR \"two-sided\" OR \"wild goose chase\" OR \"matching function\" OR welfare)",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W2987370842",
+   "doi": "https://doi.org/10.1007/s11116-019-10070-2",
+   "title": "Ride-hailing, travel behaviour and sustainable mobility: an international review",
+   "year": 2019,
+   "venue": "Transportation",
+   "cited_by": 600,
+   "authors": [
+    "Alejandro Tirachini"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2909452395",
+   "doi": "https://doi.org/10.1002/nav.21872",
+   "title": "Dynamic pricing and matching in ride‐hailing platforms",
+   "year": 2019,
+   "venue": "Naval Research Logistics (NRL)",
+   "cited_by": 400,
+   "authors": [
+    "Chiwei Yan",
+    "Helin Zhu",
+    "Nikita Korolko",
+    "Dawn B. Woodard"
+   ],
+   "abstract": "Ride‐hailing platforms such as Uber, Lyft, and DiDi have achieved explosive growth and reshaped urban transportation. The theory and technologies behind these platforms have become one of the most active research topics in the fields of economics, operations research, computer science, and transportation engineering. In particular, advanced matching and dynamic pricing (DP) algorithms—the two key levers in ride‐hailing—have received tremendous attention from the research community and are continuously being designed and implemented at industrial scales by ride‐hailing platforms. We provide a review of matching and DP techniques in ride‐hailing, and show that they are critical for providing an experience with low waiting time for both riders and drivers. Then we link the two levers together by studying a pool‐matching mechanism called dynamic waiting (DW) that varies rider waiting and walking before dispatch, which is inspired by a recent carpooling product Express Pool from Uber. We show using data from Uber that by jointly optimizing DP and DW, price variability can be mitigated, while increasing capacity utilization, trip throughput, and welfare. We also highlight several key practical challenges and directions of future research from a practitioner's perspective.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2509860226",
+   "doi": "https://doi.org/10.1016/j.trc.2016.07.010",
+   "title": "Economic analysis of ride-sourcing markets",
+   "year": 2016,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 387,
+   "authors": [
+    "Liteng Zha",
+    "Yafeng Yin",
+    "Hai Yang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2951336360",
+   "doi": "https://doi.org/10.1016/j.trb.2020.07.001",
+   "title": "Pricing and equilibrium in on-demand ride-pooling markets",
+   "year": 2020,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 267,
+   "authors": [
+    "Jintao Ke",
+    "Hai Yang",
+    "Xinwei Li",
+    "Hai Wang",
+    "Jieping Ye"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2982164246",
+   "doi": "https://doi.org/10.1287/mnsc.2019.3351",
+   "title": "A Balancing Act of Regulating On-Demand Ride Services",
+   "year": 2019,
+   "venue": "Management Science",
+   "cited_by": 239,
+   "authors": [
+    "Jiayi Joey Yu",
+    "Christopher S. Tang",
+    "Zuo‐Jun Max Shen",
+    "Xiqun Michael Chen"
+   ],
+   "abstract": "Regulating on-demand ride-hailing services (e.g., Uber and DiDi) requires a balance of multiple competing objectives: encouraging innovative business models (e.g., DiDi), sustaining traditional industries (e.g., taxi), creating new jobs, and reducing traffic congestion. This study is motivated by a regulatory policy implemented by the Chinese government in 2017 and a similar policy approved by the New York City Council in 2018 that regulate the “maximum” number of registered Uber/DiDi drivers. We examine the impact of these policies on the welfare of different stakeholders (i.e., consumers, taxi drivers, on-demand ride service company, and independent drivers). By analyzing a two-period dynamic game that involves these stakeholders, we find that, without government intervention, the on-demand ride service platform can drive the traditional taxi industry out of the market under certain conditions. Relative to no regulations and a complete ban policy, a carefully designed regulatory policy can strike a better balance of multiple competing objectives. Finally, if a government can reform the taxi industry by adjusting the taxi fare, then lowering the taxi fare instead of imposing a strict policy toward on-demand ride services can improve the total social welfare. This paper was accepted by Serguei Netessine, operations management.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3125064629",
+   "doi": "https://doi.org/10.1016/j.trc.2018.04.015",
+   "title": "Geometric Matching and Spatial Pricing in Ride-Sourcing Markets",
+   "year": 2017,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 232,
+   "authors": [
+    "Liteng Zha",
+    "Yafeng Yin",
+    "Zhengtian Xu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3123031201",
+   "doi": "https://doi.org/10.1287/mnsc.2020.3622",
+   "title": "Surge Pricing and Its Spatial Supply Response",
+   "year": 2020,
+   "venue": "Management Science",
+   "cited_by": 212,
+   "authors": [
+    "Omar Besbes",
+    "Francisco Castro",
+    "Ilan Lobel"
+   ],
+   "abstract": "We consider the pricing problem faced by a revenue-maximizing platform matching price-sensitive customers to flexible supply units within a geographic area. This can be interpreted as the problem faced in the short term by a ride-hailing platform. We propose a two-dimensional framework in which a platform selects prices for different locations and drivers respond by choosing where to relocate, in equilibrium, based on prices, travel costs, and driver congestion levels. The platform’s problem is an infinite-dimensional optimization problem with equilibrium constraints. We elucidate structural properties of supply equilibria and the corresponding utilities that emerge and establish a form of spatial decomposition, which allows us to localize the analysis to regions of movement. In turn, uncovering an appropriate knapsack structure to the platform’s problem, we establish a crisp local characterization of the optimal prices and the corresponding supply response. In the optimal solution, the platform applies different treatments to different locations. In some locations, prices are set so that supply and demand are perfectly matched; overcongestion is induced in other locations, and some less profitable locations are indirectly priced out. To obtain insights on the global structure of an optimal solution, we derive in quasi-closed form the optimal solution for a family of models characterized by a demand shock. The optimal solution, although better balancing supply and demand around the shock, quite interestingly also ends up inducing movement away from it. This paper was accepted by David Simchi-Levi, optimization.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4382985772",
+   "doi": "https://doi.org/10.1287/msom.2023.1221",
+   "title": "Ride-Hailing Networks with Strategic Drivers: The Impact of Platform Control Capabilities on Performance",
+   "year": 2023,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 200,
+   "authors": [
+    "Philipp Afèche",
+    "Zhe Liu",
+    "Costis Maglaras"
+   ],
+   "abstract": "Problem definition: Motivated by ride-hailing platforms such as Uber, Lyft and Didi, we study the problem of matching riders with self-interested drivers over a spatial network. We focus on the performance impact of two operational platform controls—demand-side admission control and supply-side repositioning control—considering the interplay with two practically important challenges: (i) spatial demand imbalances prevail for extended periods of time; and (ii) self-interested drivers strategically decide whether to join the network, and, if so, whether to reposition when not serving riders. Methodology/results: We develop and analyze the steady-state behavior of a novel game-theoretic fluid model of a two-location, four-route loss network. First, we fully characterize and compare the steady-state system equilibria under three control regimes, from minimal control to centralized control. Second, we provide insights on how and why platform control impacts equilibrium performance, notably with new findings on the role of admission control: the platform may find it optimal to strategically reject demand at the low-demand location even if drivers are in excess supply, to induce repositioning to the high-demand location. We provide necessary and sufficient conditions for this policy. Third, we derive upper bounds on the platform’s and drivers’ benefits caused by increased platform control; these are more significant under moderate capacity and significant cross-location demand imbalance. Managerial implications: Our results contribute important guidelines on the optimal operations of ride-hailing networks. Our model can also inform the design of driver compensation structures that support more centralized network control. Supplemental Material: The e-companion and Supplemental Material are available at https://doi.org/10.1287/msom.2023.1221 .",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3127588010",
+   "doi": "https://doi.org/10.1287/msom.2020.0960",
+   "title": "Surge Pricing and Two-Sided Temporal Responses in Ride Hailing",
+   "year": 2021,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 196,
+   "authors": [
+    "Bin Hu",
+    "Ming Hu",
+    "Zhu Han"
+   ],
+   "abstract": "Problem definition: We investigate surge pricing in ride-hailing platforms from a temporal perspective, highlighting strategic behavior by riders and drivers and that drivers respond to surge pricing much more slowly than riders do. Academic/practical relevance: Surge pricing in ride-hailing platforms is a pivotal and controversial subject. Despite abundant anecdotal evidence, strategic behavior by riders and drivers has not been formally studied in the literature. Methodology: We adopt and analyze a classic two-period, game-theoretical model as in the strategic consumer literature. Results: We identify two types of equilibrium pricing strategies. The first consists of a short-lived, sharp price surge followed by a lower price, which we refer to as skimming surge pricing (SSP). The second consists of a low initial price followed by a higher price, which we refer to as penetration surge pricing (PSP). We find that PSP equilibria are generally superior to SSP equilibria when both exist but require platforms to share demand–supply information with drivers. Managerial implications: The SSP equilibrium rationalizes the controversial sharp surge-pricing practice: the short-lived sharp price surge causes many high-value riders to voluntarily wait out the initial surge period, which attracts additional drivers to the region to serve riders at a much lower price than the initial surge price. The theoretically superior PSP equilibrium suggests that a vastly different approach may improve surge pricing and highlights the potential value and importance for platforms to share demand–supply information with drivers.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4247188141",
+   "doi": "https://doi.org/10.1016/j.trb.2019.05.019",
+   "title": "Ride-Sourcing modeling and pricing in non-equilibrium two-sided markets",
+   "year": 2019,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 183,
+   "authors": [
+    "Mehdi Nourinejad",
+    "Mohsen Ramezani"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2943821791",
+   "doi": "https://doi.org/10.1016/j.ejor.2019.04.044",
+   "title": "Optimal pricing for ride-sourcing platforms",
+   "year": 2019,
+   "venue": "European Journal of Operational Research",
+   "cited_by": 171,
+   "authors": [
+    "Luoyi Sun",
+    "Ruud H. Teunter",
+    "M. Zied Babaï",
+    "Guowei Hua"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2911960731",
+   "doi": "https://doi.org/10.1016/j.trb.2019.09.008",
+   "title": "Regulating TNCs: Should Uber and Lyft set their own rules?",
+   "year": 2019,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 158,
+   "authors": [
+    "Sen Li",
+    "Hamidreza Tavafoghi",
+    "Kameshwar R. Poolla",
+    "Pravin P. Varaiya"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3029189025",
+   "doi": "https://doi.org/10.1016/j.trb.2020.05.005",
+   "title": "Dynamic optimization strategies for on-demand ride services platform: Surge pricing, commission rate, and incentives",
+   "year": 2020,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 150,
+   "authors": [
+    "Xiqun Michael Chen",
+    "Hongyu Zheng",
+    "Jintao Ke",
+    "Hai Yang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3102889773",
+   "doi": "https://doi.org/10.1016/j.trb.2020.10.003",
+   "title": "On ride-pooling and traffic congestion",
+   "year": 2020,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 149,
+   "authors": [
+    "Jintao Ke",
+    "Hai Yang",
+    "Zhengfei Zheng"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4230397650",
+   "doi": "https://doi.org/10.1016/j.trb.2017.09.010",
+   "title": "Surge pricing and labor supply in the ride-sourcing market",
+   "year": 2017,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 145,
+   "authors": [
+    "Liteng Zha",
+    "Yafeng Yin",
+    "Yuchuan Du"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2625525922",
+   "doi": "https://doi.org/10.1016/j.trpro.2017.05.002",
+   "title": "Surge Pricing and Labor Supply in the Ride-Sourcing Market",
+   "year": 2017,
+   "venue": "Transportation research procedia",
+   "cited_by": 143,
+   "authors": [
+    "Liteng Zha",
+    "Yafeng Yin",
+    "Yuchuan Du"
+   ],
+   "abstract": "This study proposes equilibrium models under different behavioral assumptions of labor supply in a ride-sourcing market and then investigates the performance of surge pricing. A time-expanded network is first proposed to delineate possible work schedules of drivers. Based on the proposed network, we provide formulations and algorithms for both neoclassical and income-targeting hypotheses to characterize the labor supply of ride-sourcing drivers, i.e., their choices of work hours. We then investigate the impact of surge pricing using a bi-level programing framework, with the lower-level problem capturing the equilibrium work hour choices while the upper-level one representing revenue-maximizing surge pricing. Compared to static pricing, the platform and drivers in general enjoy higher revenue while customers may be made worse off during highly surged periods. A simple regulation scheme to reduce market power is discussed.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4402456054",
+   "doi": "https://doi.org/10.1287/mnsc.2022.00096",
+   "title": "Matching and Pricing in Ride Hailing: Wild Goose Chases and How to Solve Them",
+   "year": 2024,
+   "venue": "Management Science",
+   "cited_by": 141,
+   "authors": [
+    "Juan Camilo Castillo",
+    "Dan Knoepfle",
+    "Eric Glen Weyl"
+   ],
+   "abstract": "We show that ride-hailing markets are prone to a matching failure (“wild goose chases”) in which high demand sets off a harmful feedback cycle of few idle drivers, high pickup times, and low earnings, drastically reducing welfare. After characterizing these failures theoretically and showing empirical evidence of their relevance, we analyze how platforms can avoid them. Raising prices brings demand back under control. Platforms can thus set a uniform high price, or they can use high “surge” pricing during high demand times while keeping prices low at other times. Some adjustments to the matching algorithm can also avoid the problem, but surge pricing performs better than them. This paper was accepted by Itai Ashlagi, revenue management and market analytics. Funding: This research was supported by the Kapnick Foundation Fellowship through a grant to the Stanford Institute for Economic Policy Research and by the John S. and James L. Knight Foundation through a grant to the University of Pennsylvania Center for Technology, Innovation, & Competition and to the Warren Center for Network and Data Sciences’s Economics of Digital Services initiative. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2022.00096 .",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4200454904",
+   "doi": "https://doi.org/10.1016/j.trb.2021.08.002",
+   "title": "Competition and third-party platform-integration in ride-sourcing markets",
+   "year": 2021,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 139,
+   "authors": [
+    "Yaqian Zhou",
+    "Hai Yang",
+    "Jintao Ke",
+    "Hai Wang",
+    "Xinwei Li"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2746187949",
+   "doi": null,
+   "title": "Making Innovation More Competitive: The Case of Fintech",
+   "year": 2016,
+   "venue": "bepress Legal Repository",
+   "cited_by": 137,
+   "authors": [
+    "Rory Van Loo"
+   ],
+   "abstract": "Finance startups are offering automated advice, touchless payments, and other products that could bring great societal benefits, including lower prices and expanded access to credit. Yet unlike in other digital arenas in which American companies were global leaders, such as search engines and ride hailing, the U.S. has lagged in consumer finance. This Article posits that the current competition framework is holding back consumer financial innovation. It then identifies a contributor that has yet to be articulated: the organizational design of administrative agencies. Competition authority—including antitrust and the extension of business licenses—is spread across at least five regulators. Each is focused on other missions or industries. The Federal Reserve and other prudential regulators prioritize financial stability, which conflicts with their competition mandate. The Department of Justice (DOJ), hindered by statutes and knowledge gaps, devotes significantly fewer resources to banking than to other industries in merger review. No regulator has the right authority, motivation, and expertise to promote competition in consumer finance. Innovation has raised the stakes for fixing this structural flaw. If allowed to compete fully, financial technology challengers (“fintechs”) could bring large consumer welfare advances and reduce the size of “Too Big To Fail” banks, thereby lessening the chances of a financial crisis. If allowed to grow unchecked, either fintech startups or the big banks acquiring them may reach the size of technology giants, thereby increasing systemic risk. Whether the goal is to benefit consumers, strengthen markets, or prevent crises, a reallocation of competition authority would better position regulators to navigate the future of innovation.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4225709744",
+   "doi": "https://doi.org/10.1287/msom.2021.1013",
+   "title": "Ride-Hailing Platforms: Competition and Autonomous Vehicles",
+   "year": 2022,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 130,
+   "authors": [
+    "Auyon Siddiq",
+    "Terry A. Taylor"
+   ],
+   "abstract": "Problem definition: Ride-hailing platforms, which are currently struggling with profitability, view autonomous vehicles (AVs) as important to their long-term profitability and prospects. Are competing platforms helped or harmed by platforms’ obtaining access to AVs? Are the humans who participate on the platforms—driver-workers and rider-consumers (hereafter, agents)—collectively helped or harmed by the platforms’ access to AVs? How do the conditions under which access to AVs reduces platform profits, agent welfare, and social welfare depend on the AV ownership structure (i.e., whether platforms or individuals own AVs)? Academic/practical relevance: AVs have the potential to transform the economics of ride-hailing, with welfare consequences for platforms, agents, and society. Methodology: We employ a game-theoretic model that captures platforms’ price, wage, and AV fleet size decisions. Results: We characterize necessary and sufficient conditions under which platforms’ access to AVs reduces platform profit, agent welfare, and social welfare. The structural effect of access to AVs on agent welfare is robust regardless of AV ownership; agent welfare decreases if and only if the AV cost is high. In contrast, the structural effect of access to AVs on platform profit depends on who owns AVs. The necessary and sufficient condition under which access to AVs decreases platform profit is high AV cost under platform-owned AVs and low AV cost under individually owned AVs. Similarly, the structural effect of access to AVs on social welfare depends on who owns AVs. Access to individually owned AVs increases social welfare; in contrast, access to platform-owned AVs decreases social welfare—if and only if the AV cost is high. Managerial implications: Our results provide guidance to platforms, labor and consumer advocates, and governmental entities regarding regulatory and public policy decisions affecting the ease with which platforms obtain access to AVs.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3168964558",
+   "doi": "https://doi.org/10.1111/poms.13444",
+   "title": "Gender‐Related Operational Issues Arising from On‐Demand Ride‐Hailing Platforms: Safety Concerns and System Configuration",
+   "year": 2021,
+   "venue": "Production and Operations Management",
+   "cited_by": 122,
+   "authors": [
+    "Yanli Tang",
+    "Pengfei Guo",
+    "Christopher S. Tang",
+    "Yulan Wang"
+   ],
+   "abstract": "Female user (driver and rider) safety is a serious concern for ride‐hailing platforms. One way to address this concern is to migrate from the traditional “pooling” system that matches riders with drivers without considering gender to a “hybrid” system with a “female‐only” option. Will such a hybrid system result in a win‐win‐win outcome for all involved parties (riders, drivers, and the platform)? To answer this question, we investigate the performance of the two operational systems: a pooling system and a hybrid system. For each system, we analyze a two‐stage queueing game to determine the equilibrium “joining” and “participating” behavior of riders and drivers, and then derive the platform's optimal pricing and wage decisions. We posit a mismatch cost incurred by a safety‐concerned female user when she is matched with a male counterpart in a ride. By comparing the equilibrium outcomes associated with the pooling and the hybrid systems, we draw the following conclusions: when safety‐concerned female users’ mismatch cost is above a certain level, switching from a pooling system to a hybrid system can result in a win‐win outcome for safety‐concerned female users and the platform. However, male and safety‐unconcerned female users might be worse off due to this change in the system configuration. Our results also help us to rectify some of our intuitions about these two systems. One, in the pooling system, reducing the mismatch cost associated with safety‐concerned female drivers may not lead to more female riders joining the pooling system, even though it boosts the platform's profit in general. Two, in the hybrid system, it is not necessary for female riders to pay a higher price when they opt for female drivers instead of male drivers. We also relate our results to certain system configurations adopted by various ride‐hailing platforms to address female safety concerns in different countries.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2980126171",
+   "doi": "https://doi.org/10.1080/07421222.2019.1661087",
+   "title": "Platform Competition in the Sharing Economy: Understanding How Ride-Hailing Services Influence New Car Purchases",
+   "year": 2019,
+   "venue": "Journal of Management Information Systems",
+   "cited_by": 121,
+   "authors": [
+    "Yue Guo",
+    "Xiaotong Li",
+    "Xiaohua Zeng"
+   ],
+   "abstract": "Ride-hailing services provide not only alternative transportation for passengers but also job opportunities for potential drivers, resulting in both negative and positive effects on new car purchases. Our study assesses the impact of ride-hailing platforms’ market entry on new car purchases in the presence of platform competition. Our data is a monthly panel data on new car registration plates from 2013 to 2015, during which two leading ride-hailing platforms (Didi Chuxing and Uber) rolled out their services across select cities in China. We find that, while the entry of a single ride-hailing platform led to a decline in new car purchases, platform competition mitigated the negative impacts of platform entries. Our explanation is that the two competing platforms may have provided subsidies to drivers such that more people purchased new cars in order to sign up as drivers. By leveraging brand heterogeneity, our analysis finds supporting evidence that platform competition has resulted in increased sales of those car brands that are commonly adopted by ride-hailing drivers. Our study contributes to the literature on pricing strategies and subsidy allocation for two-sided markets by providing empirical evidence from the ride-hailing market. It suggests that companies’ competitive strategies need to account for consumer expectations and learning in the presence of strong network effects.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3199510905",
+   "doi": "https://doi.org/10.1016/j.ijpe.2021.108301",
+   "title": "On-demand ride-hailing platforms in competition with the taxi industry: Pricing strategies and government supervision",
+   "year": 2021,
+   "venue": "International Journal of Production Economics",
+   "cited_by": 118,
+   "authors": [
+    "Yuanguang Zhong",
+    "Yang Tong",
+    "Bin Cao",
+    "T.C.E. Cheng"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2922376636",
+   "doi": "https://doi.org/10.1016/j.tre.2019.03.010",
+   "title": "Modelling drivers’ working and recharging schedules in a ride-sourcing market with electric vehicles and gasoline vehicles",
+   "year": 2019,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 94,
+   "authors": [
+    "Jintao Ke",
+    "Xuekai Cen",
+    "Hai Yang",
+    "Xiqun Michael Chen",
+    "Jieping Ye"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3158211705",
+   "doi": "https://doi.org/10.1016/j.tre.2021.102327",
+   "title": "Inter-platform competition in a regulated ride-hail market with pooling",
+   "year": 2021,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 88,
+   "authors": [
+    "Kenan Zhang",
+    "Yu Marco Nie"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3118322098",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102922",
+   "title": "Data-driven analysis on matching probability, routing distance and detour distance in ride-pooling services",
+   "year": 2021,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 81,
+   "authors": [
+    "Jintao Ke",
+    "Zhengfei Zheng",
+    "Hai Yang",
+    "Jieping Ye"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3046650259",
+   "doi": "https://doi.org/10.1016/j.trb.2020.07.006",
+   "title": "Modeling and managing heterogeneous ride-sourcing platforms with government subsidies on electric vehicles",
+   "year": 2020,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 80,
+   "authors": [
+    "Dong Mo",
+    "Jingru Yu",
+    "Xiqun Michael Chen"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2809173941",
+   "doi": "https://doi.org/10.1287/stsc.2018.0059",
+   "title": "Disruptive Entrepreneurship and Dual Purpose Strategies: The Case of Uber",
+   "year": 2018,
+   "venue": "Strategy Science",
+   "cited_by": 79,
+   "authors": [
+    "David P. Baron"
+   ],
+   "abstract": "Uber provides a two-sided platform that matches travelers with drivers who choose when, where, and how long to drive using their own vehicles. Uber disrupts local markets with an incumbent taxi industry, and the industry fights back in both its market and institutional environments. This paper focuses on Uber’s strategy for addressing the challenges from the taxi industry with an emphasis on dual-purpose strategies that provide in a complementary manner benefits both in the marketplace and in the institutional environment. The focus is on three issues important to Uber’s success. The first is whether Uber is a platform company or a transportation service that falls under the jurisdiction of local regulators. The second is whether Uber drivers are classified under the law as independent contractors or as employees. The third is passenger safety and the qualifications required for ride-hailing drivers. The corresponding dual-purpose strategies considered are market engagement, work enhancement, and accommodation. Implementing these dual-purpose strategies involves lobbying, stakeholder mobilization, and institutional venue shifting. A model of a local transportation market is presented as a framework for analyzing market competition and for identifying the incentives of market and institutional participants, including Uber, its drivers and passengers, taxi companies and their drivers, and safety advocates, to challenge or support Uber and ride-hailing. The model distinguishes between full-time and part-time drivers, frequent and infrequent travelers, and whether taxi drivers or taxi companies own the taxi medallions.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4414151078",
+   "doi": "https://doi.org/10.3982/ecta19106",
+   "title": "Who Benefits From Surge Pricing?",
+   "year": 2025,
+   "venue": "Econometrica",
+   "cited_by": 77,
+   "authors": [
+    "Juan Camilo Castillo"
+   ],
+   "abstract": "New technologies have recently led to a boom in real‐time pricing. I study the most salient example, surge pricing in ride hailing. Using data from Uber, I develop an empirical model of spatial equilibrium to measure the welfare effects of surge pricing. The model is composed of demand, supply, and a matching technology. It allows for temporal and spatial heterogeneity as well as randomness in supply and demand. I find that, relative to a uniform pricing counterfactual in which Uber sets the overall price level, surge pricing increases total welfare by 2.15% of gross revenue. Welfare effects differ substantially across sides of the market: rider surplus increases by 3.57% of gross revenue, whereas driver surplus and the platform's current profits decrease by 0.98% and 0.50% of gross revenue, respectively. Riders at all income levels benefit. Among drivers, those who work long hours are hurt the most, especially women.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3121203306",
+   "doi": "https://doi.org/10.1287/trsc.2021.1078",
+   "title": "Equilibrium Analysis of Urban Traffic Networks with Ride-Sourcing Services",
+   "year": 2021,
+   "venue": "Transportation Science",
+   "cited_by": 73,
+   "authors": [
+    "Zhengtian Xu",
+    "Zhibin Chen",
+    "Yafeng Yin",
+    "Jieping Ye"
+   ],
+   "abstract": "Ride-sourcing services play an increasingly important role in meeting mobility needs in many metropolitan areas. Yet, aside from delivering passengers from their origins to destinations, ride-sourcing vehicles generate a significant number of vacant trips from the end of one customer delivery trip to the start of the next. These vacant trips create additional traffic demand and may worsen traffic conditions in urban networks. Capturing the congestion effect of these vacant trips poses a great challenge to the modeling practice of transportation planning agencies. With ride-sourcing services, vehicular trips are the outcome of the interactions between service providers and passengers, a missing ingredient in the current traffic assignment methodology. In this paper, we enhance the methodology by explicitly modeling those vacant trips, which include cruising for customers and deadheading for picking up them. Because of the similarity between taxi and ride-sourcing services, we first extend previous taxi network models to construct a base model, which assumes intranode matching between customers and idle ride-sourcing vehicles and thus, only considers cruising vacant trips. Considering spatial matching among multiple zones commonly practiced by ride-sourcing platforms, we further enhance the base model by encapsulating internode matching and considering both the cruising and deadheading vacant trips. A large set of empirical data from Didi Chuxing is applied to validate the proposed enhancement for internode matching. The extended model describes the equilibrium state that results from the interactions between background regular traffic and occupied, idle, and deadheading ride-sourcing vehicles. A solution algorithm is further proposed to solve the enhanced model effectively. Numerical examples are presented to demonstrate the model and solution algorithm. Although this study focuses on ride-sourcing services, the proposed modeling framework can be adapted to model other types of shared use mobility services.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3187447458",
+   "doi": "https://doi.org/10.1016/j.tre.2021.102426",
+   "title": "Competition between the transportation network company and the government with subsidies to public transit riders",
+   "year": 2021,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 69,
+   "authors": [
+    "Zheng Zhu",
+    "Ailing Xu",
+    "Qiao‐Chu He",
+    "Hai Yang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4393862100",
+   "doi": "https://doi.org/10.1016/j.trb.2024.102928",
+   "title": "Towards a multimodal charging network: Joint planning of charging stations and battery swapping stations for electrified ride-hailing fleets",
+   "year": 2024,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 68,
+   "authors": [
+    "Zhijie Lai",
+    "Sen Li"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3127934718",
+   "doi": "https://doi.org/10.1016/j.tre.2021.102236",
+   "title": "Equilibrium analyses and operational designs of a coupled market with substitutive and complementary ride-sourcing services to public transits",
+   "year": 2021,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 68,
+   "authors": [
+    "Jintao Ke",
+    "Zheng Zhu",
+    "Hai Yang",
+    "Qiao‐Chu He"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3092764383",
+   "doi": "https://doi.org/10.1016/j.trb.2021.07.004",
+   "title": "Spatial pricing in ride-sourcing markets under a congestion charge",
+   "year": 2021,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 67,
+   "authors": [
+    "Sen Li",
+    "Hai Yang",
+    "Kameshwar R. Poolla",
+    "Pravin P. Varaiya"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4306812177",
+   "doi": "https://doi.org/10.1016/j.ijpe.2022.108679",
+   "title": "Competition equilibrium of ride-sourcing platforms and optimal government subsidies considering customers’ green preference under peak carbon dioxide emissions",
+   "year": 2022,
+   "venue": "International Journal of Production Economics",
+   "cited_by": 59,
+   "authors": [
+    "Meng Zhao",
+    "Bin Li",
+    "Jiali Ren",
+    "Zhihua Hao"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4315780632",
+   "doi": "https://doi.org/10.1287/opre.2022.2398",
+   "title": "Two-Stage Stochastic Matching and Pricing with Applications to Ride Hailing",
+   "year": 2023,
+   "venue": "Operations Research",
+   "cited_by": 58,
+   "authors": [
+    "Yiding Feng",
+    "Rad Niazadeh",
+    "Amin Saberi"
+   ],
+   "abstract": "Two-Stage Matching and Pricing in Ride-Hailing Platforms Matching and pricing are two critical levers in two-sided marketplaces to connect demand and supply. The platform can produce more efficient matching and pricing decisions by batching the demand requests. We initiate the study of the two-stage stochastic matching problem with or without pricing to enable the platform to make improved decisions in a batch with an eye toward the imminent future demand requests. This problem is motivated in part by applications in online marketplaces, such as ride-hailing platforms. We design online competitive algorithms for vertex-weighted (or unweighted) two-stage stochastic matching for maximizing supply efficiency and two-stage joint matching and pricing for maximizing market efficiency. Using various techniques, such as introducing convex programming–based matching and graph decompositions, submodular maximization, and factor-revealing linear programs, we obtain either optimal competitive or improved approximation algorithms compared with naïve solutions. We enrich our theoretical study by data-driven numerical simulations using DiDi’s ride-sharing data sets.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4210586009",
+   "doi": "https://doi.org/10.1016/j.trb.2022.01.003",
+   "title": "Modeling and Managing Mixed On-Demand Ride Services of Human-Driven Vehicles and Autonomous Vehicles",
+   "year": 2022,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 56,
+   "authors": [
+    "Dong Mo",
+    "Xiqun Michael Chen",
+    "Junlin Zhang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4318498981",
+   "doi": "https://doi.org/10.1016/j.tre.2023.103019",
+   "title": "An economic analysis of on-demand food delivery platforms: Impacts of regulations and integration with ride-sourcing platforms",
+   "year": 2023,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 52,
+   "authors": [
+    "Yang Liu",
+    "Sen Li"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4294896830",
+   "doi": "https://doi.org/10.1016/j.trc.2022.103851",
+   "title": "Price of competition and fragmentation in ride-sourcing markets",
+   "year": 2022,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 49,
+   "authors": [
+    "Yaqian Zhou",
+    "Hai Yang",
+    "Jintao Ke"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4400842153",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103650",
+   "title": "On-demand ride-hailing platforms under green mobility: Pricing strategies and government regulation",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 47,
+   "authors": [
+    "Yu Kun Xu",
+    "Liuyi Ling",
+    "Jie Wu",
+    "Shengshuo Xu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2973682705",
+   "doi": "https://doi.org/10.1109/tits.2020.2988356",
+   "title": "Assignment and Pricing of Shared Rides in Ride-Sourcing Using Combinatorial Double Auctions",
+   "year": 2020,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 46,
+   "authors": [
+    "Renos Karamanis",
+    "Eleftherios Anastasiadis",
+    "Panagiotis Angeloudis",
+    "Marc E. J. Stettler"
+   ],
+   "abstract": "Transportation Network Companies employ dynamic pricing methods at periods of peak travel to incentivise driver participation and balance supply and demand for rides. Surge pricing multipliers are commonly used and are applied following demand and estimates of customer and driver trip valuations. Combinatorial double auctions have been identified as a suitable alternative, as they can achieve maximum social welfare in the allocation by relying on customers and drivers stating their valuations. A shortcoming of current models, however, is that they fail to account for the effects of trip detours that take place in shared trips and their impact on the accuracy of pricing estimates. To resolve this, we formulate a new shared-ride assignment and pricing algorithm using combinatorial double auctions. We demonstrate that this model is reduced to a maximum weighted independent set model, which is known to be APX-hard. A fast local search heuristic is also presented, which is capable of producing results that lie within 10% of the exact approach for practical implementations. Our proposed algorithm could be used as a fast and reliable assignment and pricing mechanism of ride-sharing requests to vehicles during peak travel times.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3123649824",
+   "doi": "https://doi.org/10.2139/ssrn.3258234",
+   "title": "Dynamic Pricing and Matching in Ride-Hailing Platforms",
+   "year": 2018,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 46,
+   "authors": [
+    "Nikita Korolko",
+    "Dawn B. Woodard",
+    "Chiwei Yan",
+    "Helin Zhu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3142190433",
+   "doi": "https://doi.org/10.1109/jiot.2020.3030274",
+   "title": "PGRide: Privacy-Preserving Group Ridesharing Matching in Online Ride Hailing Services",
+   "year": 2020,
+   "venue": "IEEE Internet of Things Journal",
+   "cited_by": 45,
+   "authors": [
+    "Haining Yu",
+    "Hongli Zhang",
+    "Xiangzhan Yu",
+    "Xiaojiang Du",
+    "Mohsen Guizani"
+   ],
+   "abstract": "An online ride hailing (ORH) service creates a typical supply-and-demand two-sided market, which enables riders and drivers to establish optimized rides conveniently via mobile applications. Group ridesharing is a novel form of ridesharing, which allows a group of riders to share a vehicle that holds the minimum aggregate distance to the whole group. Accompanied by the advantage of ORH services, there comes some vital privacy concerns. In this article, we propose a privacy-preserving online group ridesharing matching scheme for ORH services, called PGRide. PGRide can select the nearest driver to serve a group of riders, without leaking the location privacy of both riders and drivers. In PGRide, we propose an encrypted aggregate distance computation approach by using somewhat homomorphic encryption with ciphertexts packing, which efficiently computes the aggregate distances from a group of riders to large-scale dynamic drivers in encrypted form. Meanwhile, we design a secure minimum selection protocol by using ciphertexts packing and blinding, which efficiently finds the minimum element from a set of encrypted integers without leaking any actual element value. Theoretical analysis and performance evaluations prove that PGRide is secure, accurate, and efficient.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2910757983",
+   "doi": "https://doi.org/10.1155/2019/9545102",
+   "title": "Evolutionary Game between Government and Ride-Hailing Platform: Evidence from China",
+   "year": 2019,
+   "venue": "Discrete Dynamics in Nature and Society",
+   "cited_by": 45,
+   "authors": [
+    "Qipeng Sun",
+    "Yuqi He",
+    "Yongjie Wang",
+    "Fei Ma"
+   ],
+   "abstract": "The ride-hailing industry is a new business form that combines traditional taxi services with Internet technology and a sharing economy. However, after its emergence, countries have focused on finding ways to regulate this industry. The regulation of ride-hailing has gone through three stages: from denial of negation to laissez-faire and prudential supervision. This study focuses on the market regulation of the ride-hailing industry, discusses whether ride-hailing platforms require strict regulation under the current Internet setting, and provides evidence for this problem from the perspective of evolutionary game theory between the behavior of the government and the platforms. This study argues that both ride-hailing platforms and the government are evolutionary game players with bounded rationality, constantly adjusting their strategies through confrontation, dependence, and restriction. Therefore, this study constructs a two-dimensional game model between the government and ride-hailing platforms and analyzes the stability strategies of the two participants in different scenarios, to clarify the game behavior and the game return matrix. Assuming that loose government regulation and the standard operation of the ride-hailing platforms are the optimal Pareto equilibrium of the game system, the study concludes that this optimal equilibrium cannot be achieved under the current conditions. Through parameter analysis and sample simulation calculations, the system can be directed toward this equilibrium by reducing government supervision cost and increasing government punishment. This provides a theoretical basis for the government to regulate the ride-hailing industry from the perspective of quantitative analysis. Related implications are finally proposed, which can help the decision-makers better understand the regulation countermeasures of the government and ride-hailing platforms.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4210996075",
+   "doi": "https://doi.org/10.1016/j.trc.2022.103562",
+   "title": "Shared parking for ride-sourcing platforms to reduce cruising traffic",
+   "year": 2022,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 44,
+   "authors": [
+    "Jing Gao",
+    "Sen Li",
+    "Hai Yang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3120955613",
+   "doi": "https://doi.org/10.2139/ssrn.3487599",
+   "title": "Taxi, Ride-Sourcing and Ride-Sharing Services – Background Note by the Secretariat",
+   "year": 2018,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 44,
+   "authors": [
+    "Niccolò Comini",
+    "Beyza Ağvaz Erbayat",
+    "Chris Pike"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4403217479",
+   "doi": "https://doi.org/10.1287/mnsc.2020.03112",
+   "title": "Capturing the Benefits of Autonomous Vehicles in Ride Hailing: The Role of Market Configuration",
+   "year": 2024,
+   "venue": "Management Science",
+   "cited_by": 41,
+   "authors": [
+    "Zhen Lian",
+    "Garrett J. Van Ryzin"
+   ],
+   "abstract": "We develop an economic model of autonomous vehicle (AV) ride-hailing markets, in which uncertain aggregate demand is served with a combination of a fixed fleet of AVs and a flexible pool of human drivers (HVs). Dispatch efficiencies increase with scale because of density effects. We analyze market outcomes in this setting under four market configurations, defined by two dispatch platform structures (common platform versus independent platforms) and two levels of supply competition (monopoly AV versus competitive AV). A key result of our analysis is that the lower cost of AVs does not necessarily translate into lower prices; the price impact of AVs is ambiguous and depends critically on both the dispatch platform structure and the level of AV supply competition. In the extreme case, we show that if AVs and HVs operate on independent dispatch platforms, there is a monopoly AV supplier, and labor supply elasticity is sufficiently high, then prices are even higher than in a pure-HV market. Indeed, to guarantee consistently lower prices (relative to a pure HV market) in all scenarios and under all supply and density elasticities, a common dispatch platform between AVs and HVs is required. Furthermore, competitive AVs lead to lower prices than monopoly AVs in every such scenario. Our results illustrate the critical role that market configuration plays in realizing potential welfare gains from AVs. This paper was accepted by Omar Besbes, revenue management and market analytics. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2020.03112 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4381946427",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104158",
+   "title": "Dynamic ride-sourcing systems for city-scale networks - Part I: Matching design and model formulation and validation",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 41,
+   "authors": [
+    "Mohsen Ramezani",
+    "Amir Hosein Valadkhani"
+   ],
+   "abstract": "The ubiquity of smart devices enables the foundation for emerging fast-growing ride-sourcing companies that challenge traditional taxi services. Two design aspects of on-demand mobility systems are: (i) the matching mechanism between idle ride-sourcing vehicles and passenger travel requests (i.e., vehicle–passenger matching) and (ii) the repositioning mechanism of idle vehicles. In this paper, we propose a macroscopic non-equilibrium dynamic model of ride-sourcing systems with capabilities of investigating the efficiency of vehicle–passenger matching and idle vehicle repositioning methods. A spatio-temporal vehicle–passenger matching method is introduced to determine dynamically and jointly the matching time instances and maximum matching distances to minimize passengers’ waiting time (i.e., from the travel request until the pickup) while considering the network congestion levels. Designing a controller for repositioning idle vehicles to balance vehicle supply and passenger travel demand based on the proposed model is scrutinized in the companion paper (Part II). The accuracy of the proposed model and the performance of the matching method under noticeable variations of traffic congestion and passenger travel requests are investigated with microsimulation. The results demonstrate the accuracy of the model in predicting the evolution of the number of ride-sourcing vehicles in different states (idle, transferred, dispatched, and occupied) and passengers (waiting and assigned) in each region of the network. Furthermore, the effectiveness of the proposed matching method is demonstrated by the decrease in the waiting times of ride-sourcing vehicles and passengers.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4366998567",
+   "doi": "https://doi.org/10.1007/s13235-023-00503-0",
+   "title": "A Self-Contained Karma Economy for the Dynamic Allocation of Common Resources",
+   "year": 2023,
+   "venue": "Dynamic Games and Applications",
+   "cited_by": 41,
+   "authors": [
+    "Ezzat Elokda",
+    "Saverio Bolognani",
+    "Andrea Censi",
+    "Florian Dörfler",
+    "Emilio Frazzoli"
+   ],
+   "abstract": "This paper presents karma mechanisms, a novel approach to the repeated allocation of a scarce resource among competing agents over an infinite time. Examples include deciding which ride hailing trip requests to serve during peak demand, granting the right of way in intersections or lane mergers, or admitting internet content to a regulated fast channel. We study a simplified yet insightful formulation of these problems where at every instant two agents from a large population get randomly matched to compete over the resource. The intuitive interpretation of a karma mechanism is “If I give in now, I will be rewarded in the future.” Agents compete in an auction-like setting where they bid units of karma, which circulates directly among them and is self-contained in the system. We demonstrate that this allows a society of self-interested agents to achieve high levels of efficiency without resorting to a (possibly problematic) monetary pricing of the resource. We model karma mechanisms as dynamic population games and guarantee the existence of a stationary Nash equilibrium. We then analyze the performance at the stationary Nash equilibrium numerically. For the case of homogeneous agents, we compare different mechanism design choices, showing that it is possible to achieve an efficient and ex-post fair allocation when the agents are future aware. Finally, we test the robustness against agent heterogeneity and propose remedies to some of the observed phenomena via karma redistribution.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392891131",
+   "doi": "https://doi.org/10.3982/ecta18838",
+   "title": "Personalized Pricing and the Value of Time: Evidence From Auctioned Cab Rides",
+   "year": 2025,
+   "venue": "Econometrica",
+   "cited_by": 40,
+   "authors": [
+    "Nicholas Buchholz",
+    "Laura Doval",
+    "Jakub Kastl",
+    "Filip Matějka",
+    "Tobias Salz"
+   ],
+   "abstract": "We recover valuations of time using detailed data from a large ride‐hail platform, where drivers bid on trips and consumers choose between a set of rides with different prices and wait times. Leveraging a consumer panel, we estimate demand as a function of both prices and wait times and use the resulting estimates to recover heterogeneity in the value of time across consumers. We study the welfare implications of personalized pricing and its effect on the platform, drivers, and consumers. Taking into account drivers' optimal reaction to the platform's pricing policy, personalized pricing lowers consumer surplus by 2.5% and increases overall surplus by 5.2%. Like the platform, drivers benefit from personalized pricing. By conditioning prices on drivers' wait times and not on consumers' data, the platform can capture a significant portion of the profits garnered from personalized pricing, and simultaneously benefit consumers.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4412708674",
+   "doi": "https://doi.org/10.1287/msom.2022.0502",
+   "title": "Market Formation, Pricing, and Value Generation in Ride-Hailing Services",
+   "year": 2025,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 39,
+   "authors": [
+    "Liu Ming",
+    "Tunay I. Tunca",
+    "Yi Xu",
+    "Weiming Zhu"
+   ],
+   "abstract": "Problem definition: We empirically study the market for ride-hailing services. In particular, we explore the following questions: (i) How do the two-sided market and prices jointly form in ride-hailing marketplaces? (ii) Does surge pricing create value, and for whom? How can its efficiency be improved? (iii) Can platforms’ strategy on revenue sharing with drivers be improved? (iv) What is the value generated by ride-hailing services, including hosting rival taxi services on ride-hailing apps? Methodology/results: We develop a discrete choice model for the formation of mutually dependent demand (customer side) and supply (driver side) that jointly determine pricing. Using this model and a comprehensive data set obtained from the largest mobile ride platform in China, we estimate customer and driver price elasticities and other factors that affect market participation for the company’s two main markets, namely, basic ride-hailing and taxi services. Based on these estimation results and counterfactual analysis, we demonstrate that surge pricing improves customer and driver welfare as well as platform revenues while counterintuitively reducing taxi revenues on the platform. However, surge pricing should be avoided during nonpeak hours because it can hurt both customer and platform surplus. We show that platform revenues can be improved by increasing drivers’ revenue share from the current levels. Finally, we estimate that the platform’s basic ride-hailing services generated customer value equivalent to $13.25 billion in China in 2024, and hosting rival taxi services on the platform boosted customer surplus by $3.6 billion. Managerial implications: Our empirical framework provides ride-hailing companies a way to estimate demand and supply functions, which can help with optimization of multiple aspects of their operations. Our findings suggest that ride-hailing platforms can improve profits by containing surge-pricing to peak hours only and boosting supply by increasing driver compensation. Finally, our results demonstrate that restricting ride-hailing services create significant welfare losses, whereas including taxi services on ride-hail platforms generates substantial economic value. Supplemental Material: The online appendix is available at https://doi.org/10.1287/msom.2022.0502 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4395676629",
+   "doi": "https://doi.org/10.1287/msom.2021.0545",
+   "title": "Shared-Ride Efficiency of Ride-Hailing Platforms",
+   "year": 2024,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 38,
+   "authors": [
+    "Terry A. Taylor"
+   ],
+   "abstract": "Problem definition: Ride-hailing platforms offering shared rides devote effort to reducing the trip-lengthening detours that accommodate fellow customers’ divergent transportation needs. By reducing shared-ride delay, improving shared-ride efficiency has the twin benefits of making shared rides more attractive to customers and increasing the number of customers a driver can serve per unit time. Methodology/results: We analytically model a ride-hailing platform that can offer individual rides and shared rides. We establish results that are counter to naive intuition: greater customer sensitivity to shared-ride delay and greater labor cost can reduce the value of improving shared-ride efficiency, and an increase in shared-ride efficiency can prompt a platform to add individual-ride service. We show that when network effects are small, increasing shared-ride efficiency pushes wages to extremes: if the current wage is high (low), increasing shared-ride efficiency pushes the wage higher (lower). We provide a sharp characterization of whether shared-ride efficiency and labor supply are complements or substitutes. We provide simple conditions under which increasing shared-ride efficiency reduces (alternatively, increases) labor welfare. We provide evidence that increasing shared-ride efficiency increases consumer surplus. Managerial implications: Our results inform a platform’s decision of whether to invest in improving shared-ride efficiency, as well as how to change its service offering and wage, as shared-ride efficiency improves. Supplemental Material: The online supplement is available at https://doi.org/10.1287/msom.2021.0545 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403192793",
+   "doi": "https://doi.org/10.1016/j.apenergy.2024.124548",
+   "title": "Carbon emission reduction benefits of ride-hailing vehicle electrification considering energy structure",
+   "year": 2024,
+   "venue": "Applied Energy",
+   "cited_by": 37,
+   "authors": [
+    "Zhe Zhang",
+    "Qing Hua Yu",
+    "Kun Gao",
+    "Hong-di He",
+    "Liu Yang",
+    "Haichao Huang"
+   ],
+   "abstract": "Ride-hailing services provided by companies like Uber, Lyft, and Didi have rapidly grown, leading to increased traffic congestion and greenhouse gas emissions. The transition of ride-hailing fleets to Electric vehicles (EVs) presents a considerable opportunity to reduce emissions in the transportation sector. Despite this potential, the carbon emission benefits of electrifying ride-hailing vehicles remain inadequately quantified. This study introduces a framework designed to assess carbon emission reductions resulting from EVs, specifically accounting for emissions transferred from electricity during the operational phase of ride-hailing vehicles. The study employs field data from Chengdu and Xi’an, China for case studies using the proposed framework. Our findings indicate that emission reductions are markedly influenced by the grid electricity emission factors specific to each city. The daily reduction in emissions due to electrification of ride-hailing vehicles is equivalent to eliminating approximately 133,307 and 63,162 trips of gasoline vehicle in the ride-hailing services of Chengdu and Xi’an, respectively. More importantly, this study identifies equilibrium points that establish the necessary grid electricity emission factors for achieving emission reductions across all ride-hailing trips when transitioning from gasoline to EVs through sensitivity analysis. For Chengdu and Xi’an, the thresholds of grid electricity emission factors are 156.25 g/kWh and 131.09 g/kWh, respectively. This study offers an applicable analytical framework to evaluate emission reductions of ride-hailing electrification across various urban contexts, thereby aiding in the determination of conditions conducive to effective integration of EVs into ride-hailing services.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4385786240",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104284",
+   "title": "Leveraging ride-hailing services for social good: Fleet optimal routing and system optimal pricing",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 35,
+   "authors": [
+    "Zemian Ke",
+    "Sean Qian"
+   ],
+   "abstract": "With the penetration of ride-hailing services, the impacts of transportation network companies (TNC) on network performance grow. TNC comes with a ubiquitous sensing and pricing system that may be leveraged by public agencies to improve transportation system performance. This study first formulates and solves a mixed equilibrium (ME) of personal driving vehicles and ride-hailing vehicles, where TNCs centrally assign routes to ride-hailing vehicles to achieve fleet-wide optimum. We propose a novel fleet behavior desired by TNCs, named fleet-optimal behavior with service constraint (FOSC), which provides a good compromise between total fleet cost minimization and fairness among riders. However, we show that the system state of FOSC can be far from the system optimum state. To this end, we propose a novel Optimal Ride-hailing Pricing (ORHP) scheme for public agencies as an efficient manner to intervene ride-hailing online platforms. The essential idea of ORHP is to regulate and subsidize TNCs, in exchange for guaranteed network performance improvement. Under ORHP, public agencies set the value of a subsidy for each link for any TNC rider using this link. The subsidies are provided to TNCs, not directly to riders. TNC receives subsidies, and determines the best way to provide compensations for each rider who deviates from his/her ”shortest” route, determined by FOSC. TNC’s ultimate goal is to reduce their total cost, including total fleet vehicle travel time and total compensations, subtracted by the total subsidy received from public agencies. The ORHP is likely less controversial than other pricing schemes, since it calls for voluntary participation of travelers who are provided with multiple route options. Because it is built into the TNCs’ fare system, it is cost effective to implement and hard to game. This would be a win-win: a win for public agencies to cost-effectively improve system performance leveraging TNC’s platform without building physical infrastructure or services; and a win for TNC to profit from subsidies and improve service quality. ORHP is formulated as a bi-level optimization problem, solved with a sensitivity analysis based algorithm and tested on two networks implying the ORHP scheme can be effective: a small total subsidy provided to TNC can lead to significant improvement in system performance.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4384926676",
+   "doi": "https://doi.org/10.1080/23249935.2023.2236240",
+   "title": "Integrating ride-hailing services with public transport: a stochastic user equilibrium model for multimodal transport systems",
+   "year": 2023,
+   "venue": "Transportmetrica A Transport Science",
+   "cited_by": 33,
+   "authors": [
+    "Bing Liu",
+    "Yuxiong Ji",
+    "Oded Cats"
+   ],
+   "abstract": "Public transport (PT) agencies are increasingly keen on integrating ride-hailing (RH) services with PT to improve overall mobility. Understanding the traffic flow distribution in the integrated system is vital for the policy decision-making and services design of such a system. We propose a stochastic user equilibrium (SUE) model for multimodal transport systems consisting of private car, PT and RH. The travel costs in the SUE model are investigated using a multimodal graph representation to capture the relationship of different travel modes in the integrated system. We apply the proposed model to a toy case and a real-world case. A RH subsidy strategy is compared with the benchmark to demonstrate travellers' route and mode shifts in the integrated system. Our findings offer insights on subsidising RH services through the proposed model, and provide valuable knowledge on the planning and design of the integrated system.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4320474852",
+   "doi": "https://doi.org/10.1016/j.trb.2023.01.005",
+   "title": "On the utilization of dedicated bus lanes for pooled ride-hailing services",
+   "year": 2023,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 33,
+   "authors": [
+    "Lynn Fayed",
+    "Gustav Nilsson",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "Ride-sourcing platforms, among other solution services, offer convenience and flexibility when it comes to pick-up/drop-off time and location. Similarly, ride-splitting renders itself as an extension of ride-sourcing where platform users agree to share their rides in return for a reduced fare yet possibly a longer travel time. Despite the numerous advantages that sharing introduced to the platform operator by reducing the fleet size necessary to serve demand levels, e-hailing is still overall negatively impacting traffic performance in urban spaces. This is partially due to the current tendency of users to favor solo over shared rides. This paper aims to use aggregate traffic flow models to put forward a network space redistribution policy that has the potential to reduce total delays of the different mode users in the network. Accordingly, we investigate the solo-pool demand split that minimizes the total Passenger Hours Traveled for all network commuters in the event where shared rides are allowed to use underutilized bus lanes. As a result, the choice to share is associated with an inevitable additional detour distance but with a lower-than-expected trip time compared to standard scenarios where the whole fleet utilizes the same network space. In this paper, we present an analytical macroscopic modeling approach to evaluate equilibrium solutions between network supply and multi-modal demand. By resorting to a numerical example of the model, we show that the optimal strategy that minimizes delays for multi-modal transport users occurs when only a fraction of the pooling vehicles uses the dedicated bus lanes. This fraction is dependent on the distribution of space and the value of demand for private vehicles, buses, and ride-hailing services.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4407770741",
+   "doi": "https://doi.org/10.1016/j.enpol.2025.114530",
+   "title": "Policy incentives and market mechanisms dual-driven framework for new energy vehicles promotion",
+   "year": 2025,
+   "venue": "Energy Policy",
+   "cited_by": 31,
+   "authors": [
+    "Xusheng Yao",
+    "Zhiqi Shao",
+    "Ze Wang",
+    "Zhu Zhu",
+    "Zuanxu Chen",
+    "Qingyang Wu"
+   ],
+   "abstract": "Incentive policies represented by financial subsidies and dual-credit policies play an essential role in the market cultivation of the new energy vehicle . However, the current promotion is transitioning from a policy-guided stage to a stage driven by both policy and market forces, whose effectiveness has received limited attention. This paper constructs a tripartite evolutionary game model involving the government, automobile manufacturers, and consumers, combining the Hotelling model and evolutionary game theory . We explores the interactive processes and dynamic evolutionary paths of decision-making among the stakeholders in vehicle promotion. The study reveals that: a) Market-driven mechanisms, such as the demonstration effect of new energy ride-hailing, increase the vehicles’ price and market share, with the dual-driven mechanism further enhancing the promotional effect; b) The system exhibits four stable equilibrium strategies, and the target equilibrium will be achieved when the government gains significant social reputation from the environmental benefits; c) The initial selection probabilities of stakeholders significantly impact the equilibrium, while optimizing key elements (e.g., strengthening the influence of tradable driving credits) would partially mitigate the influence of initial probabilities, nudging the evolution towards the target stable strategy. This paper offers theoretical explanations and managerial insights for government decision-making within the dual-driven framework.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4400169085",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104728",
+   "title": "Competition between autonomous and traditional ride-hailing platforms: Market equilibrium and technology transfer",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 31,
+   "authors": [
+    "Zemin Wang",
+    "Sen Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391923386",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104519",
+   "title": "Operations and regulations for a ride-sourcing market with a mixed fleet of human drivers and autonomous vehicles",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 30,
+   "authors": [
+    "Zhenxiao Chen",
+    "Yuhan Miao",
+    "Jintao Ke",
+    "Qiao‐Chu He"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392671664",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103484",
+   "title": "Optimizing consolidated shared charging and electric ride-sourcing services",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 29,
+   "authors": [
+    "Zeen Cai",
+    "Chuanjia Li",
+    "Dong Mo",
+    "Shuyang Xu",
+    "Xiqun Michael Chen",
+    "Der‐Horng Lee"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4376956160",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104159",
+   "title": "Dynamic ride-sourcing systems for city-scale networks, Part II: Proactive vehicle repositioning",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 28,
+   "authors": [
+    "Amir Hosein Valadkhani",
+    "Mohsen Ramezani"
+   ],
+   "abstract": "The emergence of ride-sourcing systems has unprecedentedly changed the market for on-demand mobility services. The service quality of the ride-sourcing systems and their effects on transportation networks rely on effective matching and redistributing of idle vehicles. In Part I, we introduced a vehicle–passenger matching method that jointly determines the maximum matching distance and matching intervals to minimize passengers waiting time. Moreover, a non-equilibrium macroscopic model is developed to predict the evolution of the ride-sourcing system states. In this paper, we propose a control method to transfer idle vehicles to balance the passengers’ demand and supply of ride-sourcing vehicles by repositioning the idle vehicles in locations where there is a higher possibility of faster pickups of new passengers. This paper develops a Nonlinear Model Predictive Controller (NMPC) that proactively transfers idle vehicles based on the predicted future state of the ride-sourcing system using the non-equilibrium model developed in Part I paper. The proposed NMPC implements an optimum rolling horizon strategy that solves a constrained optimization problem at each transferring sample time. The proposed method considers the effect of network congestion and impatient passengers and drivers. We show that the proactiveness of the NMPC incentivizes the drivers to follow the transferring commands instead of random cruising during idle periods. In microsimulation experiments, the designed controller improves the performance of the ride-sourcing system by reducing passengers’ average unassigned time (-20.4%) and waiting times (-12.4%), vehicles’ average waiting times (-8.8%), the fleet size (-18.6%), and increasing the number of the served trip requests (9.7%).",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7105856384",
+   "doi": "https://doi.org/10.3982/ecta21773",
+   "title": "Competing Platforms and Transport Equilibrium",
+   "year": 2025,
+   "venue": "Econometrica",
+   "cited_by": 27,
+   "authors": [
+    "Nicola Rosaia"
+   ],
+   "abstract": "I study whether platform competition in app‐based transportation generates waste and whether consolidating competing networks would improve efficiency. I build a spatial model of a ride‐hailing market where competing platforms set prices strategically and estimate it using detailed data from two major platforms in New York City. Comparing the status quo to simulated counterfactuals, I find that: (i) platform market power and the fragmentation of users across networks cause a $176 million annual loss in social welfare and waste 21% of driver‐generated traffic; (ii) a platform merger would trade off gains from pooling all users into a single network against harms from greater market power, reducing traffic by 8% but lowering consumer surplus by $77 million per year due to a 4% price hike; and (iii) interoperability regulations would bring these gains without undermining competition, reducing wasteful traffic by 6% while raising consumer surplus by $63 million per year.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4398159415",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104665",
+   "title": "Competition and evolution in ride-hailing market: A dynamic duopoly game model",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 27,
+   "authors": [
+    "Zeen Cai",
+    "Yong Xin Chen",
+    "Dong Mo",
+    "Chaojie Liu",
+    "Xiqun Michael Chen"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4413102519",
+   "doi": "https://doi.org/10.1287/msom.2023.0416",
+   "title": "The Impact of Automation on Workers When Workers Are Strategic: The Case of Ride-Hailing",
+   "year": 2025,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 26,
+   "authors": [
+    "Saif Benjaafar",
+    "Zicheng Wang",
+    "Xiaotang Yang"
+   ],
+   "abstract": "Problem definition: Motivated by the behavior of drivers on ride-hailing platforms (individual drivers decide whether to work based on the offered wage and where to locate themselves in anticipation of future fares), we examine how the introduction of autonomous vehicles impacts the strategic behavior of human drivers and driver welfare. Specifically, we consider a setting in which a ride-hailing platform deploys a mixed fleet of conventional vehicles (CVs) and autonomous vehicles (AVs). The CVs are operated by human drivers who make independent decisions about whether to work for the platform and where to position themselves when they become idle. The AVs are under the control of the platform. The platform decides on the wage it pays the drivers, the size of the AV fleet, and how the AVs are positioned spatially when they are idle. The platform can also make decisions on whether to prioritize the AVs or the CVs in assigning vehicles to customer requests. Methodology/results: We use a fluid model to characterize the optimal decisions of the platform and contrast those with the optimal decisions in the absence of AVs. We examine the impact of automation on strategic drivers and the ride-hailing platform. We show that, although the introduction of AVs can displace drivers and depress effective wages, there are settings in which the introduction of AVs leads to higher effective wages and more drivers being hired. We discuss how these results can, in part, be explained by the interplay of two counteracting effects: (i) the introduction of AVs provides the platform with an additional source of supply and renders human driver substitutable (displacement effect), and (ii) having access to and control over AVs enables the platform to influence the strategic behavior of CVs, thereby reducing the inefficiency from self-interested behavior (incentive effect). The relative strength of these two effects depends on the cost of AVs and the vehicle dispatching policy. Managerial implications: Our results uncover a new effect through which the introduction of AVs affects the welfare of human drivers (the incentive effect) and another mechanism to mitigate inefficiencies because of human drivers acting strategically. Our results have potentially broader applications to other areas in which automation is introduced and workers are strategic. Funding: This work was supported by the National Science Foundation [Grant SCC-1831140]. The Guangdong (China) Provincial Key Laborator",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4383113346",
+   "doi": "https://doi.org/10.1109/tcst.2023.3286330",
+   "title": "Hierarchical Pricing Game for Balancing the Charging of Ride-Hailing Electric Fleets",
+   "year": 2023,
+   "venue": "IEEE Transactions on Control Systems Technology",
+   "cited_by": 26,
+   "authors": [
+    "Marko Maljkovic",
+    "Gustav Nilsson",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "Due to the ever-increasing popularity of ride-hailing services and the indisputable shift toward alternative fuel vehicles, the intersection of the ride-hailing market and smart electric mobility provides an opportunity to trade different services to achieve societal optimum. In this work, we present a hierarchical, game-based, control mechanism for balancing the simultaneous charging of multiple ride-hailing fleets. The mechanism takes into account sometimes conflicting interests of the ride-hailing drivers, the ride-hailing company management, and the external agents such as power-providing companies or city governments that will play a significant role in charging management in the future. The upper-level control considers charging price incentives and models the interactions between the external agents and ride-hailing companies as a Reverse Stackelberg game (RSG) with a single leader and multiple followers. The lower-level control motivates the revenue-maximizing drivers to follow the company operator’s requests through surge pricing and models the interactions as a single leader, multiple followers Stackelberg game. We provide a pricing mechanism that ensures the existence of a unique Nash equilibrium of the upper-level game that minimizes the external agent’s objective at the same time. We provide theoretical and experimental robustness analysis of the upper-level control with respect to parameters whose values depend on sensitive information that might not be entirely accessible to the external agent. For the lower-level algorithm, we combine the Nash equilibrium of the upper-level game with a quadratic mixed integer optimization problem to find the optimal surge prices. Finally, we illustrate the performance of the control mechanism in a case study based on real taxi data from Shenzhen, China.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4379793025",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104180",
+   "title": "A data fusion approach for ride-sourcing demand estimation: A discrete choice model with sampling and endogeneity corrections",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 26,
+   "authors": [
+    "Rico Krueger",
+    "Michel Bierlaire",
+    "Prateek Bansal"
+   ],
+   "abstract": "Ride-sourcing services offered by companies like Uber and Didi have grown rapidly in the last decade. Understanding the demand for these services is essential for planning and managing modern transportation systems. Existing studies develop statistical models for ride-sourcing demand estimation at an aggregate level due to limited data availability. These models lack foundations in microeconomic theory, ignore competition of ride-sourcing with other travel modes, and cannot be seamlessly integrated into existing individual-level (disaggregate) activity-based models to evaluate system-level impacts of ride-sourcing services. In this paper, we present and apply an approach for estimating ride-sourcing demand at a disaggregate level using discrete choice models and multiple data sources. We first construct a sample of trip-based mode choices in Chicago, USA by enriching household travel survey with publicly available ride-sourcing and taxi trip records. We then formulate a multivariate extreme value-based discrete choice model with sampling and endogeneity corrections to account for the construction of the estimation sample from multiple data sources and endogeneity biases arising from supply-side constraints and surge pricing mechanisms in ride-sourcing systems. Our analysis of the constructed dataset reveals insights into the influence of various socio-economic, land use and built environment features on ride-sourcing demand. We also derive elasticities of ride-sourcing demand relative to travel cost and time. Finally, we illustrate how the developed model can be employed to quantify the welfare implications of ride-sourcing policies and regulations such as terminating certain types of services and introducing ride-sourcing taxes.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4360955462",
+   "doi": "https://doi.org/10.1016/j.cie.2023.109177",
+   "title": "Short-term subsidy strategy for new users of ride-hailing platform with user base",
+   "year": 2023,
+   "venue": "Computers & Industrial Engineering",
+   "cited_by": 26,
+   "authors": [
+    "Qi Zhang",
+    "Yang Liu",
+    "Fan Zhi-ping"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4387762982",
+   "doi": "https://doi.org/10.1016/j.trb.2023.102833",
+   "title": "Mathematical modeling of the platform assignment problem in a ride-sourcing market with a third-party integrator",
+   "year": 2023,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 25,
+   "authors": [
+    "Yue Bao",
+    "Guangzhi Zang",
+    "Hai Yang",
+    "Ziyou Gao",
+    "Jiancheng Long"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4366609655",
+   "doi": "https://doi.org/10.1016/j.tre.2023.103107",
+   "title": "Optimal cancellation penalty for competing ride-sourcing platforms under waiting time uncertainty",
+   "year": 2023,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 25,
+   "authors": [
+    "Manzi Li",
+    "Gege Jiang",
+    "Hong Kam Lo"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391127846",
+   "doi": "https://doi.org/10.61091/jcmcc117-03",
+   "title": "The Appropriate Scale of Competition Between Online Taxis and Taxis Based on the Lotka-Volterra Evolutionary Model",
+   "year": 2023,
+   "venue": "Journal of Combinatorial Mathematics and Combinatorial Computing",
+   "cited_by": 24,
+   "authors": [
+    "Yi Zeng",
+    "Beijun Chu"
+   ],
+   "abstract": "In order to determine the optimal scale for urban ride-hailing services and taxis while promoting their sustainable growth, we have developed a Lotka-Volterra evolutionary model that accounts for the competitive, cooperative, and mixed dynamics between these two entities. This model is rooted in the theory of synergistic evolution and is supported by data simulation and analysis. By employing this model, we can identify the appropriate size for urban ride-hailing services and taxis when they reach equilibrium under different environmental conditions. The study’s findings reveal that the evolutionary outcomes of online ride-hailing services and traditional taxis are closely linked to the competitive impact coefficient and the cooperative effect coefficient. In highly competitive environments, intense rivalry can lead to the elimination of the less competitive party, while the dominant player ultimately attains a specific size threshold. As competition moderates, both entities can achieve a balanced and stable coexistence in the market. In cooperative environments, both online ride-hailing services and traditional taxis have more room for development, which facilitates the integration of existing and innovative business models. In environments marked by competition, the development trends of both entities mirror those in competitive settings, but cooperation can slow down the decline of the less competitive party. In conclusion, we propose strategies to foster fair competition between online ride-hailing services and traditional taxis, consider the coexistence of old and new business models, and promote their integrated development.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W7127962497",
+   "doi": "https://doi.org/10.48550/arxiv.2602.06008",
+   "title": "From Chats to Markets: AgenticPay for LLM-Powered Negotiation in Multi-Agent Commerce",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 22,
+   "authors": [
+    "Xianyang Liu",
+    "Shangding Gu",
+    "Fan Xu",
+    "Manxi Wu",
+    "Boyi Li",
+    "Jun Wang",
+    "Costas Spanos",
+    "Dawn Song"
+   ],
+   "abstract": "Large language model agents are increasingly expected to negotiate and transact autonomously, yet existing benchmarks rarely combine multimodal product grounding, multi-issue bargaining, and competitive multi-agent markets. We introduce AgenticPay, a unified benchmark for evaluating multimodal agents' ability to reach high-welfare, multidimensional agreements in realistic markets. AgenticPay includes 160 multimodal tasks across four business scenarios (E-commerce, Food Delivery, Ride-hailing, and Apartment Rental) and eight market topologies, from bilateral bargaining to many-to-many competition. Agents interpret product images, infer opponents' hidden preferences, and negotiate binding contract terms such as price, lease duration, return policy, and delivery speed through multi-round natural-language dialogue. A utility-based framework evaluates agreement quality and joint welfare. Experiments with proprietary (GPT-5.4, Claude Sonnet 4.6, Gemini 3.1 Pro Preview) and open-weight (Qwen3-VL-32B-Instruct, InternVL3-38B) multimodal models reveal substantial limitations in value creation and market reasoning. Even the strongest model, Gemini 3.1 Pro Preview, achieves a GlobalScore of only 42.3/100. As markets shift from bilateral to multi-sided, average GlobalScore falls by 5.7 points, with open-weight models declining by up to 11.5 points. AgenticPay provides a testbed for evaluating multimodal agents in realistic commerce. Code and data: https://github.com/SAIL-Research-Lab/AgenticPay.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4401104013",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103680",
+   "title": "Control of dynamic ride-hailing networks with a mixed fleet of autonomous vehicles and for-hire human drivers",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 22,
+   "authors": [
+    "Di Ao",
+    "Zhijie Lai",
+    "Sen Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392977083",
+   "doi": "https://doi.org/10.1016/j.omega.2024.103077",
+   "title": "Impact of privacy regulation involving information collection on the ride-hailing market",
+   "year": 2024,
+   "venue": "Omega",
+   "cited_by": 22,
+   "authors": [
+    "Fapeng Nie",
+    "Xiang Li",
+    "Chang Feng Zhou"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4401937518",
+   "doi": "https://doi.org/10.1016/j.trb.2024.103041",
+   "title": "Platform integration in ride-sourcing markets with heterogeneous passengers",
+   "year": 2024,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 21,
+   "authors": [
+    "Yaqian Zhou",
+    "Jintao Ke",
+    "Hai Yang",
+    "Pengfei Guo"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4394862909",
+   "doi": "https://doi.org/10.1109/tte.2024.3389712",
+   "title": "Congestion-Aware Rebalancing and Vehicle-to-Grid Coordination of Shared Electric Vehicles: An Aggregative Game Approach",
+   "year": 2024,
+   "venue": "IEEE Transactions on Transportation Electrification",
+   "cited_by": 19,
+   "authors": [
+    "Zhe Zhou",
+    "Xue Li",
+    "Huaichang Ge",
+    "Jiahui Zhang",
+    "Yixun Xue"
+   ],
+   "abstract": "Due to the increasing popularity of shared mobility and the ongoing transition towards transportation electrification, the coordination of ride-sourcing markets and electric mobility allows for the provision of various services to achieve societal optimum. This study presents a game-theoretic model for heterogeneous electric vehicles (EVs) to participate in vehicle rebalancing and vehicle-to-grid (V2G) services. The game-theoretic model takes into account the competition among EV drivers, the resource limitations of public infrastructure, and the coordination of power system operators. Specifically, the routing and discharging decisions of independent EV users are constrained by the capacity limitations of road segments and charging stations. The individual decision-making process is affected by the overall population behavior and captured by an aggregative game framework. By leveraging variational inequality and monotone operator theory, the existence of a variational equilibrium for the proposed game is analyzed. To protect the personal information of EV drivers, a semi-decentralized equilibrium seeking algorithm with convergence guarantee is employed. Numerical analysis is conducted on the Nguyen-Dupuis traffic network and IEEE 33-bus power distribution network. The results demonstrate that the coordination of rebalancing and V2G services can enhance the efficiency of both transportation and power systems.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4387801407",
+   "doi": "https://doi.org/10.1016/j.tra.2023.103861",
+   "title": "Understanding market competition between transportation network companies using big data",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 19,
+   "authors": [
+    "Guan Huang",
+    "Yuebing Liang",
+    "Zhan Zhao"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4401217338",
+   "doi": "https://doi.org/10.1287/msom.2022.0414",
+   "title": "Workforce Scheduling with Heterogeneous Time Preferences: Effective Wages and Workers’ Supply",
+   "year": 2024,
+   "venue": "Manufacturing & Service Operations Management",
+   "cited_by": 18,
+   "authors": [
+    "Omar Besbes",
+    "Vineet Goyal",
+    "Garud Iyengar",
+    "Raghav Singal"
+   ],
+   "abstract": "Problem definition: Motivated by the debate around workers’ welfare in the gig economy, we propose a framework to evaluate current practices and possible alternatives. We study a setting in which customers seek service from workers and a platform facilitates such matches over the course of the day. The platform allocates time slots to workers using an allocation policy, and the workers are strategic agents (with respect to “when to work”) who maximize their expected utility that depends on their preferred times to work, the allocated slots, and the total availability time. The platform seeks to ensure that a sufficient number of workers is available to satisfy demand, whereas the workers aim to maximize their wage-driven utility. Methodology/results: We evaluate policies on two dimensions critical to any firm: the supply of workers across the day, and the effective wages of workers. We illustrate that several families of currently deployed policies have serious limitations. We find these limitations exist because the policies do not let workers fully express their preferences and/or cannot account for heterogeneity in such preferences. We propose a new allocation policy and establish strong performance guarantees with respect to both the workers’ supply and effective wages. The policy is simple and fully leverages the market information to reach better market outcomes. We supplement our theory with numerical experiments in the context of ride-hailing calibrated on various New York City data sets that illustrate performance across a range of markets. Managerial implications: We highlight a fundamental inefficiency of policies currently deployed that limit workers’ ability to express their preferences. By allowing workers to express their temporal preferences, and by judiciously prioritizing “full-time” workers over “part-time” workers, we can obtain a potentially significant Pareto improvement, maintaining (or even increasing) workers’ supply while increasing their effective wages. Supplemental Material: The online appendix is available at https://doi.org/10.1287/msom.2022.0414 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391018712",
+   "doi": "https://doi.org/10.1016/j.tra.2024.103975",
+   "title": "Regulating transportation network companies with a mixture of autonomous vehicles and for-hire human drivers",
+   "year": 2024,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 18,
+   "authors": [
+    "Di Ao",
+    "Jing Gao",
+    "Zhijie Lai",
+    "Sen Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390968223",
+   "doi": "https://doi.org/10.1016/j.ejor.2024.01.017",
+   "title": "A bi-level framework for heterogeneous fleet sizing of ride-hailing services considering an approximated mixed equilibrium between automated and non-automated traffic",
+   "year": 2024,
+   "venue": "European Journal of Operational Research",
+   "cited_by": 18,
+   "authors": [
+    "Qiaochu Fan",
+    "J. Theresia van Essen",
+    "Gonçalo Homem de Almeida Correia"
+   ],
+   "abstract": "E-hailing companies will face the emergence and gradual expansion of AVs-only zones in urban areas where only automated vehicles (AVs) are allowed to circulate. When owning a mixed fleet (automated and conventional taxis), an e-hailing company has to determine the optimal fleet size as a function of the gradually expanding coverage of AVs-only zones while taking into account interactions with privately-owned human-driven vehicles. To model this problem, we propose a bi-level framework in which the lower level captures the mixed routing behaviour of the vehicles and the endogenous traffic congestion, and the upper level determines fleet sizes to maximise profit. A parallel genetic algorithm is introduced to solve this bi-level framework, which is embedded with a tailored algorithm for solving the lower-level model. Numerical experiments are conducted on instances based on a small network and the network of the city of Delft, The Netherlands, to demonstrate the performance of the proposed solution method and investigate the impacts of AVs-only zones on traffic and e-hailing operations. Results indicate that the fleet size of automated taxis increases nonlinearly with the expansion of the AVs-only zone while that of conventional taxis decreases as demand shifts from human-driven vehicles to automated taxis. The fleet size decision depends heavily on the fleet’s cost structure, the location and the distribution of parking depots. Furthermore, the existence of an AVs-only zone leads to detours for human-driven vehicles in the early stages, but it will bring major benefits by reducing congestion as its size increases.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391246721",
+   "doi": "https://doi.org/10.1016/j.engappai.2024.107954",
+   "title": "A vehicle value based ride-hailing order matching and dispatching algorithm",
+   "year": 2024,
+   "venue": "Engineering Applications of Artificial Intelligence",
+   "cited_by": 16,
+   "authors": [
+    "Bing Shi",
+    "Yiming Xia",
+    "Shuai Xu",
+    "Yikai Luo"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4385541185",
+   "doi": "https://doi.org/10.1016/j.tbs.2023.100638",
+   "title": "Surge pricing and consumer surplus in the ride-hailing market: Evidence from China",
+   "year": 2023,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 16,
+   "authors": [
+    "Min Xu",
+    "Anupriya",
+    "Prateek Bansal"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4381384119",
+   "doi": "https://doi.org/10.1016/j.tranpol.2023.06.008",
+   "title": "An economic analysis of a multi-modal transportation system with ride-sourcing services and multi-class users",
+   "year": 2023,
+   "venue": "Transport Policy",
+   "cited_by": 16,
+   "authors": [
+    "Mingyou Ma",
+    "Yuhui Chen",
+    "Wei Liu",
+    "Steven Travis Waller"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4361291578",
+   "doi": "https://doi.org/10.1016/j.trd.2023.103716",
+   "title": "On ride-sourcing services of electric vehicles considering cruising for charging and parking",
+   "year": 2023,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 16,
+   "authors": [
+    "Bangyang Wei",
+    "Bo Du",
+    "Meead Saberi",
+    "Steven Travis Waller",
+    "Wei Liu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403082945",
+   "doi": "https://doi.org/10.1016/j.tra.2024.104274",
+   "title": "Do ride-hailing congestion fees in NYC work?",
+   "year": 2024,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 15,
+   "authors": [
+    "Yanchao Li",
+    "Daniel Vignon"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386718352",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104323",
+   "title": "Threshold-based incentives for ride-sourcing drivers: Implications on supply management and welfare effects",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 15,
+   "authors": [
+    "Tianming Liu",
+    "Zhengtian Xu",
+    "Daniel Vignon",
+    "Yafeng Yin",
+    "Zhiwei Tony Qin",
+    "Qingyang Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  }
+ ]
+}

@@ -1,0 +1,1238 @@
+{
+ "theme": "travel_behavior_adoption",
+ "query": "(\"ride-hailing\" OR \"ride-sourcing\" OR \"transportation network companies\") AND (adoption OR \"travel behavior\" OR \"mode choice\" OR survey)",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W2966429551",
+   "doi": null,
+   "title": "Disruptive Transportation: The Adoption, Utilization, and Impacts of Ride-Hailing in the United States",
+   "year": 2017,
+   "venue": "RePEc: Research Papers in Economics",
+   "cited_by": 844,
+   "authors": [
+    "Regina Clewlow",
+    "Gouri Shankar Mishra"
+   ],
+   "abstract": "The rapid adoption of ride-hailing poses significant challenges for transportation researchers, policymakers, and planners, as there is limited information and data about how these services affect transportation decisions and travel patterns. Given the long-range business, policy, and planning decisions that are required to support transportation infrastructure (including public transit, roads, bike lanes, and sidewalks), there is an urgent need to collect data on the adoption of these new services, and in particular their potential impacts on travel choices. This paper presents findings from a comprehensive travel and residential survey deployed in seven major U.S. cities, in two phases from 2014 to 2016, with a targeted, representative sample of their urban and suburban populations. The purpose of this report is to provide early insight on the adoption of, use, and travel behavior impacts of ride-hailing.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2890500601",
+   "doi": "https://doi.org/10.1007/s11116-018-9923-2",
+   "title": "The impact of ride-hailing on vehicle miles traveled",
+   "year": 2018,
+   "venue": "Transportation",
+   "cited_by": 605,
+   "authors": [
+    "Alejandro Henao",
+    "Wesley E. Marshall"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2609250418",
+   "doi": "https://doi.org/10.1007/s11116-017-9797-8",
+   "title": "A behavioral choice model of the use of car-sharing and ride-sourcing services",
+   "year": 2017,
+   "venue": "Transportation",
+   "cited_by": 470,
+   "authors": [
+    "Felipe F. Dias",
+    "Patrícia Sauri Lavieri",
+    "Venu M. Garikapati",
+    "Sebastián Astroza",
+    "Ram M. Pendyala",
+    "Chandra R. Bhat"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2903890472",
+   "doi": "https://doi.org/10.1016/j.tra.2018.11.018",
+   "title": "The who, why, and when of Uber and other ride-hailing trips: An examination of a large sample household travel survey",
+   "year": 2018,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 371,
+   "authors": [
+    "Mischa Young",
+    "Steven Farber"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2748360765",
+   "doi": "https://doi.org/10.3141/2665-01",
+   "title": "Modeling Individual Preferences for Ownership and Sharing of Autonomous Vehicle Technologies",
+   "year": 2017,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 367,
+   "authors": [
+    "Patrícia Sauri Lavieri",
+    "Venu M. Garikapati",
+    "Chandra R. Bhat",
+    "Ram M. Pendyala",
+    "Sebastián Astroza",
+    "Felipe F. Dias"
+   ],
+   "abstract": "Considerable interest exists in modeling and forecasting the effects of autonomous vehicles on travel behavior and transportation network performance. In an autonomous vehicle (AV) future, individuals may privately own such vehicles, use mobility-on-demand services provided by transportation network companies that operate shared AV fleets, or adopt a combination of those two options. This paper presents a comprehensive model system of AV adoption and use. A generalized, heterogeneous data model system was estimated with data collected as part of the Puget Sound, Washington, Regional Travel Study. The results showed that lifestyle factors play an important role in shaping AV usage. Younger, urban residents who are more educated and technologically savvy are more likely to be early adopters of AV technologies than are older, suburban and rural individuals, a fact that favors a sharing-based service model over private ownership. Models such as the one presented in this paper can be used to predict the adoption of AV technologies, and such predictions will, in turn, help forecast the effects of AVs under alternative future scenarios.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4200352859",
+   "doi": "https://doi.org/10.3390/jtaer17010005",
+   "title": "What Makes GO-JEK Go in Indonesia? The Influences of Social Media Marketing Activities on Purchase Intention",
+   "year": 2021,
+   "venue": "Journal of theoretical and applied electronic commerce research",
+   "cited_by": 344,
+   "authors": [
+    "Massoud Moslehpour",
+    "Taufiq Ismail",
+    "Bey Ignatius Purba",
+    "Wing‐Keung Wong"
+   ],
+   "abstract": "This research examines the relationship between social media marketing activities and purchase intention mediated by trust and brand image to confirm the constructs with practical applicability, specifically in a growing online ride-hailing service company. This study employs a quantitative approach with a causal research design to test the proposed hypotheses to identify interrelationships between each pair of constructs. Data collection was performed through a survey of 350 respondents via an online questionnaire as the primary data source distributed to social media users in Indonesia who had experienced using GO-JEK services. In addition, EFA, CFA, SEM, and bootstrapping methods were run to analyze these research data. Social media marketing, trust, and brand image affect consumers’ purchase intention significantly. Among the five dimensions of social media marketing, the findings show that two dimensions—namely, entertainment and word of mouth, bring the most significant direct effect on purchase intention. Trust and brand image mediate the relationship between social media marketing and purchase intention. This study suggests practical directions for organizations. First, it reveals the social media dimensions that directly encourage purchase intention among consumers. Second, it explains that trust and brand image can amplify each variable’s influence on the purchase intention among consumers. GO-JEK is an example of the online ride-hailing industry that causes the generalizability issue in different business contexts. Based on our findings, there are some practical directions for GO-JEK. First, it reveals the social media marketing dimensions that directly encourage purchase intention among consumers to use GO-JEK. Second, it explains that trust and brand image can amplify the influence of each variable on consumers’ purchase intention. Very few studies investigated social media marketing’s role in a GO-JEK business model in the Indonesian context. This research delivers in-depth insights into the significant factors that affect Indonesian consumers to decide which product they intend to buy through the influence of social media activities.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2951739454",
+   "doi": "https://doi.org/10.1016/j.trc.2019.05.037",
+   "title": "Investigating objective and subjective factors influencing the adoption, frequency, and characteristics of ride-hailing trips",
+   "year": 2019,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 342,
+   "authors": [
+    "Patrícia Sauri Lavieri",
+    "Chandra R. Bhat"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2752144688",
+   "doi": "https://doi.org/10.1177/1461444817729149",
+   "title": "Thrown under the bus and outrunning it! The logic of Didi and taxi drivers’ labour and activism in the on-demand economy",
+   "year": 2017,
+   "venue": "New Media & Society",
+   "cited_by": 301,
+   "authors": [
+    "Yu-Jie Chen"
+   ],
+   "abstract": "This article examines how taxi drivers adapt to, manipulate and fight against the rise of ride-hailing platforms like Didi Chuxing in China (which purchased Uber China). Chinese taxi drivers entered the on-demand labour platforms before private car drivers. Based on a nationwide data survey, the article argues that the technological power of Didi took shape by reinforcing inequalities facing informally employed taxi drivers prior to the emergence of ride-hailing apps. Drivers, far from being passive app users, have counteracted the changes in the work environment that resulted from platformisation in new and evolving ways, from strikes to algorithmic activism. This study suggests that online platforms are contested spaces where digital labour politics penetrate beyond the purported algorithmic power of the technology. The article enriches researches on on-demand labour by deconstructing the distinction between taxi drivers and private gig drivers and by pointing to the unfolding new grounds for digital labour activism.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3008696618",
+   "doi": "https://doi.org/10.1016/j.tra.2020.02.008",
+   "title": "Factors influencing customer's loyalty towards ride-hailing taxi services – A case study of Vietnam",
+   "year": 2020,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 290,
+   "authors": [
+    "Duy Quy Nguyen-Phuoc",
+    "Diep Ngoc Su",
+    "Phuong Thi Kim Tran",
+    "Diem-Trinh Le",
+    "Lester W. Johnson"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3017338266",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102638",
+   "title": "Mobility-on-demand: An empirical study of internet-based ride-hailing adoption factors, travel characteristics and mode substitution effects",
+   "year": 2020,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 289,
+   "authors": [
+    "Ransford A. Acheampong",
+    "Alhassan Siiba",
+    "Dennis Kwadwo Okyere",
+    "Justice Prosper Tuffour"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2963858235",
+   "doi": "https://doi.org/10.1016/j.tranpol.2019.07.008",
+   "title": "Ride-hailing in Santiago de Chile: Users’ characterisation and effects on travel behaviour",
+   "year": 2019,
+   "venue": "Transport Policy",
+   "cited_by": 276,
+   "authors": [
+    "Alejandro Tirachini",
+    "Mariana del Río"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2917342162",
+   "doi": "https://doi.org/10.1080/15568318.2018.1539146",
+   "title": "Does ride-hailing increase or decrease vehicle kilometers traveled (VKT)? A simulation approach for Santiago de Chile",
+   "year": 2019,
+   "venue": "International Journal of Sustainable Transportation",
+   "cited_by": 274,
+   "authors": [
+    "Alejandro Tirachini",
+    "Andrés Gómez‐Lobo"
+   ],
+   "abstract": "Many authors have pointed out the importance of determining the impact of ride-hailing (ridesourcing) on vehicle kilometers traveled (VKT), and thus on transport externalities like congestion. However, to date there is scant evidence on this subject. In this paper we use survey results on Uber use by residents of Santiago, Chile, and information from other studies to parameterize a model to determine whether the advent of ride-hailing applications increases or decreases the number of VKT. Given the intrinsic uncertainty on the value of some model parameters, we use a Monte Carlo simulation for a range of possible parameter values. Our results indicate that unless ride-hailing applications substantially increase average occupancy rate of trips and become shared or pooled ride-hailing, the impact is an increase in VKT. We discuss these results in light of current empirical research in this area.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2914285535",
+   "doi": "https://doi.org/10.1016/j.jtrangeo.2019.01.004",
+   "title": "Exploring the spatial variation of ridesourcing demand and its relationship to built environment and socioeconomic factors with the geographically weighted Poisson regression",
+   "year": 2019,
+   "venue": "Journal of Transport Geography",
+   "cited_by": 259,
+   "authors": [
+    "Haitao Yu",
+    "Zhong‐Ren Peng"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2937647666",
+   "doi": "https://doi.org/10.33844/mbr.2018.60463",
+   "title": "Repurchase Intention: The Effect of Service Quality, System Quality, Information Quality, and Customer Satisfaction as Mediating Role: A PLS Approach of M-Commerce Ride Hailing Service in Vietnam",
+   "year": 2018,
+   "venue": "Marketing and Branding Research",
+   "cited_by": 229,
+   "authors": [
+    "Nguyen Ngoc Duy Phuong",
+    "Tran Thi Dai g"
+   ],
+   "abstract": "This study employs DeLone and McLean’s information system success model to measure the effect of service quality, system quality, information quality on repurchase intention of the smartphone-based ride hailing service in Vietnam. Data were gathered by surveying 427 customers using Grab and Uber services. PLS was employed to analyze the measurement and structural model. The statistical results supported all five proposed hypotheses. The study confirmed that electronic service quality of information system were significant predictors of overall perceived service quality. Additionally, this study reported a significant positive effect of perceived service quality and customer satisfaction on repurchase intention. The study also confirmed the relationships of the three variables representing the electronic service quality on the overall service quality, which directly effects customer satisfaction, considering a more comprehensive model for service in m-commerce context. This paper extends the knowledge on the service factors and customer satisfaction of repurchase intention.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2752400975",
+   "doi": "https://doi.org/10.3141/2605-11",
+   "title": "To Share or Not to Share: Investigating the Social Aspects of Dynamic Ridesharing",
+   "year": 2017,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 201,
+   "authors": [
+    "Javier Morales Sarriera",
+    "Germán Escovar Álvarez",
+    "Kelly Blynn",
+    "Andrew Alesbury",
+    "Timothy Scully",
+    "Jinhua Zhao"
+   ],
+   "abstract": "Transportation network companies (TNCs) have introduced shared-ride versions of their ordinary services, such as UberPool or Lyft Line. The concept is simple: passengers pay less in fares for an incremental increase in time spent picking up and dropping off other riders. This paper focuses on the social and behavioral considerations of shared rides, which have not been explored as thoroughly as time and cost trade-offs in transportation. A survey of TNC users conducted through Mechanical Turk in June and July of 2016, which had 997 respondents across the United States, found that ( a) users of dynamic ridesharing services reported that social interactions were relevant to mode choice, although not as much as traditional factors such as time and cost; ( b) overall, the possibility of having a negative social interaction was more of a deterrent to use of dynamic ridesharing than the potential of having a positive social interaction was an incentive; ( c) there was evidence that a substantial number of riders harbored feelings of prejudice toward passengers of different social class and race, and these passengers were much more likely to prefer having more information about potential future passengers; ( d) most dynamic ridesharing users were motivated by ease and speed, compared with walking and public transportation; and ( e) safety in dynamic ridesharing was an important issue, especially for women, many of whom reported feeling unsafe and preferred to be matched with passengers of the same sex.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2910433735",
+   "doi": "https://doi.org/10.1177/0361198118821903",
+   "title": "Substitution of Ride-Hailing Services for More Sustainable Travel Options in the Greater Boston Region",
+   "year": 2019,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 198,
+   "authors": [
+    "Steven R. Gehrke",
+    "Alison Felix",
+    "Timothy G. Reardon"
+   ],
+   "abstract": "The recent and dramatic growth in ride-hailing activity is a bellwether of a coming transportation revolution driven by on-demand services. The impacts of ride-hailing services on the transportation system have been immediate and major. Yet, public agencies are only beginning to understand their magnitude because the private ride-hailing industry has provided limited amounts of meaningful data. Consequently, public agencies responsible for managing congestion and providing transit services are unable to clearly determine who uses ride-hailing services and how their adoption influences established travel modes, or forecast the potential growth of this emergent mode in the future. To address these pressing questions, an intercept survey of ride-hailing passengers was conducted in the Greater Boston region in fall 2017. Ten ride-hailing drivers, recruited and trained by the authors, asked passengers to complete surveys during their ride-hailing trip. The tablet-based survey instrument recorded nearly 1,000 passenger responses with regard to socioeconomic background, mobility options, and trip context. These responses, which enabled a robust description of ride-hailing passengers for the region, were used to analyze how new on-demand mobility services such as Uber and Lyft may be substituting travel by other modes. The study substantiates previous findings and advances knowledge of who is utilizing this new mobility option and what factors influence its adoption over public and active transportation modes. The results are intended to inform public policies ensuring that shared mobility technologies will complement existing multimodal landscapes and not worsen existing environmental concerns or equity gaps related to individual mobility.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2805024659",
+   "doi": "https://doi.org/10.1016/j.trc.2018.09.022",
+   "title": "A framework to integrate mode choice in the design of mobility-on-demand systems",
+   "year": 2018,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 183,
+   "authors": [
+    "Yang Liu",
+    "Prateek Bansal",
+    "Ricardo A. Daziano",
+    "Samitha Samaranayake"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2914866200",
+   "doi": "https://doi.org/10.1016/j.tra.2019.01.025",
+   "title": "Fleet performance and cost evaluation of a shared autonomous electric vehicle (SAEV) fleet: A case study for Austin, Texas",
+   "year": 2019,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 182,
+   "authors": [
+    "Benjamin Loeb",
+    "Kara Maria Kockelman"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2955886345",
+   "doi": "https://doi.org/10.1177/0361198119859302",
+   "title": "Who Uses Ride-Hailing Services in the United States?",
+   "year": 2019,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 179,
+   "authors": [
+    "Sujan Sikder"
+   ],
+   "abstract": "Over the past few years, ride-hailing services have rapidly gained in popularity and grown extensively in the United States (U.S.). Using data from the 2017 National Household Travel Survey, this paper investigates the socio-demographic and land use factors that affect the adoption and frequency of use of ride-hailing services in the U.S.A. First, a comprehensive literature review is carried out to identify the gaps in the literature. Next, a detailed descriptive analysis is conducted to understand the key socio-demographic characteristics of the ride-hailing service users. Finally, an ordered logit (ORL) model is estimated to investigate the socio-demographic and land use factors that affect the adoption and frequency of use of ride-hailing services. Results suggest that racial differences exist in the adoption and frequency of use. Specifically, African American individuals are less likely than others to adopt and frequently use these services. People who work full time but with flexible schedules are more likely than other workers and non-workers to adopt and frequently use these services. The tendency to adopt and frequently use these services is higher among individuals in insufficient vehicle households (i.e., households with more workers than vehicles) than other individuals. The presence of children, elderly persons, or both, in the household is likely to have a negative effect on the adoption and frequency of use. Further, these services appear to have a complementary effect on public transit, indicating that collaboration efforts between transit agencies and ride-hailing service providers may help develop an integrated transportation system.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2921432939",
+   "doi": "https://doi.org/10.1080/15568318.2019.1584932",
+   "title": "How app-based ride-hailing services influence travel behavior: An empirical study from China",
+   "year": 2019,
+   "venue": "International Journal of Sustainable Transportation",
+   "cited_by": 169,
+   "authors": [
+    "Bao-Jun Tang",
+    "Xiaoyi Li",
+    "Biying Yu",
+    "Yi‐Ming Wei"
+   ],
+   "abstract": "App-based ride-hailing is a newly emergent mode of travel that is expected to influence passengers’ travel behavior significantly. In this study, we define app-based ride-hailing services to include hailing of taxis through smartphone apps and sharing of private vehicles (car sharing is not included). This paper is one of the first quantitative studies to examine how app-based ride hailing would impact passengers’ choice of travel mode and change car-purchasing behaviors. China is taken as the empirical context, and the data are from a large-scale app-based survey conducted via the largest app-based ride-hailing platform in the world. Drawing on these rich survey data, the investigation covers both the short-term travel mode choices and long-term car-purchasing behaviors of app-based ride-hailing users. The research findings are helpful in understanding changes in urban residents’ travel behaviors under in context of app-based ride hailing, and provide valuable in-depth insights for both governments and app-based ride-hailing service providers (i.e., enterprises) for the management and regulation of ride hailing.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4281552318",
+   "doi": "https://doi.org/10.1016/j.tra.2022.05.007",
+   "title": "Perceived usefulness and intentions to adopt autonomous vehicles",
+   "year": 2022,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 163,
+   "authors": [
+    "Jingyi Xiao",
+    "Konstadinos G. Goulias"
+   ],
+   "abstract": "Understanding the mental process of public acceptance of autonomous vehicles (AVs) is important to the prediction and change of adoption behavior. We present a conceptual model to incorporate background factors such as demographic variables and travel behaviors attributes to the understanding of AV perceived usefulness and intention to adopt AVs. Using data from the 2019 California Vehicle Survey (CVS), we investigate the relationships between observed and latent variables with regard to AV acceptance via structural equation modeling (SEM) techniques. The results show that perceived usefulness is an important determinant of behavioral intention. Householders who are young, well-educated, and males perceive higher usefulness of AVs than other population segments. Households that have telecommuters, transit riders, transportation network company (TNC; e.g., Uber & Lyft) riders, and electric vehicles (EVs) owners, and households that own or plan to install photovoltaic cell (solar) panels also anticipate high benefits of AVs. Living or working at places with access to infrastructure such as EV charging stations and hydrogen fueling stations also add to positive perception of AVs’ advantages. Controlling for perceived usefulness, households having higher annual income and EVs express a stronger interest in buying an AV but not in ridesharing. Young educated households with more TNC riders show a greater propensity to AV sharing services but not for owning AVs. The proposed conceptual model can help pinpoint how background factors such as socioeconomic status affects behavioral intention via its antecedent cognitive construct more accurately to represent the mental process of intention formation. The practical discoveries can assist policymakers identifying population segments that will be the first adopters of this technology.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4285384024",
+   "doi": "https://doi.org/10.1016/j.commtr.2022.100075",
+   "title": "How machine learning informs ride-hailing services: A survey",
+   "year": 2022,
+   "venue": "Communications in Transportation Research",
+   "cited_by": 159,
+   "authors": [
+    "Yang Liu",
+    "Ruo Jia",
+    "Jieping Ye",
+    "Xiaobo Qu"
+   ],
+   "abstract": "In recent years, online ride-hailing services have emerged as an important component of urban transportation system, which not only provide significant ease for residents’ travel activities, but also shape new travel behavior and diversify urban mobility patterns. This study provides a thorough review of machine-learning-based methodologies for on-demand ride-hailing services. The importance of on-demand ride-hailing services in the spatio-temporal dynamics of urban traffic is first highlighted, with machine-learning-based macro-level ride-hailing research demonstrating its value in guiding the design, planning, operation, and control of urban intelligent transportation systems. Then, the research on travel behavior from the perspective of individual mobility patterns, including carpooling behavior and modal choice behavior, is summarized. In addition, existing studies on order matching and vehicle dispatching strategies, which are among the most important components of on-line ride-hailing systems, are collected and summarized. Finally, some of the critical challenges and opportunities in ride-hailing services are discussed.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2980211489",
+   "doi": "https://doi.org/10.1007/s11116-019-10058-y",
+   "title": "Effects of perceived safety, involvement and perceived service quality on loyalty intention among ride-sourcing passengers",
+   "year": 2019,
+   "venue": "Transportation",
+   "cited_by": 155,
+   "authors": [
+    "Diep Ngoc Su",
+    "Duy Quy Nguyen-Phuoc",
+    "Lester W. Johnson"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3038029784",
+   "doi": "https://doi.org/10.1016/j.tra.2020.06.004",
+   "title": "Assessing the impacts of automated mobility-on-demand through agent-based simulation: A study of Singapore",
+   "year": 2020,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 152,
+   "authors": [
+    "Simon Oh",
+    "Ravi Seshadri",
+    "Carlos Lima Azevedo",
+    "Nishant Kumar",
+    "Kakali Basak",
+    "Moshe E Ben-Akiva"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3029189025",
+   "doi": "https://doi.org/10.1016/j.trb.2020.05.005",
+   "title": "Dynamic optimization strategies for on-demand ride services platform: Surge pricing, commission rate, and incentives",
+   "year": 2020,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 150,
+   "authors": [
+    "Xiqun Michael Chen",
+    "Hongyu Zheng",
+    "Jintao Ke",
+    "Hai Yang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2998673126",
+   "doi": "https://doi.org/10.1016/j.jtrangeo.2019.102629",
+   "title": "Measuring when Uber behaves as a substitute or supplement to transit: An examination of travel-time differences in Toronto",
+   "year": 2019,
+   "venue": "Journal of Transport Geography",
+   "cited_by": 150,
+   "authors": [
+    "Mischa Young",
+    "Jeff Allen",
+    "Steven Farber"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3155907142",
+   "doi": "https://doi.org/10.1016/j.worlddev.2021.105480",
+   "title": "Uber for tractors? Opportunities and challenges of digital tools for tractor hire in India and Nigeria",
+   "year": 2021,
+   "venue": "World Development",
+   "cited_by": 146,
+   "authors": [
+    "Thomas Daum",
+    "Roberto Villalba",
+    "Oluwakayode Anidi",
+    "Sharon Masakhwe Mayienga",
+    "Saurabh Gupta",
+    "Regina Birner"
+   ],
+   "abstract": "Digital tools hold great promise to promote agricultural transformation and benefit smallholder farmers in the developing world. One such tool is Uber for tractors, which aims to enable farmers to access tractor hire services in a way that is deemed similar to the Uber service for ride-hailing. While widely praised, Uber for tractors has not yet been rigorously analyzed. How does it work in practice? And what is its potential to reduce the transaction costs of tractor service provision, both for tractor owners and for smallholders who use tractor services? To answer these questions, we present case studies of two companies that apply digital tools in support of tractor hire: Hello Tractor in Nigeria and EM3 Agri-Services in India. A transaction costs economics framework was developed to identify how Uber for tractor tools can, in theory, influence the attributes of service hire transactions and, thus, reduce transaction costs. For the empirical analysis, a mixed-methods approach was applied involving approximately 400 respondents and comprising net-maps (a participatory mapping tool), focus group discussions, interviews with tractor owners and other stakeholders, and a survey among farmers. Our results show that the Uber for tractor models have indeed the potential to reduce transaction costs for service providers, in particular the owners of several tractors, by enabling the monitoring of tractors and operators through GPS devices. Farmers who access services have, so far, only indirectly benefitted from the new digital tools, because they still relied on “analog” solutions - booking agents and phone calls - rather than a smartphone app to request services. Overall, the paper shows that Uber for tractors is a pioneering concept, but investment in enabling conditions, such as digital literacy and network coverage, is required to harness the full potential of such digital innovations for smallholder farmers in the developing world.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3039508205",
+   "doi": "https://doi.org/10.1007/s11116-020-10127-7",
+   "title": "The sharing economy and the job market: the case of ride-hailing drivers in Chile",
+   "year": 2020,
+   "venue": "Transportation",
+   "cited_by": 135,
+   "authors": [
+    "Andrés Fielbaum",
+    "Alejandro Tirachini"
+   ],
+   "abstract": "Ride-hailing (ridesourcing) companies such as Uber, Lyft, and Didi Chuxing have been a disruptive force in the urban mobility landscape around the world during the past decade. In this paper, we analyse the working conditions, earnings, and job satisfaction of ride-hailing drivers. We begin by discussing the regulatory, labour, financial, and urban mobility effects of ride-hailing companies. Then, we present the results of a self-administered survey to ride-hailing drivers in Chile, which is complemented with the use of online tools for the estimation of driving earnings. Our findings show that the flexibility to choose work times is the most appreciated attribute of this job, even though most drivers follow a somewhat fixed routine each week. By contrast, the level of transparency with which ride-hailing apps determine driver pay is the attribute with the lowest satisfaction score. A large number of respondents drive for long daily and weekly periods, which is a health and safety hazard. Current drivers are not concerned about the future deployment of driverless vehicles for on-demand mobility services. Ordered probit models for job satisfaction show that ride-hailing was better evaluated by drivers who use it as a complement to another part-time job, by those who earn more money per week, and by those who have not experienced undesirable situations while working, such as harassment or traffic crashes.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2980894388",
+   "doi": "https://doi.org/10.1016/j.trf.2019.09.021",
+   "title": "Risk perception and intention to discontinue use of ride-hailing services in China: Taking the example of DiDi Chuxing",
+   "year": 2019,
+   "venue": "Transportation Research Part F Traffic Psychology and Behaviour",
+   "cited_by": 135,
+   "authors": [
+    "Liang Ma",
+    "Xin Zhang",
+    "Xiaoyan Ding",
+    "Gaoshan Wang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2941376733",
+   "doi": "https://doi.org/10.1007/s11116-019-09989-3",
+   "title": "Socioeconomic and usage characteristics of transportation network company (TNC) riders",
+   "year": 2019,
+   "venue": "Transportation",
+   "cited_by": 134,
+   "authors": [
+    "Rick Grahn",
+    "Corey D. Harper",
+    "Chris T. Hendrickson",
+    "Sean Qian",
+    "H. Scott Matthews"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3043840158",
+   "doi": "https://doi.org/10.32866/001c.13489",
+   "title": "Mobility Changes, Teleworking, and Remote Communication during the COVID-19 Pandemic in Chile",
+   "year": 2020,
+   "venue": "Findings",
+   "cited_by": 133,
+   "authors": [
+    "Sebastián Astroza",
+    "Alejandro Tirachini",
+    "Ricardo Hurtubia",
+    "Juan Antonio Carrasco",
+    "Cristian Ángelo Guevara",
+    "Marcela A. Munizaga",
+    "Macarena Figueroa",
+    "Valentina Torres"
+   ],
+   "abstract": "Results from a mobility survey from Chile during the COVID-19 pandemic show a decrease of 44% of trips in Santiago, with metro (55%), ride-hailing (51%), and bus (45%) presenting the highest reduction. Modes with the lowest reduction are motorcycle (28%), auto (34%), and walking (39%). While 77% of workers from low-income households had to go out and work, 80% of workers from high-income households worked from home. Other important factors that correlate with teleworking are gender, educational level, employment status, and occupation. Regarding the number of trips for purposes other than work, significant factors are gender, age, and employment status.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2572638055",
+   "doi": "https://doi.org/10.1515/popets-2017-0015",
+   "title": "PrivateRide: A Privacy-Enhanced Ride-Hailing Service",
+   "year": 2017,
+   "venue": "Proceedings on Privacy Enhancing Technologies",
+   "cited_by": 126,
+   "authors": [
+    "Anh Son Pham",
+    "Italo Dacosta",
+    "Bastien Jacot-Guillarmod",
+    "Kévin Huguenin",
+    "Taha Hajar",
+    "Florian Tramèr",
+    "Virgil D. Gligor",
+    "Jean‐Pierre Hubaux"
+   ],
+   "abstract": "In the past few years, we have witnessed a rise in the popularity of ride-hailing services (RHSs), an online marketplace that enables accredited drivers to use their own cars to drive ride-hailing users. Unlike other transportation services, RHSs raise significant privacy concerns, as providers are able to track the precise mobility patterns of millions of riders worldwide. We present the first survey and analysis of the privacy threats in RHSs. Our analysis exposes high-risk privacy threats that do not occur in conventional taxi services. Therefore, we propose PrivateRide, a privacy-enhancing and practical solution that offers anonymity and location privacy for riders, and protects drivers’ information from harvesting attacks. PrivateRide lowers the high-risk privacy threats in RHSs to a level that is at least as low as that of many taxi services. Using real data-sets from Uber and taxi rides, we show that PrivateRide significantly enhances riders’ privacy, while preserving tangible accuracy in ride matching and fare calculation, with only negligible effects on convenience. Moreover, by using our Android implementation for experimental evaluations, we show that PrivateRide’s overhead during ride setup is negligible. In short, we enable privacy-conscious riders to achieve levels of privacy that are not possible in current RHSs and even in some conventional taxi services, thereby offering a potential business differentiator.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3197308770",
+   "doi": "https://doi.org/10.1016/j.trc.2021.103359",
+   "title": "Adoption and frequency of use of ride-hailing services in a European city: The case of Madrid",
+   "year": 2021,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 124,
+   "authors": [
+    "Juan Gómez",
+    "Álvaro Aguilera-García",
+    "Felipe F. Dias",
+    "Chandra R. Bhat",
+    "José Vassallo"
+   ],
+   "abstract": "New app-based mobility services are revolutionizing urban transport. Particularly, ride-hailing has experienced a worldwide boom in the last decade since it provides a convenient, on-demand door-to-door service for urban trips. In parallel, an increasing number of studies have been conducted, mainly analyzing individuals’ behavior towards this transport option, mobility patterns, as well as ride-hailing effects on urban sustainability. Nevertheless, the majority of these contributions focus on US cities, while almost no efforts have been devoted to other geographic areas, such as Europe. Cities in this continent present some particular characteristics that make them a case worth investigating, such as a higher presence of public transport modes or a great public concern on environmental issues. The aim of this paper is to explore travel behavior towards ride-hailing services in a European city. Based on the information collected from a survey campaign in the city of Madrid (Spain), we estimate a Generalized Heterogeneous Data Model approach to identify the key factors motivating ride-hailing adoption and frequency of use. The paper identifies a higher adoption of ride-hailing services among young, well-educated, wealthy individuals, who are familiar with new technologies. More interestingly, the research suggests a noticeable role played by environmental consciousness in ride-hailing frequency of use, compared to US cities. Particularly, individuals with lower environmental consciousness are more car-oriented, which is also linked to a more intense use of ride-hailing. By contrast, individuals with a higher environmental consciousness tend to reduce their use of ride-hailing, which reflects their propensity towards public transport in a transit-intensive background.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2624617992",
+   "doi": "https://doi.org/10.2139/ssrn.2977969",
+   "title": "Measuring the Impact of an Unanticipated Suspension of Ride-Sourcing in Austin, Texas",
+   "year": 2017,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 123,
+   "authors": [
+    "Robert Cornelius Hampshire",
+    "Chris Simek",
+    "Tayo Fabusuyi",
+    "Xi Chen"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3016129531",
+   "doi": "https://doi.org/10.1016/j.trf.2020.03.010",
+   "title": "Risky behaviours associated with traffic crashes among app-based motorcycle taxi drivers in Vietnam",
+   "year": 2020,
+   "venue": "Transportation Research Part F Traffic Psychology and Behaviour",
+   "cited_by": 121,
+   "authors": [
+    "Duy Quy Nguyen-Phuoc",
+    "Chris De Gruyter",
+    "Ha Anh Nguyen",
+    "Teron Nguyen",
+    "Diep Ngoc Su"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3121648727",
+   "doi": "https://doi.org/10.3390/su13020863",
+   "title": "Perception Analysis of E-Scooter Riders and Non-Riders in Riyadh, Saudi Arabia: Survey Outputs",
+   "year": 2021,
+   "venue": "Sustainability",
+   "cited_by": 118,
+   "authors": [
+    "Mohammed Almannaa",
+    "Faisal Adnan Alsahhaf",
+    "Huthaifa I. Ashqar",
+    "Mohammed Mamdouh Zakaria Elhenawy",
+    "Mahmoud Masoud",
+    "Andry Rakotonirainy"
+   ],
+   "abstract": "This study explores the feasibility of launching an e-scooter sharing system as a new micro-mobility mode, and part of the public transportation system in the city of Riyadh, Saudi Arabia. Therefore, survey was conducted in April 2020 to shed light on the perception of e-scooter systems in Riyadh. A sample of 439 respondents was collected, where majority indicated willingness to use the e-scooter sharing system if available (males are twice as likely to agree than females). Roughly 75% of the respondents indicated that open entertainment areas and shopping malls are ideal places for e-scooter sharing systems. Results indicated that people who use ride-hailing services such as Uber, expressed more willingness to use e-scooters for various purposes. The study found that the major obstacle for deploying e-scooters in Saudi Arabia is the lack of sufficient infrastructure (70%), followed by weather (63%) and safety (49%). Moreover, the study found that approximately half of the respondents believed that COVID-19 will not affect their willingness to ride e-scooters. Two types of logistic regression models were built. The outcomes of the models show that gender, age, and using ride-hailing services play an important role in respondents’ willingness to use e-scooter. Results will enable policymakers and operating agencies to evaluate the feasibility of deploying e-scooters and better manage the operation of the system as an integral and reliable part of public transportation.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3096167570",
+   "doi": "https://doi.org/10.1108/apjml-05-2019-0332",
+   "title": "Ride-hailing apps' continuance intention among different consumer groups in Indonesia: the role of personal innovativeness and perceived utilitarian and hedonic value",
+   "year": 2020,
+   "venue": "Asia Pacific Journal of Marketing and Logistics",
+   "cited_by": 118,
+   "authors": [
+    "Abu Amar Fauzi",
+    "Margaret L. Sheng"
+   ],
+   "abstract": "Purpose This research aims to examine the relationship of personal innovativeness, perceived value (consisting of perceived utilitarian and hedonic value) and continuance intention in the context of ride-hailing apps and to investigate consumer behaviour differences between metro and non-metro consumers. Design/methodology/approach The survey sample included 402 consumers of popular ride-hailing apps in Indonesia to test the research framework. Then, PLS-SEM-based software was utilised to examine the hypothesised relationship. Findings The findings indicate that the effect of personal innovativeness on continuance intention in using ride-hailing apps will operate through the full mediation role of perceived hedonic and utilitarian value, respectively. The findings also show that there are consumer behaviour differences between metro and non-metro consumers, in which the cognitive belief of consumers in the metro areas regarding the usage of ride-hailing apps is more related to hedonic value. Research limitations/implications The variety of respondent demographic profiles in this research is limited in that most of the research respondents are students. In such a case, the study may face the issue of generalisation. Originality/value This research generates an extended idea of the information technology continuance model by validating the important role of perceived hedonic and utilitarian value as an integral part of the model and strengthens the insights that Indonesia has consumer behaviour differences regarding technology-based services, particularly ride-hailing apps, between metro and non-metro consumers.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2921878472",
+   "doi": "https://doi.org/10.1177/0361198119835511",
+   "title": "Use of Ride-Hailing Services among Older Adults in the United States",
+   "year": 2019,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 114,
+   "authors": [
+    "Suman Kumar Mitra",
+    "Youngeun Bae",
+    "Stephen G. Ritchie"
+   ],
+   "abstract": "This paper presents an analysis of data from the 2017 National Household Travel Survey to examine the factors influencing the adoption and the frequency of use of on-demand ride-hailing services such as Uber and Lyft among older adults. Using a zero-inflated negative binomial model (ZINB), the results indicate that the determinants of adoption of on-demand ride-hailing services (users versus non-users) are different from the determinants of the frequency of use of these services among older adult users. Seniors that are younger, living alone, urban dwelling, more highly educated, more affluent, or male with a medical condition that results in asking others for rides, are more likely to be adopters of ride-hailing services. However, seniors who are middle elderly, less educated, or are carless older adults, are more likely to be frequent users of on-demand ride-hailing services as long as they adopt these services. In addition, smartphone possession plays an important role in the adoption behavior of on-demand ride-hailing services among older adults. Results of bivariate analysis showed that older adult ride-hailing users make more transit trips than their non-user counterparts, suggesting that ride-hailing services have the potential to serve as a complementary form of public transportation for older adults. The findings of this research will help ride-hailing operators in identifying potential market segments of their services and in developing campaign strategies for potential adopters.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3158356234",
+   "doi": "https://doi.org/10.1016/j.trf.2021.03.016",
+   "title": "Antecedents of consumer loyalty in ride-hailing",
+   "year": 2021,
+   "venue": "Transportation Research Part F Traffic Psychology and Behaviour",
+   "cited_by": 110,
+   "authors": [
+    "Carmen Kar Hang Lee",
+    "Amy Wong"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4391385923",
+   "doi": "https://doi.org/10.1177/0308518x231220296",
+   "title": "Coping with crisis and precarity in the gig economy: ‘Digitally organised informality’, migration and socio-spatial networks among platform drivers in India",
+   "year": 2024,
+   "venue": "Environment and Planning A Economy and Space",
+   "cited_by": 85,
+   "authors": [
+    "Aditya Ray"
+   ],
+   "abstract": "The most recent phase of services digitalisation in the global South, reflected in the widespread adoption of Internet and smart-phone technologies, has given rise to an emergent gig economy that employs tens of millions of workers across its diverse urban centres. Pre-eminent frames of analysing the global gig economy have thus far focussed significantly on issues related to platform regulation, employment relations and labour organisation. While important, these frames tend to overlook the wider informal, unwaged and self-organised foundations of gig work and labour in the global South. This article addresses the limitations of existing analytical frames by drawing upon the analysis of 55 telephonic interviews with migrant and non-migrant gig workers associated with well-known ride-hailing and home-delivery apps across two Indian cities about their experiences of the COVID-19 crisis. The article offers novel insights into the various uncertainties and challenges that gig workers in India faced during the COVID-19 national lockdown, as well as their attempts to cope with the new post-pandemic realities. Contextualising these experiences through the lens of ‘digitally organised informality’, the article reveals that in the absence of formal and institutionalised systems, India’s gig workers rely significantly on informal socio-spatial networks of care and support that also link internal urban-rural geographies, lives and livelihoods. Conceptualising these informal networks as fundamentally contextual in understanding the development of gig labour and its social reproduction in the global South, the article however also provides a critical evaluation of their partial and contradictory nature.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386143423",
+   "doi": "https://doi.org/10.1016/j.jcmr.2023.100001",
+   "title": "Investigating the role of micromobility for first- and last-mile connections to public transport",
+   "year": 2023,
+   "venue": "Journal of Cycling and Micromobility Research",
+   "cited_by": 76,
+   "authors": [
+    "Giulia Oeschger",
+    "Brian M. Caulfield",
+    "Páraic Carroll"
+   ],
+   "abstract": "The integration of private and shared micromobility with existing public transport services is often presented as a valuable step to improve urban mobility systems. In this study, the combination of micromobility and active modes with public transport was examined through a survey that included a stated preference experiment. Normal error component mixed logit models were estimated to determine how commuters in County Dublin, Ireland, travel on the first- and last-mile of public transport trips. The survey results shed light on the influence of user characteristics and mobility patterns on mode choice for multimodal public transport trips including private and shared micromobility, allowing to analyse trade-offs between the different micromobility modes and active modes. The mixed logit model analysis shows that young (<35 years old) and male respondents present a strong preference for micromobility, while older and female respondents prefer walking. Overall, walking is preferred by most respondents both for the first- and the last-mile, even if the other options provide significant travel time reductions. The importance of secure parking availability at stations is also reflected in the results and shows that a seamless transition between the modes and an adequate provision of infrastructure are crucial to facilitate micromobility adoption. Age, gender, previous experience with micromobility, and interest in micromobility are found to be significant factors that influence mode choice. These results confirm a growing interest for micromobility in younger generations, while also showing that regulations and adequate infrastructure are needed to promote equitable access to these modes, with a particular focus on attracting users from more carbon-intensive modes such as private car and ride-hailing trips.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4321354518",
+   "doi": "https://doi.org/10.1016/j.trd.2023.103622",
+   "title": "Socioeconomics of urban travel in the U.S.: Evidence from the 2017 NHTS",
+   "year": 2023,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 71,
+   "authors": [
+    "Xize Wang",
+    "John Luciano Renne"
+   ],
+   "abstract": "Using the 2017 National Household Travel Survey (NHTS), this study analyzes America’s urban travel trends compared with earlier nationwide travel surveys, and examines the variations in travel behaviors among a range of socioeconomic groups. The most noticeable trend for the 2017 NHTS is that although private automobiles continue to be the dominant travel mode in American cities, the share of car trips has slightly and steadily decreased since its peak in 2001. In contrast, the share of transit, non-motorized, and taxicab (including ride-hailing) trips has steadily increased. Besides this overall trend, there are important variations in travel behaviors across income, home ownership, ethnicity, gender, age, and life-cycle stages. Although the trends in transit development, shared mobility, e-commerce, and lifestyle changes offer optimism about American cities becoming more multimodal, policymakers should consider these differences in socioeconomic factors and try to provide more equitable access to sustainable mobility across different socioeconomic groups.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392374696",
+   "doi": "https://doi.org/10.1016/j.tranpol.2024.03.001",
+   "title": "Mobility-as-a-Service and unsustainable travel behaviour: Exploring the car ownership and public transport trip replacement side-effects of the MaaS paradigm",
+   "year": 2024,
+   "venue": "Transport Policy",
+   "cited_by": 58,
+   "authors": [
+    "Elena Alyavina",
+    "Alexandros Nikitas",
+    "Eric Tchouamou Njoya"
+   ],
+   "abstract": "Car-centred development adds significantly to the climate change threat our planet faces. Mobility-as-a-Service (MaaS) is a concept looking to generate modal shift via the digital and physical integration of alternative on-demand transport services. Recent research raises concerns, however, that contrary to the hype, MaaS may result in unsustainable travel behaviour. On the one hand, future MaaS users that are now primarily drivers may not be ready to shift away from their cars, while on the other hand people regularly using public transport may substitute some of these journeys with MaaS-enabled car-sharing, ride-sharing and ride-hailing services. Herein, we study the effects of MaaS on intentions to own a car and to substitute public transport trips with car-centric services via a UK- based quantitative survey. We use Principal Component Analysis and Ordinal Regression Modelling to see how MaaS-related perceptions referring to Added Value, Car Use Convenience and Enjoyment, Human Element Externalities, Trust in Functionality, Cost Incentives, Car Use Morality, Trust in Enabling Technology and Car Ownership Necessity affect usage intentions. Our results highlight some, typically less discussed, grey areas of MaaS and inform the design of policies, including car service disincentivitisation, responsible user benefits, MaaS rebranding and public transport investment prioritisation.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4316344973",
+   "doi": "https://doi.org/10.1007/s11116-022-10356-y",
+   "title": "Traditional taxi, e-hailing or ride-hailing? A GSEM approach to exploring service adoption patterns",
+   "year": 2023,
+   "venue": "Transportation",
+   "cited_by": 57,
+   "authors": [
+    "María Vega-Gonzalo",
+    "Álvaro Aguilera-García",
+    "Juan Gómez",
+    "José Vassallo"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4398200599",
+   "doi": "https://doi.org/10.1016/j.joitmc.2024.100306",
+   "title": "What makes consumers attitudinal loyalty on ride-hailing services? An investigation Indonesian consumers' perceived safety in using ride-hailing apps",
+   "year": 2024,
+   "venue": "Journal of Open Innovation Technology Market and Complexity",
+   "cited_by": 45,
+   "authors": [
+    "Prasadja Ricardianto",
+    "Ridho Bramulya Ikhsan",
+    "Abdullah Ade Suryobuwono",
+    "Edhie Budi Setiawan",
+    "Efendhi Prih Raharjo",
+    "Rezha Rahandi",
+    "Dedy Cahyadi"
+   ],
+   "abstract": "Ride-hailing services are a component of the transportation system in many developing countries due to limitations in public transportation services. However, incidents still often occur that are detrimental to passenger safety. Therefore, this research aims to analyze the impact of service quality and perceived safety on passenger satisfaction and attitudinal loyalty in ride-hailing services. This research is quantitative with a data collection method using a questionnaire distributed online to 499 service users in nine major cities in Indonesia using a purposive sampling technique. Survey data were analyzed using the partial least squares-structural equation modeling (PLS-SEM) method. This research proves that ride-hailing service quality positively affects passengers' perceived safety, satisfaction, and attitudinal loyalty. Perceived safety positively affects the satisfaction and attitudinal loyalty of passengers. Finally, satisfaction has a positive effect on passenger attitudinal loyalty. This research contributes that fostering a sense of security is crucial for the ride-hailing industry because it can determine satisfaction and loyalty in ride-hailing services.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4393204727",
+   "doi": "https://doi.org/10.1016/j.trip.2024.101071",
+   "title": "The first mile towards access equity: Is on-demand microtransit a valuable addition to the transportation mix in suburban communities?",
+   "year": 2024,
+   "venue": "Transportation Research Interdisciplinary Perspectives",
+   "cited_by": 44,
+   "authors": [
+    "Alma M. Liezenga",
+    "Trivik Verma",
+    "Jerome R. Mayaud",
+    "Nazli Yonca Aydin",
+    "Bert van Wee"
+   ],
+   "abstract": "As cities grow, the benefits of living in them are increasingly unequally distributed. USA cities, in particular, have experienced rapid suburbanization of poverty and decreased levels of access to jobs for transit-dependent and vulnerable communities. The public transit challenges in suburbs call for innovative forms of transit to turn the tide on urban inequality. On-demand microtransit, a novel type of shared mobility provides efficient, convenient and affordable transportation. Its potential for redressing inequity had yet to be investigated fully in a suburban setting. We presented a case study from the suburbs of Minneapolis-St. Paul in Minnesota, USA. We combined unique datasets of microtransit ridership from two public transit agencies, transit surveys, land use data, and expert interviews, to conduct spatial analysis, accessibility analysis, and equity impact assessments for these suburbs. We found that microtransit enables public transit agencies to reach a larger number of vulnerable riders than fixed-route transit, particularly for commuting and trips to/from commercial areas. Microtransit also provided a cheaper alternative to ride-hailing and a faster alternative to public transit and walking, without cannibalizing ridership from fixed-rout transit alternatives. Finally, microtransit redressed transportation inequities by alleviating access inequality, reaching vulnerable rider groups effectively, and creating travel opportunities that are less spatially concentrated than those provided by traditional, fixed-route public transit. This study provided a framework for further investigations into the impact of microtransit, including in urban core or rural settings, and highlighted the impact of microtransit in reducing access inequity in a suburban environment.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4322503863",
+   "doi": "https://doi.org/10.3390/su15054178",
+   "title": "Smart Transportation Behavior through the COVID-19 Pandemic: A Ride-Hailing System in Iran",
+   "year": 2023,
+   "venue": "Sustainability",
+   "cited_by": 43,
+   "authors": [
+    "Atour Taghipour",
+    "Mohammad Ramezani",
+    "Moein Khazaei",
+    "Vahid Roohparvar",
+    "Erfan Hassannayebi"
+   ],
+   "abstract": "During the COVID-19 pandemic, significant changes occurred in customer behavior, especially in traffic and urban transmission systems. In this context, there is a need for more scientific research and managerial approaches to develop behavior-based smart transportation solutions to deal with recent changes in customers, drivers, and traffic behaviors, including the volume of traffic and traffic routes. This research has tried to find a comprehensive view of novel travel behavior in different routes using a new social network analysis method. Our research is rooted in graph theory/network analysis and application of centrality concepts in social network analysis, particularly in the ride-hailing transportation systems under monumental competition. In this study, a big city, with near to ten million habitants (Tehran), is considered. All city areas were studied and clustered based on the primary measures of centrality, including degree centrality, Katz centrality, special vector centrality, page rank centrality, proximity centrality, and intermediate centrality. Our data were the trips of this system in Tehran, where the nodes in this network represent Tehran’s districts, and the connection between the two districts indicates the trips made between those two districts. Also, each link’s weight is the number of trips between the two nodes (district). The districts of Tehran were ranked in the smart transportation network based on six criteria: degree centrality, degree centrality of input, degree centrality of output, special vector centrality, hub, and reference points. Finally, according to comprehensive data-driven analysis, the studied company was suggested to create shared value and sustainability through the platform to perform a legitimate system to meet the new challenges. Our proposed system can help managers and governments to develop a behavior-based smart transportation system for big cities.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4396817469",
+   "doi": "https://doi.org/10.1109/tits.2023.3345174",
+   "title": "A Survey of Machine Learning-Based Ride-Hailing Planning",
+   "year": 2024,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 38,
+   "authors": [
+    "Dacheng Wen",
+    "Yupeng Li",
+    "Francis C. M. Lau"
+   ],
+   "abstract": "Ride-hailing is a sustainable transportation paradigm where riders access door-to-door traveling services through a mobile phone application, which has attracted a colossal amount of usage. There are two major planning tasks in a ride-hailing system: 1) matching, i.e., assigning available vehicles to pick up the riders; and 2) repositioning, i.e., proactively relocating vehicles to certain locations to balance the supply and demand of ride-hailing services. Recently, many studies of ride-hailing planning that leverage machine learning techniques have emerged. In this article, we present a comprehensive overview on latest developments of machine learning-based ride-hailing planning. To offer a clear and structured review, we introduce a taxonomy into which we carefully fit the different categories of related works according to the types of their planning tasks and solution schemes, which include collective matching, distributed matching, collective repositioning, distributed repositioning, and joint matching and repositioning. We further shed light on many real-world data sets and simulators that are indispensable for empirical studies on machine learning-based ride-hailing planning strategies. At last, we propose several promising research directions for this rapidly growing research and practical field.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4319658833",
+   "doi": "https://doi.org/10.1016/j.tra.2022.103577",
+   "title": "Nonlinear effects of fare discounts and built environment on ridesplitting adoption rates",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 37,
+   "authors": [
+    "Hongtai Yang",
+    "Peng Luo",
+    "Chaojing Li",
+    "Guocong Zhai",
+    "Anthony G.O. Yeh"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4377694166",
+   "doi": "https://doi.org/10.1093/cjres/rsad011",
+   "title": "The power of platforms—precarity and place",
+   "year": 2023,
+   "venue": "Cambridge Journal of Regions Economy and Society",
+   "cited_by": 35,
+   "authors": [
+    "Anna Ray Davies",
+    "Betsy Donald",
+    "Mia Gray"
+   ],
+   "abstract": "The expanding scale and scope of digital platforms in our lives seem undeniable as they restructure commerce, communication, work, finance, popular culture, and private and public services. However, despite their ubiquity in our lives, platforms’ relationship to increasing inequality and precarity and its implications for places, democracies and civil society remains underexplored. Kenney and Zysman (2020) consider the concentrated power of digital platforms arguing that regional scholars have failed to examine the implications of key internet platforms ‘connecting massive numbers of users/customers with service providers, advertisers or other users’. Some of these firms create profit by selling a commodity, but many others sell labour, capital and attention within the nation-state or globally (Christophers 2020). Kenney and Zysman (2020) call on researchers to study how platforms wield power, paying particular attention to how the practices of platforms impact on the spatial organization of the economy. The urgent need to study the concentration of economic, social and cultural power became even more acute under Covid-19 as a range of platform firms (for example, Amazon, Facebook, Google, Apple and Uber) were able to consolidate market power and market valuation under lockdown as mobility and spending patterns changed both rapidly and radically. Around the world, the prevalence of online purchasing and delivery services increased, resulting in fundamental changes to flows of capital, goods, labour and people (Batty et al., 2022). With the economic and social impacts of the pandemic spread unevenly, many people, firms and regions faced increased precarity and uncertainty under lockdown and beyond (Gray et al., 2023; Montgomerie, 2023). At the same time, the major platforms are being publicly scrutinised and criticised over monopoly practices, tax avoidance and poor labour practices, with many questioning their role and the lack of regulatory oversight. Recently, scholars have begun to theorise this form of capitalism, arguing that these platforms represent new forms of rentier capitalism (Christophers, 2020), labour precariousness (Sadowski, 2020) and surveillance capitalism (Zuboff, 2019). The platforms’ role in reshaping, reorganizing and possibly reclaiming civil society and democratic access is also becoming an urgent question (Diebert, 2020). Lyon (2023) explores these issues and raises troubling questions about platform companies’ ability to create n",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4362589980",
+   "doi": "https://doi.org/10.1108/ijopm-06-2022-0362",
+   "title": "Do ride-hailing drivers' psychological behaviors influence operational performance?",
+   "year": 2023,
+   "venue": "International Journal of Operations & Production Management",
+   "cited_by": 35,
+   "authors": [
+    "Yavuz Idug",
+    "Suman Niranjan",
+    "Ila Manuj",
+    "David Marius Gligor",
+    "Jeffrey A. Ogden"
+   ],
+   "abstract": "Purpose The proliferation of ride-hailing businesses brings significant considerations for improving the driver's operational performance. Informed by the literature on sharing economy, general deterrence theory and protection motivation theory this research investigates the behavioral factors impacting ride-hailing drivers' operational performance. Design/methodology/approach The authors empirically test the antecedents impacting a ride-hailing driver's operational performance using an online survey dataset comprising 513 ride-hailing drivers working for Uber and Lyft in the United States. Findings Ride-hailing drivers' intention to comply with the ride-hailing company guidelines results in better operational performance for the driver. Moreover, drivers believe that ride-hailing companies have effective penalties to deter drivers from violating company guidelines. However, drivers also believe that the chances of being caught while ignoring the company guidelines are low. Practical implications The results of this research support the decision-making processes of ride-hailing company managers and offer insights on how managers can enhance the operational performance of their drivers. Originality/value This study provides unique contributions to emerging research at the intersection of peer-to-peer asset sharing, behavioral studies and technology management. This research is one of the first to explore the role of behavioral factors such as coping mechanisms on the operational performance of sharing economy workers.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4411050878",
+   "doi": "https://doi.org/10.1016/j.jenvman.2025.126021",
+   "title": "Drivers and barriers of eco-innovation in electric vehicle diffusion: Evidence from Indonesia",
+   "year": 2025,
+   "venue": "Journal of Environmental Management",
+   "cited_by": 34,
+   "authors": [
+    "Ferry Fathoni",
+    "Effie Kesidou",
+    "Muhammad Mufti Rifansha",
+    "Avif Tiftazani"
+   ],
+   "abstract": "Electric vehicles (EVs) are critical to achieving global decarbonization targets, yet their adoption in emerging economies remains limited. Indonesia is an emerging economy in Southeast Asia with a vehicle population of more than 164 million. However, public interest in adopting EVs remains low, with only 322,325. This study explores the drivers and barriers of eco-innovation (EI) in EV diffusion in Indonesia through qualitative interviews with 61 stakeholders, including energy companies, automotive manufacturers, and infrastructure providers. The findings highlight that fiscal and non-fiscal incentives, such as subsidies and tax exemptions, have encouraged EV adoption but suffer from inconsistent implementation. Collaboration among manufacturers, green suppliers, and research institutions emerges as key drivers, fostering technological innovation through knowledge spillovers. Early adopters, including urban users and ride-hailing services, demonstrate the importance of green market sensing in shaping demand. Major barriers include limited charging infrastructure, high upfront costs, and low public awareness. Additionally, we find that circular economic practices, such as battery recycling and repurpose energy storage, offer sustainability benefits but require stronger policy support. This research extends eco-innovation and innovation diffusion theories by contextualizing them for emerging economies, addressing socio-economic and regulatory barriers. We conclude by providing insights for policymakers and industry leaders.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390065117",
+   "doi": "https://doi.org/10.1016/j.jclepro.2023.140251",
+   "title": "Consumer preferences for ride-hailing: Barriers to an autonomous, shared, and electric future",
+   "year": 2023,
+   "venue": "Journal of Cleaner Production",
+   "cited_by": 33,
+   "authors": [
+    "Tamara Lynn Sheldon",
+    "Rubal Dua"
+   ],
+   "abstract": "Research has shown that automation, carpooling, and electrification combined in a mobility on demand framework have the potential for theoretically large emissions reductions. However, less research has been done regarding consumer preferences and behavioral responses to this vision of transportation of the future. In this paper we use choice experiment data collected from an online ride-hailing survey to quantify consumer preferences for these technologies. Our results suggest there are major barriers to consumers’ willing to ride in such vehicles. We find that respondents require large discounts to ride in driverless vehicles or to carpool with other passengers, even holding ride time constant. Though they are open to riding in EVs and HEVs, they are not willing to pay more to do so. Safety concerns and an unwillingness to ride with strangers appear to be the primary drivers of these preferences.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4400169085",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104728",
+   "title": "Competition between autonomous and traditional ride-hailing platforms: Market equilibrium and technology transfer",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 31,
+   "authors": [
+    "Zemin Wang",
+    "Sen Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4398763463",
+   "doi": "https://doi.org/10.1016/j.tbs.2024.100836",
+   "title": "Unraveling the travel patterns of ride-hailing users: A latent class cluster analysis across income groups in Yogyakarta, Indonesia",
+   "year": 2024,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 31,
+   "authors": [
+    "Muchlisin Muchlisin",
+    "Jaime Soza‐Parra",
+    "Yusak Octavius Susilo",
+    "Dick Ettema"
+   ],
+   "abstract": "This study provides valuable insights into ride-hailing trip patterns among various income groups, including lower-income groups and those living below the poverty line, groups often overlooked in previous research. Using latent class cluster analysis (LCCA) based on a survey in Yogyakarta Province, Indonesia, we examine how variations in trip pattern characteristics are influenced by socio-demographics, household characteristics, and travel-related attitudes toward ride-hailing usage. Our results establish that six distinct clusters representing different ride-hailing travel patterns can be identified. We found dominant clusters for short and less expensive trips using motorcycle-based ride-hailing services (RH MC). In contrast, longer and more expensive trips are associated with car-based ride-hailing (RH CAR). Moreover, ride-hailing plays an important role in essential trips such as returning home, commuting, and maintenance activities, highlighting its importance in addressing transportation challenges, particularly in regions with limited public transportation access. Lower-income individuals and those living in poverty tend to use ride-hailing primarily for shorter and cheaper trips with RH MC, while those from higher-income brackets utilize it for a broader range of purposes. These findings highlight the diverse effects of ride-hailing across income groups and suggest the potential for ride-hailing to enhance accessibility for low-income individuals in Indonesia. We propose policy recommendations to alleviate transport poverty and enhance transport equity in light of these findings.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4408243008",
+   "doi": "https://doi.org/10.1057/s41599-025-04683-5",
+   "title": "Why do travelers discontinue using integrated ride-hailing platforms? The role of perceived value and perceived risk",
+   "year": 2025,
+   "venue": "Humanities and Social Sciences Communications",
+   "cited_by": 30,
+   "authors": [
+    "Ke Lu",
+    "Chunmei Shi"
+   ],
+   "abstract": "Despite integrated ride-hailing platforms have provided many benefits to travelers, there are also various potential risks. This study aims to examine travelers’ discontinuance behavioral intention toward integrated ride-hailing platforms. The research framework was established by extending the theory of planned behavior (TPB) with perceived value and perceived risk. Perceived value was classified into utilitarian, hedonic, and social values, while perceived risk was classified into privacy, performance, security, and financial risks. Additionally, the factors of switch cost and personal innovativeness were included. An empirical analysis was carried out using partial least-squares structural equation modeling (PLS-SEM) based on a survey conducted in Nanjing, China. Furthermore, a multi-group analysis (MGA) was performed to examine behavioral differences across demographic variables. The findings suggest that discontinuous behavioral intention is influenced by subjective norms, perceived behavioral control, and attitude. Among them, perceived behavioral control shows the strongest impact (−0.190). Perceived value, including utilitarian, hedonic, and social dimensions, negatively influences discontinuance intention, whereas the four variables of risk perception positively affect discontinuance intention. Notably, social value, performance risk, and privacy risk act higher total effects on discontinuance intention. Switch cost is negatively associated with attitude (−0.222), and positively affects discontinuance intention (0.189). Personal innovativeness has positive and stronger effects on perceived value (0.237), negative effects on perceived risk (−0.174), and negative effects on discontinuance intention. Regarding MGA results, older travelers demonstrate a stronger impact of social value on perceived value, higher-income groups exhibit greater sensitivity to security risks, and frequent travelers prioritize utilitarian value.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4380590963",
+   "doi": "https://doi.org/10.1111/irel.12337",
+   "title": "Visible hands: How gig companies shape workers' exposure to market risk",
+   "year": 2023,
+   "venue": "Industrial Relations A Journal of Economy and Society",
+   "cited_by": 29,
+   "authors": [
+    "Michael David Maffie"
+   ],
+   "abstract": "How do gig platforms prevent workers from defecting to a competitor? Drawing on 40 original interviews and survey data from 210 ride‐hail drivers, the author finds that platform companies calibrate workers' exposure to market risk using gamified reward systems. These rewards protect compliant workers from changes in market conditions, raising the costs of accepting work from a competitor. Yet those who do not comply are “pushed” to the periphery, increasing their market risk. This article illustrates how platform companies can use their “visible hands” to harness and control market forces, shaping worker behavior within and across platforms.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389202923",
+   "doi": "https://doi.org/10.13169/workorgalaboglob.17.2.0071",
+   "title": "Searching for a better job: Indonesian gig workers and the limits of decent work agendas",
+   "year": 2023,
+   "venue": "Work Organisation Labour & Globalisation",
+   "cited_by": 29,
+   "authors": [
+    "Arif Novianto",
+    "Anindya Dessi Wulansari",
+    "Yeremias Torontuan Keban"
+   ],
+   "abstract": "The conditions of gig workers, such as platform drivers, differ sharply between countries in central and peripheral capitalism. Working conditions with long working hours, low incomes and lack of social protection tend to be more severe for gig workers in peripheral than in central capitalism. This article draws on a survey of 290 drivers working for ride-hailing, food-delivery and courier platforms in one of the peripheral capitalist countries, namely Indonesia. It examines the precariousness of their working conditions in relation to the International Labour Organization’s Decent Work Indicators and concludes that of the ten decent work indicators, platform drivers only receive two. However, this decent work agenda has limitations: first, the decent work indicators have not been able to protect specific forms of work in digital labour; second, the minimum wage in decent work in Indonesia does not represent a living wage, so is rejected by many platform drivers; and third, the concept of decent work cannot be extended to cover future working conditions that are fair and without exploitation.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386008214",
+   "doi": "https://doi.org/10.1016/j.trip.2023.100896",
+   "title": "Exploring non-mandatory travel behavior in Jakarta City: Travel time, trip frequency, and socio-demographic influences",
+   "year": 2023,
+   "venue": "Transportation Research Interdisciplinary Perspectives",
+   "cited_by": 28,
+   "authors": [
+    "Francisco Benita"
+   ],
+   "abstract": "This study investigates non-mandatory trips in three regions of Jakarta city, namely Central, North, and West. Specifically, the focus is on examining mode choice, distance traveled, and trip frequency. The dataset used for analysis consists of 1,187 complete survey responses obtained from an on-site survey of residents conducted between December 2019 and March 2020. The results reveal distinct travel patterns across the surveyed areas. For instance, Central Jakarta exhibits a high reliance on ride-hailing services, while shorter-distance trips are more common in West Jakarta. These variations can potentially be attributed to socio-demographic factors. To gain deeper insights into travel behavior, a multinomial transport mode choice model is employed to explore the relationship between travel modes, trip characteristics, and personal/household variables. Interestingly, despite the growth of motorcycles in Jakarta, our findings suggest that older individuals are more inclined to choose walking over motorcycle travel. Additionally, trip frequency plays a role in mode choice, as frequent trips are associated with motorcycle-based travel. As anticipated, motorcycle modal share is influenced by vehicle ownership; however, our results indicate a negative impact of ownership on the likelihood of switching from motorcycle mode to alternative modes. To facilitate a shift from motorcycle use to active and public transportation, our findings emphasize the need for an effective transportation strategy that includes reducing motor vehicle ownership, creating walkable environments, and developing age-friendly public transport options.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388995949",
+   "doi": "https://doi.org/10.1016/j.tra.2023.103885",
+   "title": "The role of travel satisfaction and attitudes toward travel modes in the prospect of adoption of urban air taxis: Evidence from a stated preference survey in Tehran",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 27,
+   "authors": [
+    "Sina Karimi",
+    "Hossein Karami",
+    "Mahdi Samadzad"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403190222",
+   "doi": "https://doi.org/10.3390/su16198631",
+   "title": "Perceptions of Women’s Safety in Transient Environments and the Potential Role of AI in Enhancing Safety: An Inclusive Mobility Study in India",
+   "year": 2024,
+   "venue": "Sustainability",
+   "cited_by": 26,
+   "authors": [
+    "Guilhermina Torrão",
+    "Amal Htait",
+    "Shun Ha Sylvia Wong"
+   ],
+   "abstract": "Travel safety for women is a concern, particularly in India, where gender-based violence and harassment are significant issues. This study examines how the perception of safety influences women’s travel behaviour and assesses the potential of technology solutions to ensure their safety. Additionally, it explores how AI and machine learning techniques may be leveraged to enhance women’s travel safety. A comprehensive mobility survey was designed to uncover the complex relationship between travel behaviour, reasons for mode choice, built environment, feelings, future mobility, and technological solutions. The responses revealed that security and safety are the most critical factors affecting women’s travel mode choices, with 54% and 41%, respectively. Moreover, over 80% of women indicated a willingness to change their travel behaviour after experiencing fear, anxiety, or danger during their everyday journeys. Participants were 24% less willing to use ride-sharing services than ride-hailing services, which could affect the transition towards more sustainable transportation options. Furthermore, AI-based sentiment analysis revealed that 46% of the respondents exhibited signs of ‘anger’ regarding what could help women feel safer in transient environments. The practical implications of this study’s findings are discussed, highlighting the potential of AI to enhance travel safety and optimise future sustainable transport planning.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4403377124",
+   "doi": "https://doi.org/10.1007/s12665-024-11900-y",
+   "title": "Forecasting urban travel demand with geo-AI: a combination of GIS and machine learning techniques utilizing uber data in New York City",
+   "year": 2024,
+   "venue": "Environmental Earth Sciences",
+   "cited_by": 26,
+   "authors": [
+    "sana Haery",
+    "Alireza Mahpour",
+    "Alireza Vafaeinejad"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4401897300",
+   "doi": "https://doi.org/10.1016/j.shaw.2024.08.003",
+   "title": "Associations Between Labor Control Through Digital Platforms and Workers' Mental Wellbeing: A Survey of Location-based Platform Workers in Taiwan",
+   "year": 2024,
+   "venue": "Safety and Health at Work",
+   "cited_by": 26,
+   "authors": [
+    "Yawen Cheng",
+    "Wan‐Ju Cheng",
+    "Ro‐Ting Lin",
+    "Yi-Ting Wang",
+    "Jyh‐Jer Roger Ko"
+   ],
+   "abstract": "Background: Platform work offers flexibility and autonomy to workers, but there are concerns about the impacts of excessive labor control exercised by digital platforms using algorithmic management. This study assessed the level of labor control exerted by digital platforms and explored its associations with psychosocial work conditions and workers' mental well-being. Methods: A total of 487 location-based platform workers in Taiwan, encompassing ride-hailing, delivery, and house chore services, participated in this questionnaire survey. A 5-item scale was created to assess platform-mediated labor control. Psychosocial work conditions, including demands, job control, work rewards, and mental well-being, including burnout and self-rated mental health status, were assessed using validated instruments. Cronbach's α and principal component analysis were employed to assess the validity of the labor control scale. Logistic regression analysis and path analysis were conducted to investigate the relationship between labor control and workers' mental health. Results: Exploratory factor analyses confirmed the structural validity and the internal consistency of the scale. Logistic regression models revealed that higher levels of labor control were associated with an increased risk of burnout and poorer mental health. Path analyses further indicated that higher labor control through digital platforms raised mental health risks by increasing job demands. Conclusion: Algorithmic management is associated with increased stress among platform workers as they try to meet the platform's performance metrics.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4379793025",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104180",
+   "title": "A data fusion approach for ride-sourcing demand estimation: A discrete choice model with sampling and endogeneity corrections",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 26,
+   "authors": [
+    "Rico Krueger",
+    "Michel Bierlaire",
+    "Prateek Bansal"
+   ],
+   "abstract": "Ride-sourcing services offered by companies like Uber and Didi have grown rapidly in the last decade. Understanding the demand for these services is essential for planning and managing modern transportation systems. Existing studies develop statistical models for ride-sourcing demand estimation at an aggregate level due to limited data availability. These models lack foundations in microeconomic theory, ignore competition of ride-sourcing with other travel modes, and cannot be seamlessly integrated into existing individual-level (disaggregate) activity-based models to evaluate system-level impacts of ride-sourcing services. In this paper, we present and apply an approach for estimating ride-sourcing demand at a disaggregate level using discrete choice models and multiple data sources. We first construct a sample of trip-based mode choices in Chicago, USA by enriching household travel survey with publicly available ride-sourcing and taxi trip records. We then formulate a multivariate extreme value-based discrete choice model with sampling and endogeneity corrections to account for the construction of the estimation sample from multiple data sources and endogeneity biases arising from supply-side constraints and surge pricing mechanisms in ride-sourcing systems. Our analysis of the constructed dataset reveals insights into the influence of various socio-economic, land use and built environment features on ride-sourcing demand. We also derive elasticities of ride-sourcing demand relative to travel cost and time. Finally, we illustrate how the developed model can be employed to quantify the welfare implications of ride-sourcing policies and regulations such as terminating certain types of services and introducing ride-sourcing taxes.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4414713242",
+   "doi": "https://doi.org/10.3389/frsc.2025.1645488",
+   "title": "Assessing the impact of Mobility-as-a-Service (MaaS) on sustainable urban travel behaviors: a systematic literature review",
+   "year": 2025,
+   "venue": "Frontiers in Sustainable Cities",
+   "cited_by": 25,
+   "authors": [
+    "Chengyuan An",
+    "Jiawei Shen"
+   ],
+   "abstract": "Mobility-as-a-Service (MaaS) is widely promoted as a way to reduce car dependency and encourage sustainable urban mobility, yet its actual environmental contribution remains unclear. This article presents a systematic literature review of 85 studies conducted in line with PRISMA guidelines to identify and analyze the elements within the MaaS ecosystem that influence sustainable travel behaviors. The evidence base spans multiple disciplines including psychology and behavioral sciences, sustainable development, urban planning, and transportation engineering, with most studies adopting cross-sectional survey approaches rather than examining longitudinal behavioral change or multimodal system integration. Findings show that adoption is consistently driven by convenience, affordability, technological appeal, and service reliability, while explicit sustainability motivations play a secondary role. Public transport integration, pricing structures that favor low-emission modes, and targeted subsidies for disadvantaged groups are linked with positive sustainability outcomes, whereas shared mobility services such as bike-sharing, e-scooters, and ride-hailing often substitute for existing low-emission modes rather than replacing private cars. Moreover, MaaS bundles that include car-based services can unintentionally stimulate car use, showing that measures designed to encourage adoption may work against sustainability goals. To address these challenges, the paper develops a conceptual framework that illustrates how governance arrangements, economic incentives, service design choices, and user engagement strategies interact to shape both platform uptake and environmental impacts. This framework emphasizes that adoption and sustainability are driven by different mechanisms and often work against each other, which highlighting the need for coordination to ensure that MaaS strengthens, rather than undermines, transitions toward sustainable urban mobility.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4404366455",
+   "doi": "https://doi.org/10.1016/j.tourman.2024.105086",
+   "title": "Passengers as defenders: Unveiling the role of customer-company identification in the trust-customer citizenship behaviour relationship within ride-hailing context",
+   "year": 2024,
+   "venue": "Tourism Management",
+   "cited_by": 24,
+   "authors": [
+    "Linlin Su",
+    "Xusen Cheng",
+    "Alex Zarifis"
+   ],
+   "abstract": "Ride-hailing platforms such as Didi, Uber, and Lyft have changed the travel industry . Promoting the passengers' trust in platform and customer citizenship behaviour (CCB) is both challenging and important. This study employed a mixed-methods design, consisting of 21 interviews and 351 online surveys, to develop and examine the trust-CCB model in the ride-hailing context. Our findings reveal that platforms can foster passengers' trust by sending service-related signals (i.e., service quality and structure assurance) and a firm-related signal (i.e., platform reputation). Customer-company identification (CCI) mediates the relationship between passengers' trust and CCB, where passengers engage in CCB by providing recommendations, exhibiting forgiving behaviour, providing feedback, and participating in research in ride-hailing. Additionally, firm-related signals, including platform size and reputation, enhance the positive relationship between trust and CCI. These findings contribute to the body of knowledge on trust, CCB, and signaling theory, providing potential practical implications for ride-hailing platforms.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4387215397",
+   "doi": "https://doi.org/10.1016/j.trd.2023.103924",
+   "title": "Mobility resilience: Transit-oriented development, ride-hailing, and car ownership",
+   "year": 2023,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 24,
+   "authors": [
+    "Fang Bian",
+    "Si Qiao",
+    "Anthony G.O. Yeh"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4316171289",
+   "doi": "https://doi.org/10.14246/irspsd.11.1_64",
+   "title": "The Elderly Acceptance of Autonomous Vehicle Services in Beijing, China",
+   "year": 2023,
+   "venue": "International Review for Spatial Planning and Sustainable Development",
+   "cited_by": 23,
+   "authors": [
+    "Mingyang Hao",
+    "Xuexin Wang",
+    "Shuning Hou",
+    "Qi Zhang",
+    "Tong Xue"
+   ],
+   "abstract": "China's population has been ageing fast at an accelerated pace since the 21st century, while the mobility and convenience of travel for the elderly were weakened by the limited transportation options. Autonomous vehicles, an emerging mode of transport, provide flexibility for the elderly, provided that the rapid and widespread this new mode of transportation can be accepted by the elderly population. This paper plans to gain insights from the attitudes of the Beijing elderly using autonomous vehicles, perceiving the importance of different types of services. The stated preference survey was conducted over 376 respondents from various generations, which examined their perception of autonomous vehicles after their retirement. An ordered logistics model used in this paper shows that people who use emerging transportation modes (e.g., car-sharing and ride-hailing) are more likely to use autonomous vehicle services. Accessing shopping activities and medical care is the two crucial purposes for the elderly autonomous vehicle users. Additionally, the clustering and correlation analysis indicate that people with a higher willingness to use autonomous vehicles are the earliest target users of these services. However, living with children and running errands in short distances by bicycle and walk, the elderly in the early generation hardly adopts autonomous vehicle services after their retirement.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4313594474",
+   "doi": "https://doi.org/10.1016/j.cstp.2023.100950",
+   "title": "Car versus motorcycle ride-hailing applications: User behaviors and adoption factors in Bangkok, Thailand",
+   "year": 2023,
+   "venue": "Case Studies on Transport Policy",
+   "cited_by": 23,
+   "authors": [
+    "Phathinan Thaithatkul",
+    "Saksith Chalermpong",
+    "Wattana Laosinwattana",
+    "Jamison Liang",
+    "Hironori Kato"
+   ],
+   "abstract": "Ride-hailing applications (RHA) have surged in popularity in Southeast Asia, yet research comparing car and motorcycle RHA user characteristics, trip behaviors, and factors influencing adoption remain limited. To fill this gap, this study investigated motorcycle RHA use individually and in conjunction with use of car RHA by using the bivariate probit regression to analyze traveler intercept survey data from Bangkok, Thailand. Our findings revealed that car RHA has a higher market penetration rate than motorcycle RHA but that motorcycle RHA is used more frequently. Motorcycle RHA was adopted and used more frequently by individuals who have access to a private car and reside in areas with high urban rail accessibility. Notably, motorcycle RHA was used to connect to urban rail significantly more than car RHA, illustrating the need for policies that facilitate the connective role of motorcycle RHA in accessing public transportation. Overall, our results support the synergy hypothesis between car and motorcycle RHA based on the highly significant correlation between the two modes in the bivariate probit models.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4367302133",
+   "doi": "https://doi.org/10.1016/j.jtrangeo.2023.103596",
+   "title": "User characteristics and spatial correlates of ride-pooling demand – Evidence from Berlin and Munich",
+   "year": 2023,
+   "venue": "Journal of Transport Geography",
+   "cited_by": 22,
+   "authors": [
+    "Jan Gödde",
+    "Lisa Ruhrort",
+    "Viktoria Allert",
+    "Joachim Scheiner"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392776457",
+   "doi": "https://doi.org/10.1016/j.rtbm.2024.101113",
+   "title": "Study of adoption of ride-hailing services: Moderating role of consumer frugality and status consumption in collaborative consumption",
+   "year": 2024,
+   "venue": "Research in Transportation Business & Management",
+   "cited_by": 21,
+   "authors": [
+    "Kedar Bhatt",
+    "Nirav B. Halvadia",
+    "Priyanka Shah",
+    "Anil Sharma",
+    "Sachin Kumar Deshmukh"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4408099194",
+   "doi": "https://doi.org/10.1080/10548408.2025.2472247",
+   "title": "Beyond human drivers: understanding female tourists’ acceptance of autonomous vehicles in tourism",
+   "year": 2025,
+   "venue": "Journal of Travel & Tourism Marketing",
+   "cited_by": 20,
+   "authors": [
+    "Xiaohong Wu",
+    "Zhouwei Yang",
+    "Rob Law",
+    "Rongxiu Gong",
+    "Han Xu"
+   ],
+   "abstract": "Artificial intelligence is transforming urban mobility through autonomous vehicle (AV) ride-hailing services, yet consumer acceptance remains underexplored, particularly among female tourists who may benefit from reduced gender-based harassment risks. Drawing on cognitive appraisal theory, this study examines factors influencing female tourists’ continued AV usage and word-of-mouth (WOM) intentions. Surveying 309 female tourists in China, results reveal that performance expectancy and facilitating conditions directly and indirectly influence service adoption and WOM behavior. Sexual harassment reduction and perceived risk significantly shape female tourists’ decisions through trust. These findings advance research on gender-specific innovative technology acceptance and provide insights for destination management.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391849532",
+   "doi": "https://doi.org/10.1016/j.energy.2024.130665",
+   "title": "Urban-scale estimation model of carbon emissions for ride-hailing electric vehicles during operational phase",
+   "year": 2024,
+   "venue": "Energy",
+   "cited_by": 20,
+   "authors": [
+    "Haichao Huang",
+    "Hong-di He",
+    "Zhong‐Ren Peng"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4400926111",
+   "doi": "https://doi.org/10.59588/2350-8329.1505",
+   "title": "Essential Workers Without Job Protection: Workers’ Power and the Impact of the COVID-19 Pandemic on Indonesian Gig Workers",
+   "year": 2023,
+   "venue": "Asia-Pacific social science review",
+   "cited_by": 20,
+   "authors": [
+    "Arif Novianto",
+    "Anindya Dessi Wulansari",
+    "Yeremias Torontuan Keban",
+    "Ari Hernawan"
+   ],
+   "abstract": "The impact of the COVID-19 pandemic has not only undermined global health but has also shaken the economy at large. Gig workers in the ride-hailing, goods delivery, and food delivery sectors, which are predicted as future jobs and categorized as essential jobs, are one of the jobs hardest hit by COVID-19. Gig work, currently characterized as piecework and without job security, where the workers depend on daily income, makes it one of the most vulnerable jobs. So when the COVID-19 pandemic occurred, their income decreased drastically, and the lack of job protection forced them to live in poverty. This article analyzes the impact of the COVID-19 pandemic on gig workers in Indonesia. This study uses a mixed method in data collection that was carried out by in-depth interviews (52 people), focus group discussions (two times), and surveys (290 gig workers). We found that: (a) there was a 67% decline in income during the COVID-19 pandemic, and a downward trend also occurred before the pandemic due to the end of the honeymoon period; (b) the lack of job protection during the COVID-19 pandemic forced gig workers to work longer and work harder to get bigger income opportunities; and (c) gig workers’ gain position is weak due to large queues of workers (marketplace power), jobs that can be replaced by other people at any time (workplace power), and weak organization of gig workers (associational power) makes them unable to win demands for protection and rights for digital gig workers.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4385580279",
+   "doi": "https://doi.org/10.1002/hfm.21007",
+   "title": "Examining gender differences in gig worker safety",
+   "year": 2023,
+   "venue": "Human Factors and Ergonomics in Manufacturing & Service Industries",
+   "cited_by": 20,
+   "authors": [
+    "Jolene A. Cox",
+    "Gemma J. M. Read",
+    "Grant L. Butler",
+    "Paul M. Salmon"
+   ],
+   "abstract": "A critical but often overlooked road safety concern is gender differences in road safety issues. The limited investigations have reported gender differences in road safety issues such as traffic accident rates and crash injuries. An emerging road safety issue is the safety of gig workers. Despite the exponential growth of the gig economy, little is known about road safety issues faced by gig workers, including gender‐specific road safety issues. The present study aimed to investigate whether there are gender differences in gig workers' involvement in road safety incidents and the likelihood of reporting incidents when gig working. Gig workers who provide, or have provided, ride‐hailing, courier, and food delivery services via digital platforms in Australia were invited to participate in an online survey on their involvement in road safety incidents and the likelihood that they would report road and personal safety incidents when gig working. Data from 71 gig workers (35 female gig workers; 36 male gig workers) were reported in the study. No gender differences were found in their involvement in road safety incidents and the likelihood of reporting road and personal safety incidents when gig working. Despite the lack of gender differences observed, findings from the study contributed to the research field and to closing the gender data gap. A research agenda is proposed for further data collection in gig work using a systems thinking approach to better our understanding of factors influencing the gendered participation in the gig workforce, and the health, safety, and wellbeing of gig workers.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4382935573",
+   "doi": "https://doi.org/10.1016/j.jtrangeo.2023.103644",
+   "title": "Exploring the influences of ride-hailing services on VMT and transit usage – Evidence from California",
+   "year": 2023,
+   "venue": "Journal of Transport Geography",
+   "cited_by": 20,
+   "authors": [
+    "Guang Tian",
+    "Reid Ewing",
+    "Han Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4411867253",
+   "doi": "https://doi.org/10.1038/s41598-025-05953-7",
+   "title": "A deep neural network approach for optimizing charging behavior for electric vehicle ride-hailing fleet",
+   "year": 2025,
+   "venue": "Scientific Reports",
+   "cited_by": 19,
+   "authors": [
+    "Kaizhe Chen",
+    "Jin Liu",
+    "Wenjing Lyu",
+    "Wang Tianyuan",
+    "Jinxi Wen"
+   ],
+   "abstract": "The rapid advancement of Artificial Intelligence (AI) has led to a profound transformation in the transportation industry, particularly in driving the shift toward carbon neutrality and electrification. AI has proven to be a key enabler in formulating innovative strategies for optimizing electric vehicle (EV) fleets, thus advancing transportation services. While extensive research has been conducted on AI's role in transportation innovation, there remains a significant gap in empirical studies focusing on optimizing the charging behavior of operational EV fleets, particularly within ride-hailing services. The rise of ride-hailing services has revolutionized the transportation landscape, and their transition to EV fleets presents a major opportunity. The integration of AI to optimize the operations of these EV ride-hailing fleets could substantially help achieve the dual objectives of reducing charging costs and simultaneously lowering carbon emissions. Therefore, this research develops a Neural Network (NN) trained with the Adaptive Moment Estimation (Adam) algorithm, based on 2.14 million charging events. The goal is to analyze current charging behaviors and evaluate the impact of key variables on costs and emissions, providing data-driven insights for potential improvements, thus addressing a critical research gap. The novelty of this study lies in its novel combination of deep learning algorithms with large-scale real-world charging data, proposing a new method for optimizing EV ride-hailing charging behavior, and providing practical solutions for promoting electric vehicle adoption and achieving low-carbon transportation.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4412045442",
+   "doi": "https://doi.org/10.1016/j.trip.2025.101523",
+   "title": "Understanding user acceptance of mobility-as-a-service in Jakarta Metropolitan Area (JMA): Influencing factors and behavioural insights",
+   "year": 2025,
+   "venue": "Transportation Research Interdisciplinary Perspectives",
+   "cited_by": 19,
+   "authors": [
+    "Yos Sunitiyoso",
+    "Prawira Fajarindra Belgiawan",
+    "Muhamad Rizki",
+    "Valid Hasyimi"
+   ],
+   "abstract": "Mobility-as-a-Service (MaaS) is a mobility concept to provide users with integrated, flexible, efficient, and user-oriented mobility services. Its applications have been developed worldwide, including Jakarta, Indonesia. This study aims to measure public preference and acceptance of MaaS in the Jakarta Metropolitan Area (JMA). Driven by theoretical constructs of the technology acceptance model, a set of motivational factors and choice scenarios, a behavioural model is conceptualised to explore individuals’ willingness to adopt MaaS in the JMA. Using data from 1,005 respondents collected in a survey, structural equation modelling (SEM), cluster analysis and choice modelling were conducted. The study found that respondents are highly willing to use the MaaS. There are three factors of individual personality, namely “positive traits and good leadership, “negative emotions,” and “creative and pragmatic”, which affect their behaviour. The SEM model shows that users’ personalities positively influence TAM attitudinal variables. The need for control and privacy concern attitudes tend to affect users’ expectations of MaaS positively. Users’ expectations affected the willingness to adopt MaaS. Moreover, this study also clustered individuals based on attitudes, personalities, expectations, and willingness to adopt. The MNL model showed that around 37 % of respondents are willing to switch to MaaS packages, assuming other factors remain constant. The adoption of MaaS is strongly driven by cost, emphasising the importance of pricing. Packages offering higher trip frequencies are more likely to promote MaaS adoption, as increased frequency provides greater cost savings. Interestingly, the existence of a ride-hailing service can boost the decision to choose MaaS.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392482849",
+   "doi": "https://doi.org/10.1016/j.tbs.2024.100774",
+   "title": "Shared versus pooled automated vehicles: Understanding behavioral intentions towards adopting on-demand automated vehicles",
+   "year": 2024,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 19,
+   "authors": [
+    "Samira Hamiditehrani",
+    "Darren M. Scott",
+    "Matthias N. Sweet"
+   ],
+   "abstract": "The success of future, on-demand AVs depends on whether and how the public adopts them as regular travel modes. To this end, this study has four objectives: (a) understand the effect of current travel behavior on adopting shared automated vehicles (SAVs) and pooled automated vehicles (PooledAVs), and accordingly, propose a theoretical model for behavioral intention to use on-demand AVs based on a mediation analysis; (b) identify the commonalities and differences between the characteristics of SAVs’ and PooledAVs’ early adopters; (c) investigate Canadian residents’ intentions to adopt on-demand AVs; and (d) differentiate between shared mobility-oriented and AV technology-oriented predictors to determine whether behavioral intentions are driven by enthusiasm for AV technology or linked to shared mobility. This study uses data from an online survey administered in fall 2021 to residents of six major Canadian metropolitan areas. Workers and students aged 18 to 75 were selected for analysis (n = 3622). The study employs a full structural equation model (SEM) and a partial mediation analysis. The SEM uses seven affective motivations: attitude towards a behavior, subjective norms, perceived behavioral control, driving enthusiasm, sensation seeking, ample knowledge about AVs, and eco-friendliness. The findings of this paper paint a complex picture with respect to the application of constructs from common technology adoption models to the study of on-demand AVs. Also, results suggest that although the characteristics of early adopters differ slightly among the examined service types, individuals with positive attitudes who are current users of ride-hailing services are likely to use both on-demand service types.",
+   "pull": "recent"
+  }
+ ]
+}

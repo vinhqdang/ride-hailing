@@ -1,0 +1,1431 @@
+{
+ "theme": "pooling_ridesharing",
+ "query": "(\"ride-pooling\" OR \"ridesharing\" OR \"shared rides\" OR \"ride-splitting\" OR \"dial-a-ride\") AND (matching OR pooling OR \"high-capacity\")",
+ "works": [
+  {
+   "openalex": "https://openalex.org/W2987370842",
+   "doi": "https://doi.org/10.1007/s11116-019-10070-2",
+   "title": "Ride-hailing, travel behaviour and sustainable mobility: an international review",
+   "year": 2019,
+   "venue": "Transportation",
+   "cited_by": 600,
+   "authors": [
+    "Alejandro Tirachini"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2872332010",
+   "doi": "https://doi.org/10.1080/01441647.2018.1497728",
+   "title": "Shared ride services in North America: definitions, impacts, and the future of pooling",
+   "year": 2018,
+   "venue": "Transport Reviews",
+   "cited_by": 488,
+   "authors": [
+    "Susan Shaheen",
+    "Adam P. Cohen"
+   ],
+   "abstract": "Shared ride services allow riders to share a ride to a common destination. They include ridesharing (carpooling and vanpooling); ridesplitting (a pooled version of ridesourcing/transportation network companies); taxi sharing; and microtransit. In recent years, growth of Internet-enabled wireless technologies, global satellite systems, and cloud computing - coupled with data sharing – are causing people to increase their use of mobile applications to share a ride. Some shared ride services, such as carpooling and vanpooling, can provide transportation, infrastructure, environmental, and social benefits. This paper reviews common shared ride service models, definitions, and summarises existing North American impact studies. Additionally, we explore the convergence of shared mobility; electrification; and automation, including the potential impacts of shared automated vehicle (SAV) systems. While SAV impacts remain uncertain, many practitioners and academic research predict higher efficiency, affordability, and lower greenhouse gas emissions. The impacts of SAVs will likely depend on the number of personally owned automated vehicles; types of sharing (concurrent or sequential); and the future modal split among public transit, shared fleets, and pooled rides. We conclude the paper with recommendations for local governments and public agencies to help in managing the transition to highly automated vehicles and encouraging higher occupancy modes.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W1982002004",
+   "doi": "https://doi.org/10.1016/j.trb.2011.05.017",
+   "title": "Dynamic ride-sharing: A simulation study in metro Atlanta",
+   "year": 2011,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 474,
+   "authors": [
+    "Niels A.H. Agatz",
+    "Alan L. Erera",
+    "Martin W. P. Savelsbergh",
+    "Xing Wang"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2748861460",
+   "doi": "https://doi.org/10.1287/trsc.2017.0768",
+   "title": "Stable Matching for Dynamic Ride-Sharing Systems",
+   "year": 2017,
+   "venue": "Transportation Science",
+   "cited_by": 322,
+   "authors": [
+    "Xing Wang",
+    "Niels A.H. Agatz",
+    "Alan L. Erera"
+   ],
+   "abstract": "Dynamic ride-sharing systems enable people to share rides and increase the efficiency of urban transportation by connecting riders and drivers on short notice. Automated systems that establish ride-share matches with minimal input from participants provide convenience and the most potential for system-wide performance improvement, such as reduction in total vehicle-miles traveled. Indeed, such systems may be designed to match riders and drivers to maximize system performance improvement. However, system-optimal matches may not provide the maximum benefit to each individual participant. In this paper, we consider a notion of stability for ride-share matches and present several mathematical programming methods to establish stable or nearly stable matches, where we note that ride-share matching optimization is performed over time with incomplete information. Our numerical experiments using travel demand data for the metropolitan Atlanta region show that we can significantly increase the stability of ride-share matching solutions at the cost of only a small degradation in system-wide performance.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2145569785",
+   "doi": "https://doi.org/10.1287/opre.1030.0106",
+   "title": "An Exact Method for the Car Pooling Problem Based on Lagrangean Column Generation",
+   "year": 2004,
+   "venue": "Operations Research",
+   "cited_by": 295,
+   "authors": [
+    "Roberto Baldacci",
+    "Vittorio Maniezzo",
+    "Aristide Mingozzi"
+   ],
+   "abstract": "Car pooling is a transportation service organized by a large company which encourages its employees to pick up colleagues while driving to/from work to minimize the number of private cars travelling to/from the company site. The car pooling problem consists of defining the subsets of employees that will share each car and the paths the drivers should follow, so that sharing is maximized and the sum of the path costs is minimized. The special case of the car pooling problem where all cars are identical can be modeled as a Dial-a-Ride Problem. In this paper, we propose both an exact and a heuristic method for the car pooling problem, based on two integer programming formulations of the problem. The exact method is based on a bounding procedure that combines three lower bounds derived from different relaxations of the problem. A valid upper bound is obtained by the heuristic method, which transforms the solution of a Lagrangean lower bound into a feasible solution. The computational results show the effectiveness of the proposed methods.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2951336360",
+   "doi": "https://doi.org/10.1016/j.trb.2020.07.001",
+   "title": "Pricing and equilibrium in on-demand ride-pooling markets",
+   "year": 2020,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 267,
+   "authors": [
+    "Jintao Ke",
+    "Hai Yang",
+    "Xinwei Li",
+    "Hai Wang",
+    "Jieping Ye"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2198072198",
+   "doi": "https://doi.org/10.1016/j.eswa.2015.04.060",
+   "title": "Taxi and Ride Sharing: A Dynamic Dial-a-Ride Problem with Money as an Incentive",
+   "year": 2015,
+   "venue": "Expert Systems with Applications",
+   "cited_by": 231,
+   "authors": [
+    "Douglas Oliveira dos Santos",
+    "Eduardo C. Xavier"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2156266293",
+   "doi": "https://doi.org/10.1016/j.trb.2017.10.006",
+   "title": "A real-time algorithm to solve the peer-to-peer ride-matching problem in a flexible ridesharing system",
+   "year": 2017,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 228,
+   "authors": [
+    "Neda Masoud",
+    "R. Jayakrishnan"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3120008363",
+   "doi": "https://doi.org/10.1016/j.tranpol.2020.12.015",
+   "title": "Can sharing a ride make for less traffic? Evidence from Uber and Lyft and implications for cities",
+   "year": 2021,
+   "venue": "Transport Policy",
+   "cited_by": 217,
+   "authors": [
+    "Bruce Schaller"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2751694342",
+   "doi": "https://doi.org/10.14778/3137628.3137630",
+   "title": "Trajectory similarity join in spatial networks",
+   "year": 2017,
+   "venue": "Proceedings of the VLDB Endowment",
+   "cited_by": 198,
+   "authors": [
+    "Shuo Shang",
+    "Lisi Chen",
+    "Zhewei Wei",
+    "Christian S. Jensen",
+    "Kai Zheng",
+    "Panos Kalnis"
+   ],
+   "abstract": "The matching of similar pairs of objects, called similarity join, is fundamental functionality in data management. We consider the case of trajectory similarity join (TS-Join), where the objects are trajectories of vehicles moving in road networks. Thus, given two sets of trajectories and a threshold θ, the TS-Join returns all pairs of trajectories from the two sets with similarity above θ. This join targets applications such as trajectory near-duplicate detection, data cleaning, ridesharing recommendation, and traffic congestion prediction. With these applications in mind, we provide a purposeful definition of similarity. To enable efficient TS-Join processing on large sets of trajectories, we develop search space pruning techniques and take into account the parallel processing capabilities of modern processors. Specifically, we present a two-phase divide-and-conquer algorithm. For each trajectory, the algorithm first finds similar trajectories. Then it merges the results to achieve a final result. The algorithm exploits an upper bound on the spatiotemporal similarity and a heuristic scheduling strategy for search space pruning. The algorithm's per-trajectory searches are independent of each other and can be performed in parallel, and the merging has constant cost. An empirical study with real data offers insight in the performance of the algorithm and demonstrates that is capable of outperforming a well-designed baseline algorithm by an order of magnitude.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2031318626",
+   "doi": "https://doi.org/10.1007/s11116-006-9101-9",
+   "title": "The ambivalence of ridesharing",
+   "year": 2006,
+   "venue": "Transportation",
+   "cited_by": 188,
+   "authors": [
+    "Catherine Morency"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4287186482",
+   "doi": "https://doi.org/10.1016/j.trc.2022.103852",
+   "title": "Reinforcement learning for ridesharing: An extended survey",
+   "year": 2022,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 187,
+   "authors": [
+    "Zhiwei Tony Qin",
+    "Hongtu Zhu",
+    "Jieping Ye"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3024025916",
+   "doi": "https://doi.org/10.1007/s11116-020-10110-2",
+   "title": "What are the determinants of the willingness to share rides in pooled on-demand services?",
+   "year": 2020,
+   "venue": "Transportation",
+   "cited_by": 168,
+   "authors": [
+    "M.J. Alonso González",
+    "Oded Cats",
+    "Niels van Oort",
+    "Sascha Hoogendoorn-Lanser",
+    "Serge Paul Hoogendoorn"
+   ],
+   "abstract": "Simulation studies suggest that pooled on-demand services (also referred to as Demand Responsive Transport, ridesharing, shared ride-hailing or shared ridesourcing services) have the potential to bring large benefits to urban areas while inducing limited time losses for their users. However, in reality, the large majority of users request individual rides (and not pooled rides) in existing on-demand services, leading to increases in motorised vehicle miles travelled. In this study, we investigate to what extent fare discounts, additional travel time, and the (un)willingness to share the ride with (different numbers of) other passengers play a role in the decision of individuals to share rides. To this end, we design a stated preference study targeting Dutch urban individuals. In our research, we (1) disentangle the sharing aspect from related time-cost trade-offs (e.g. detours), (2) investigate preference heterogeneity regarding the studied attributes and identify distinct market segments, and (3) simulate scenarios to understand the impact of the obtained parameters in the breakdown between individual and pooled services. We find that less than one third of respondents have strong preferences against sharing their rides. Also, we find that different market segments vary not only in their values of the willingness to share, but also in how they perceive this willingness to share (per-ride or proportional to the in-vehicle time). Further, the scenario analysis demonstrates that the share of individuals who are willing to share rides depends primarily on the time-cost trade-offs, rather than on the disutility stemming from pooling rides per se.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2401468202",
+   "doi": "https://doi.org/10.1109/tits.2016.2543263",
+   "title": "Public Vehicles for Future Urban Transportation",
+   "year": 2016,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 160,
+   "authors": [
+    "Ming Zhu",
+    "Xiao-Yang Liu",
+    "Feilong Tang",
+    "Meikang Qiu",
+    "Ruimin Shen",
+    "Wennie Shu",
+    "Min‐You Wu"
+   ],
+   "abstract": "This paper advocates a new paradigm of transportation systems for future smart cities, namely, public vehicles (PVs), that provides dynamic ridesharing trips at requests. Passengers will enjoy more convenient and flexible transportation services with much less expense. In the PV system, both the number of vehicles and required parking spaces will be significantly reduced. There will be less traffic congestion, less energy consumption, and less pollution. In this paper, the concept, method, and algorithm for the PV system are described. The key issue of effectively implementing the PV system is to design efficient planning and scheduling algorithms. The PV-path problem is formulated, which is NP-complete. Then, a practical approach is proposed, which can serve people anywhere and anytime. The simulation results show that, to achieve the same performance (e.g., total time, waiting time, and travel time), the number of vehicles in the PV system can be reduced by around 90% and 57% compared with the conventional vehicle system and Uber Pool, respectively, and the total traveling distance can be reduced by 34% and 14%.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3091261054",
+   "doi": "https://doi.org/10.1016/j.tranpol.2020.09.005",
+   "title": "How much flexibility does rural public transport need? – Implications from a fully flexible DRT system",
+   "year": 2020,
+   "venue": "Transport Policy",
+   "cited_by": 153,
+   "authors": [
+    "Leif Sörensen",
+    "Andreas Bossert",
+    "Jani‐Pekka Jokinen",
+    "Jan Schlüter"
+   ],
+   "abstract": "Rural regions in industrialised countries are facing problems in public transport (PT) provision against the backdrop of demographic change, urbanisation and austerity policies. However, innovative mobility concepts evolve under technological developments. Demand responsive transport (DRT) has been identified in research to meet the challenges and efficiently improve mobility through the concept of ride-pooling. Still, most of these DRT services are being investigated in urban settings with high mobility demand and population density. Research on low-demand regions, such as the Oberharz in Germany, is rarely considered. Moreover, the applied DRT services come with several restrictions regarding stop locations, customer target groups or spatial restrictions. Therefore, this paper fills this gap through spatial and temporal analysis of a real-life, fully flexible and true door-to-door DRT experiment. Over a 6-months period around 38,000 trips took place in the Oberharz. The analysis of these trips shows that an unrestricted DRT service between three main centres (Goslar, Clausthal-Zellerfeld and Osterode) results in main travel axes between these cities while the more remote areas forfeit mobility to these centres of public service provision. Consequently, a feeder-trunk system should be favoured for future DRT services in low-demand areas to sustainably improve mobility in remote regions. The complementary extension of the existing PT through such a DRT service should then meet mobility needs of rural areas to redeem car dependency and improve mobility for all population groups.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3102889773",
+   "doi": "https://doi.org/10.1016/j.trb.2020.10.003",
+   "title": "On ride-pooling and traffic congestion",
+   "year": 2020,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 149,
+   "authors": [
+    "Jintao Ke",
+    "Hai Yang",
+    "Zhengfei Zheng"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3013696656",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102621",
+   "title": "Value of time and reliability for urban pooled on-demand services",
+   "year": 2020,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 148,
+   "authors": [
+    "M.J. Alonso González",
+    "Niels van Oort",
+    "Oded Cats",
+    "Sascha Hoogendoorn-Lanser",
+    "Serge Paul Hoogendoorn"
+   ],
+   "abstract": "The uptake of on-demand services is increasing rapidly all over the world. However, the market share of their pooled version (ridesharing, e.g., UberPOOL or LyftLine) is still low, despite its potential in addressing the mobility challenges that dense urban cities are facing. In this research, we analyse user preferences towards pooled on-demand services regarding their time-reliability-cost trade-offs. We study, via stated preference experiments, the value of time (VOT) and value of reliability (VOR) of the different trip stages (waiting stage, in-vehicle stage, and transfer stage when combined with line-based public transport). We target urban Dutch individuals (N = 1006), and address commuting and leisure trips. Results show in-vehicle VOT for pooled on-demand services to amount to 7.88–10.80 €/h. These values are somewhat higher than known values of traditional public transport. We also find waiting VOT (both before the trip and during the transfer stage) to be lower than values previously reported in literature. In general, we find VOR to be lower than VOT: the reliability ratio (VOR/VOT ratio) for both the waiting stage and the in-vehicle stage being around 0.5. In order to understand different preferences, we also estimate latent class choice models. The analysis shows that the main difference between classes pertains to the overall time-cost and reliability-cost trade-offs (VOT and VOR values) rather than in different valuations of the reliability ratio. In addition to serving as input for demand forecasting models such as macroscopic static assignment and agent-based simulation models, our findings can support service providers in developing their strategy when designing pooled on-demand services.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3206703008",
+   "doi": "https://doi.org/10.1371/journal.pone.0257732",
+   "title": "What influences attitudes about artificial intelligence adoption: Evidence from U.S. local officials",
+   "year": 2021,
+   "venue": "PLoS ONE",
+   "cited_by": 133,
+   "authors": [
+    "Michael C. Horowitz",
+    "Lauren Kahn"
+   ],
+   "abstract": "Rapid advances in machine learning and related techniques have increased optimism about self-driving cars, autonomous surgery, and other uses of artificial intelligence (AI). But adoption of these technologies is not simply a matter of breakthroughs in the design and training of algorithms. Regulators around the world will have to make a litany of choices about law and policy surrounding AI. To advance knowledge of how they will make these choices, we draw on a unique survey pool-690 local officials in the United States-a representative sample of U.S. local officials. These officials will make many of the decisions about AI adoption, from government use to regulation, given the decentralized structure of the United States. The results show larger levels of support for autonomous vehicles than autonomous surgery. Moreover, those that used ridesharing apps prior to the COVID-19 pandemic are significantly more supportive of autonomous vehicles. We also find that self-reported familiarity with AI is correlated with increased approval of AI uses in a variety of areas, including facial recognition, natural disaster impact planning, and even military surveillance. Related, those who expressed greater opposition to AI adoption also appear more concerned about trade-offs between privacy and information and bias in algorithms. Finally, the explanatory logic used by respondents varies based on gender and prior experience with AI, which we demonstrate with quantitative text analysis.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3006276779",
+   "doi": "https://doi.org/10.1016/j.trb.2020.02.001",
+   "title": "Ridesharing user equilibrium problem under OD-based surge pricing strategy",
+   "year": 2020,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 123,
+   "authors": [
+    "Jie Ma",
+    "Min Xu",
+    "Qiang Meng",
+    "Lin Cheng"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2803121249",
+   "doi": "https://doi.org/10.1287/trsc.2017.0801",
+   "title": "Driver-Rider Cost-Sharing Strategies and Equilibria in a Ridesharing Program",
+   "year": 2018,
+   "venue": "Transportation Science",
+   "cited_by": 121,
+   "authors": [
+    "Xiaolei Wang",
+    "Hai Yang",
+    "Daoli Zhu"
+   ],
+   "abstract": "The rapid development of smartphone technology has led to the increased popularity of dynamic ridesharing apps used to organize ad hoc ridesharing trips between strangers on short notice. To support such real-time on-demand services, cost-sharing between drivers and riders is commonly centrally determined by ridesharing apps according to prescribed rules. To highlight the impacts of appropriate cost-sharing strategies on the success of ridesharing programs, this paper models the mode choices of a group of heterogeneous travelers with continuously distributed values of time in a single-corridor network, considering the complex interactions between travelers’ mode choices and the attractiveness of ridesharing in terms of rider/driver waiting/detouring times and matching probabilities. The equilibrium state under any given cost-sharing strategy is described by a system of variational inequalities based on which the existence of equilibria is established. With the proposed modeling framework, various cost-sharing strategies are examined to avoid mode shifts among transit users to autos and/or reduce vehicular traffic in the short run; the necessary conditions for cost-sharing strategies to sustain participation and/or reduce vehicle usage are explicitly provided. It is shown that when driving alone is faster but more expensive than public transit, no cost-sharing strategy exists to sustain an active ridesharing platform without inducing transit users to join the ridesharing program. Moreover, the existence of cost-sharing strategies capable of reducing vehicular traffic on the road is not always guaranteed, depending on the costs of driving alone and taking public transit in the considered corridor, fuel prices, and travelers’ prioritization of safety and privacy. Furthermore, it is found that the initial state with no ridesharing participants is an equilibrium under any cost-sharing strategy if the additional cost incurred by a traveler through participating in a ridesharing program is nonnegative. This explains the difficulty of initiating a ridesharing program and implies the initial necessity of subsidizing all intended riders and/or drivers to encourage participation. The online appendix is available at https://doi.org/10.1287/trsc.2017.0801 .",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3094541069",
+   "doi": "https://doi.org/10.1109/tits.2021.3096537",
+   "title": "A Distributed Model-Free Ride-Sharing Approach for Joint Matching, Pricing, and Dispatching Using Deep Reinforcement Learning",
+   "year": 2021,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 116,
+   "authors": [
+    "Marina Haliem",
+    "Ganapathy Mani",
+    "Vaneet Aggarwal",
+    "Bharat Bhargava"
+   ],
+   "abstract": "Significant development of ride-sharing services presents a plethora of opportunities to transform urban mobility by providing personalized and convenient transportation while ensuring the efficiency of large-scale ride pooling. However, a core problem for such services is route planning for each driver to fulfill the dynamically arriving requests while satisfying given constraints. Current models are mostly limited to static routes with only two rides per vehicle (optimally) or three (with heuristics) (Alonso-Moraet al., 2017), at least in the initial allocation while not ascertaining that opposite-direction rides are not grouped together. In this paper, we present a dynamic, demand aware, and pricing-based vehicle-passenger matching and route planning framework that (1) dynamically generates optimal routes for each vehicle based on online demand, pricing associated with each ride, vehicle capacities and locations. This matching algorithm starts greedily and optimizes over time using an insertion operation, (2) involves drivers in the decision-making process by allowing them to propose a different price based on the expected reward for a particular ride as well as the destination locations for future rides, which is influenced by supply-and-demand computed by the Deep Q-network. (3) allows customers to accept or reject rides based on their set of preferences with respect to pricing and delay windows, vehicle type and carpooling preferences. These (1-3) in tandem with each other enforce grouping rides with the most route-intersections together. (4) Based on demand prediction, our approach re-balances idle vehicles by dispatching them to the areas of anticipated high demand using deep Reinforcement Learning (RL). Our framework is validated using millions of trips extracted from the New York City Taxi public dataset; however, we consider different vehicle types and designed customer utility functions to validate the setup and study different settings. Experimental results show the effectiveness of our approach in real-time and large scale settings.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3009669424",
+   "doi": "https://doi.org/10.1016/j.trc.2020.02.008",
+   "title": "Trip-based graph partitioning in dynamic ridesharing",
+   "year": 2020,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 105,
+   "authors": [
+    "Amirmahdi Tafreshian",
+    "Neda Masoud"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3002405259",
+   "doi": "https://doi.org/10.1109/jiot.2020.2968375",
+   "title": "PAS: Prediction-Based Actuation System for City-Scale Ridesharing Vehicular Mobile Crowdsensing",
+   "year": 2020,
+   "venue": "IEEE Internet of Things Journal",
+   "cited_by": 105,
+   "authors": [
+    "Xinlei Chen",
+    "Susu Xu",
+    "Jun Young Han",
+    "Haohao Fu",
+    "Xidong Pi",
+    "Carlee Joe‐Wong",
+    "Yong Li",
+    "Lin Zhang"
+   ],
+   "abstract": "Vehicular mobile crowdsensing (MCS) enables many smart city applications. Ridesharing vehicle fleets provide promising solutions to MCS due to the advantages of low cost, easy maintenance, high mobility, and long operational time. However, as nondedicated mobile sensing platforms, the first priorities of these vehicles are delivering passengers, which may lead to poor sensing coverage quality. Therefore, to help MCS derive good (large and balanced) sensing coverage quality, an actuation system is required to dispatch vehicles with a limited amount of monetary budget. This article presents PAS, a prediction-based actuation system for city-wide ridesharing vehicular MCS to achieve optimal sensing coverage quality with a limited budget. In PAS, two prediction models forecast probabilities of potential near-future vehicle routes and ride requests across the city. Based on prediction results, a prediction-based actuation planning algorithm is proposed to decide which vehicles to actuate and the corresponding routes. Experiments on city-scale deployments and physical feature-based simulations show that our PAS achieves up to 40% more improvement in sensing coverage quality and up to 20% higher ride request matching rate than baselines. In addition, to achieve a similar level of sensing coverage quality as the baseline, our PAS only needs 10% budget.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3114606108",
+   "doi": "https://doi.org/10.1016/j.trd.2020.102673",
+   "title": "Agent-based simulation of city-wide autonomous ride-pooling and the impact on traffic noise",
+   "year": 2020,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 103,
+   "authors": [
+    "Felix Zwick",
+    "Nico Kuehnel",
+    "Rolf Moeckel",
+    "Kay Werner Axhausen"
+   ],
+   "abstract": "Pooled on-demand services promise to provide a convenient mobility experience and increase efficiency of road transport. We apply an established ride-pooling algorithm within the simulation framework MATSim to an autonomous fleet serving almost 2 million requests in Munich. Two mode choice scenarios are implemented, one substituting all car trips by ride-pooling, another one with free mode choice. For both scenarios we compare a stop-based and a door-to-door service in terms of system efficiency and noise imissions, applying an updated noise prediction model in MATSim. The results contribute to the systematic analysis of ride-pooling and show the effects of the proposed policies and service designs, which are essential for an efficient system with low noise exposure. Replacing all car trips by a stop-based ride-pooling system leads to a drastic noise reduction in residential areas whereas door-to-door systems may even increase noise exposure due to additional pick-up/drop-off rides and detours.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2176509882",
+   "doi": "https://doi.org/10.1016/j.promfg.2015.07.329",
+   "title": "Dynamic Ride Sharing Service: Are Users Ready to Adopt it?",
+   "year": 2015,
+   "venue": "Procedia Manufacturing",
+   "cited_by": 99,
+   "authors": [
+    "Eleonora Gargiulo",
+    "Roberta Giannantonio",
+    "Elena Guercio",
+    "Claudio Borean",
+    "Giovanni Zenezini"
+   ],
+   "abstract": "Nowadays we are experiencing a shift of paradigm from ownership of goods to sharing goods and experiences. The “sharing economy” paradigm will change the way people experience everyday life in many sectors. In this paper we are focusing on the urban transportation experience presenting a user centric design of an experimental dynamic ridesharing service for Italian users, called VirtualBus [1]. The proposed service is based on a mobile application that allows people to get arrangement in real time for sharing car rides in an urban area, both as “driver” or “passenger”. A smart matching algorithm will provide, within a short time, the best matching between the driver and the passenger learning from users’ feedbacks and improving its suggestions overtime to better fulfill users’ expectations. The service was designed, prototyped and tested involving users in every step, starting from a vision board with the target Personas. Then, a first raw prototype of the mobile application was designed and tested during specific focus group sessions. During the focus groups users highlighted both the importance of defining rewarding and payment rules and some concerns about privacy and reliability of drivers and passengers. Moreover, a large scale questionnaire, with more than 500 respondents, was distributed with the focus on two big Italian cities, Turin and Rome. The questionnaire analysis gave many interesting insights about the city commuting habits and its results were used to enrich the previously designed Personas with the aim of enhancing real users’ scenarios. Next steps will involve real users on selected cities as a test-bed of both the technical solution and the users’ acceptability of a new way of experiencing the urban commuting.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3176739440",
+   "doi": "https://doi.org/10.1016/j.trc.2021.103239",
+   "title": "Optimizing matching time intervals for ride-hailing services using reinforcement learning",
+   "year": 2021,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 98,
+   "authors": [
+    "Guoyang Qin",
+    "Qi Luo",
+    "Yafeng Yin",
+    "Jian Sun",
+    "Jieping Ye"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2971229339",
+   "doi": "https://doi.org/10.1016/j.trd.2019.08.017",
+   "title": "Ridesplitting is shaping young people’s travel behavior: Evidence from comparative survey via ride-sourcing platform",
+   "year": 2019,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 98,
+   "authors": [
+    "Ze Wang",
+    "Xiaowei Chen",
+    "Xiqun (Michael) Chen"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4206697157",
+   "doi": "https://doi.org/10.1287/opre.2021.2178",
+   "title": "Spatio-Temporal Pricing for Ridesharing Platforms",
+   "year": 2021,
+   "venue": "Operations Research",
+   "cited_by": 97,
+   "authors": [
+    "Hongyao Ma",
+    "Fei Fang",
+    "David C. Parkes"
+   ],
+   "abstract": "Ridesharing platforms have radically changed the way people get around in urban areas, but there remain challenges undercutting the mission of “making transportation as reliable as running water.” A particular concern is that drivers strategize: calling riders to find out their destinations and canceling trips that are not worthwhile, declining trips and chasing surge prices in neighboring areas, and going off-line before large events will end in anticipation of a price increase. In this work, we show that such strategic behaviors are symptoms of inefficiencies in the pricing and dispatching rules governing today's platforms. We propose the Spatio-Temporal Pricing mechanism, which solves for the welfare-optimal matching of drivers to trips, and sets prices that are appropriately smooth in both space and time such that the best thing for drivers to do is accept any proposed trip dispatch. This demonstrates that ridesharing platforms can succeed in optimally orchestrating trips and providing reliable transpiration for riders, while still leaving drivers with the flexibility to decide how to work.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2969963183",
+   "doi": "https://doi.org/10.1109/tits.2019.2934423",
+   "title": "An Integrated Decomposition and Approximate Dynamic Programming Approach for On-Demand Ride Pooling",
+   "year": 2019,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 96,
+   "authors": [
+    "Xian Yu",
+    "Siqian Shen"
+   ],
+   "abstract": "Through smartphone apps, drivers and passengers can dynamically enter and leave ride-hailing platforms. As a result, ride-pooling is challenging due to complex system dynamics and different objectives of multiple stakeholders. In this paper, we study ride-pooling with no more than two passenger groups who can share rides in the same vehicle. We dynamically match available drivers to randomly arriving passengers and also decide pick-up and drop-off routes. The goal is to minimize a weighted sum of passengers' waiting time and trip delay time. A spatial-and-temporal decomposition heuristic is applied and each subproblem is solved using Approximate Dynamic Programming (ADP), for which we show properties of the approximated value function at each stage. Our model is benchmarked with the one that optimizes vehicle dispatch without ride-pooling and the one that matches current drivers and passengers without demand forecasting. Using test instances generated based on the New York City taxi data during one peak hour, we conduct computational studies and sensitivity analysis to show (i) empirical convergence of ADP, (ii) benefit of ride-pooling, and (iii) value of future supply-demand information.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3138337643",
+   "doi": "https://doi.org/10.1109/tits.2021.3056415",
+   "title": "A Multi-Task Matrix Factorized Graph Neural Network for Co-Prediction of Zone-Based and OD-Based Ride-Hailing Demand",
+   "year": 2021,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 94,
+   "authors": [
+    "Siyuan Feng",
+    "Jintao Ke",
+    "Hai Yang",
+    "Jieping Ye"
+   ],
+   "abstract": "Ride-hailing service has witnessed a dramatic growth over the past decade but meanwhile raised various challenging issues, one of which is how to provide a timely and accurate short-term prediction of supply and demand. While the predictions for zone-based demand have been extensively studied, much less efforts have been paid to the predictions for origin-destination (OD) based demand (namely, demand originating from one zone to another). However, OD-based demand prediction is even more important and worth further explorations, since it provides more elaborate trip information in the near future as reference for fine-grained operations, such as the routing and matching of shared ride-hailing services that pick up and drop off two or more passengers in each ride. Simultaneous prediction of both zone-based and OD-based demand can be an interesting and practical problem for the ride-hailing platforms. To address the issue, we propose a multi-task matrix factorized graph neural network (MT-MF-GCN), which consists of two major components: (1) a GCN (graph convolutional network) basic module that captures the spatial correlations among zones via mixture-model graph convolutional (MGC) network, and (2) a matrix factorization module for multi-task predictions of zone-based and OD-based demand. By evaluations on the real-world on-demand data in Manhattan and Haikou, we show that the proposed model outperforms the state-of-the-art baseline methods in both zone- and OD-based predictions.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2163396525",
+   "doi": "https://doi.org/10.1109/tvt.2002.1015354",
+   "title": "Demand responsive services in hierarchical public transportation system",
+   "year": 2002,
+   "venue": "IEEE Transactions on Vehicular Technology",
+   "cited_by": 93,
+   "authors": [
+    "K. Uchimura",
+    "H. Takahashi",
+    "T. Saitoh"
+   ],
+   "abstract": "An advanced public transportation system called the local initiative for neighborhood circulation (LINC) is proposed and the realization of its usage is investigated. LINC effectiveness and efficiency comes from its utilization of a transit-station-oriented system with elimination of present bus stops. LINC has three levels of services. Level 1 is the regional trunk line service with high-speed and high-capacity service provided by the regional transit authority. Level 2 is the intercommunity express bus service with frequent and reliable service provided by the metro transit system. Level 3 could have many forms to serve within the community and to/from level 1 or level 2 transit stations. Our study is limited to the dial-a-ride service, which operates door-to-door service as a public taxi, provided by small buses and/or vans. This paper will address the optimization problem of the dial-a-ride service. A genetic algorithm scheme is applied to its optimization and proper solutions are obtained as a result.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2911098723",
+   "doi": "https://doi.org/10.1016/j.trb.2018.12.009",
+   "title": "Mechanism design for first-mile ridesharing based on personalized requirements part I: Theoretical analysis in generalized scenarios",
+   "year": 2019,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 88,
+   "authors": [
+    "Zheyong Bian",
+    "Xiang Liu"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3040371664",
+   "doi": "https://doi.org/10.1016/j.trb.2020.06.006",
+   "title": "Exact matching of attractive shared rides (ExMAS) for system-wide strategic evaluations",
+   "year": 2020,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 86,
+   "authors": [
+    "Rafał Kucharski",
+    "Oded Cats"
+   ],
+   "abstract": "The premise of ride-sharing is that service providers can offer a discount, so that travellers are compensated for prolonged travel times and induced discomfort, while still increasing their revenues. While recently proposed real-time solutions support online operations, algorithms to perform strategic system-wide evaluations are crucially needed. We propose an exact, replicable and demand-, rather than supply-driven algorithm for matching trips into shared rides. We leverage on delimiting our search for attractive shared rides only, which, coupled with a directed shareability multi-graph representation and efficient graph searches with predetermined node sequence, narrows the (otherwise exploding) search-space effectively enough to derive an exact solution. The proposed utility-based formulation paves the way for model integration in travel demand models, allowing for a cross-scenario sensitivity analysis, including pricing strategies and regulation policies. We apply the proposed algorithm in a series of experiments for the case of Amsterdam, where we perform a system-wide analysis of the ride-sharing performance in terms of both algorithm computations of shareability under alternative demand, network and service settings as well as behavioural parameters. In the case of Amsterdam, 3000 travellers offered a 30% discount form 1900 rides achieving an average occupancy of 1.67 and yielding a 30% vehicle-hours reduction at the cost of halving service provider revenues and a 17% increase in passenger-hours. Benchmarking against time-window constrained approaches reveals that our algorithm reduces the search-space more effectively, while yielding solutions that are substantially more attractive for travellers.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2049135000",
+   "doi": "https://doi.org/10.3141/2359-06",
+   "title": "Optimization of Dynamic Ridesharing Systems",
+   "year": 2013,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 83,
+   "authors": [
+    "Angela Di Febbraro",
+    "Enrico Gattorna",
+    "Nicola Sacco"
+   ],
+   "abstract": "Internet-enabled technologies are becoming more widespread; users are constantly connected to the network in every place and daily activity. Access to transportation-related features—mobile payment systems, Global Positioning System connections, real-time public transit timetables or traffic congestion information, and so on—is easy. This access results in new ways to plan mobility. In the innovative mobility systems implemented and developed with these technologies, the new real-time capabilities of dynamic ridesharing, an extended version of traditional ridesharing, can play a key role if the relevant performance is improved. In other words, although ridesharing is not a new idea, recent technological advances should increase its popularity. In this paper, a proposed ridesharing system considers the interactions between drivers or riders and the system manager and the interactions between drivers and riders. The positions and speeds of the shared vehicles and the traffic flows in which such vehicles travel are omitted. To optimize the performance of the ridesharing system, a discrete event, dynamic pickup and delivery model that represents the considered dynamics and an optimal matching problem that optimally allocates an empty seat in a vehicle to a rider are proposed. The dynamic model represents the behavior of the ridesharing system and computes the relevant performance; the optimization problem finds the best match and path in the considered transportation network to minimize the difference between the desired departure and arrival times. In this paper, after the introduction of the ridesharing model, the discussion of the solution to the optimal matching problem, a simulation model is described. A real world case study is then presented and discussed.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3043533256",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102891",
+   "title": "An algorithm for integrating peer-to-peer ridesharing and schedule-based transit system for first mile/last mile access",
+   "year": 2020,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 82,
+   "authors": [
+    "Pramesh Kumar",
+    "Alireza Khani"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3034703225",
+   "doi": "https://doi.org/10.1016/j.trb.2020.05.007",
+   "title": "A path-based equilibrium model for ridesharing matching",
+   "year": 2020,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 82,
+   "authors": [
+    "Yuanyuan Li",
+    "Yang Liu",
+    "Jun Xie"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2562400411",
+   "doi": "https://doi.org/10.1016/j.trpro.2016.12.087",
+   "title": "A Matching Algorithm for Dynamic Ridesharing",
+   "year": 2016,
+   "venue": "Transportation research procedia",
+   "cited_by": 82,
+   "authors": [
+    "Maximilian Schreieck",
+    "Hazem Safetli",
+    "Sajjad Ali Siddiqui",
+    "Christoph Pflügler",
+    "Manuel Wiesche",
+    "Helmut Krcmar"
+   ],
+   "abstract": "Ridesharing is an important component of sustainable urban transportation as it increases vehicle utilization while reducing road utilization. By sharing rides, drivers offer free seats in their vehicles to passengers who want to travel in similar directions. Traditional ridesharing approaches are suitable for long-distance travel, especially inter-city travel, yet they are not flexible enough for short routes within cities. The aim of our research is to develop a service that enables dynamic ridesharing as part of sustainable urban mobility. Dynamic ridesharing refers to a service that automatically matches ride requests and ride offers on short notice without prior agreement between driver and passenger. We present the implementation and evaluation of a dynamic ridesharing service. The implementation part requires an automated matching algorithm that checks whether a driver can take a passenger with him without violating the maximum detour constraint he has set. As this matching algorithm needs to automatically match a relatively large number of ride offers and ride requests in real-time, we focused on building a high-performance algorithm. After implementing the algorithm, we evaluated its performance on a data set with random ride offers in and around the Munich city that is matched with different ride requests. For 10,000 rides in the system, it took less than 0.4 seconds on average to identify the best match.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3118322098",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102922",
+   "title": "Data-driven analysis on matching probability, routing distance and detour distance in ride-pooling services",
+   "year": 2021,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 81,
+   "authors": [
+    "Jintao Ke",
+    "Zhengfei Zheng",
+    "Hai Yang",
+    "Jieping Ye"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W3090981681",
+   "doi": "https://doi.org/10.1109/tvt.2020.3028497",
+   "title": "An Edge Computing Based Public Vehicle System for Smart Transportation",
+   "year": 2020,
+   "venue": "IEEE Transactions on Vehicular Technology",
+   "cited_by": 79,
+   "authors": [
+    "Jie Lin",
+    "Wei Yu",
+    "Xinyu Yang",
+    "Peng Fei Zhao",
+    "Hanlin Zhang",
+    "Wei Zhao"
+   ],
+   "abstract": "As a key smart transportation service, public vehicle systems are intended to improve traffic efficiency and vehicle occupancy ratios, and to reduce the number of vehicles on roads, by inducing travelers to share rides with others. Despite the clear logic behind this service, achieving a viable model for matching multiple riders to vehicles with low latency and high satisfaction remains an open issue. In this paper, we propose an Edge Computing based Public Vehicle (ECPV) system to improve traffic efficiency and vehicle occupancy ratios by scheduling ridesharing among travelers and reduce the delay of decision making by leveraging edge computing. Particularly, by introducing a metric of traveler satisfaction jointly considering travel time, distance, and costs (i.e., charge), we formalize public vehicle scheduling problem as an optimization problem with maximizing traveler satisfaction as objective to reduce travel time and improve traffic efficiency. Further, as achieving globally optimal matching of rides and travelers is time consuming, to reduce the delay of decision making (i.e., response to ride-traveler pairs matching) and improve real time ridesharing service and traveler satisfaction, an edge computing based ride request transmission mechanism and a tree based heuristic matching mechanism are proposed to effectively exchange ride requests and select appropriate vehicles for mostof ride requests on edge devices. Also, our ECPV system considers driverless cars as public vehicles to remove the subjective influence of drivers and improve the efficiency of vehicle scheduling, and introduces a graph partition based depot placement mechanism to determine vehicleparking locations and balance vehicle distribution across system. Through extensive performance evaluations, our experimental results show that our proposed ECPV system can effectively match ride requests to public vehicles, reduce travel times and distances for all trips, reducecharges to travelers, and improve vehicle occupancy.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2982455172",
+   "doi": "https://doi.org/10.1109/tits.2021.3083740",
+   "title": "A Distributed Model-Free Algorithm for Multi-Hop Ride-Sharing Using Deep Reinforcement Learning",
+   "year": 2021,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 76,
+   "authors": [
+    "Ashutosh Singh",
+    "Abubakr O. Al-Abbasi",
+    "Vaneet Aggarwal"
+   ],
+   "abstract": "The growth of autonomous vehicles, ridesharing systems, and self-driving technology will bring a shift in the way ride hailing platforms plan out their services. However, these advances in technology coupled with road congestion, environmental concerns, fuel usage, vehicles emissions, and the high cost of the vehicle usage have brought more attention to better utilize the use of vehicles and their capacities. In this paper, we propose a novel distributed multi-hop ride-sharing (MHRS) algorithm that uses deep reinforcement learning to learn optimal vehicle dispatch and matching decisions by interacting with the external environment. By allowing customers to transfer between vehicles, i.e., ride with one vehicle for some time and then transfer to another one, MHRS helps in attaining 30% lower cost and 20% more efficient utilization of fleets, as compared to the ride-sharing algorithms. This flexibility of multi-hop feature gives a seamless experience to customers and ride-sharing companies, and thus improves ride-sharing services.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4287092059",
+   "doi": "https://doi.org/10.1186/s12544-022-00559-w",
+   "title": "Shared mobility services: an accessibility assessment from the perspective of people with disabilities",
+   "year": 2022,
+   "venue": "European Transport Research Review",
+   "cited_by": 75,
+   "authors": [
+    "Anne Goralzik",
+    "Alexandra König",
+    "Laura Alčiauskaitė",
+    "Tally Hatzakis"
+   ],
+   "abstract": "Introduction: Shared on-demand mobility services emerge at a fast pace, changing the landscape of public transport. However, shared mobility services are largely designed without considering the access needs of people with disabilities, putting these passengers at risk of exclusion. Recognising that accessibility is best addressed at the design stage and through direct participation of persons with disabilities, the objective of this study was to explore disabled users' views on the following emerging shared mobility services: (a) ride pooling, (b) microtransit, (c) motorbike taxis, (d) robotaxis, (f) e-scooter sharing, and (g) bike sharing. Methodolgy: Using an online mobility survey, we sampled disabled users' (1) views on accessibility, (2) use intention, and (3) suggestions for improving accessibility. The results reflect the responses of 553 individuals with different types of disabilities from 21 European countries. Results: Projected accessibility and use intention were greatest for microtransit, robotaxis, and ride pooling across different disabilities. In contrast, motorbike taxis, e-scooter sharing, and bike sharing were viewed as least accessible and least attractive to use, especially by persons with physical, visual, and multiple disabilities. Despite differences in projected accessibility, none of the shared mobility services would fulfil the access needs of disabled persons in their current form. Suggestions for increasing the accessibility of these services included (a) an ondemand door-to-door service, (b) an accessible booking app, (c) real-time travel information, and (d) the necessity of accommodating wheelchairs. Conclusions: Our findings highlight the need for improving both vehicles and service designs to cater for the access needs of persons with disabilities and provide policymakers with recommendations for the design of accessible mobility solutions.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2595222356",
+   "doi": "https://doi.org/10.3141/2650-09",
+   "title": "Promoting Peer-to-Peer Ridesharing Services as Transit System Feeders",
+   "year": 2017,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 74,
+   "authors": [
+    "Neda Masoud",
+    "Daisik Nam",
+    "Jiangbo Yu",
+    "R. Jayakrishnan"
+   ],
+   "abstract": "Peer-to-peer (P2P) ridesharing is a recently emerging travel alternative that can help accommodate the growth in urban travel demand and at the same time alleviate problems such as excessive vehicular emissions. Prior ridesharing projects suggest that the demand for ridesharing is usually shifted from transit, but its true benefits are realized when the demand shifts from single-occupancy vehicles. This study investigated the potential of shifting demand from private autos to transit by providing a general modeling framework that found routes for private vehicle users that were a combination of P2P ridesharing and transit. The Los Angeles Metro Red Line in California was considered for a case study because it has recently shown declining ridership trends. For successful implementation of a ridesharing system, strategically selecting locations for individuals to get on and off the rideshare vehicles is crucial, along with an appropriate pricing structure for the rides. The study conducted a parametric analysis of the application of real-time P2P ridesharing to feed the Los Angeles Metro Red Line with simulated demand. A mobile application with an innovative ride-matching algorithm was developed as a decision support tool that suggested transit-rideshare and rideshare routes.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4223911417",
+   "doi": "https://doi.org/10.1016/j.tra.2022.03.032",
+   "title": "Dynamic ride-sharing impacts of greater trip demand and aggregation at stops in shared autonomous vehicle systems",
+   "year": 2022,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 73,
+   "authors": [
+    "Krishna Murthy Gurumurthy",
+    "Kara Maria Kockelman"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W2548762163",
+   "doi": "https://doi.org/10.1016/j.trc.2016.10.017",
+   "title": "Co-utile P2P ridesharing via decentralization and reputation management",
+   "year": 2016,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 73,
+   "authors": [
+    "David Sánchez",
+    "Sergio Mart́ınez",
+    "Josep Domingo‐Ferrer"
+   ],
+   "abstract": "",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W562315414",
+   "doi": null,
+   "title": "Real-Time Rideshare Matching Problem",
+   "year": 2010,
+   "venue": "ROSA P",
+   "cited_by": 69,
+   "authors": [
+    "Keivan Ghoseiri",
+    "Ali E. Haghani",
+    "Masoud Hamedi"
+   ],
+   "abstract": "According to the Commuting in America report, more than 88% of American workers commute to work in private vehicles, which accounts for a daily sum of 166 million miles. The report also indicates that more than 76% of the commuters drive alone, resulting in inefficient use of the transportation infrastructure. Development of programs that encourage ridesharing can alleviate this problem; however, past efforts to promote ridesharing have not achieved full potential due to rigid spatial and temporal requirements of the travel schedules of participating parties. A dynamic rideshare system that takes advantage of real-time passenger demand, vehicle supply, and travel time information can overcome these issues. Real-time rideshare matching differs from the classical rideshare matching in two ways. First, traditional systems assume that the travelers have a fixed schedule and a fixed set of origins and destinations. Real-time systems must take into account each trip individually and be able to match the rides to arbitrary origins and destinations based on the passengers’ and drivers’ preferences. The second major difference is that real time rideshare systems must be able to respond to instant requests in a very short period of time. Numerous papers exist that deal with various aspects of ridesharing; however, few studies have considered the rideshare problem as an optimization problem. Recent technological advances in information technology, communication, and the improvements in the ITS infrastructure (i.e., availability of real time travel time information and live accident and congestion reports) have added a new dimension to the ridesharing problem. Motivated by the use of technology to improve mobility through efficient use of existing transportation capacity, this project proposes an optimization framework for Automated Real-Time Rideshare Network.",
+   "pull": "foundational"
+  },
+  {
+   "openalex": "https://openalex.org/W4316926779",
+   "doi": "https://doi.org/10.1016/j.tra.2022.103580",
+   "title": "Integrating parcel deliveries into a ride-pooling service—An agent-based simulation study",
+   "year": 2023,
+   "venue": "Transportation Research Part A Policy and Practice",
+   "cited_by": 68,
+   "authors": [
+    "Fabian Fehn",
+    "Roman Engelhardt",
+    "Florian Dandl",
+    "Klaus Bogenberger",
+    "Fritz Busch"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386718320",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104326",
+   "title": "Optimal matching for coexisting ride-hailing and ridesharing services considering pricing fairness and user choices",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 49,
+   "authors": [
+    "Ze Zhou",
+    "Claudio Roncoli",
+    "Charalampos Sipetas"
+   ],
+   "abstract": "Mobility-on-demand (MoD) has the potential to revolutionise the patterns of urban mobility. Typically, an MoD platform provides both ride-hailing and ridesharing services, exacerbating the challenges of operating a city-scale real-time MoD system. Existing studies assume that travellers are fully compliant with the platform’s decisions regarding pricing and vehicle assignments, whereas, in reality, travellers can choose different modes based on monetary costs and travel experience, which may conflict with the results derived from the system perspective. In this study, we relax this assumption by accounting for pricing fairness and the travellers’ modal choices within a framework designed to optimise vehicle–traveller matching when both ride-hailing and ridesharing services are provided by an MoD platform. Six fairness principles are defined to characterise fair pricing for shared rides. Computationally efficient optimisation problems are formulated accounting for co-existing ride-hailing and ridesharing services. In numerical experiments, we assess the effectiveness of our method and compare it with state-of-the-art ones using a dataset of taxi requests for New York City. The results show that our optimisation strategy can significantly increase the service ratio and profit without sacrificing the service quality.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4401888382",
+   "doi": "https://doi.org/10.1038/s41598-024-70649-3",
+   "title": "Modeling routing problems in QUBO with application to ride-hailing",
+   "year": 2024,
+   "venue": "Scientific Reports",
+   "cited_by": 44,
+   "authors": [
+    "Michele Cattelan",
+    "Sheir Yarkoni"
+   ],
+   "abstract": "Many emerging commercial services are based on the sharing or pooling of resources for common use with the aim of reducing costs. Businesses such as delivery-, mobility-, or transport-as-a-service have become standard in many parts of the world, fulfilling on-demand requests for customers in live settings. However, it is known that many of these problems are NP-hard, and therefore both modeling and solving them accurately is a challenge. Here we focus on one such routing problem, the Ride Pooling Problem (RPP), where multiple customers can request on-demand pickups and drop-offs from shared vehicles within a fleet. The combinatorial optimization task is to optimally pool customer requests using the limited set of vehicles, akin to a small-scale flexible bus route. In this work, we propose a quadratic unconstrained binary optimization (QUBO) program and introduce efficient formulation methods for the RPP to be solved using metaheuristics, and specifically emerging quantum optimization algorithms.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4396495732",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103551",
+   "title": "Vehicle dispatching and routing of on-demand intercity ride-pooling services: A multi-agent hierarchical reinforcement learning approach",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 37,
+   "authors": [
+    "Jinhua Si",
+    "Fang He",
+    "Xi Lin",
+    "Xindi Tang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4365452831",
+   "doi": "https://doi.org/10.1080/03081060.2023.2194874",
+   "title": "Ride-pooling adoption, efficiency and level of service under alternative demand, behavioural and pricing settings",
+   "year": 2023,
+   "venue": "Transportation Planning and Technology",
+   "cited_by": 34,
+   "authors": [
+    "Arjan de Ruijter",
+    "Oded Cats",
+    "Javier Alonso–Mora",
+    "Serge Paul Hoogendoorn"
+   ],
+   "abstract": "Previous studies into the potential benefits of ride pooling failed to account for the trade-off that users likely make when considering a shared ride. We address this shortcoming by formulating user net benefit stemming from pooling as a compensatory function where the additional travel time and on-board discomfort need to be compensated by the price discount for a traveller to choose a pooled ride over a private ride. The proposed formulation is embedded in a method for matching travel requests and vehicles. We conduct a series of experiments investigating how the potential of ride-pooling services depends on demand characteristics, user preferences and the pricing policy adopted by the service provider. Our results suggest that the total vehicle mileage savings found by previous studies is only attainable when users are very willing to share their ride (i.e. attach low premium to private rides) and are offered a 50% discount for doing so.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4320474852",
+   "doi": "https://doi.org/10.1016/j.trb.2023.01.005",
+   "title": "On the utilization of dedicated bus lanes for pooled ride-hailing services",
+   "year": 2023,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 33,
+   "authors": [
+    "Lynn Fayed",
+    "Gustav Nilsson",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "Ride-sourcing platforms, among other solution services, offer convenience and flexibility when it comes to pick-up/drop-off time and location. Similarly, ride-splitting renders itself as an extension of ride-sourcing where platform users agree to share their rides in return for a reduced fare yet possibly a longer travel time. Despite the numerous advantages that sharing introduced to the platform operator by reducing the fleet size necessary to serve demand levels, e-hailing is still overall negatively impacting traffic performance in urban spaces. This is partially due to the current tendency of users to favor solo over shared rides. This paper aims to use aggregate traffic flow models to put forward a network space redistribution policy that has the potential to reduce total delays of the different mode users in the network. Accordingly, we investigate the solo-pool demand split that minimizes the total Passenger Hours Traveled for all network commuters in the event where shared rides are allowed to use underutilized bus lanes. As a result, the choice to share is associated with an inevitable additional detour distance but with a lower-than-expected trip time compared to standard scenarios where the whole fleet utilizes the same network space. In this paper, we present an analytical macroscopic modeling approach to evaluate equilibrium solutions between network supply and multi-modal demand. By resorting to a numerical example of the model, we show that the optimal strategy that minimizes delays for multi-modal transport users occurs when only a fraction of the pooling vehicles uses the dedicated bus lanes. This fraction is dependent on the distribution of space and the value of demand for private vehicles, buses, and ride-hailing services.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389496504",
+   "doi": "https://doi.org/10.1016/j.tbs.2023.100730",
+   "title": "Perceived risk of crime on driverless public bus and ride-pooling services in China",
+   "year": 2023,
+   "venue": "Travel Behaviour and Society",
+   "cited_by": 30,
+   "authors": [
+    "Jaeyoung Jay Lee",
+    "Ruizhi Mao",
+    "Amjad Pervez"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4388015550",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104375",
+   "title": "Relocation incentives for ride-sourcing drivers with path-oriented revenue forecasting based on a Markov Chain model",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 30,
+   "authors": [
+    "Caio Vitor Beojone",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "Proper positioning of ride-sourcing drivers may improve vacant travel times, waiting times, and matching opportunities. Herein, we evaluate the potential repositioning response of drivers when provided guidance based on estimates of their earnings in a system offering ride-hailing (solo) and ridesplitting (shared) rides. Therefore, we develop a strategy that enumerates the best regional repositioning destination based on the expected number of requests a driver will encounter during the forecast horizon. A mixed continuous-discrete time Markov Chain (MDCTMC) is developed to predict a driver’s activities and the associated revenues. In summary, the developed strategy provides a group of drivers with individualized near-future revenue estimates guiding drivers toward repositioning decisions that are more likely to maximize their earnings. Our main findings indicate that if the operator selects only a fraction of active drivers to provide guidance, these are likely to expect higher earnings than those without guidance. We also show that it manages to decrease the number of unserved requests compared to several state-of-art benchmarks while increasing vehicle occupancy and decreasing the deadheading.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4389661221",
+   "doi": "https://doi.org/10.1016/j.jtrangeo.2023.103767",
+   "title": "Spatiotemporal variability of ride-pooling potential – Half a year New York City experiment",
+   "year": 2023,
+   "venue": "Journal of Transport Geography",
+   "cited_by": 26,
+   "authors": [
+    "Olha Shulika",
+    "Michał Bujak",
+    "Farnoud Ghasemi",
+    "Rafał Kucharski"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4363675505",
+   "doi": "https://doi.org/10.1089/neur.2022.0073",
+   "title": "Neurosurgical Consequences of e-Scooter Use: Strategies to Prevent Neurological Injury",
+   "year": 2023,
+   "venue": "Neurotrauma Reports",
+   "cited_by": 25,
+   "authors": [
+    "William Barry McKay",
+    "William Kerscher",
+    "Muhammad Riaz",
+    "Alexander Mason"
+   ],
+   "abstract": "Rideshare electric scooter accidents have led to increasing emergency department (ED) visits and neurosurgical consultations. This study categorizes e-scooter-related injuries requiring neurosurgical consultation at a single level 1 trauma center. Patients who required neurosurgical consultation from June 2019 to June 2021 with a positive finding on computed tomography imaging were selected for review of patient and injury characteristics, resulting in a sample size of 50 cases. Average patient age was 36.9 (15-69) years, and 70% were male. Seventy-four percent of patients were under the influence of alcohol and 12% illicit drugs. None (0%) were helmeted. Seventy-eight percent of accidents occurred between 6:00 pm and 6:00 am. Twenty-two percent of patients required surgical intervention by craniotomy/craniectomy, and 4% required intracranial pressure monitor placement. Average intracranial hemorrhage volume was 17.8 cc (trace to 125). Volume of hemorrhage was associated with the need for an intensive care unit (ICU) stay (odds ratio [OR] = 1.01; p = 0.04), need for surgical intervention (OR = 1.007; p = 0.0001), and mortality (1.816; p < 0.001) and trended toward, but did not reach significance for, overall poor outcome (OR = 1.63; p = 0.06). Sixty-two percent of this patient pool required ICU admission. Average length of ICU stay was 3.5 days (0-35), and average length of hospital stay was 8.3 days (0-82). Mortality in this series was 8%. Lower admission Glasgow Coma Scale (OR = 0.974; p < 0.001) and increased volume of hemorrhage (OR = 1.816; p < 0.001) were associated with increased risk of mortality in the linear regression analysis. Electric scooters have become prevalent in most urban centers, and accidents are a potential source of severe intracranial injury requiring extended ICU and hospital stays, surgical intervention, and sometimes resulting in long-term morbidity and/or mortality. Injuries often occur in the evening hours and are often associated with alcohol/drug use and lack of helmet use. Policy changes to help mitigate the risk of these injuries are recommended.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4405120358",
+   "doi": "https://doi.org/10.1038/s44333-024-00015-3",
+   "title": "Estimating emissions reductions with carpooling and vehicle dispatching in ridesourcing mobility",
+   "year": 2024,
+   "venue": "npj Sustainable Mobility and Transport",
+   "cited_by": 24,
+   "authors": [
+    "Ximing Chang",
+    "Jianjun Wu",
+    "Zifan Kang",
+    "Jianju Pan",
+    "Huijun Sun",
+    "Der‐Horng Lee"
+   ],
+   "abstract": "Ride-hailing services provide on-demand transportation solutions by connecting passengers with nearby drivers through mobile applications. However, carpooling often fails to attract passengers as expected due to inefficient order-matching strategies. This study estimates emissions reductions with order matching and vehicle dispatching in ridesourcing mobility. An explainable machine learning with a hierarchical framework is constructed for arrival time prediction. Considering pick-up and drop-off locations within the expected departure time, on-demand order matching and vehicle dispatching optimization models are built to determine the minimum fleet size and efficient route planning. Real-world experiments are conducted with large-scale ridesharing orders in Beijing, China. In comparison to the current operations, a reduction of 25.25% in fleet size and a simultaneous decrease of 21.65% in pollutant emissions are achieved. Results demonstrate that carpooling and vehicle dispatching processes lead to a slight increase in passenger waiting time while enhancing the operational efficiency of ride-hailing services and reducing pollutant emissions.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4398155446",
+   "doi": "https://doi.org/10.1016/j.trb.2024.102964",
+   "title": "Optimal design of ride-pooling as on-demand feeder services",
+   "year": 2024,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 24,
+   "authors": [
+    "Wenbo Fan",
+    "Weihua Gu",
+    "Meng Xu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4391883863",
+   "doi": "https://doi.org/10.3390/electronics13040775",
+   "title": "Fairness-Aware Dynamic Ride-Hailing Matching Based on Reinforcement Learning",
+   "year": 2024,
+   "venue": "Electronics",
+   "cited_by": 24,
+   "authors": [
+    "Yuan Liang"
+   ],
+   "abstract": "The core issue in ridesharing is designing reasonable algorithms to match drivers and passengers. The ridesharing matching problem, influenced by various constraints such as weather, traffic, and supply–demand dynamics in real-world scenarios, requires optimization of multiple objectives like total platform revenue and passenger waiting time. Due to its complexity in terms of constraints and optimization goals, the ridesharing matching problem becomes a central issue in the field of mobile transportation. However, the existing research lacks exploration into the fairness of driver income, and some algorithms are not practically applicable in the industrial context. To address these shortcomings, we have developed a fairness-oriented dynamic matching algorithm for ridesharing, effectively optimizing overall platform efficiency (expected total driver income) and income fairness among drivers (entropy of weighted amortization fairness information between drivers). Firstly, we introduced a temporal dependency of matching outcomes on subsequent matches in the scenario setup and used reinforcement learning to predict these temporal dependencies, overcoming the limitation of traditional matching algorithms that rely solely on historical data and current circumstances for order allocation. Then, we implemented a series of optimization solutions, including the introduction of a time window matching model, pruning operations, and metric representation adjustments, to enhance the algorithm’s adaptability and scalability for large datasets. These solutions also ensure the algorithm’s efficiency. Finally, experiments conducted on real datasets demonstrate that our fairness-oriented algorithm based on reinforcement learning achieves improvements of 81.4%, 28.5%, and 79.7% over traditional algorithms in terms of fairness, platform utility, and matching efficiency, respectively.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4384163734",
+   "doi": "https://doi.org/10.1016/j.trb.2023.05.012",
+   "title": "A general equilibrium model for multi-passenger ridesharing systems with stable matching",
+   "year": 2023,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 24,
+   "authors": [
+    "Rui Yao",
+    "Shlomo Bekhor"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4318305642",
+   "doi": "https://doi.org/10.1016/j.tranpol.2023.01.013",
+   "title": "Taxi and urban mobility studies: A bibliometric analysis",
+   "year": 2023,
+   "venue": "Transport Policy",
+   "cited_by": 24,
+   "authors": [
+    "Emili Vizuete–Luciano",
+    "Miguel Guillén-Pujadas",
+    "David Alaminos",
+    "José M. Merigó"
+   ],
+   "abstract": "In the context of increasing globalization and global competition, urban mobility in terms of different private Taxi transport projects is gaining relevance. In the last decade, interest in studying the impact of Taxi options on changes in urban mobility and consumer preferences has increased. The most important recent line of study is the development of the dimensions of urban mobility and the possible incorporation of new ones and the Taxi option is one of the most important dimensions in urban mobility dynamism. Therefore, it becomes a necessary task to measure the amount and level of academic work that has been carried out on urban mobility, its dimensions, and the effect that Taxi options may have. So, the main objective of this paper is to examine the current state of urban mobility, carrying out a bibliometric analysis. 6687 research papers published between 1967 and 2021 have been analysed based on the results of the Web of Science Core Collection (WoS), identifying publications and co-authorship among the most recognized authors, the countries with the highest percentage of scientific production, the most prominent citations, the most influential journals, and the co-occurrence of keywords. In summary, the most recurring topics that show the academic development of urban mobility have been identified, guiding on future topics to be incorporated into the study and measurement of urban mobility options, such as Taxi, ride-sourcing, ride-pooling, ride-sharing and others.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4402481417",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104801",
+   "title": "Prediction-failure-risk-aware online dial-a-ride scheduling considering spatial demand correlation via approximate dynamic programming and scenario approach",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 23,
+   "authors": [
+    "Weitiao Wu",
+    "Honghui Zou",
+    "Ronghui Liu"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4367302133",
+   "doi": "https://doi.org/10.1016/j.jtrangeo.2023.103596",
+   "title": "User characteristics and spatial correlates of ride-pooling demand – Evidence from Berlin and Munich",
+   "year": 2023,
+   "venue": "Journal of Transport Geography",
+   "cited_by": 22,
+   "authors": [
+    "Jan Gödde",
+    "Lisa Ruhrort",
+    "Viktoria Allert",
+    "Joachim Scheiner"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4380786628",
+   "doi": "https://doi.org/10.1287/trsc.2021.0349",
+   "title": "Efficient Algorithms for Stochastic Ride-Pooling Assignment with Mixed Fleets",
+   "year": 2023,
+   "venue": "Transportation Science",
+   "cited_by": 21,
+   "authors": [
+    "Qi Luo",
+    "Viswanath Nagarajan",
+    "Alexander Sundt",
+    "Yafeng Yin",
+    "John Vincent",
+    "Mehrdad Shahabi"
+   ],
+   "abstract": "Ride-pooling, which accommodates multiple passenger requests in a single trip, has the potential to substantially enhance the throughput of mobility-on-demand (MoD) systems. This paper investigates MoD systems that operate mixed fleets composed of “basic supply” and “augmented supply” vehicles. When the basic supply is insufficient to satisfy demand, augmented supply vehicles can be repositioned to serve rides at a higher operational cost. We formulate the joint vehicle repositioning and ride-pooling assignment problem as a two-stage stochastic integer program, where repositioning augmented supply vehicles precedes the realization of ride requests. Sequential ride-pooling assignments aim to maximize total utility or profit on a shareability graph: a hypergraph representing the matching compatibility between available vehicles and pending requests. Two approximation algorithms for midcapacity and high-capacity vehicles are proposed in this paper; the respective approximation ratios are [Formula: see text] and [Formula: see text], where p is the maximum vehicle capacity plus one. Our study evaluates the performance of these approximation algorithms using an MoD simulator, demonstrating that these algorithms can parallelize computations and achieve solutions with small optimality gaps (typically within 1%). These efficient algorithms pave the way for various multimodal and multiclass MoD applications. History: This paper has been accepted for the Transportation Science Special Issue on Emerging Topics in Transportation Science and Logistics. Funding: This work was supported by the National Science Foundation [Grants CCF-2006778 and FW-HTF-P 2222806], the Ford Motor Company, and the Division of Civil, Mechanical, and Manufacturing Innovation [Grants CMMI-1854684, CMMI-1904575, and CMMI-1940766]. Supplemental Material: The online appendix is available at https://doi.org/10.1287/trsc.2021.0349 .",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4408389811",
+   "doi": "https://doi.org/10.1016/j.trc.2025.105051",
+   "title": "Coordinating ride-pooling with public transit using Reward-Guided Conservative Q-Learning: An offline training and online fine-tuning reinforcement learning framework",
+   "year": 2025,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 20,
+   "authors": [
+    "Yulong Hu",
+    "Tingting Dong",
+    "Sen Li"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4402826227",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104854",
+   "title": "A dynamic macroscopic framework for pricing of ride-hailing services with an optional bus lane access for pool vehicles",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 20,
+   "authors": [
+    "Lynn Fayed",
+    "Gustav Nilsson",
+    "Nikolas Geroliminis"
+   ],
+   "abstract": "On-demand trip sharing is an efficient solution to mitigate the negative externalities e-hailing has on traffic in a network. It motivates platform operators to reduce their fleet size and serves the same demand level with a lower effective distance traveled. Users nevertheless prefer to travel solo and for shorter distances, despite the price discount they receive. By offering them the choice to pool and travel in high-occupancy dedicated bus lanes, we provide them with a larger incentive to share their rides, yet this creates additional bus delays. In this work, we develop dynamic feedback-based control policies that regulate pool vehicle access to bus lanes by adjusting the price gap between solo and pool trips, with the aim of improving multi-modal delays and providing better utilization of network capacity. First, we develop a modal- and occupancy-dependent aggregate model for private vehicles, ride-pooling, and buses based on network production, and we use this model to test different control strategies. To minimize the error between the target and actual speeds in the bus network, we design a PI controller and show that by adjusting pool trip fares, we can, with little input data, minimize this error. We also put forward a Model Predictive Control (MPC) framework to minimize the total Passenger Hours Traveled (PHT) and Waiting Times (WT) for the different travelers. Moreover, we show how the MPC framework can be utilized to impose a minimum speed in dedicated bus lanes and ensure that buses operate on schedule. The results demonstrate the possibility of improving the overall network conditions by incentivizing or discouraging pooling in the vehicle or bus network.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4322419484",
+   "doi": "https://doi.org/10.1016/j.multra.2023.100080",
+   "title": "An analytical framework for modeling ride pooling efficiency and minimum fleet size",
+   "year": 2023,
+   "venue": "Multimodal Transportation",
+   "cited_by": 20,
+   "authors": [
+    "Steffen Mühle"
+   ],
+   "abstract": "Ride pooling (RP) is a transport mode using on-demand buses to combine the trips of multiple users into one vehicle. Its required fleet size and carbon emissions are quantified by the system’s efficiency. Due to the complex interplay between street network, buses, users and dispatch algorithm, efficiency case studies are available but bottom-up predictions are not. Here we close this gap using probabilistic and geometric arguments in an analytical model framework. Its modular design allows for adaptation to specific usage scenarios and provides an over-arching view of them. In a showcase on Euclidean spaces, our model quantifies how RP outperforms private cars as user demand increases. Its predicted power-law scaling is verified using a custom simulation framework, which further reveals improved scaling on real street networks and graphs with hierarchical structures. Henceforth, our work may help to identify street networks well-suited for RP, and predict key performance indicators analytically.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386335875",
+   "doi": "https://doi.org/10.48130/dts-2023-0014",
+   "title": "Taxi origin and destination demand prediction based on deep learning: a review",
+   "year": 2023,
+   "venue": "Digital Transportation and Safety",
+   "cited_by": 20,
+   "authors": [
+    "Dan Peng",
+    "Mingxia Huang",
+    "Zhibo Xing"
+   ],
+   "abstract": "Taxi demand prediction is a crucial component of intelligent transportation system research. Compared to region-based demand prediction, origin-destination (OD) demand prediction has a wide range of potential applications, including real-time matching, idle vehicle allocation, shared ride-sharing services, and dynamic pricing, among others. However, because OD demand involves complex spatiotemporal dependence, research in this area has been limited thus far. In this paper, we first review existing research from four perspectives: topology construction, temporal and spatial feature processing, and other relevant factors. We then elaborate on the advantages and limitations of OD prediction methods based on deep learning architecture theory. Next, we discuss ongoing challenges in OD prediction, such as dynamics, spatiotemporal dependence, semantic differentiation, time window selection, and data sparsity problems, and summarize and compare potential solutions to each challenge. These findings offer valuable insights for model selection in OD demand prediction. Finally, we provide public datasets and open-source code, along with suggestions for future research directions.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4404552665",
+   "doi": "https://doi.org/10.1016/j.conengprac.2024.106169",
+   "title": "Ride-pooling Electric Autonomous Mobility-on-Demand: Joint optimization of operations and fleet and infrastructure design",
+   "year": 2024,
+   "venue": "Control Engineering Practice",
+   "cited_by": 19,
+   "authors": [
+    "Fabio Paparella",
+    "Karni Chauhan",
+    "Luc Koenders",
+    "Théo Hofman",
+    "Mauro Salazar"
+   ],
+   "abstract": "This paper presents a modeling and design optimization framework for an Electric Autonomous Mobility-on-Demand system that allows for ride-pooling, i.e., multiple users can be transported at the same time towards a similar direction to decrease vehicle hours traveled by the fleet at the cost of additional waiting time and delays caused by detours. In particular, we first devise a multi-layer time-invariant network flow model that jointly captures the position and state of charge of the vehicles. Second, we frame the time-optimal operational problem of the fleet, including charging and ride-pooling decisions as a mixed-integer linear program , whereby we jointly optimize the placement of the charging infrastructure. Finally, we perform a case-study using Manhattan taxi-data. Our results indicate that jointly optimizing the charging infrastructure placement allows to decrease overall energy consumption of the fleet and vehicle hours traveled by approximately 1% compared to a heuristic placement. Most significantly, ride-pooling can decrease such costs considerably more, and up to 45%. Finally, we investigate the impact of the vehicle choice on the energy consumption of the fleet, comparing a lightweight two-seater with a heavier four-seater, whereby our results show that the former and latter designs are most convenient for low- and high-demand areas, respectively.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386948250",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104353",
+   "title": "The multi-vehicle dial-a-ride problem with interchange and perceived passenger travel times",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 19,
+   "authors": [
+    "Konstantinos Gkiotsalitis",
+    "Amalia I. Nikolopoulou"
+   ],
+   "abstract": "The Dial-a-Ride Problem (DARP) introduced in the early 1980s is the NP-Hard optimization problem of developing the most cost-efficient vehicle schedules for a number of available vehicles that have to start from a depot, pick up and deliver a set of passengers, and return back to the same depot. DARP has been used in many modern applications, including the scheduling of demand-responsive transit and car pooling. This study departs from the original definition of DARP and it extends it by considering an interchange point where vehicles can exchange their picked-up passengers with other vehicles in order to shorten their delivery routes and reduce their running times. In addition to that, this study introduces the concept of generalized passenger travel times in the DARP formulation which translates the increased in-vehicle crowdedness to increased perceived passenger travel times. This addresses a key issue because the perceived in-vehicle travel times of passengers might increase when the vehicle becomes more crowded (i.e., passengers might feel that their travel time is higher when they are not able to find a seat or they are too close to each other increasing the risk of virus transmission or accidents). Given these considerations, this study introduces the Dial-a-Ride Problem with interchange and perceived travel times (DARPi) and models it as a nonlinear programming problem. DARPi is then reformulated to a MILP with the use of linearizations and its search space is tightened with the addition of valid inequalities that are employed when solving the problem to global optimality with Branch-and-Cut. For large problem instances, this study introduces a tabu search-based metaheuristic and performs experiments in benchmark instances used in past literature demonstrating the computation times and solution stability of our approach. The effect of the perceived passenger travel times to the vehicle running costs is also explored in extensive numerical experiments.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4382135548",
+   "doi": "https://doi.org/10.1016/j.trb.2023.102779",
+   "title": "Planning ride-pooling services with detour restrictions for spatially heterogeneous demand: A multi-zone queuing network approach",
+   "year": 2023,
+   "venue": "Transportation Research Part B Methodological",
+   "cited_by": 19,
+   "authors": [
+    "Yining Liu",
+    "Yanfeng Ouyang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4394653613",
+   "doi": "https://doi.org/10.1016/j.trc.2024.104597",
+   "title": "On non-myopic internal transfers in large-scale ride-pooling systems",
+   "year": 2024,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 18,
+   "authors": [
+    "Farnoosh Namdarpour",
+    "Bingqing Liu",
+    "Nico Kuehnel",
+    "Felix Zwick",
+    "Joseph Y.J. Chow"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4409656543",
+   "doi": "https://doi.org/10.1016/j.trc.2025.105111",
+   "title": "On-demand ridesharing based on dynamic scheduling in urban air mobility",
+   "year": 2025,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 17,
+   "authors": [
+    "Shanghan Li",
+    "Tengfei Zhang",
+    "Yiyong Xiao",
+    "Daqing Li"
+   ],
+   "abstract": "Urban Air Mobility (UAM) utilizes electric vertical take-off and landing (eVTOL) aircraft to provide fast, reliable air transport services in cities and surrounding areas. As a flexible mode of transportation service, UAM ridesharing can provide convenient and adaptive multi-modal on-demand travel. In this scenario, multi-modal mobility-on-demand service providers can offer traditional door-to-door ridesharing with an integrated solution, through connecting users to eVTOL vertiports. We establish the integrated dynamic scheduling model for UAM ridesharing, and develop a cloud-edge collaborative multi-modal mobility-on-demand service architecture. This architecture integrates ordinary, multi-hop ridesharing and air-ground integrated mobility, offering flexible travel combinations tailored to user needs. We propose a multi-modal transportation dynamic scheduling algorithm based on this architecture to solve the problem. The solution process is divided into four stages: travel service plan planning, available resource search, dynamic cooperative multiple task assignment, and vehicle rebalancing. In the first two stages, an improved pulse algorithm is used to search for feasible service plans and filter available transport resources. In the dynamic cooperative multiple task assignment stages, we use a hybrid adaptive large neighborhood search algorithm to select travel plans, allocate transport resources, and plan vehicle routes. The graph structure of the task network is used in the algorithm to decouple the original problem, thereby effectively controlling the problem size. Finally, in the vehicle rebalancing stage, idle vehicles are repositioned based on demand distribution to improve supply–demand matching efficiency. Experiments based on New York City travel data indicate that compared to traditional ridesharing, our system can significantly improve the service rate and reduce user travel time. In the best-case scenario, the service rate increased by approximately 25%, while the average detour time decreased by around 52%. This demonstrates the possibility of enhancing convenience and attractiveness of UAM, which can also provide support and reference for the design and operation of future multi-modal transportation systems.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4400810012",
+   "doi": "https://doi.org/10.1109/tcns.2024.3431411",
+   "title": "A Time-Invariant Network Flow Model for Ride-Pooling in Mobility-on-Demand Systems",
+   "year": 2024,
+   "venue": "IEEE Transactions on Control of Network Systems",
+   "cited_by": 17,
+   "authors": [
+    "Fabio Paparella",
+    "Leonardo Pedroso",
+    "Théo Hofman",
+    "Mauro Salazar"
+   ],
+   "abstract": "In this article, we present a framework to incorporate ride-pooling from a mesoscopic point of view, within time-invariant network flow models of Mobility-on-Demand systems. The resulting problem structure remains identical to a standard network flow model, a linear problem, which can be solved in polynomial time. In order to compute the ride-pooling assignment, which is the matching between two or more users so that they can be pooled together, we devise a polynomial-time knapsack-like algorithm that is optimal w.r.t. the minimum vehicle travel time with users on-board. Finally, we conduct two case studies of Sioux Falls and Manhattan, where we validate our models against state-of-the-art results, and we quantitatively highlight the effects that maximum waiting time and maximum delay thresholds have on the vehicle hours traveled, overall pooled rides, and actual delay experienced. Last, we show that allowing four people ride-pooling can significantly boost the performance of the system.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4399708435",
+   "doi": "https://doi.org/10.1016/j.heliyon.2024.e33115",
+   "title": "Perspectives and possibilities for developing ride-sharing services to promote sustainable mode of transport: Bangladesh perspective",
+   "year": 2024,
+   "venue": "Heliyon",
+   "cited_by": 17,
+   "authors": [
+    "Md. Abdus Shabur",
+    "Md. Farhad Ali"
+   ],
+   "abstract": "The ride-sharing trend is booming because of modern technologies and plays a significant role in transitioning to sustainable transportation methods. This study utilizes a comprehensive dataset collected from an online survey administered to over 1300 individuals in Bangladesh in 2023. Its specific focus is to examine the usage patterns of ride-sharing applications, such as Pathao and Uber. It builds upon previous research to analyze the factors influencing the use of these services and current trends in shared transportation. Additionally, it investigates the challenges associated with utilizing shared transportation amenities and proposes potential improvements to make ride-sharing or pooling more attractive. The study diligently worked to establish an inclusive framework and terminology to enhance policies and gain a more detailed understanding of the transportation choices and requirements of communities. To bridge the gap between theory and practice, we adopted an implementation-oriented research approach and conducted a comprehensive quantitative and inferential analysis of the survey data. The inclination of an individual to opt for or perceive collective or merged services depends on several demographic, geographical, and built-environment factors. The findings highlight the necessity of enhanced security measures, increased public awareness of ride-sharing benefits, and the formulation of legislative measures to promote sustainable mobility. Two examples of potential measures we have found to improve and encourage the use of ride-sharing services include reducing uncertainty about shared rides and minimizing passenger discomfort. These measures can be implemented through operational adjustments, government regulations, and employer programs. An essential conclusion was reached regarding the importance of prioritizing improvements in ride-sharing operations, rather than relying solely on cash incentives to promote behavioral change. Furthermore, it was determined that regardless of the changes, policies, or programs implemented, it is imperative to enhance public awareness and education.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4392103164",
+   "doi": "https://doi.org/10.1016/j.trpro.2024.02.062",
+   "title": "The Activity-based model ABIT: Modeling 24 hours, 7 days a week",
+   "year": 2024,
+   "venue": "Transportation research procedia",
+   "cited_by": 17,
+   "authors": [
+    "Rolf Moeckel",
+    "Wei-Chieh Huang",
+    "Joanna Ji",
+    "Carlos Llorca",
+    "Ana Tsui Moreno",
+    "Corin Staves",
+    "Qin Zhang",
+    "Gregory D. Erhardt"
+   ],
+   "abstract": "The paper introduces the activity-based model ABIT as a novel approach to modeling travel demand. Traditional aggregate transport models are limited in their ability to assess certain transport policies, such as ride-pooling services and autonomous cars, due to their inability to accurately represent complex travel behaviors. ABIT generates weekly activity patterns for individuals, forming the basis for understanding habitual and incremental travel behavior. Unlike traditional models, ABIT can distinguish between day-to-day variations in travel behavior and more significant year-to-year changes. The model's base-year structure is described in detail, including steps for assigning habitual modes, mandatory activities, discretionary activities, subtours, duration, start times, destination choices, and vehicle allocation. The paper emphasizes the importance of habitual mode choice, especially in modeling commute modes. The results of ABIT show variations in activity frequency across different days of the week, with weekdays dominated by work and education activities, while weekends exhibit a higher proportion of discretionary activities. The paper acknowledges longer runtimes and random variations as potential limitations, suggesting caution in analyzing results at a fine- grained level.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4401179962",
+   "doi": "https://doi.org/10.1016/j.tre.2024.103688",
+   "title": "A stochastic ridesharing user equilibrium model with origin-destination-based ride-matching strategy",
+   "year": 2024,
+   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "cited_by": 16,
+   "authors": [
+    "Muqing Du",
+    "Jiankun Zhou",
+    "Guoyuan Li",
+    "Heqing Tan",
+    "Anthony Chen"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4366131834",
+   "doi": "https://doi.org/10.1016/j.trc.2023.104115",
+   "title": "Real-time ridesharing operations for on-demand capacitated systems considering dynamic travel time information",
+   "year": 2023,
+   "venue": "Transportation Research Part C Emerging Technologies",
+   "cited_by": 16,
+   "authors": [
+    "Zahra Ghandeharioun",
+    "Anastasios Kouvelas"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4413465054",
+   "doi": "https://doi.org/10.1109/tits.2025.3595653",
+   "title": "BMG-Q: Localized Bipartite Match Graph Attention Q-Learning for Ride-Pooling Order Dispatch",
+   "year": 2025,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 15,
+   "authors": [
+    "Yulong Hu",
+    "Siyuan Feng",
+    "Sen Li"
+   ],
+   "abstract": "This paper introduces Localized Bipartite Match Graph Attention Q-Learning (BMG-Q), a novel Multi-Agent Reinforcement Learning (MARL) algorithm framework tailored for ride-pooling order dispatch. BMG-Q advances ride-pooling decision-making process with the localized bipartite match graph underlying the Markov Decision Process, enabling the development of novel Graph Attention Double Deep Q Network (GATDDQN) as the MARL backbone to capture the dynamic interactions among ride-pooling vehicles in fleet. Our approach enriches the state information for each agent with GATDDQN by leveraging a localized bipartite interdependence graph and enables a centralized global coordinator to optimize order matching and agent behavior using Integer Linear Programming (ILP). Enhanced by gradient clipping and localized graph sampling, our GATDDQN improves scalability and robustness. Furthermore, the inclusion of a posterior score function in the ILP captures the online exploration-exploitation trade-off and reduces the potential overestimation bias of agents, thereby elevating the quality of the derived solutions. Through extensive experiments and validation, BMG-Q has demonstrated superior performance in both training and operations for thousands of vehicle agents, outperforming benchmark reinforcement learning frameworks by around 10% in accumulative rewards and showing a significant reduction in overestimation bias by over 50%. Additionally, it maintains robustness amidst task variations and fleet size changes, establishing BMG-Q as an effective, scalable, and robust framework for advancing ride-pooling order dispatch operations.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4402139430",
+   "doi": "https://doi.org/10.1007/s12469-023-00348-1",
+   "title": "Beyond the last mile: different spatial strategies to integrate on-demand services into public transport in a simplified city",
+   "year": 2024,
+   "venue": "Public Transport",
+   "cited_by": 15,
+   "authors": [
+    "Andrés Fielbaum",
+    "Sergio R. Jara-Diaz",
+    "Javier Alonso–Mora"
+   ],
+   "abstract": "Integrating on-demand services into public transport networks might be the best way to face the current situation in which these new technologies have increased congestion in most cities. When cooperating with on-demand services rather than competing with them, public transport would not risk losing users, and could attract some passengers from private modes thanks to an increased quality of service. This fact has engendered a growing literature discussing how to design such an integrated system. However, all of that research has imposed that on-demand mobility is to solve the so-called “last-mile problem”, serving only as a feeder that connects the exact origins/destinations with the traditional public transit network. As it induces a large number of transfers and it precludes some scale-effects to be triggered, in this paper we challenge that imposition and investigate if this is the best spatial integration strategy. To do so, we study a simplified linear city in a morning peak situation, where we propose seven different line structures, all of them combining a traditional fixed line with on-demand ride-pooling (ODRP): three direct structures, where ODRP can serve full trips, three semi-direct, where a single ODRP vehicle can serve the largest part of a trip, and a base case in which ODRP is restricted to the first and final legs only. Our results show that the base case is optimal only under very specific demand patterns, or when transfer penalties are disregarded. Our analytical approach reveals relevant operational aspects of such integrated systems: namely, that the base case can help increase directness (diminishing detours), and that ODRP can help shorten the routes of the fixed services to decrease operator costs.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390586873",
+   "doi": "https://doi.org/10.1177/03611981231213650",
+   "title": "Exploration of Factors That Influence Willingness to Consider Pooled Rideshare",
+   "year": 2024,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 15,
+   "authors": [
+    "Haotian Su",
+    "Rakesh Gangadharaiah",
+    "Elenah B. Rosopa",
+    "Johnell O. Brooks",
+    "Lisa Boor",
+    "Kristin Kolodge",
+    "Patrick J. Rosopa",
+    "Yunyi Jia"
+   ],
+   "abstract": "Ridesharing has become an increasingly prevalent form of transportation. Although transportation network companies such as Uber and Lyft initially started as a personal rideshare service where individuals ride alone or with people they know, rideshare services have been expanded to pooled rideshare—a dynamic rideshare system where an individual rides with passengers they do not know. Despite the growth in rideshare services worldwide, the use of pooled rideshare in the U.S.A. is relatively low compared to other forms of transportation. A national U.S. survey (N = 5385) was conducted to investigate reasons why individuals are willing or unwilling to consider pooled rideshare. Exploratory and confirmatory factor analyses were performed, where the exploratory factor analysis suggests five factors, specifically, service experience, time/cost, traffic/environment, privacy, and safety. Model fit indices of the confirmatory factor analysis verified that these five factors can represent the factors behind riders’ willingness to consider pooled rideshare. Furthermore, a binomial logistic regression was conducted to explore how the five factors influence riders’ willingness to consider pooled rideshare. The three factors that influence riders’ willingness to consider pooled rideshare were service experience (B = 1.05), traffic/environment (B = .38), and time/cost (B = .26), while a lack of privacy (B = −1.46) can be a deterrent for pooled rideshare. Safety is important for those who are both willing and unwilling to consider the use of pooled rideshare. Understanding these factors is important for the future of pooled rideshare services in the U.S.A.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4386367110",
+   "doi": "https://doi.org/10.3390/safety9030061",
+   "title": "The Development of the Pooled Rideshare Acceptance Model (PRAM)",
+   "year": 2023,
+   "venue": "Safety",
+   "cited_by": 15,
+   "authors": [
+    "Rakesh Gangadharaiah",
+    "Johnell O. Brooks",
+    "Patrick J. Rosopa",
+    "Haotian Su",
+    "Lisa Boor",
+    "Ashley Edgar",
+    "Kristin Kolodge",
+    "Yunyi Jia"
+   ],
+   "abstract": "Due to the advancements in real-time information communication technologies and sharing economies, rideshare services have gained significant momentum by offering dynamic and/or on-demand services. Rideshare service companies evolved from personal rideshare, where riders traveled solo or with known individuals, into pooled rideshare (PR), where riders can travel with one to multiple unknown riders. Similar to other shared economy services, pooled rideshare is beneficial as it efficiently utilizes resources, resulting in reduced energy usage, as well as reduced costs for the riders. However, previous research has demonstrated that riders have concerns about using pooled rideshare, especially regarding personal safety. A U.S. national survey with 5385 participants was used to understand human factor-related barriers and user preferences to develop a novel Pooled Rideshare Acceptance Model (PRAM). This model used a covariance-based structural equation model (CB-SEM) to identify the relationships between willingness to consider PR factors (time/cost, privacy, safety, service experience, and traffic/environment) and optimizing one’s experience of PR factors (vehicle technology/accessibility, convenience, comfort/ease of use, and passenger safety), resulting in the higher-order factor trust service. We examined the factors’ relative contribution to one’s willingness/attitude towards PR and user acceptance of PR. Privacy, safety, trust service, and convenience were statistically significant factors in the model, as were the comfort/ease of use factor and the service experience, traffic/environment, and passenger safety factors. The only two non-significant factors in the model were time/cost and vehicle technology/accessibility; it is only when a rider feels safe that individuals then consider the additional non-significant variables of time, cost, technology, and accessibility. Privacy, safety, and service experience were factors that discouraged the use of PR, whereas the convenience factor greatly encouraged the acceptance of PR. Despite the time/cost factor’s lack of significance, individual items related to time and cost were crucial when viewed within the context of convenience. This highlights that while user perceptions of privacy and safety are paramount to their attitude towards PR, once safety concerns are addressed, and services are deemed convenient, time and cost elements significantly enhance their trust in pooled rideshare services. This study pro",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4409783982",
+   "doi": "https://doi.org/10.1016/j.trd.2025.104764",
+   "title": "Carbon savings in ride-pooling: A data-driven, route-based analysis from East Asia",
+   "year": 2025,
+   "venue": "Transportation Research Part D Transport and Environment",
+   "cited_by": 14,
+   "authors": [
+    "Zhuonan Jiang",
+    "Tianqi Gu",
+    "Jiayan Zhang",
+    "Hyungchul Chung",
+    "Inhi Kim"
+   ],
+   "abstract": "Ride-pooling characteristics, especially its routes’ characteristics have rarely been studied in the context of carbon emission reduction. This study proposes a route classification system and develops a refined version of the MOVES model, incorporating data from the Amap API. The model accounts for speed distribution, road hierarchy, and vehicle type to assess the impact of ride-pooling on carbon emissions in Suzhou, China. The results indicate that only 3.5 % of ride-hailing trips are pooled, mainly within the 5–15 km range, achieving a 22.54 % carbon reduction compared to non-pooled trips. The “overlapping route with all passengers” type achieves the highest reduction of 44.73 %. Compared to hybrid and electric vehicles, fuel-powered vehicles exhibit significantly higher emissions, with potential carbon savings of up to 8000 g per trip on longer routes when ride-pooling is implemented. Full ride-pooling adoption could cut Suzhou’s annual emissions by 30,000 tons, equivalent to a 19.14 % reduction in total ride-hailing emissions. These findings highlight the critical role of promoting ride-pooling and optimizing long-distance, high-overlap routes to maximize carbon reductions.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4401403064",
+   "doi": "https://doi.org/10.1111/isj.12553",
+   "title": "The IT ‐driven ridesharing economy at the base of the pyramid: Unravelling the impact of uncertainty reduction on drivers' engagement in ridesharing",
+   "year": 2024,
+   "venue": "Information Systems Journal",
+   "cited_by": 14,
+   "authors": [
+    "Xusen Cheng",
+    "Zhang Xiao-ping",
+    "Xin Robert Luo"
+   ],
+   "abstract": "Despite the potential benefits for drivers at the base of the pyramid (BoP) of IT‐driven ridesharing businesses, drivers are susceptible to uncertainty owing to their low education and incomes, potentially compelling them to engage less in ridesharing over time. Although this important sociotechnical phenomenon has garnered increasing attention, IS studies on this topic are scarce. Drawing on uncertainty reduction theory, we explored mechanisms for reducing BoP drivers' uncertainty and building their trust to enable them to engage in ridesharing. We identified three means of uncertainty reduction at three levels: trust in passengers, trust in ridesharing platforms, and the effectiveness of ridesharing institutional mechanisms. Using a sequential, triangulated mixed‐methods approach, we conducted 30 semi‐structured interviews to explore trust building with drivers and used data provided by 303 ridesharing drivers to quantitatively test the proposed research model. We found that perceived empathy and information congruity increased BoP drivers' trust in passengers, whereas effective escrow services, perceived justice, matching accuracy, and a high level of privacy control increased BoP drivers' perceived trust in ridesharing platforms, motivating them to engage more frequently with ridesharing platforms. Furthermore, the results indicated that increasing trust in both passengers and ridesharing platforms and improving the effectiveness of ridesharing institutional mechanisms can enhance BoP drivers' engagement in ridesharing. We conducted 30 follow‐up interviews with BoP drivers to corroborate the quantitative results and draw robust inferences.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4390562500",
+   "doi": "https://doi.org/10.1016/j.cor.2024.106529",
+   "title": "Algorithms and computational study on a transportation system integrating public transit and ridesharing of personal vehicles",
+   "year": 2024,
+   "venue": "Computers & Operations Research",
+   "cited_by": 14,
+   "authors": [
+    "Qian‐Ping Gu",
+    "Jiajian Leo Liang"
+   ],
+   "abstract": "",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4381282378",
+   "doi": "https://doi.org/10.1177/03611981231170624",
+   "title": "Flow-Inflated Selective Sampling for Efficient Agent-Based Dynamic Ride-Pooling Simulations",
+   "year": 2023,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 14,
+   "authors": [
+    "Nico Kuehnel",
+    "Hannes Rewald",
+    "Steffen Axer",
+    "Felix Zwick",
+    "Rolf Findeisen"
+   ],
+   "abstract": "Agent-based simulations are powerful tools for simulating emergent mobility modes, but they often require significant memory and computing power. To address this issue, researchers have previously used sampling techniques, where only a fraction of agents are explicitly simulated while others are simulated through teleportation. However, recent studies have highlighted the challenges of scaling ride-pooling simulations because of their reliance on demand density, which does not scale linearly. In this study, we introduce a new methodology for simulating dynamic ride-pooling services called flow-inflated selective sampling (FISS). Unlike previous approaches, FISS considers all agents but—for selected modes—only explicitly simulates a fraction of their trips while simulating the remaining trips through teleportation. Here, we explicitly simulate all public transport and ride-pooling trips and sample private car trips. The capacity consumption of explicitly simulated cars is scaled up to obtain realistic traffic flows, rather than adjusting the network capacity as in previous approaches. We implement FISS in the MATSim simulation environment for a large scenario in Munich, Germany, and show that it preserves traffic flows while keeping key performance indicators of ride-pooling services stable and unbiased. Mode choice decisions based on FISS also remain stable, and runtimes of the assignment can be almost halved. Overall, FISS is a simple yet effective approach that can significantly reduce the computational burden of agent-based simulations while maintaining the accuracy of the results. It can be particularly useful for simulating ride-pooling services, which can be challenging to scale because of their dependence on demand density.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4362695352",
+   "doi": "https://doi.org/10.4271/2023-01-0673",
+   "title": "Opinions from Users Across the Lifespan about Fully Autonomous and Rideshare Vehicles with Associated Features",
+   "year": 2023,
+   "venue": "SAE International Journal of Advances and Current Practices in Mobility",
+   "cited_by": 14,
+   "authors": [
+    "Rakesh Gangadharaiah",
+    "Lauren Mims",
+    "Yunyi Jia",
+    "Johnell O. Brooks"
+   ],
+   "abstract": "Fully autonomous vehicles have the potential to fundamentally transform the future transportation system. While previous research has examined individuals’ perceptions towards fully autonomous vehicles, a complete understanding of attitudes and opinions across the lifespan is unknown. Therefore, individuals’ awareness, acceptance, and preferences towards autonomous vehicles were obtained from 75 participants through interviews with three diverse groups of participants: 20 automotive engineering graduate students who were building an autonomous concept vehicle, 21 non-technical adults, and 34 senior citizens. The results showed that regardless of age, an individual’s readiness to ride in a fully autonomous vehicle and the vehicle’s requirements were influenced by the users’ understanding of autonomous vehicles. All of the engineering students understand what a fully autonomous vehicle is and this group was the most willing to ride especially compared to the seniors, where only half of the seniors knew what a fully autonomous vehicle is and 58.8% were not at all ready to ride one. The desire to have a manual control option or the ability to override the vehicle was common (90% of the engineering students, 95.2% of the adults, and 82.4% of the seniors), especially for individuals who reported not being ready to ride in a fully autonomous vehicle. The majority of all three groups of participants (85% of the engineering students, 81% of the adults, and 52.9% of the seniors) considered it essential that the vehicle should convey information about the vehicle’s status and intended behavior. Diagnostic information about the vehicle was desired by the engineering students (71.4%), who had a technical understanding of autonomous vehicles and current automotive related technologies. When autonomous vehicles are available, most participants anticipate preferring to use them as a rideshare service model (75% of the engineering students, 38% of the adults, and 27% of the seniors) rather than owning (5% of the engineering students, 19% of the adults, and 21% of the seniors) the autonomous vehicle themselves. Regarding the topic of sharing rides with strangers, both the automotive engineering students (90%) and the adults (52.6%) were comfortable with the idea of pooled rideshare in comparison to the seniors (29.4%). In future efforts, it will be important to include potential autonomous vehicle users of a wide age range as well as physical, cognitive, and visual abilitie",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4401667590",
+   "doi": "https://doi.org/10.1177/03611981241257514",
+   "title": "Investigating Indian Commuters’ Perceived Crime Risk on Autonomous Public Buses and Ride-Pooling Services",
+   "year": 2024,
+   "venue": "Transportation Research Record Journal of the Transportation Research Board",
+   "cited_by": 13,
+   "authors": [
+    "Amjid Pervez",
+    "Naveed Farooz Marazi",
+    "Bandhan Bandhu Majumdar",
+    "Mao Ruizhi",
+    "Jaeyoung Jay Lee",
+    "Prasanta K. Sahu"
+   ],
+   "abstract": "Autonomous vehicle technologies are anticipated to transform road transportation systems, promising enhanced traffic safety and efficiency across different modes, including public buses (PB) and ride-pooling services (RPS). However, in India, there is a growing security concern/fear of crime concerning conventional PB and RPS because of the recent rise in crimes committed on them. Moreover, the introduction of driverless modes of PB and RPS may further heighten commuters’ crime concerns on such services because of the absence of a driver. Thus, this study investigates the acceptance of autonomous public buses (APB) and autonomous ride-pooling services (ARPS), as well as how commuters’ characteristics influence the perceived risks of crime and victimization and their willingness to use the modes. To achieve this, a stated preference survey was designed and conducted across India. The survey resulted in 732 complete responses. The results show that socioeconomic attributes, vehicle automation, and security-related measures significantly influence commuters’ perceived fear of crime and willingness to use APB and ARPS in India. More specifically, young commuters demonstrate higher willingness to use APB and ARPS, while females exhibit lower willingness to use APB and ARPS. In addition, the presence of a security officer on these modes decreases commuters’ concerns about crime. Moreover, travel distance is positively associated with commuters’ perceived level of crime and victimization, while it has a negative relationship with their unwillingness to use APB and ARPS. APB and ARPS are yet to be introduced in India, and Indian commuters have not experienced the security concerns associated with them; thus, the results of this study can serve as the base for guideline formulation for security concerns in India. Based on the results of this study, a set of policy implications, such as female-only transit units, enhancing security measures on the automated modes, and design framework and infrastructure, were proposed. These policy implications can be instrumental in increasing the acceptability of APB and ARPS in India and other countries with similar characteristics.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4400770766",
+   "doi": "https://doi.org/10.1109/tits.2024.3419178",
+   "title": "A Prediction-Based Forward-Looking Vehicle Dispatching Strategy for Dynamic Ride-Pooling",
+   "year": 2024,
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "cited_by": 13,
+   "authors": [
+    "Chen Yang",
+    "Xiao‐Lei Wang",
+    "Yuzhen Feng",
+    "Luohan Hu",
+    "Yang Xing",
+    "Zhengbing He"
+   ],
+   "abstract": "For on-demand dynamic ride-pooling services, e.g., Uber Pool and DiDi Pinche, a well-designed vehicle dispatching strategy is crucial for platform efficiency and passenger experience. Most existing dispatching strategies overlook incoming pairing opportunities, therefore suffer from short-sighted limitations. In this paper, we propose a forward-looking vehicle dispatching strategy, which first predicts the expected distance saving that could be brought about by future orders and then solves a bipartite matching problem based on the prediction to match passengers with partially occupied or vacant vehicles or keep passengers waiting for next rounds of matching. To demonstrate the performance of the proposed strategy, a number of simulation experiments and comparisons are conducted based on the real-world road network and open trip data from Haikou, China. Results show that the proposed strategy outperforms the baseline strategies by generating approximately 31% more distance saving and 18% less average passenger detour distance. It indicates the significant benefits of considering future pairing opportunities in dispatching, and highlights the effectiveness of our innovative forward-looking vehicle dispatching strategy in improving system efficiency and user experience for dynamic ride-pooling services.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4378527775",
+   "doi": "https://doi.org/10.3390/safety9020036",
+   "title": "A User-Centered Design Exploration of Factors That Influence the Rideshare Experience",
+   "year": 2023,
+   "venue": "Safety",
+   "cited_by": 13,
+   "authors": [
+    "Rakesh Gangadharaiah",
+    "Haotian Su",
+    "Elenah B. Rosopa",
+    "Johnell O. Brooks",
+    "Kristin Kolodge",
+    "Lisa Boor",
+    "Patrick J. Rosopa",
+    "Yunyi Jia"
+   ],
+   "abstract": "The rise of real-time information communication through smartphones and wireless networks enabled the growth of ridesharing services. While personal rideshare services (individuals riding alone or with acquaintances) initially dominated the market, the popularity of pooled ridesharing (individuals sharing rides with people they do not know) has grown globally. However, pooled ridesharing remains less common in the U.S., where personal vehicle usage is still the norm. Vehicle design and rideshare services may need to be tailored to user preferences to increase pooled rideshare adoption. Based on a large, national U.S. survey (N = 5385), the results of exploratory and confirmatory factor analyses suggested that four key factors influence riders’ willingness to consider pooled ridesharing: comfort/ease of use, convenience, vehicle technology/accessibility, and passenger safety. A binomial logistic regression was conducted to determine how the four factors influence one’s willingness to consider pooled ridesharing. The two factors that positively influence riders’ willingness to consider pooled ridesharing are vehicle technology/accessibility (B = 1.10) and convenience (B = 0.94), while lack of passenger safety (B = −0.63) and comfort/ease of use (B = −0.17) are pooled ridesharing deterrents. Understanding user-centered design and service factors are critical to increase the use of pooled ridesharing services in the future.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4416429278",
+   "doi": "https://doi.org/10.1016/j.commtr.2025.100220",
+   "title": "Efficient and stable ride-pooling through a multi-level coalition formation game",
+   "year": 2025,
+   "venue": "Communications in Transportation Research",
+   "cited_by": 12,
+   "authors": [
+    "Yaotian Tan",
+    "Shuyue Qian",
+    "Aoyong Li",
+    "Haiyang Yu",
+    "Jie Gao"
+   ],
+   "abstract": "Ride-pooling has the potential to offer a sustainable solution for urban mobility by reducing vehicle use and emissions through shared trips. However, its adoption remains limited due to poor matching performance. Many requests fail to form feasible pools, and even successful matches often involve long detours or minimal cost savings. These inefficiencies largely arise from fragmented market structures: most operators act independently, restricting matching to their own request pools and limiting the formation of beneficial coalitions. Aggregation platforms improve efficiency by integrating regional operators through unified dispatch systems, but raise concerns over long-term stability. Differences in operator cost structures and market shares may incentivize deviation, at the same time, passengers may reject assigned payments if more attractive alternatives exist. To address these challenges, we propose a multi-level coalition formation game that jointly models operator and passenger collaboration. At the upper level, operators play a non-cooperative game to decide coalition partners. At the lower level, passengers are grouped into shared trips through a cooperative game that ensures individually rational payments. The two layers are coupled via constraint propagation, forming a unified decision-making process. We evaluate our framework using real-world data from three Chinese regions—Chengdu, Haikou, and the Ningxia Hui Autonomous Region—chosen to reflect diverse urban and regional contexts. Compared to independent operations, our approach increases vehicle occupancy by 14%–28%, reduces total costs by 10%–15%, and shortens average travel distances by 4%–5%. The system maintains stable coalition structures with operator deviation rates below 6.81% and near-zero passenger deviation rates.",
+   "pull": "recent"
+  },
+  {
+   "openalex": "https://openalex.org/W4415087408",
+   "doi": "https://doi.org/10.7753/ijcatr0712.1013",
+   "title": "AI-Driven Circularity: Rethinking Sustainable Urban Logistics in Emerging P2P Networks",
+   "year": 2025,
+   "venue": "International Journal of Computer Applications Technology and Research",
+   "cited_by": 12,
+   "authors": [],
+   "abstract": "The transformation of urban logistics toward sustainability and circularity has become a defining challenge of modern cities, particularly in emerging economies where infrastructural constraints hinder efficient delivery systems. This study, examines how artificial intelligence (AI) can be leveraged to enhance last-mile optimization, reduce environmental impact, and promote circular supply chain models. Within the context of peer-to-peer (P2P) delivery frameworks, AI-enabled tools such as predictive routing, micro-fulfillment centers, and dynamic ride-pooling algorithms were deployed to minimize idle time, improve resource utilization, and lower emissions per parcel. The research explores how decentralized data intelligence, when integrated with localized mobility patterns, can achieve efficient delivery in densely populated areas with informal infrastructure. Through adaptive learning models and real-time feedback loops, the system enabled dynamic resource allocation, reducing carbon intensity and operational redundancy. The findings demonstrate that when combined with circular design principles such as reusable packaging and reverse logistics AI-driven P2P networks can simultaneously improve service efficiency and environmental outcomes. This model represents a foundational step in developing urban logistics ecosystems that prioritize both technological advancement and ecological stewardship. By aligning AIenabled optimization with the principles of the circular economy, it illustrates a pathway toward equitable, low-carbon logistics infrastructure. The work contributes to global discourse on sustainable logistics by highlighting the capacity of intelligent systems to integrate economic inclusion, environmental responsibility, and digital innovation in emerging urban markets.",
+   "pull": "recent"
+  }
+ ]
+}
