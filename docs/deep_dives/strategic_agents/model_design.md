@@ -449,3 +449,45 @@ Results are in `results/e1/` and `results/e2_round1/`.
   marginal class, and hence W*, changes with policy. θ_D re-calibrates to 1.087.
 - **Learning rules in the FSM:** Hedge and NoSwapHedge, at half-lives τ½ ∈ {3, 7, 14, 30}. Fast learners
   are kept, because their oscillation is itself a finding.
+
+### 9.3 Round-2 results (E2, E3, extended search)
+
+Results are in `results/e2/`, `results/e3/` and `results/e2_extended/`. Benchmark: π* has κ = 0.674 and
+bonus b = 2.52, with V* = $1.780M/day and W* = 193.3. Every run uses T = 3000 days and averages over
+days 1001–3000, unless stated otherwise.
+
+- **Converging learners are barely exploitable.**
+  - Against Hedge and NoSwapHedge with half-lives of 7–45 days, the best two-phase, state-feedback
+    and hysteresis policies gain at most +0.33% over V*.
+  - Driver exploitation E_T stays at or below 0.1 per driver-day.
+  - NoSwapHedge (low swap regret) was never exploited above V* in the extended search.
+- **Apparent large gains were transients.**
+  - Hysteresis policies against Hedge at τ½ = 14 and 30 gave +2.6% and +2.0% at T = 3000.
+  - Re-run at T = 6000 (window 2001–6000), they gave −0.7% and −3.5%.
+  - Stationarity checks over a longer horizon are therefore required before any gain is reported.
+  - The ≤ +0.33% gains in the gain-vs-τ½ sweep have not yet had this check.
+- **Fast learners: gains depend on the shape, and are not equilibrium results.**
+  - Against Hedge at τ½ = 3, a short two-phase cycle (2 + 1 days) gave +1.9%, with E_T = 1.44.
+  - This learner does not settle even when π* is held fixed (V_T is −2.7% below V*).
+  - The slow shape (L_A = τ½, L_H = 4τ½) loses heavily against fast learners: −3.9% at τ½ = 3 and
+    −17.5% at τ½ = 2.
+- **A cap on commission changes removes the fast-learner gain.**
+  - With a per-day cap Δ ∈ {0.01, 0.02, 0.05, 0.10, 0.20} on |κ_t − κ_{t−1}|, every point falls
+    below V*.
+  - This was tested on one base policy only.
+- **Ratchet policies** (step-wise commission increases) end 4.8–8.4% below V*.
+- **Interim reading for conjecture C1.**
+  - In this model, exploiting no-regret drivers is economically negligible once their learning
+    settles.
+  - The only material gains come from fast, non-settling learners. A mild cap on commission changes
+    removes them.
+- **Not yet done.**
+  - E4: ABS validation with individual and bandit learners.
+  - E5: performative retraining.
+  - Robustness grids over θ_D, ε, ω, c, and entry/exit.
+  - Stationarity checks on the gain-vs-τ½ sweep.
+  - The cap frontier for other base policies.
+- **Search limits.**
+  - Nelder–Mead ran 20–60 evaluations per search.
+  - NoSwapHedge was searched less thoroughly (screening at T = 1000).
+  - Details are in `results/e2_extended/config.json`.

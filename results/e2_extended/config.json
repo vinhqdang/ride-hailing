@@ -1,0 +1,79 @@
+{
+  "spec": "docs/deep_dives/strategic_agents/model_design.md section 9.2 (E2 extended)",
+  "theta_D": 1.086669921875,
+  "pi_star": {
+    "kappa": 0.6742582192252087,
+    "bonus": 2.515625,
+    "active": 0.11995332534246606
+  },
+  "bench_V_star": 1780050.5046354062,
+  "rules": [
+    "Hedge",
+    "NoSwapHedge"
+  ],
+  "taus": [
+    7.0,
+    14.0,
+    30.0
+  ],
+  "mults": [
+    0.25,
+    0.5,
+    1,
+    2,
+    4,
+    8
+  ],
+  "bands": [
+    [
+      0.9,
+      1.1
+    ],
+    [
+      0.95,
+      1.05
+    ],
+    [
+      1.0,
+      1.15
+    ]
+  ],
+  "T_screen": [
+    1000,
+    500
+  ],
+  "T_run": [
+    3000,
+    1000
+  ],
+  "T_long": [
+    6000,
+    2000
+  ],
+  "nm_evals": {
+    "hedge_tp": 60,
+    "hedge_hy": 25,
+    "noswap_tp_T1000": 20,
+    "shape": 30
+  },
+  "starts": {
+    "tp": 3,
+    "hy_hedge": 2
+  },
+  "shape_ratio": [
+    1.0,
+    4.0
+  ],
+  "shape_taus": [
+    2.0,
+    3.0,
+    5.0,
+    7.0,
+    10.0,
+    14.0,
+    21.0,
+    30.0,
+    45.0
+  ],
+  "runtime_s": 1641.769910812378
+}
