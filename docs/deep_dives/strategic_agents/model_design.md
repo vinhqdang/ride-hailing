@@ -275,6 +275,42 @@ Welfare is rider surplus + driver surplus + Π. Driver surplus is pay − c·hou
 | E4 | Does the effect survive realism? | Best policies from E2/E3 run in the ABS at σ = 0.05 scale, with OD flows, stochastic demand and logit acceptance | Same metrics with confidence intervals over seeds |
 | E5 | Performative retraining | Platform refits a log-linear supply model daily and plays the induced optimum | Convergence or cycling; gap to V* |
 
+### 6.5 Experiment details for E1–E3 (fixed after calibration E0)
+
+- **Policy class Π_set.**
+  - Uniform price multiplier p ∈ [0.8, 1.6].
+  - Commission κ ∈ [0.20, 0.50].
+  - Optional per-region hourly bonus b_r ∈ [0, 5].
+
+  E0 showed that the unconstrained monopoly optimum sits at κ = 0.6 and p ≈ 2–3. That is far from
+  observed practice (p ≈ 1, κ̂ = 0.33), probably because the model omits competition between platforms.
+  RQ-C asks about time variation, not price levels, so it restricts the policy class to a plausible
+  band around observed practice [assumption].
+- **Learning speed tied to evidence.** η is not reported as a raw number. It is reported as the response
+  half-life τ½ in days: the time for the active driver mass to move halfway to its new equilibrium after
+  a permanent change in commission from κ̂ to κ̂ + 0.05.
+  - The grid is τ½ ∈ {3, 7, 14, 30} days. Hall et al. (2023) report re-equilibration within about two
+    months, which suggests τ½ of roughly 7–30 days.
+  - η is found for each rule by bisection on τ½.
+- **Static benchmark.** V* and W* are computed over Π_set by multi-start optimisation at the Wardrop
+  equilibrium. The calibration is ω = $20 per hour, ε_D = −0.2, n = 4, with θ_D calibrated (1.17).
+- **E2 policy families.**
+  - (i) Two-phase periodic: attract (κ_A, b_A) for L_A days, then harvest (κ_H, b_H = 0) for L_H days.
+  - (ii) State-feedback (bang-bang): harvest while the active driver mass exceeds a threshold, attract
+    otherwise.
+
+  Parameters are optimised by grid search followed by Nelder–Mead on V_T. The horizon is T = 3,000
+  days, and the average is taken over days 1,001–3,000 to exclude transients.
+- **Population note.** In the FSM all members of a full-information class share the same weights. A
+  class therefore behaves like a single mean-based learner whose mixed strategy is the mass split. Its
+  payoff depends on its own mixed strategy through congestion, which is the main difference from the
+  single-follower setting of Deng et al. (2019).
+- **E2 outputs.**
+  - V_T − V*.
+  - E_T.
+  - Drivers' realised external and swap regret.
+  - Active mass and commission over time for the best policy of each family.
+
 Robustness for every experiment covers:
 
 - latent demand multiplier θ_D ∈ {1, 1.2, 1.5};
