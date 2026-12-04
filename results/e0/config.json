@@ -1,0 +1,154 @@
+{
+  "data_dir": "data/nyc",
+  "omegas": [
+    15.0,
+    20.0,
+    25.0
+  ],
+  "elasticities": [
+    -0.1,
+    -0.2,
+    -0.5,
+    -1.0
+  ],
+  "alpha": 2.5,
+  "M": 60000.0,
+  "K": 24,
+  "cost_per_hour": 8.0,
+  "theta_bounds": [
+    1.0,
+    5.0
+  ],
+  "kappa_bounds": [
+    0.0,
+    0.6
+  ],
+  "p_bounds": [
+    0.5,
+    3.0
+  ],
+  "target_served_per_day": 178266.09722277895,
+  "shifts": [
+    [
+      6,
+      14
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      22,
+      6
+    ]
+  ],
+  "pickup_minutes": 5.0,
+  "ref_shift_hours": 8.0,
+  "commission_hat": 0.32707355242566505,
+  "intrazone_pickup_default_min": 3.0,
+  "match_sharpness": 4.0,
+  "sensitivity_match_sharpness": [
+    2.0,
+    8.0
+  ],
+  "abs_repositioning": "deadhead to home region when outside; Stay inside region (default)",
+  "calibration": {
+    "15|-0.1": {
+      "theta": 1.090728759765625,
+      "served_per_day": 178267.0964405585,
+      "target": 178266.09722277895,
+      "bracket_ok": true,
+      "latent_requests": 194439.95913206,
+      "fraction_served": 0.9168233589242981
+    },
+    "15|-0.2": {
+      "theta": 1.090728759765625,
+      "served_per_day": 178267.09644056548,
+      "target": 178266.09722277895,
+      "bracket_ok": true,
+      "latent_requests": 194439.95913206,
+      "fraction_served": 0.916823358924334
+    },
+    "15|-0.5": {
+      "theta": 1.090728759765625,
+      "served_per_day": 178267.0964405578,
+      "target": 178266.09722277895,
+      "bracket_ok": true,
+      "latent_requests": 194439.95913206,
+      "fraction_served": 0.9168233589242945
+    },
+    "15|-1": {
+      "theta": 1.090728759765625,
+      "served_per_day": 178267.09644056618,
+      "target": 178266.09722277895,
+      "bracket_ok": true,
+      "latent_requests": 194439.95913206,
+      "fraction_served": 0.9168233589243376
+    },
+    "20|-0.1": {
+      "theta": 1.170379638671875,
+      "served_per_day": 178265.85665409657,
+      "target": 178266.09722277895,
+      "bracket_ok": true,
+      "latent_requests": 208639.01045504137,
+      "fraction_served": 0.8544224604272183
+    },
+    "20|-0.2": {
+      "theta": 1.170379638671875,
+      "served_per_day": 178265.85693792094,
+      "target": 178266.09722277895,
+      "bracket_ok": true,
+      "latent_requests": 208639.01045504137,
+      "fraction_served": 0.8544224617875793
+    },
+    "20|-0.5": {
+      "theta": 1.170379638671875,
+      "served_per_day": 178265.856689576,
+      "target": 178266.09722277895,
+      "bracket_ok": true,
+      "latent_requests": 208639.01045504137,
+      "fraction_served": 0.8544224605972701
+    },
+    "20|-1": {
+      "theta": 1.170379638671875,
+      "served_per_day": 178265.85693792097,
+      "target": 178266.09722277895,
+      "bracket_ok": true,
+      "latent_requests": 208639.01045504137,
+      "fraction_served": 0.8544224617875794
+    },
+    "25|-0.1": {
+      "theta": 1.3186798095703125,
+      "served_per_day": 178266.32933971973,
+      "target": 178266.09722277895,
+      "bracket_ok": true,
+      "latent_requests": 235075.90313857695,
+      "fraction_served": 0.7583351885906908
+    },
+    "25|-0.2": {
+      "theta": 1.3186798095703125,
+      "served_per_day": 178266.3293485366,
+      "target": 178266.09722277895,
+      "bracket_ok": true,
+      "latent_requests": 235075.90313857695,
+      "fraction_served": 0.7583351886281973
+    },
+    "25|-0.5": {
+      "theta": 1.3186798095703125,
+      "served_per_day": 178266.32934853624,
+      "target": 178266.09722277895,
+      "bracket_ok": true,
+      "latent_requests": 235075.90313857695,
+      "fraction_served": 0.7583351886281958
+    },
+    "25|-1": {
+      "theta": 1.3186798095703125,
+      "served_per_day": 178266.32934849252,
+      "target": 178266.09722277895,
+      "bracket_ok": true,
+      "latent_requests": 235075.90313857695,
+      "fraction_served": 0.7583351886280099
+    }
+  },
+  "runtime_s": 109.15846347808838
+}

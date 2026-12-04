@@ -1,0 +1,150 @@
+"""Platform policies and the static Stackelberg benchmark (spec sections 5 and 6.2).
+
+A Policy holds, for one day:
+  price      (R, K) quote multipliers p_{r,k} (the ABS maps zones to regions);
+  commission kappa, the platform share of each fare;
+  bonus      (R, K) per-driver-hour bonus b_{r,k};
+  surge_gamma, surge_cap  ProportionalSurge parameters, used only by the agent-based simulator
+                          (the FSM has no within-day state and ignores them);
+  label, params  metadata for reporting.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+import numpy as np
+from scipy.optimize import minimize
+
+
+@dataclass
+class Policy:
+    price: np.ndarray
+    commission: float
+    bonus: np.ndarray
+    surge_gamma: float = 0.0
+    surge_cap: float = 3.0
+    label: str = ""
+    params: dict = field(default_factory=dict)
+
+    def __post_init__(self):
+        self.price = np.asarray(self.price, dtype=float)
+        self.bonus = np.asarray(self.bonus, dtype=float)
+        if self.price.shape != self.bonus.shape:
+            raise ValueError("price and bonus must have the same (R, K) shape")
+
+    @property
+    def shape(self):
+        return self.price.shape
+
+    def summary(self) -> str:
+        """Short description used in result tables."""
+        return (f"kappa={self.commission:.3f} pmean={self.price.mean():.3f} "
+                f"bmean={self.bonus.mean():.3f} gamma={self.surge_gamma:.2f}")
+
+
+def flat(R: int, K: int, commission: float) -> Policy:
+    """p = 1 everywhere, no bonus, fixed commission."""
+    return Policy(price=np.ones((R, K)), commission=float(commission), bonus=np.zeros((R, K)),
+                  label=f"flat(kappa={commission:.3f})")
+
+
+def periodic(policies):
+    """Return a schedule day -> policies[day % L] (used in the exploitation experiments)."""
+    pols = list(policies)
+    if not pols:
+        raise ValueError("need at least one policy")
+
+    def schedule(day: int) -> Policy:
+        return pols[int(day) % len(pols)]
+
+    schedule.policies = pols
+    return schedule
+
+
+def proportional_surge(base: Policy, gamma: float, cap: float = 3.0) -> Policy:
+    """Copy of ``base`` with ProportionalSurge(gamma, cap) attached (applied only in the ABS)."""
+    return Policy(price=base.price.copy(), commission=base.commission, bonus=base.bonus.copy(),
+                  surge_gamma=float(gamma), surge_cap=float(cap),
+                  label=f"{base.label}+surge({gamma:.2f},{cap:.1f})", params=dict(base.params))
+
+
+def _policy_from_theta(theta, parametrisation, R, K, kappa_fixed=None):
+    if parametrisation == "price_only":
+        kappa = float(kappa_fixed)
+        p_uni = float(theta[0])
+        theta = [kappa, p_uni]
+        bonus_r = np.zeros(R)
+    else:
+        kappa = float(theta[0])
+        p_uni = float(theta[1])
+    if parametrisation == "price_only":
+        pass
+    elif parametrisation == "commission_uniform_price":
+        bonus_r = np.zeros(R)
+    elif parametrisation == "commission_uniform_price_region_bonus":
+        bonus_r = np.asarray(theta[2:2 + R], dtype=float)
+    else:
+        raise ValueError(f"unknown parametrisation {parametrisation!r}")
+    price = np.full((R, K), p_uni)
+    bonus = np.repeat(bonus_r[:, None], K, axis=1)
+    return Policy(price=price, commission=kappa, bonus=bonus,
+                  label=f"stackelberg({parametrisation})",
+                  params={"kappa": kappa, "p": p_uni, "bonus_r": bonus_r.tolist()})
+
+
+def static_stackelberg(model, M: float, parametrisation: str = "commission_uniform_price",
+                       kappa_bounds=(0.0, 0.6), p_bounds=(0.5, 3.0), price_cap: float | None = None,
+                       bonus_bounds=(0.0, 5.0), n_starts: int = 4, seed: int = 0) -> Policy:
+    """Policy maximising the platform payoff at the Wardrop equilibrium (static Stackelberg).
+
+    pi* = argmax_pi Pi(pi, x*(pi)), with x*(pi) = model.equilibrium(pi, M). The search uses
+    L-BFGS-B with finite differences from several starts. Bounds: commission in ``kappa_bounds``
+    (default [0, 0.6]), uniform price multiplier in ``p_bounds`` (default [0.5, 3.0]), where
+    ``price_cap`` overrides the upper price bound. The flat policy at the city's
+    commission_hat is always among the candidates, so the returned policy's platform payoff is at
+    least that of the flat policy. The result is a Policy whose params hold the optimal (kappa, p, bonus).
+    """
+    R, K = model.R, model.K
+    if price_cap is not None:
+        p_bounds = (p_bounds[0], float(price_cap))
+    kappa_fixed = float(model.city.commission_hat)
+    if parametrisation == "commission_uniform_price":
+        bounds = [kappa_bounds, p_bounds]
+    elif parametrisation == "commission_uniform_price_region_bonus":
+        bounds = [kappa_bounds, p_bounds] + [bonus_bounds] * R
+    elif parametrisation == "price_only":
+        bounds = [p_bounds]
+    else:
+        raise ValueError(f"unknown parametrisation {parametrisation!r}")
+
+    def neg_pi(theta):
+        pol = _policy_from_theta(theta, parametrisation, R, K, kappa_fixed)
+        x = model.equilibrium(pol, M)
+        return -model.platform_payoff(pol, x)
+
+    rng = np.random.default_rng(seed)
+    if parametrisation == "price_only":
+        starts = [np.array([1.0])] + [np.array([rng.uniform(p_bounds[0], p_bounds[1])])
+                                      for _ in range(max(0, n_starts - 1))]
+    else:
+        starts = [np.array([model.city.commission_hat, 1.0] + [0.0] * (len(bounds) - 2))]
+        grid_k = np.linspace(kappa_bounds[0], kappa_bounds[1], max(2, n_starts))
+        for kk in grid_k[1:n_starts]:
+            pp = rng.uniform(p_bounds[0], p_bounds[1])
+            starts.append(np.array([kk, pp] + [0.0] * (len(bounds) - 2)))
+
+    best_pol, best_val = None, np.inf
+    for x0 in starts:
+        res = minimize(neg_pi, x0, method="L-BFGS-B", bounds=bounds,
+                       options={"maxiter": 60, "eps": 1e-5})
+        if res.fun < best_val:
+            best_val = res.fun
+            best_pol = _policy_from_theta(res.x, parametrisation, R, K, kappa_fixed)
+
+    flat_pol = flat(R, K, model.city.commission_hat)
+    flat_val = model.platform_payoff(flat_pol, model.equilibrium(flat_pol, M))
+    if best_pol is None or -best_val < flat_val - 1e-9:
+        best_pol = flat_pol
+        best_pol.label = "stackelberg(flat fallback)"
+    return best_pol
